@@ -48,6 +48,9 @@ Bu belge, **Kutadgu Bilig** üzerine yapılan temel filolojik neşirleri, tıpk�
   * Eserdeki alp tipinden bilge/devlet adamı tipine geçişi inceleyen edebiyat sosyolojisi makaleleri.
 * **Ahmet Bican Ercilasun**, *Başlangıçtan Yirminci Yüzyıla Türk Dili Tarihi*, Akçağ Yayınları, Ankara.
 * **Osman Turan**, *Türk Cihan Hâkimiyeti Mefkûresi Tarihi*, Ötüken Neşriyat, İstanbul.
+* **Fârâbî**, *El-Medînetü'l-Fâzıla (İdeal Devlet)*, (Çev. Ahmet Arslan), Türkiye İş Bankası Kültür Yayınları — *Kutadgu Bilig ile karşılaştırmalı siyaset felsefesi okuması için temel kaynak.*
+* **Nizamülmülk**, *Siyasetname*, (Haz. Mehmet Altay Köymen), Türk Tarih Kurumu Yayınları — *Selçuklu bürokrasisi ile Karahanlı devlet anlayışını karşılaştırmak için temel başvuru eseri.*
+* **TDV İslâm Ansiklopedisi**, *"Kutadgu Bilig"* ve *"Yûsuf Has Hâcib"* maddeleri (İSAM).
 
 ---
 
@@ -55,8 +58,9 @@ Bu belge, **Kutadgu Bilig** üzerine yapılan temel filolojik neşirleri, tıpk�
 
 1. **Genel Bakış:** Bu depodaki [Tarihsel Arka Plan](../docs/01-tarihsel-arka-plan.md) ve [Dört Alegorik Karakter](../docs/02-dort-alegorik-karakter.md) metinleri.
 2. **Temel Metin:** Reşit Rahmeti Arat'ın *Kutadgu Bilig II: Çeviri* kitabı.
-3. **Siyasi Analiz:** Halil İnalcık'ın *Kutadgu Bilig'de Türk ve İran Siyaset Nazariye ve Gelenekleri* makalesi.
-4. **Kavramsal Derinleşme:** Arat'ın *Kutadgu Bilig III: İndeks* çalışması ve [Kavram Sözlüğü](../docs/05-kavram-sozlugu.md).
+3. **Siyasi ve Karşılaştırmalı Analiz:** Halil İnalcık'ın makalesi ve [06 — Karşılaştırmalı Siyaset Felsefesi](../docs/06-karsilastirmali-siyaset-felsefesi.md).
+4. **Edebî ve Sembolik Okuma:** [07 — Edebî Sembolizm, Rüya ve Son Ağıtlar](../docs/07-edebi-sembolizm-ruya-ve-agitlar.md) ve [Rüya Tabiri ve Ağıtlar Seçkisi](../beyitler/gunumuz-turkcesi/ruya-tabiri-ve-agitlar.md).
+5. **Kavramsal Derinleşme:** Arat'ın *Kutadgu Bilig III: İndeks* çalışması ve [Kavram Sözlüğü](../docs/05-kavram-sozlugu.md).
 
 ---
 

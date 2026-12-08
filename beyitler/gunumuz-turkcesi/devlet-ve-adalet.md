@@ -1,55 +1,166 @@
-# Tematik Seçki: Devlet Yönetimi, Adalet, Ordu ve Diplomasi
+# Tematik Seçki: Devlet Yönetimi, Adalet ve Hukukun Üstünlüğü
 
-Kutadgu Bilig'in siyaset felsefesi; hukukun üstünlüğü (*köni törü*), liyakat, ekonomik istikrar, askerî strateji ve diplomatik zarafet üzerine kuruludur.
+*Kutadgu Bilig*'in siyaset felsefesi, iktidarın şahsi bir ayrıcalık değil, **doğru kanun (`köni törü`)** üzerine kurulu ağır bir emanet olduğu ilkesine dayanır. Yusuf Has Hacib, adaleti soyut bir temenni olarak bırakmaz; hükümdarın sembolik duruşundan ekonomi politiğe, halk ile devlet arasındaki karşılıklı haklardan yönetici ahlakına kadar tutarlı bir devlet aklı inşa eder.
 
----
-
-## 1. Adalet Dairesi ve Hukukun Üstünlüğü
-
-* *"Memleket tutmak için çok asker ve ordu lazımdır; askeri beslemek için de çok mal ve servete ihtiyaç vardır. Bu malı elde etmek için halkın zengin olması gerektir; halkın zengin olması için de doğru kanunlar konulmalıdır."* **(Beyit 2057–2058)**
-* *"Bu dört unsurdan biri ihmal edilirse dördü birden çöker; dördü çökerse beylik çözülür ve yıkılır."* **(Beyit 2059–2060)**
-* *"Beyler adaletle hükmederse halk zenginleşir ve memleket düzene girer."* **(Beyit 219)**
-* *"Zulüm yanan bir ateştir, yaklaşanı yakar; kanun ise sudur, akarsa nimet yetişir."* **(Beyit 454)**
-* *"Devlet ve iktidar çok güzel bir şeydir, fakat onu elde tutan kanun ve adalettir."*
-* *"Bey zalim olursa halk fakirleşir; halk fakirleşirse ordu dağılır; ordu dağılırsa devlet yıkılır."*
+Eserin başkarakteri **Kün Togdı**, doğan güneş gibi hiçbir ayrım gözetmeden herkesi eşit biçimde aydınlatan değişmez hukuk düzenini temsil eder. Bu seçkide devletin bekasını sağlayan hukuk, adalet ve yönetişim ilkelerine dair temel beyitler yer almaktadır.
 
 ---
 
-## 2. Kün Togdı'nın Üç Ayaklı Gümüş Tahtı ve Tarafsızlık
+## 1. Adalet Dairesi (Daire-i Adliye) ve Devletin Bekası
 
-* *"Üç ayaklı olan her şey doğru ve düz durur; eğer dört ayak olursa biri eğri olur."* **(Bab 17 — Adaletin Vasfı)**
-* *"Tahtın üç ayağından biri yana yatarsa, diğer ikisi de kayar ve üzerinde oturan yuvarlanır."*
-* *"Benim tabiatım güneş gibidir; eksilmez, bütündür. Işığım bütün halka eşit ulaşır; bey ile kul benim katımda birdir."*
-* *"Haksızlığa uğrayıp kapıma gelen mazlum, sağ yanımdaki şeker gibi tat bulur; zulmeden ve zorba olan ise sol yanımdaki acı ot (uragun) gibi sert bir karşılık görür."*
-* *"Elimdeki bıçak, davaları kesip biçen kararlılığımdır; adalet arayanın işini bekletmeden çözerim."*
+> *"Memleket tutmak için çok asker ve ordu lazımdır; bu orduyu beslemek için çok mal gerektir. Bu malı elde etmek için halkın zengin olması şarttır; halkın zengin olması için de doğru kanunlar konulmalıdır."*  
+> — *(Beyit 2057–2058 — Adalet Dairesi)*
+
+Türk-İslam siyaset düşüncesinin ünlü *Daire-i Adliye* formülü, askeri güç ile mali refahı doğrudan adaletli hukuk sistemine bağlar.
+
+> *"Bu dört unsurdan biri ihmal edilirse dördü birden çöker; dördü çökerse beylik çözülür ve yıkılır."*  
+> — *(Beyit 2059–2060 — Adalet Dairesi)*
+
+Devlet bütüncül bir sistemdir; hukuk, refah, hazine veya ordudan tek bir halkanın kopması bütün yapıyı çökertir.
+
+> *"Beyler halkı adaletle yönetirse ülke zenginleşir, doğru kanun konulursa memleket düzene girer."*  
+> — *(Beyit 219 — Adalet ve Refah)*
+
+Ekonomik kalkınma ve toplumsal düzen, hükümdarın keyfî iradesine değil adaletli yasa düzenine bağlıdır.
+
+> *"Kanun su gibidir, akıtılırsa nimet yetişir; zulüm ise ateş gibidir, yaklaşılırsa ne varsa yanar."*  
+> — *(Beyit 454 — Törü ve Küç Karşıtlığı)*
+
+*Törü* (hukuk) hayat ve bereket üretirken, *küç* (zulüm) bizzat kendi kurduğu düzeni de yakıp kül eden yıkıcı bir güçtür.
+
+> *"Bu Kün Togdı dediğim doğrudan doğruya doğru kanundur (`köni törü`); Ay Toldı ise `kut`tur, ona dikkat et."*  
+> — *(Beyit 355 — Eserin Dört Sütunu)*
+
+Siyasi ikbal (*kut*) ancak hukuk ve adaletle (*köni törü*) birleştiğinde meşruiyet ve kalıcılık kazanır.
+
+> *"Devlet ve iktidar çok güzel bir şeydir, fakat onu elde tutup yaşatan şey kanun ve adalettir."*  
+> — *(Kün Togdı — Adaletin Vasfı Babı)*
+
+İktidarın elde edilmesinden daha zor olanı, onu zulme sapmadan adaletle sürdürebilmektir.
+
+> *"Bey zalim olursa halk fakirleşir ve dağılır; halk dağılınca hazine boşalır, ordu tutunamaz ve beylik elden gider."*  
+> — *(Ögdülmiş — Devlet Yönetimi Sohbeti)*
+
+Zulüm, yalnızca ahlaki bir kusur değil, devletin vergi tabanını ve savunma gücünü çökerten bir sistem hatasıdır.
 
 ---
 
-## 3. Toplumsal Sözleşme: Karşılıklı Haklar
+## 2. Kün Togdı'nın Üç Ayaklı Gümüş Tahtı ve Yargı Tarafsızlığı
 
-* *"Halkın bey üzerinde üç hakkı vardır: Memlekette gümüş (para) temiz kalsın ve ayarı bozulmasın; halkı adaletle idare etsin ve birini diğerine ezdirmesin; bütün yolları emin tutsun, yol kesici ve haydutları ortadan kaldırsın."*
-* *"Beyin de halk üzerinde üç hakkı vardır: Halk beyin emirlerine hürmet etmeli ve derhal yerine getirmelidir; hazine hakkını (vergisini) gözetmeli ve vaktinde ödemelidir; beyin dostuna dost, düşmanına düşman olmalıdır."*
+> *"Üç ayaklı olan her şey doğru ve düz durur; eğer dört ayak olursa biri eğri olur."*  
+> — *(Kün Togdı — Bab 17: Adaletin Vasfı)*
+
+Üç ayaklı taht metaforu, adaletin geometrik dengesini ve hiçbir tarafın lehine eğilmemesini simgeler.
+
+> *"Tahtın üç ayağından biri yana yatarsa diğer ikisi de kayar ve üzerinde oturan yuvarlanır."*  
+> — *(Kün Togdı — Bab 17: Adaletin Vasfı)*
+
+Yargı ve yönetimde küçük bir kayırmacılık bile bütün meşruiyet zeminini sarsıp devirir.
+
+> *"Benim tabiatım güneş gibidir; eksilmez, bütündür. Işığım bütün halka eşit ulaşır; bey ile kul benim katımda birdir."*  
+> — *(Kün Togdı — Bab 17: Güneş Metaforu)*
+
+Hukuk önünde eşitlik ilkesi, soylu ile sıradan vatandaş arasındaki imtiyazların reddi olarak formüle edilir.
+
+> *"Zulme uğrayıp kapıma gelen mazlum sağ yanımdaki şeker gibi tat bulur; zorba ve zalim olan ise sol yanımdaki acı ot (`uragun`) gibi sert bir karşılık görür."*  
+> — *(Kün Togdı — Bab 17: Adaletin İki Yüzü)*
+
+Adalet bir yandan mazlumu koruyup teselli eden şefkatli bir sığınak, diğer yandan zalimi caydıran keskin bir güçtür.
+
+> *"Elimdeki keskin bıçak işleri kesip biçen kararlılığımdır; hak arayanın davasını bekletmeden çözerim."*  
+> — *(Kün Togdı — Bab 17: Gecikmeyen Adalet)*
+
+Geciken adalet mağduriyeti büyüttüğü için yargı kararlı ve süratli olmak zorundadır.
+
+> *"Kaşlarımın çatık olması sertliğimdendir; benim katımda kendi oğlum ile yabancı bir yolcu birdir."*  
+> — *(Kün Togdı — Bab 17: Tarafsızlık İlkesi)*
+
+Akrabalık bağları ve kişisel duygular, hukuk uygulamasında kesinlikle devre dışı bırakılmalıdır.
+
+> *"Ben işleri şahıslara göre değil, doğrudan doğruya doğru kanun (`köni törü`) hükmüne göre kesip hallederim."*  
+> — *(Kün Togdı — Ay Toldı ile Sohbet)*
+
+Hükümdarın otoritesi şahsi keyfîlikten değil, kendisinin de tabi olduğu yasa düzeninden doğar.
 
 ---
 
-## 4. Liyakat, Ordu Komutanı (Sübaşı) ve Bürokrasi
+## 3. Toplumsal Sözleşme: Karşılıklı Hak ve Sorumluluklar
 
-* *"Kılıç memleket zapt eder ve zafer kazanır; kalem de memleket tanzim eder ve hazine toplar. Kılıç kan damlatırsa memleket alır; kalemden mürekkep damlarsa altın gelir."* **(Beyit 2425)**
-* *"Memleketin direği iki şeydir: Biri ihtiyatlılık (tedbir), diğeri uyanıklık (teyakkuz). Uyanık olan bey memleketini korur; gafil olan bey ise mülkünü kaybeder."*
-* *"İşi ehline ver, ehil olmayanı işe yaklaştırma; ehil olmayan kişi işi bozar ve seni de zarara sokar."*
-* *"Vezir, hükümdarın gören gözü ve tutan elidir; vezir bozulursa memleketin düzeni bozulur."*
-* *"Sübaşı (ordu komutanı) hem yiğit hem tedbirli olmalıdır; askeri mal ve ikramla doyurmayan komutan savaş günü yalnız kalır."* **(Beyit 2269–2427 bağlamı)**
-* *"Hükümdar şarap ve eğlenceye dalarsa, devletin kapısı düşmana açılır."*
-* *"Devlet işinde dalkavuğu değil, doğruyu cesurca söyleyen bilgeyi yanında tut."*
+> *"Halkın bey üzerinde üç hakkı vardır: İlki memlekette gümüş paranın temiz kalması ve ayarının bozulmamasıdır."*  
+> — *(Ögdülmiş — Bey ve Halkın Hakları)*
+
+Para ayarının korunması (tağşişin ve enflasyonun önlenmesi), devletin halkına karşı ilk ekonomik sözleşme yükümlülüğüdür.
+
+> *"İkinci hakkı, beyin halkı doğru kanunlarla idare etmesi ve güçlünün zayıfı ezmesine izin vermemesidir."*  
+> — *(Ögdülmiş — Bey ve Halkın Hakları)*
+
+Sosyal düzen, zayıfın güçlü karşısında hukuk güvencesi altında tutulmasıyla ayakta kalır.
+
+> *"Üçüncü hakkı, bütün yolların güvenli tutulması, yol kesicilerin ve haydutların ortadan kaldırılmasıdır."*  
+> — *(Ögdülmiş — Bey ve Halkın Hakları)*
+
+Ulaşım, ticaret ve can güvenliğini sağlamak devletin vazgeçilmez asli görevleri arasındadır.
+
+> *"Beyin de halk üzerinde üç hakkı vardır: Halk beyin emirlerine saygı göstermeli ve derhâl yerine getirmelidir."*  
+> — *(Ögdülmiş — Halkın Ödevleri)*
+
+Meşru ve adil yasalara itaat, toplumsal düzenin işleyebilmesi için zorunlu bir yurttaşlık ödevidir.
+
+> *"İkincisi, halk hazine hakkını gözetmeli ve vergisini vaktinde, eksiksiz ödemelidir."*  
+> — *(Ögdülmiş — Halkın Ödevleri)*
+
+Kamu hizmetlerinin ve güvenliğin sürmesi, halkın mali sorumluluklarını dürüstçe yerine getirmesine bağlıdır.
+
+> *"Üçüncüsü, halk beyin dostuna dost, düşmanına düşman olmalı; devletin birliğini korumalıdır."*  
+> — *(Ögdülmiş — Halkın Ödevleri)*
+
+Devletle toplum arasındaki sözleşme, ortak güvenlik ve siyasi sadakat bilinciyle tamamlanır.
 
 ---
 
-## 5. Elçilik ve Diplomasi (Yalavaç — Bab 33)
+## 4. Hükümdarın Ahlakı, Tedbir ve Devlet Aklı
 
-* *"Pek çok devlet işi elçiler aracılığıyla görülür; bu yüzden gönderilecek elçi son derece akıllı, temkinli ve bilgili olmalıdır."* **(Beyit 2599–2600)**
-* *"Elçi, çok dil bilmeli, sözün inceliğine hâkim olmalı; şiirden, tıptan, hesap ve astronomi (heyet) ilminden haberdar bulunmalıdır."* **(Beyit 2631–2632)**
-* *"Elçi, karşısındakinin öfkesine kapılmamalı; soğukkanlı, güler yüzlü, sır saklayan ve devletin vakarını koruyan bir kişi olmalıdır."*
+> *"Memleketin direği iki şeydir: Biri ihtiyatlılık (tedbir), diğeri uyanıklık (teyakkuz). Uyanık bey memleketini korur; gafil olan mülkünü kaybeder."*  
+> — *(Kün Togdı — Hükümdarlık İlkeleri)*
+
+Siyasi krizlerin çoğu dış düşmandan önce yöneticinin gafletinden ve öngörüsüzlüğünden doğar.
+
+> *"Bey olacak kişide önce akıl, bilgi, cesaret, adalet ve haya bulunmalıdır; bu hasletler olmazsa beylik yükü taşınmaz."*  
+> — *(Ögdülmiş — İdeal Hükümdarın Nitelikleri)*
+
+Yönetme ehliyeti yalnızca verasete değil, ahlaki ve entelektüel donanıma dayandırılır.
+
+> *"Hükümdar şarap ve eğlenceye dalarsa devletin kapısı düşmana açılır; işler bozulur ve halk perişan olur."*  
+> — *(Ögdülmiş — Hükümdarın Kaçınması Gereken Zaaflar)*
+
+Liderin şahsi zaafları ve sefahati, devletin yönetim kapasitesini felce uğratan en büyük iç tehdittir.
+
+> *"Memlekette tek bir mazlumun ahı kalırsa, o ah beyin tahtını yerinden oynatmaya yeter."*  
+> — *(Odgurmış — Kün Togdı'ya Öğüt)*
+
+Adalet yalnızca dünyevi bir düzenleme değil, ilahi ve vicdani bir sorumluluk olarak görülür.
+
+> *"Devlet işinde sana yaranmaya çalışan dalkavuğu değil, acı da olsa doğruyu cesurca söyleyen bilgeyi yanında tut."*  
+> — *(Odgurmış — Hükümdara Nasihat)*
+
+Sağlıklı karar alma mekanizması, yöneticiyi uyarabilen dürüst danışmanların varlığına muhtaçtır.
+
+> *"Büyük işleri öfke anında kesip atma; öfke ile verilen hüküm sonradan telafi edilemeyen yaralar açar."*  
+> — *(Ögdülmiş — Kriz ve Öfke Yönetimi)*
+
+Devlet adamının soğukkanlılığı, adaletin duygusal tepkilere kurban edilmesini engeller.
+
+> *"Geceleri uykuyu azaltıp halkın hâlini düşün ki, gündüzleri memlekette dirlik ve düzen hâkim olsun."*  
+> — *(Ay Toldı — Kün Togdı'ya Vasiyet)*
+
+Yöneticilik bir rahatlık makamı değil, toplumun huzuru için uykusuz kalmayı göze alan bir hizmet yükümlülüğüdür.
+
+> *"Kılıç memleket zapt eder ve düşmanı yener; kalem ise memleketi düzene koyar ve hazine toplar."*  
+> — *(Beyit 2425 — Kılıç ve Kalem Dengesi)*
+
+Fetih askeri güçle yapılsa da devleti kalıcı kılan kurumlar yazı, hukuk ve maliye teşkilatıdır.
 
 ---
 
-**İlgili İncelemeler:** [03 — Siyasetname ve Devlet Aklı](../../docs/03-siyasetname-ve-devlet-akli.md) | [06 — Karşılaştırmalı Siyaset Felsefesi](../../docs/06-karsilastirmali-siyaset-felsefesi.md)
+**İlgili İncelemeler:** [03 — Siyasetname ve Devlet Aklı](../../docs/03-siyasetname-ve-devlet-akli.md) | [06 — Karşılaştırmalı Siyaset Felsefesi](../../docs/06-karsilastirmali-siyaset-felsefesi.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  
+**Önceki Seçki:** [Akıl ve Bilgi](akil-ve-bilgi.md) | **Sonraki Seçki:** [Savaş, Diplomasi ve Liyakat](savas-diplomasi-ve-liyakat.md)

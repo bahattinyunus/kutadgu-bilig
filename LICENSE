@@ -1,0 +1,51 @@
+# Lisans (Dual License: MIT & CC BY-SA 4.0)
+
+Bu depo, içerdiği materyalin niteliğine göre **çift lisans** modeliyle sunulmaktadır:
+
+1. **Yazılım ve Araç Kodları (`web/`, `tools/`, `tests/`):** **MIT Lisansı** altındadır.
+2. **Metinler, Analizler, Veri Setleri ve Görseller (`docs/`, `beyitler/`, `data/`, `assets/`, `kaynakca/`, `rehberler/`):** **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** lisansı altındadır.
+
+> **Tarihsel Kaynak Notu:** Yusuf Has Hacib'in 1069–1070 tarihli özgün eseri kamu malıdır. Depodaki çağdaş düzenlemeler, açıklamalı analizler, yapılandırılmış veriler ve özgün SVG görseller aşağıdaki lisans koşullarına tabidir; akademik referans ve aktarım esasları için `kaynakca/akademik-referanslar.md` ile `CITATION.cff` dosyalarına bakınız.
+
+---
+
+## Bölüm 1: MIT Lisansı (`web/`, `tools/`, `tests/` dizinlerindeki kodlar için)
+
+MIT License
+
+Copyright (c) 2026 Kutadgu Bilig Külliyatı Katkıda Bulunanları
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE, EVEN IF ADVISED OF THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+## Bölüm 2: Creative Commons Atıf-AynıLisanslaPaylaş 4.0 Uluslararası (CC BY-SA 4.0)
+
+Bu lisans, `docs/`, `beyitler/`, `data/`, `assets/`, `kaynakca/`, `rehberler/` dizinleri ile kökteki dokümantasyon dosyalarını (`README.md`, `CONTRIBUTING.md`) kapsar.
+
+**Şu haklara sahipsiniz:**
+* **Paylaşma:** Materyali herhangi bir ortamda veya formatta kopyalayabilir ve yeniden dağıtabilirsiniz.
+* **Uyarlama:** Materyali karıştırabilir, aktarabilir ve ticari amaçlar dahil olmak üzere her türlü amaç için üzerine yeni materyaller inşa edebilirsiniz.
+
+**Şu şartlara uymanız gerekir:**
+* **Atıf (Attribution):** Uygun referans vermeli, lisansa bağlantı sağlamalı ve değişiklik yapılıp yapılmadığını belirtmelisiniz (bkz. `CITATION.cff`). Bunu makul herhangi bir şekilde yapabilirsiniz, ancak lisans verenin sizi veya kullanımınızı onayladığını öne sürecek şekilde yapamazsınız.
+* **Aynı Lisansla Paylaşma (ShareAlike):** Materyali karıştırır, aktarır veya üzerine inşa ederseniz, katkılarınızı orijinaliyle aynı lisans (**CC BY-SA 4.0**) altında dağıtmalısınız.
+* **Ek Kısıtlama Yok:** Lisansın izin verdiği herhangi bir şeyi yapmaktan başkalarını yasal olarak kısıtlayan yasal şartlar veya teknolojik önlemler uygulayamazsınız.
+
+Tam yasal metin için: https://creativecommons.org/licenses/by-sa/4.0/legalcode

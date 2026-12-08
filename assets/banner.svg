@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="banner-title banner-desc">
+  <title id="banner-title">Kutadgu Bilig — Devlet Aklı, Adalet ve Erdem Külliyatı</title>
+  <desc id="banner-desc">Lapis lazuli zemin üzerinde Karahanlı sekizgen yıldız motifleri, tezhip çerçevesi, Kün Togdı güneşi ve Ay Toldı dolunayı ile Kutadgu Bilig külliyatı görsel başlığı.</desc>
+
+  <defs>
+    <!-- Lapis Lazuli / Gece Laciverti Arka Plan -->
+    <linearGradient id="bg-lapis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="35%" stop-color="#0f172a"/>
+      <stop offset="65%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+
+    <radialGradient id="center-glow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#1e3a5f" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#0f172a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#0b1224" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Altın Gradyanlar -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5d061"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </linearGradient>
+
+    <linearGradient id="gold-text" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+
+    <!-- Güneş ve Dolunay Gradyanları -->
+    <radialGradient id="sun-core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="45%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </radialGradient>
+
+    <radialGradient id="moon-core" cx="42%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </radialGradient>
+
+    <radialGradient id="sun-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5d061" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#f5d061" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="moon-halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e2e8f0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#e2e8f0" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Karahanlı Sekizgen Yıldız Motifi (Tekrarlı Desen) -->
+    <pattern id="karahanli-stars" width="80" height="80" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#d4af37" stroke-width="0.6" stroke-opacity="0.10">
+        <rect x="24" y="24" width="32" height="32"/>
+        <rect x="24" y="24" width="32" height="32" transform="rotate(45 40 40)"/>
+        <circle cx="40" cy="40" r="5"/>
+        <circle cx="0" cy="0" r="14"/>
+        <circle cx="80" cy="0" r="14"/>
+        <circle cx="0" cy="80" r="14"/>
+        <circle cx="80" cy="80" r="14"/>
+      </g>
+    </pattern>
+
+    <!-- Sekizgen Yıldız Sembolü -->
+    <g id="eight-star">
+      <rect x="-24" y="-24" width="48" height="48" fill="none" stroke="url(#gold-grad)" stroke-width="1.6"/>
+      <rect x="-24" y="-24" width="48" height="48" fill="none" stroke="url(#gold-grad)" stroke-width="1.6" transform="rotate(45)"/>
+      <circle cx="0" cy="0" r="12" fill="none" stroke="#f5d061" stroke-width="1" stroke-opacity="0.75"/>
+      <circle cx="0" cy="0" r="3.5" fill="#f5d061"/>
+    </g>
+
+    <!-- Köşe Tezhip Süslemesi -->
+    <g id="corner-tezhip">
+      <path d="M 0,0 L 76,0 C 56,12 48,18 42,32 C 28,28 18,36 14,52 C 8,62 4,70 0,76 Z" fill="#d4af37" fill-opacity="0.10" stroke="url(#gold-grad)" stroke-width="1.2"/>
+      <path d="M 6,6 L 56,6 C 42,16 32,26 24,42 C 16,38 12,48 6,56 Z" fill="none" stroke="#f5d061" stroke-width="0.9" stroke-opacity="0.75"/>
+      <path d="M 14,14 Q 32,16 26,34 Q 16,28 14,14 Z" fill="#d4af37" fill-opacity="0.35"/>
+      <circle cx="14" cy="14" r="2.5" fill="#fef08a"/>
+      <circle cx="42" cy="12" r="1.8" fill="#d4af37"/>
+      <circle cx="12" cy="42" r="1.8" fill="#d4af37"/>
+    </g>
+  </defs>
+
+  <!-- Arka Plan Katmanları -->
+  <rect width="1200" height="320" fill="url(#bg-lapis)"/>
+  <rect width="1200" height="320" fill="url(#karahanli-stars)"/>
+  <rect width="1200" height="320" fill="url(#center-glow)"/>
+
+  <!-- Dış ve İç Tezhip Çerçeveleri -->
+  <rect x="14" y="14" width="1172" height="292" rx="6" fill="none" stroke="url(#gold-grad)" stroke-width="2" stroke-opacity="0.85"/>
+  <rect x="22" y="22" width="1156" height="276" rx="4" fill="none" stroke="#f5d061" stroke-width="0.9" stroke-opacity="0.45"/>
+
+  <!-- Dört Köşe Tezhip Motifleri -->
+  <use href="#corner-tezhip" transform="translate(22,22)"/>
+  <use href="#corner-tezhip" transform="translate(1178,22) scale(-1,1)"/>
+  <use href="#corner-tezhip" transform="translate(22,298) scale(1,-1)"/>
+  <use href="#corner-tezhip" transform="translate(1178,298) scale(-1,-1)"/>
+
+  <!-- Sol ve Sağ Yan Karahanlı Yıldız Madalyonları -->
+  <g transform="translate(132,160)">
+    <circle cx="0" cy="0" r="56" fill="#0f172a" fill-opacity="0.6" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+    <use href="#eight-star" transform="scale(1.45)"/>
+    <use href="#eight-star" transform="scale(0.7) rotate(22.5)"/>
+    <line x1="64" y1="0" x2="128" y2="0" stroke="url(#gold-grad)" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="128" cy="0" r="2.5" fill="#f5d061"/>
+  </g>
+
+  <g transform="translate(1068,160)">
+    <circle cx="0" cy="0" r="56" fill="#0f172a" fill-opacity="0.6" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.55" stroke-dasharray="4 3"/>
+    <use href="#eight-star" transform="scale(1.45)"/>
+    <use href="#eight-star" transform="scale(0.7) rotate(22.5)"/>
+    <line x1="-64" y1="0" x2="-128" y2="0" stroke="url(#gold-grad)" stroke-width="1" stroke-opacity="0.55"/>
+    <circle cx="-128" cy="0" r="2.5" fill="#f5d061"/>
+  </g>
+
+  <!-- Orta Üst: Doğan Güneş (Kün Togdı) & Dolunay (Ay Toldı) İkonografisi -->
+  <g transform="translate(600,68)">
+    <!-- Bağlantı Yayı -->
+    <path d="M -120,10 Q 0,-28 120,10" fill="none" stroke="url(#gold-grad)" stroke-width="1" stroke-opacity="0.6" stroke-dasharray="3 3"/>
+    <line x1="-135" y1="12" x2="135" y2="12" stroke="#d4af37" stroke-width="0.9" stroke-opacity="0.4"/>
+
+    <!-- Merkez Küçük Karahanlı Yıldızı -->
+    <use href="#eight-star" transform="translate(0,-6) scale(0.45)"/>
+
+    <!-- Sol Orta: Doğan Güneş (Kün Togdı) -->
+    <g transform="translate(-86,4)">
+      <circle cx="0" cy="0" r="28" fill="url(#sun-halo)"/>
+      <!-- Güneş Işınları (Ufuk Üstü) -->
+      <g stroke="#f5d061" stroke-width="1.4" stroke-linecap="round">
+        <line x1="0" y1="-24" x2="0" y2="-18"/>
+        <line x1="-17" y1="-17" x2="-12.5" y2="-12.5"/>
+        <line x1="17" y1="-17" x2="12.5" y2="-12.5"/>
+        <line x1="-24" y1="-4" x2="-18" y2="-3"/>
+        <line x1="24" y1="-4" x2="18" y2="-3"/>
+      </g>
+      <path d="M -15,8 A 15,15 0 1,1 15,8 Z" fill="url(#sun-core)" stroke="#fef08a" stroke-width="0.8"/>
+      <line x1="-22" y1="8" x2="22" y2="8" stroke="#f5d061" stroke-width="1.3"/>
+      <text x="0" y="21" text-anchor="middle" fill="#f5d061" font-family="Georgia, 'Times New Roman', serif" font-size="9" letter-spacing="1.2">KÜN TOGDI</text>
+    </g>
+
+    <!-- Sağ Orta: Dolunay (Ay Toldı) -->
+    <g transform="translate(86,4)">
+      <circle cx="0" cy="0" r="28" fill="url(#moon-halo)"/>
+      <circle cx="0" cy="-2" r="13.5" fill="url(#moon-core)" stroke="#f8fafc" stroke-width="0.9"/>
+      <!-- İnce krater/parıltı dokusu -->
+      <circle cx="-4" cy="-5" r="3" fill="#cbd5e1" fill-opacity="0.45"/>
+      <circle cx="4" cy="1" r="2.2" fill="#cbd5e1" fill-opacity="0.4"/>
+      <circle cx="1" cy="-7" r="1.4" fill="#ffffff" fill-opacity="0.7"/>
+      <text x="0" y="21" text-anchor="middle" fill="#cbd5e1" font-family="Georgia, 'Times New Roman', serif" font-size="9" letter-spacing="1.2">AY TOLDI</text>
+    </g>
+  </g>
+
+  <!-- Ana Başlık -->
+  <text x="600" y="156" text-anchor="middle" fill="url(#gold-text)" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', serif" font-size="52" font-weight="bold" letter-spacing="8">KUTADGU BİLİG</text>
+
+  <!-- Alt Başlık -->
+  <text x="600" y="194" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18.5" font-weight="500" letter-spacing="0.8">Devlet Aklı, Adalet ve Erdem Külliyatı — Yusuf Has Hacib (1069–1070)</text>
+
+  <!-- Ayırıcı Süs Çizgisi -->
+  <g transform="translate(600,220)">
+    <line x1="-290" y1="0" x2="-18" y2="0" stroke="url(#gold-grad)" stroke-width="1.2" stroke-opacity="0.7"/>
+    <line x1="18" y1="0" x2="290" y2="0" stroke="url(#gold-grad)" stroke-width="1.2" stroke-opacity="0.7"/>
+    <polygon points="0,-6 8,0 0,6 -8,0" fill="#f5d061"/>
+    <circle cx="-290" cy="0" r="2.2" fill="#d4af37"/>
+    <circle cx="290" cy="0" r="2.2" fill="#d4af37"/>
+  </g>
+
+  <!-- Karahanlıca Alıntı -->
+  <text x="600" y="256" text-anchor="middle" fill="#fde68a" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-style="italic" letter-spacing="0.5">“Bilig birle bilnur sa'adet yolı — Kutadsu okıglıka tutsu elig”</text>
+  <text x="600" y="280" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" letter-spacing="1.5">KARAHANLI TÜRKÇESİ • BEYİT 152 &amp; 350 • BALASAGUN — KAŞGAR</text>
+</svg>

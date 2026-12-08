@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 460" width="1100" height="460" role="img" aria-labelledby="pillars-title pillars-desc">
+  <title id="pillars-title">Kutadgu Bilig Dört Alegorik Sütun Diyagramı</title>
+  <desc id="pillars-desc">Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış sütunlarını, aralarındaki diyalektik ilişkileri ve sistem kırılma uyarılarını gösteren mimari diyagram.</desc>
+
+  <defs>
+    <linearGradient id="bg-pillars" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <!-- Sütun Vurgu Gradyanları -->
+    <linearGradient id="gold-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#f5d061"/>
+    </linearGradient>
+    <linearGradient id="silver-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="emerald-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="ruby-lapis-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+
+    <!-- Ok Uçları -->
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0,1.5 L 8.5,5 L 0,8.5 z" fill="#f5d061"/>
+    </marker>
+    <marker id="arrow-cyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0,1.5 L 8.5,5 L 0,8.5 z" fill="#34d399"/>
+    </marker>
+    <marker id="arrow-rose" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0,1.5 L 8.5,5 L 0,8.5 z" fill="#f43f5e"/>
+    </marker>
+  </defs>
+
+  <!-- Arka Plan ve Dış Çerçeve -->
+  <rect width="1100" height="460" fill="url(#bg-pillars)"/>
+  <rect x="12" y="12" width="1076" height="436" rx="8" fill="none" stroke="#d4af37" stroke-width="1.4" stroke-opacity="0.5"/>
+
+  <!-- Üst Başlık -->
+  <text x="550" y="40" text-anchor="middle" fill="#f5d061" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" letter-spacing="2.2">DÖRT ALEGORİK SÜTUN — DEVLET VE İNSAN ZİHNİNİN MİMARİSİ</text>
+  <text x="550" y="60" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">Kutadgu Bilig, Beyit 353–358 • Dört Kurucu İlke Arasındaki Diyalektik Denge</text>
+
+  <!-- SÜTUN 1: KÜN TOGDI (x=42..262, merkez=152) -->
+  <g transform="translate(42,82)">
+    <rect x="0" y="0" width="220" height="196" rx="10" fill="url(#card-bg)" stroke="#f5d061" stroke-width="1.6"/>
+    <rect x="0" y="0" width="220" height="6" rx="3" fill="url(#gold-accent)"/>
+    <!-- Kemer & Güneş İkonu -->
+    <circle cx="110" cy="38" r="20" fill="#f59e0b" fill-opacity="0.16" stroke="#f5d061" stroke-width="1.2"/>
+    <circle cx="110" cy="38" r="10" fill="#f5d061"/>
+    <g stroke="#f5d061" stroke-width="1.3" stroke-linecap="round">
+      <line x1="110" y1="22" x2="110" y2="25"/>
+      <line x1="110" y1="51" x2="110" y2="54"/>
+      <line x1="94" y1="38" x2="97" y2="38"/>
+      <line x1="123" y1="38" x2="126" y2="38"/>
+      <line x1="99" y1="27" x2="101" y2="29"/>
+      <line x1="119" y1="47" x2="121" y2="49"/>
+      <line x1="121" y1="27" x2="119" y2="29"/>
+      <line x1="101" y1="47" x2="99" y2="49"/>
+    </g>
+    <text x="110" y="78" text-anchor="middle" fill="#fef08a" font-family="Georgia, serif" font-size="18" font-weight="bold">Kün Togdı</text>
+    <text x="110" y="96" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11.5">Hükümdar (İlig) • “Güneş Doğdu”</text>
+    <rect x="24" y="108" width="172" height="24" rx="12" fill="#f59e0b" fill-opacity="0.18" stroke="#f5d061" stroke-width="0.9"/>
+    <text x="110" y="124" text-anchor="middle" fill="#f5d061" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">KÖNİ TÖRÜ (Adalet &amp; Hukuk)</text>
+    <text x="110" y="150" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11">Sabit, değişmez hukuk düzeni.</text>
+    <text x="110" y="166" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Sembol: Altın Güneş &amp; 3 Ayaklı Taht</text>
+    <text x="110" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Eşitlik, tarafsızlık, meşruiyet</text>
+  </g>
+
+  <!-- SÜTUN 2: AY TOLDI (x=306..526, merkez=416) -->
+  <g transform="translate(306,82)">
+    <rect x="0" y="0" width="220" height="196" rx="10" fill="url(#card-bg)" stroke="#cbd5e1" stroke-width="1.6"/>
+    <rect x="0" y="0" width="220" height="6" rx="3" fill="url(#silver-accent)"/>
+    <!-- Gümüş Dolunay İkonu -->
+    <circle cx="110" cy="38" r="20" fill="#cbd5e1" fill-opacity="0.14" stroke="#e2e8f0" stroke-width="1.2"/>
+    <circle cx="110" cy="38" r="12" fill="#e2e8f0"/>
+    <circle cx="106" cy="35" r="3" fill="#94a3b8" fill-opacity="0.45"/>
+    <circle cx="114" cy="42" r="2.2" fill="#94a3b8" fill-opacity="0.4"/>
+    <text x="110" y="78" text-anchor="middle" fill="#f8fafc" font-family="Georgia, serif" font-size="18" font-weight="bold">Ay Toldı</text>
+    <text x="110" y="96" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11.5">Vezir • “Ay Doldu”</text>
+    <rect x="24" y="108" width="172" height="24" rx="12" fill="#94a3b8" fill-opacity="0.2" stroke="#cbd5e1" stroke-width="0.9"/>
+    <text x="110" y="124" text-anchor="middle" fill="#f1f5f9" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">KUT (Saadet &amp; Devlet İkbali)</text>
+    <text x="110" y="150" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11">Büyüyüp küçülen değişken güç.</text>
+    <text x="110" y="166" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Sembol: Dolunay &amp; Yuvarlanan Top</text>
+    <text x="110" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Talih, momentum, geçici nimet</text>
+  </g>
+
+  <!-- SÜTUN 3: ÖGDÜLMİŞ (x=570..790, merkez=680) -->
+  <g transform="translate(570,82)">
+    <rect x="0" y="0" width="220" height="196" rx="10" fill="url(#card-bg)" stroke="#34d399" stroke-width="1.6"/>
+    <rect x="0" y="0" width="220" height="6" rx="3" fill="url(#emerald-accent)"/>
+    <!-- Zümrüt Meşale İkonu -->
+    <circle cx="110" cy="38" r="20" fill="#10b981" fill-opacity="0.16" stroke="#34d399" stroke-width="1.2"/>
+    <path d="M 110,21 C 116,28 117,34 110,38 C 103,34 104,28 110,21 Z" fill="#6ee7b7"/>
+    <path d="M 103,38 L 117,38 L 113,44 L 107,44 Z" fill="#34d399"/>
+    <rect x="108.2" y="44" width="3.6" height="10" rx="1.5" fill="#10b981"/>
+    <text x="110" y="78" text-anchor="middle" fill="#6ee7b7" font-family="Georgia, serif" font-size="18" font-weight="bold">Ögdülmiş</text>
+    <text x="110" y="96" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11.5">Vezirin Oğlu • “Övülmüş”</text>
+    <rect x="20" y="108" width="180" height="24" rx="12" fill="#10b981" fill-opacity="0.18" stroke="#34d399" stroke-width="0.9"/>
+    <text x="110" y="124" text-anchor="middle" fill="#6ee7b7" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">UKUŞ &amp; BİLİG (Akıl &amp; Bilgi)</text>
+    <text x="110" y="150" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11">Adaleti kuran stratejik akıl.</text>
+    <text x="110" y="166" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Sembol: Zümrüt Meşale &amp; Işık</text>
+    <text x="110" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Liyakat, bürokrasi, aktif hizmet</text>
+  </g>
+
+  <!-- SÜTUN 4: ODGURMIŞ (x=834..1054, merkez=944) -->
+  <g transform="translate(834,82)">
+    <rect x="0" y="0" width="220" height="196" rx="10" fill="url(#card-bg)" stroke="#a78bfa" stroke-width="1.6"/>
+    <rect x="0" y="0" width="220" height="6" rx="3" fill="url(#ruby-lapis-accent)"/>
+    <!-- Yakut / Lapis Uyandırıcı İkonu (Kandil / Uyanık Göz) -->
+    <circle cx="110" cy="38" r="20" fill="#e11d48" fill-opacity="0.14" stroke="#a78bfa" stroke-width="1.2"/>
+    <path d="M 94,38 Q 110,25 126,38 Q 110,51 94,38 Z" fill="none" stroke="#fda4af" stroke-width="1.5"/>
+    <circle cx="110" cy="38" r="6" fill="#e11d48" stroke="#c7d2fe" stroke-width="1.2"/>
+    <circle cx="110" cy="38" r="2.2" fill="#ffffff"/>
+    <text x="110" y="78" text-anchor="middle" fill="#fda4af" font-family="Georgia, serif" font-size="18" font-weight="bold">Odgurmış</text>
+    <text x="110" y="96" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11.5">Zahit Akraba • “Uyanmış”</text>
+    <rect x="18" y="108" width="184" height="24" rx="12" fill="#6366f1" fill-opacity="0.2" stroke="#a78bfa" stroke-width="0.9"/>
+    <text x="110" y="124" text-anchor="middle" fill="#e0e7ff" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">AKIBET (Vicdan &amp; Kanaat)</text>
+    <text x="110" y="150" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11">İktidarı denetleyen etik sınır.</text>
+    <text x="110" y="166" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Sembol: Yakut-Lapis Uyandırıcı</text>
+    <text x="110" y="182" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">Uzlet, ölüm bilinci, muhasebe</text>
+  </g>
+
+  <!-- Yatay Diyalektik Oklar (Sütunlar Arası) -->
+  <!-- 1 <-> 2 -->
+  <line x1="266" y1="180" x2="302" y2="180" stroke="#f5d061" stroke-width="1.8" marker-start="url(#arrow-gold)" marker-end="url(#arrow-gold)"/>
+  <text x="284" y="169" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">Meşruiyet</text>
+
+  <!-- 2 -> 3 -->
+  <line x1="530" y1="180" x2="566" y2="180" stroke="#34d399" stroke-width="1.8" marker-end="url(#arrow-cyan)"/>
+  <text x="548" y="169" text-anchor="middle" fill="#6ee7b7" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">Miras</text>
+
+  <!-- 3 <-> 4 -->
+  <line x1="794" y1="180" x2="830" y2="180" stroke="#34d399" stroke-width="1.8" marker-start="url(#arrow-cyan)" marker-end="url(#arrow-rose)"/>
+  <text x="812" y="169" text-anchor="middle" fill="#fda4af" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="600">Diyalektik</text>
+
+  <!-- Kavisli Stratejik Bağlar (Alt Köprü Bölgesi: y=278..332) -->
+  <!-- Kün Togdı <-> Ögdülmiş -->
+  <path d="M 152,278 C 152,312 680,312 680,278" fill="none" stroke="#f5d061" stroke-width="1.4" stroke-dasharray="5 3" marker-start="url(#arrow-gold)" marker-end="url(#arrow-gold)"/>
+  <rect x="330" y="291" width="172" height="18" rx="9" fill="#0f172a" stroke="#f5d061" stroke-width="0.8"/>
+  <text x="416" y="303.5" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">Stratejik Uygulama ve Liyakat</text>
+
+  <!-- Odgurmış -.-> Kün Togdı -->
+  <path d="M 944,278 C 944,332 152,332 152,282" fill="none" stroke="#f43f5e" stroke-width="1.4" stroke-dasharray="4 4" marker-end="url(#arrow-rose)"/>
+  <rect x="595" y="314" width="215" height="18" rx="9" fill="#0f172a" stroke="#f43f5e" stroke-width="0.8"/>
+  <text x="702" y="326.5" text-anchor="middle" fill="#fda4af" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">Ahlaki Sınır &amp; Ölüm Bilinci Denetimi</text>
+
+  <!-- Alt Kırılma Uyarıları Bölümü (y=346..438) -->
+  <g transform="translate(42,348)">
+    <rect x="0" y="0" width="1016" height="88" rx="8" fill="#111827" fill-opacity="0.9" stroke="#f43f5e" stroke-width="1.1" stroke-opacity="0.55"/>
+    <text x="508" y="20" text-anchor="middle" fill="#fda4af" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold" letter-spacing="1.4">SİSTEM KIRILMA UYARILARI — DÖRT SÜTUNDAN BİRİ EKSİLİRSE</text>
+
+    <!-- 4 Kırılma Kutusu -->
+    <g transform="translate(16,30)">
+      <rect x="0" y="0" width="234" height="46" rx="6" fill="#1e293b" stroke="#f59e0b" stroke-width="1" stroke-opacity="0.7"/>
+      <circle cx="18" cy="23" r="8" fill="#f59e0b" fill-opacity="0.2" stroke="#f59e0b" stroke-width="1"/>
+      <text x="18" y="27" text-anchor="middle" fill="#fbbf24" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold">!</text>
+      <text x="34" y="19" fill="#fef08a" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold">Adaletsiz Akıl</text>
+      <text x="34" y="35" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">Tiranlığa yol açar (Törü eksik)</text>
+    </g>
+
+    <g transform="translate(266,30)">
+      <rect x="0" y="0" width="234" height="46" rx="6" fill="#1e293b" stroke="#94a3b8" stroke-width="1" stroke-opacity="0.7"/>
+      <circle cx="18" cy="23" r="8" fill="#94a3b8" fill-opacity="0.2" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="18" y="27" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold">!</text>
+      <text x="34" y="19" fill="#f1f5f9" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold">Akılsız Talih (Kut)</text>
+      <text x="34" y="35" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">Savurganlık ve çöküş doğurur</text>
+    </g>
+
+    <g transform="translate(516,30)">
+      <rect x="0" y="0" width="234" height="46" rx="6" fill="#1e293b" stroke="#f43f5e" stroke-width="1" stroke-opacity="0.7"/>
+      <circle cx="18" cy="23" r="8" fill="#f43f5e" fill-opacity="0.2" stroke="#f43f5e" stroke-width="1"/>
+      <text x="18" y="27" text-anchor="middle" fill="#fda4af" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold">!</text>
+      <text x="34" y="19" fill="#fda4af" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold">Vicdansız İktidar</text>
+      <text x="34" y="35" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">Zulme dönüşür (Akıbet eksik)</text>
+    </g>
+
+    <g transform="translate(766,30)">
+      <rect x="0" y="0" width="234" height="46" rx="6" fill="#1e293b" stroke="#34d399" stroke-width="1" stroke-opacity="0.7"/>
+      <circle cx="18" cy="23" r="8" fill="#10b981" fill-opacity="0.2" stroke="#34d399" stroke-width="1"/>
+      <text x="18" y="27" text-anchor="middle" fill="#6ee7b7" font-family="'Segoe UI', sans-serif" font-size="11" font-weight="bold">!</text>
+      <text x="34" y="19" fill="#6ee7b7" font-family="'Segoe UI', sans-serif" font-size="11.5" font-weight="bold">Hizmetsiz Uzlet</text>
+      <text x="34" y="35" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">Toplumsal kopukluk üretir</text>
+    </g>
+  </g>
+</svg>

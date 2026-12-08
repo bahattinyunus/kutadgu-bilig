@@ -1,0 +1,134 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Alegorik Mimari ve Adalet Dairesi",
+    "version": "1.0.0"
+  },
+  "pillars": [
+    {
+      "id": "kun-togdi",
+      "name": "Kün Togdı",
+      "meaning": "Güneş Doğdu",
+      "role": "Hükümdar (İlig)",
+      "principle": "Köni Törü (Adalet ve Değişmez Hukuk)",
+      "symbol": "Güneş, Üç Ayaklı Gümüş Taht, Keskin Bıçak, Sağda Şeker, Solda Acı Ot (Uragun)",
+      "color": "#D97706",
+      "description": "Devletin en üst siyasi ve hukuki otoritesidir. Güneş gibi sabit, bütüncül ve ayrım gözetmeksizin bütün halkı eşit aydınlatan adalet ve kanun düzenini temsil eder. Üç ayaklı gümüş tahtı hiçbir tarafa eğilmeyen mutlak dengeyi, elindeki bıçak davaları geciktirmeden kesip atmayı, sağındaki şeker mazlumun tesellisini, solundaki acı ot ise zalimin göreceği sert cezayı simgeler.",
+      "failure_mode": "Adaletsiz Akıl / Keyfî İktidar: Kanun yerini keyfî iradeye ve zulme (küç) bırakırsa halk yoksullaşır, kut uzaklaşır ve devlet düzeni çöker.",
+      "key_quote": {
+        "beyit_no": "Bab 17",
+        "karahanlica": "Mening tabiatım kün teg eksümez bütün\nYarukluk bir teg yorır barça budun",
+        "turkce": "Benim tabiatım güneş gibidir; eksilmez, bütündür. Işığım bütün halka eşit ulaşır; bey ile kul benim katımda birdir."
+      }
+    },
+    {
+      "id": "ay-toldi",
+      "name": "Ay Toldı",
+      "meaning": "Ay Doldu",
+      "role": "Vezir (Devlet İkbalinin Temsilcisi)",
+      "principle": "Kut ve Kıv (Saadet, Talih, Devlet İkbali)",
+      "symbol": "Dolunay, Yuvarlanan Top",
+      "color": "#2563EB",
+      "description": "Tanrı bağışı olan siyasi ikbal, talih ve bereketi (Kut) temsil eder. Hükümdarın huzuruna çıktığında yuvarlanan bir topun üzerinde oturması ve yüzünü çevirmesi, talihin hiçbir zaman sabit durmadığını gösterir. Hilalden dolunaya büyüyüp tekrar küçülen ay gibi Kut da sürekli çaba, doğruluk ve liyakatle korunmadıkça elden kayar.",
+      "failure_mode": "Akılsız Talih / Gaflet: Kut elde edildikten sonra kibir, savurganlık ve gaflete düşülürse talih topu yuvarlanıp kaçar.",
+      "key_quote": {
+        "beyit_no": "1081",
+        "karahanlica": "Bu kutka inanma yorır ol keçe\nTüner kün yarur ay tolar hem öçe",
+        "turkce": "Bu talih ve ikbale (kut) fazla güvenme, o geçip gider; gün kararır, ay dolar ve sonra yine söner."
+      }
+    },
+    {
+      "id": "ogdulmis",
+      "name": "Ögdülmiş",
+      "meaning": "Övülmüş",
+      "role": "Vezir (Ay Toldı'nın Oğlu)",
+      "principle": "Ukuş ve Bilig (Akıl ve Bilgi)",
+      "symbol": "Karanlık Gecede Meşale (Yula), Aydınlatan Işık, Koruyucu Kalkan",
+      "color": "#059669",
+      "description": "Ay Toldı'nın vefatından sonra devletin yönetim yükünü devralan stratejik akıl ve bilgi temsilcisidir. Soyut adalet ilkesini somut kurumsal düzene, liyakat ölçütlerine, ordu disiplinine, maliye politikasına, diplomasiye ve toplumsal sınıflarla uyum içinde yaşama pratiğine dönüştürür. Aktif toplumsal hizmetin ibadet değerinde olduğunu savunur.",
+      "failure_mode": "Vicdansız İktidar / Adaletsiz Akıl: Akıl ve bilgi ahlaki sınırları (akıbet) veya adaleti (törü) kaybederse soğuk bir teknik tahakküme ve tiranlığa dönüşür.",
+      "key_quote": {
+        "beyit_no": "303",
+        "karahanlica": "Karanğku tüni ol ukuş bir yula\nBilig ol yarukluk yarutur yola",
+        "turkce": "Akıl karanlık gecede bir meşaledir; bilgi ise yolu aydınlatan bir ışıktır."
+      }
+    },
+    {
+      "id": "odgurmis",
+      "name": "Odgurmış",
+      "meaning": "Uyanmış",
+      "role": "Zahit / Münzevi Bilge (Ay Toldı'nın Akrabası)",
+      "principle": "Akıbet ve Kanaat (Manevi Uyanıklık, Vicdan ve Sonuç Bilinci)",
+      "symbol": "Dağ Uzleti, Elli Basamaklı Merdiven (Şatu), İçsel Uyanıklık",
+      "color": "#7C3AED",
+      "description": "Şehir ve saray hayatından uzaklaşıp dağda yaşayan, dünya nimetlerinin geçiciliğini ve her eylemin uzun vadeli ahlaki karşılığını (akıbet) hatırlatan içsel vicdan unsurudur. Kün Togdı'nın vezirlik davetini reddederek siyasetin mutlaklaşmasını önler; ancak eserin sonunda Ögdülmiş'in dağa çekilmesini engelleyip halk içinde adaletle hizmet etmesini öğütleyerek aksiyon ile tefekkür arasındaki sentezi kurar.",
+      "failure_mode": "Hizmetsiz Uzlet / Toplumsal Kopukluk: İnsanın yalnızca kendi kurtuluşu için toplumdan tamamen kopması, halkı adaletsiz ve bilgisiz bırakma tehlikesi doğurur.",
+      "key_quote": {
+        "beyit_no": "6520",
+        "karahanlica": "Keçer bu ajun barça konuk turur\nKonuk tüşgü yerde neçe turgu ol",
+        "turkce": "Bu dünya geçicidir, herkes burada bir misafirdir; yolcu konakladığı yerde ne kadar kalabilir ki?"
+      }
+    }
+  ],
+  "adalet_dairesi": [
+    {
+      "id": "toru",
+      "step": 1,
+      "title": "Doğru Kanun ve Adalet (Törü)",
+      "karahanlica": "Budun baylıkınga törü tüz kodun",
+      "description": "Hükümdarın toplumda tarafsız, eşit ve öngörülebilir hukuk düzeni (köni törü) tesis etmesidir; döngünün kurucu başlangıç noktasıdır.",
+      "if_broken": "Kanun yerini zulme (küç) bırakırsa halk güvenliğini ve üretim şevkini kaybeder; mülk temelden sarsılır."
+    },
+    {
+      "id": "refah",
+      "step": 2,
+      "title": "Halkın Zenginleşmesi (Budun Baylıkı)",
+      "karahanlica": "Bu neng alguka bay kerek bu budun",
+      "description": "Adil hukuk ve güvenli yollar altında çiftçinin, tüccarın ve zanaatkârın üretip refaha kavuşmasıdır.",
+      "if_broken": "Halk yoksullaşırsa vergi tabanı kurur; toplumda hoşnutsuzluk, göç ve iç çözülme başlar."
+    },
+    {
+      "id": "hazine",
+      "step": 3,
+      "title": "Hazine ve Mali Güç (Tavar / Neng)",
+      "karahanlica": "Bu sü tutguka köp tavar ne kerek",
+      "description": "Zenginleşen halkın ödediği meşru vergilerle devlet hazinesinin dolması ve para ayarının temiz kalmasıdır.",
+      "if_broken": "Hazine boşalırsa asker maaşları ve devlet giderleri karşılanamaz; ordu dağılmaya başlar."
+    },
+    {
+      "id": "ordu",
+      "step": 4,
+      "title": "Güçlü Ordu ve Güvenlik (Sü)",
+      "karahanlica": "İlig tutguka köp er at sü kerek",
+      "description": "Hazine ile beslenen disiplinli, cesur ve iyi teçhizatlı ordunun sınırları, ticaret yollarını ve iç asayişi korumasıdır.",
+      "if_broken": "Ordu zayıflarsa dış düşmanlar saldırır, eşkıyalık artar ve hükümdar otoritesini koruyamaz."
+    },
+    {
+      "id": "beka",
+      "step": 5,
+      "title": "Devletin Bekası ve Hükümranlık (İlig / Kut)",
+      "karahanlica": "Bu tört neng tüzülse turur el küni",
+      "description": "Güçlü ordu ve düzenli maliye sayesinde hükümranlığın süreklilik kazanması ve hükümdarın yeniden adil kanunu koruma gücüne sahip olmasıdır.",
+      "if_broken": "Dört unsurdan biri ihmal edildiğinde beylik çözülür ve devlet tamamen yıkılır."
+    }
+  ],
+  "secondary_characters": [
+    {
+      "id": "kusemis",
+      "name": "Küsemiş",
+      "role": "Odgurmış'ın Müridi ve Sadık Hizmetkârı",
+      "description": "Dağdaki uzletinde Odgurmış'a hizmet eden sadık öğrencisidir. Bab 80'de şehre gelerek Odgurmış'ın son anlarını ve vefatını Ögdülmiş'e haber verir; vefa, edep ve manevi bağlılığın temsilcisidir."
+    },
+    {
+      "id": "yusuf-has-hacib",
+      "name": "Yusuf Has Hacib",
+      "role": "Müellif ve Uluğ Has Hacib",
+      "description": "Balasagun doğumlu devlet adamı ve düşünürdür. 1069-1070 yıllarında Kaşgar'da tamamladığı Kutadgu Bilig'de hem anlatıcı hem de eserin başında ve sonundaki lirik eklerde çağını eleştiren bilge ses olarak yer alır."
+    },
+    {
+      "id": "tabgac-bugra-han",
+      "name": "Tabgaç Buğra Han",
+      "role": "Doğu Karahanlı Hükümdarı (Eserin Sunulduğu Melik)",
+      "description": "Ebu Ali Hasan bin Süleyman Arslan unvanlı Doğu Karahanlı hükümdarıdır. Eserin mukaddimesinde ve 4. babında adalet, bilgi ve cömertlik timsali olarak övülür; eseri takdir ederek Yusuf'a Uluğ Has Hacib unvanını vermiştir."
+    }
+  ]
+}

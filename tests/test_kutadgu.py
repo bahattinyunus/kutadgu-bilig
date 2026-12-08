@@ -1,0 +1,348 @@
+"""Kutadgu Bilig CLI, paketleyici ve doğrulama araçları için birim testleri."""
+
+from __future__ import annotations
+
+import contextlib
+import io
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+TOOLS_DIR = REPO_ROOT / "tools"
+if str(TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(TOOLS_DIR))
+
+import build_web_bundle  # noqa: E402
+import kutadgu_cli  # noqa: E402
+import validate_repo  # noqa: E402
+
+
+def _create_synthetic_repo(root: Path) -> None:
+    """Testler için geçici dizinde eksiksiz, geçerli bir sentetik depo oluşturur."""
+    (root / "data").mkdir(parents=True, exist_ok=True)
+    (root / "docs").mkdir(parents=True, exist_ok=True)
+    (root / "assets").mkdir(parents=True, exist_ok=True)
+    (root / "web").mkdir(parents=True, exist_ok=True)
+
+    beyitler_payload = {
+        "meta": {"count": 3, "version": "1.0"},
+        "beyitler": [
+            {
+                "id": "kb-152",
+                "beyit_no": 152,
+                "tur": "beyit",
+                "category": "akil-ve-bilgi",
+                "category_label": "Akıl ve Bilgi",
+                "speaker": "Yusuf Has Hacib",
+                "karahanli": "Bilig birle bilnur sa'adet yolı",
+                "turkce": "Saadet yolu bilgi ile bilinir.",
+                "ingilizce": "The path to happiness is known through knowledge.",
+                "yorum": "Epistemolojik temel beyit.",
+                "etiketler": ["bilig", "saadet"],
+            },
+            {
+                "id": "kb-2057",
+                "beyit_no": "2057",
+                "tur": "beyit",
+                "category": "devlet-ve-adalet",
+                "category_label": "Devlet ve Adalet",
+                "speaker": "Kün Togdı",
+                "karahanli": "Köni törü birle turur bu ajun",
+                "turkce": "Bu dünya doğru kanun ile ayakta durur.",
+                "ingilizce": "This world stands firm through just law.",
+                "yorum": "Adalet dairesinin merkez ilkesi.",
+                "etiketler": ["törü", "adalet"],
+            },
+            {
+                "id": "kb-dortluk-1",
+                "beyit_no": "Dörtlük 1",
+                "tur": "dortluk",
+                "category": "erdem-ve-hayat",
+                "category_label": "Erdem ve Hayat",
+                "speaker": "Odgurmış",
+                "karahanli": "Tiriglik keçer kör bu yel teg yorıp",
+                "turkce": "Ömür rüzgâr gibi akıp geçer.",
+                "ingilizce": "Life passes swiftly like the wind.",
+                "yorum": "Fani dünya üzerine dörtlük.",
+                "etiketler": ["zaman", "akıbet"],
+            },
+        ],
+    }
+
+    kavramlar_payload = {
+        "meta": {"count": 2},
+        "kavramlar": [
+            {
+                "id": "kut",
+                "terim": "Kut",
+                "varyantlar": ["Kutadmak", "Kıv"],
+                "turkce": "Saadet, devlet ikbali, siyasi meşruiyet",
+                "ingilizce": "Fortune, royal charisma, bliss",
+                "baglam": "Ay Toldı tarafından temsil edilir.",
+            },
+            {
+                "id": "ilig",
+                "terim": "İlig",
+                "varyantlar": ["Elig"],
+                "turkce": "Hükümdar, kral",
+                "ingilizce": "Sovereign, king",
+                "baglam": "Kün Togdı'nın unvanıdır.",
+            },
+        ],
+    }
+
+    bablar_payload = {
+        "meta": {"count": 2},
+        "bablar": [
+            {
+                "id": "bab-01",
+                "bab_no": 1,
+                "baslik": "Tanrı'ya Hamd ve Övgü",
+                "baslik_en": "Praise of God",
+                "beyit_araligi": "1-33",
+                "ozet": "Eserin açılış bölümü.",
+            },
+            {
+                "id": "bab-ek-1",
+                "bab_no": "Ek-1",
+                "baslik": "Gençliğe Ağıt",
+                "baslik_en": "Lament for Youth",
+                "beyit_araligi": "6521-6564",
+                "ozet": "Yaşlılık ve geçen ömür üzerine ağıt.",
+            },
+        ],
+    }
+
+    karakterler_payload = {
+        "meta": {"count": 4},
+        "karakterler": [
+            {"id": "kun-togdi", "ad": "Kün Togdı", "sembol": "Adalet ve Törü"},
+            {"id": "ay-toldi", "ad": "Ay Toldı", "sembol": "Kut ve İkbal"},
+            {"id": "ogdulmis", "ad": "Ögdülmiş", "sembol": "Akıl ve Bilgi"},
+            {"id": "odgurmis", "ad": "Odgurmış", "sembol": "Akıbet ve Kanaat"},
+        ],
+    }
+
+    (root / "data" / "beyitler.json").write_text(
+        json.dumps(beyitler_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    (root / "data" / "kavramlar.json").write_text(
+        json.dumps(kavramlar_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    (root / "data" / "bablar.json").write_text(
+        json.dumps(bablar_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    (root / "data" / "karakterler.json").write_text(
+        json.dumps(karakterler_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+
+    (root / "README.md").write_text(
+        "# Test Repo\n"
+        "[Giriş](docs/giris.md#baslik)\n"
+        "[Dış](https://example.com)\n"
+        "[Çapa](#bolum)\n"
+        "```md\n[Örnek Kırık](olmayan.md)\n```\n",
+        encoding="utf-8",
+    )
+    (root / "docs" / "giris.md").write_text(
+        "# Giriş\n[Ana Sayfa](../README.md)\n",
+        encoding="utf-8",
+    )
+    (root / "assets" / "sema.svg").write_text(
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4"/></svg>\n',
+        encoding="utf-8",
+    )
+    (root / "web" / "index.html").write_text("<!doctype html><html></html>\n", encoding="utf-8")
+    (root / "web" / "styles.css").write_text("body { margin: 0; }\n", encoding="utf-8")
+    (root / "web" / "app.js").write_text("console.log('ok');\n", encoding="utf-8")
+    build_web_bundle.build_bundle(root_dir=root)
+
+
+class TestKutadguCLI(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        _create_synthetic_repo(self.root)
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def test_load_json_and_search_couplets(self) -> None:
+        data = kutadgu_cli.load_json(self.root / "data" / "beyitler.json")
+        couplets = data["beyitler"]
+
+        # Karahanlıca, Türkçe, İngilizce, etiket, yorum, beyit_no üzerinden arama
+        self.assertEqual(len(kutadgu_cli.search_couplets(couplets, "sa'adet")), 1)
+        self.assertEqual(len(kutadgu_cli.search_couplets(couplets, "doğru kanun")), 1)
+        self.assertEqual(len(kutadgu_cli.search_couplets(couplets, "swiftly")), 1)
+        self.assertEqual(len(kutadgu_cli.search_couplets(couplets, "törü")), 1)
+        self.assertEqual(len(kutadgu_cli.search_couplets(couplets, "Epistemolojik")), 1)
+        self.assertEqual(len(kutadgu_cli.search_couplets(couplets, "2057")), 1)
+        self.assertEqual(len(kutadgu_cli.search_couplets(couplets, "a", limit=2)), 2)
+
+    def test_find_concept(self) -> None:
+        data = kutadgu_cli.load_json(self.root / "data" / "kavramlar.json")
+        self.assertEqual(kutadgu_cli.find_concept(data, "Kut")[0]["id"], "kut")
+        self.assertEqual(kutadgu_cli.find_concept(data, "Kıv")[0]["id"], "kut")
+        self.assertEqual(kutadgu_cli.find_concept(data, "meşruiyet")[0]["id"], "kut")
+        self.assertEqual(kutadgu_cli.find_concept(data, "ilig")[0]["id"], "ilig")
+
+    def test_find_bab(self) -> None:
+        data = kutadgu_cli.load_json(self.root / "data" / "bablar.json")
+        self.assertEqual(kutadgu_cli.find_bab(data, "1")[0]["id"], "bab-01")
+        self.assertEqual(kutadgu_cli.find_bab(data, "ek-1")[0]["id"], "bab-ek-1")
+        self.assertEqual(kutadgu_cli.find_bab(data, "Ağıt")[0]["id"], "bab-ek-1")
+
+    def test_get_stats(self) -> None:
+        stats = kutadgu_cli.get_stats(self.root)
+        self.assertEqual(stats["total_couplet_entries"], 3)
+        self.assertEqual(stats["beyit_count"], 2)
+        self.assertEqual(stats["dortluk_count"], 1)
+        self.assertEqual(stats["kavram_count"], 2)
+        self.assertEqual(stats["bab_count"], 2)
+        self.assertEqual(stats["karakter_count"], 4)
+        self.assertEqual(stats["categories"]["akil-ve-bilgi"], 1)
+
+    def test_cli_main_commands(self) -> None:
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_stats = kutadgu_cli.main(["stats"], root_dir=self.root)
+        self.assertEqual(rc_stats, 0)
+        self.assertIn("Beyit Sayısı", buf.getvalue())
+        self.assertIn("Dörtlük Sayısı : 1", buf.getvalue())
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_cats = kutadgu_cli.main(["list-categories"], root_dir=self.root)
+        self.assertEqual(rc_cats, 0)
+        self.assertIn("akil-ve-bilgi", buf.getvalue())
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_rand = kutadgu_cli.main(
+                ["random", "--category", "akil-ve-bilgi", "--speaker", "Yusuf", "--lang", "tr"],
+                root_dir=self.root,
+            )
+        self.assertEqual(rc_rand, 0)
+        self.assertIn("Saadet yolu bilgi ile bilinir", buf.getvalue())
+        self.assertNotIn("The path to happiness", buf.getvalue())
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_search = kutadgu_cli.main(["search", "2057"], root_dir=self.root)
+        self.assertEqual(rc_search, 0)
+        self.assertIn("Kün Togdı", buf.getvalue())
+
+
+class TestBuildWebBundle(unittest.TestCase):
+    def test_build_bundle_success_and_missing_error(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _create_synthetic_repo(root)
+            bundle_path = root / "web" / "data-bundle.js"
+            bundle_path.unlink()
+
+            out = build_web_bundle.build_bundle(root_dir=root)
+            self.assertEqual(out, bundle_path)
+            content = out.read_text(encoding="utf-8")
+            self.assertTrue(content.startswith("window.KUTADGU_DATA = "))
+            self.assertTrue(content.endswith(";\n"))
+            self.assertIn("Saadet yolu bilgi ile bilinir", content)
+
+            payload = json.loads(content.removeprefix("window.KUTADGU_DATA = ").removesuffix(";\n"))
+            self.assertEqual(set(payload.keys()), {"beyitler", "kavramlar", "bablar", "karakterler"})
+
+        with tempfile.TemporaryDirectory() as empty_tmp:
+            empty_root = Path(empty_tmp)
+            with self.assertRaises(FileNotFoundError):
+                build_web_bundle.build_bundle(root_dir=empty_root)
+            err_buf = io.StringIO()
+            with contextlib.redirect_stderr(err_buf):
+                rc = build_web_bundle.main(root_dir=empty_root)
+            self.assertEqual(rc, 1)
+            self.assertIn("HATA", err_buf.getvalue())
+
+
+class TestValidateRepo(unittest.TestCase):
+    def test_extract_markdown_links_skips_code(self) -> None:
+        sample = (
+            "Metin [Geçerli](docs/a.md#sec) ve `[Satır İçi](sahte.md)`\n"
+            "```markdown\n[Kod Bloğu](sahte2.md)\n```\n"
+            "[Dış](https://example.org)\n"
+        )
+        links = validate_repo.extract_markdown_links(sample)
+        self.assertEqual(links, ["docs/a.md#sec", "https://example.org"])
+
+    def test_validate_all_passes_on_valid_repo(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _create_synthetic_repo(root)
+            report = validate_repo.validate_all(root)
+            self.assertTrue(report["ok"], msg=f"Beklenmeyen hatalar: {report['errors']}")
+            self.assertEqual(report["errors"], [])
+
+    def test_validate_detects_broken_link_count_mismatch_bad_svg_and_empty_web(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _create_synthetic_repo(root)
+
+            # 1. Kırık markdown linki
+            (root / "docs" / "kirik.md").write_text(
+                "[Eksik](olmayan-dosya.md#bolum)\n", encoding="utf-8"
+            )
+            # 2. meta.count uyuşmazlığı ve tekrarlanan id
+            bad_bablar = {
+                "meta": {"count": 99},
+                "bablar": [
+                    {"id": "dup", "bab_no": 1, "baslik": "A"},
+                    {"id": "dup", "bab_no": 2, "baslik": "B"},
+                ],
+            }
+            (root / "data" / "bablar.json").write_text(
+                json.dumps(bad_bablar, ensure_ascii=False), encoding="utf-8"
+            )
+            # 3. Bozuk SVG
+            (root / "assets" / "bozuk.svg").write_text("<svg><unclosed></svg>", encoding="utf-8")
+            # 4. Boş web dosyası
+            (root / "web" / "styles.css").write_text("   \n", encoding="utf-8")
+
+            report = validate_repo.validate_all(root)
+            self.assertFalse(report["ok"])
+            joined = "\n".join(report["errors"])
+            self.assertIn("Kırık bağlantı", joined)
+            self.assertIn("meta.count=99", joined)
+            self.assertIn("tekrarlanan id: 'dup'", joined)
+            self.assertIn("geçersiz XML", joined)
+            self.assertIn("styles.css dosyası boş", joined)
+
+
+class TestRealRepositoryIntegration(unittest.TestCase):
+    def test_full_repo_when_data_and_web_exist(self) -> None:
+        required = [
+            REPO_ROOT / "data" / "beyitler.json",
+            REPO_ROOT / "data" / "kavramlar.json",
+            REPO_ROOT / "data" / "bablar.json",
+            REPO_ROOT / "data" / "karakterler.json",
+            REPO_ROOT / "web" / "index.html",
+            REPO_ROOT / "web" / "styles.css",
+            REPO_ROOT / "web" / "app.js",
+            REPO_ROOT / "web" / "data-bundle.js",
+        ]
+        if not all(p.is_file() for p in required):
+            self.skipTest("Paralel ajanların üreteceği data/web dosyaları henüz tamamlanmadı.")
+
+        report = validate_repo.validate_all(REPO_ROOT)
+        self.assertTrue(report["ok"], msg=f"Depo doğrulama hataları: {report['errors']}")
+
+        stats = kutadgu_cli.get_stats(REPO_ROOT)
+        self.assertGreater(stats["total_couplet_entries"], 0)
+        self.assertGreater(stats["kavram_count"], 0)
+        self.assertGreater(stats["bab_count"], 0)
+        self.assertGreater(stats["karakter_count"], 0)
+
+
+if __name__ == "__main__":
+    unittest.main()

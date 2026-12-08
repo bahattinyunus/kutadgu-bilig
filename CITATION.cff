@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+title: "Kutadgu Bilig: Devlet Aklı, Adalet ve Erdem Külliyatı"
+message: "Bu depodaki metinleri, analizleri, veri derlemelerini veya görselleri akademik çalışmalarınızda kullanırsanız lütfen aşağıdaki şekilde atıf yapın."
+type: dataset
+authors:
+  - name: "Kutadgu Bilig Külliyatı Katkıda Bulunanları"
+abstract: >-
+  11. yüzyılda Karahanlı devlet adamı ve düşünürü Yusuf Has Hacib tarafından
+  kaleme alınan Kutadgu Bilig (1069–1070) üzerine derlenmiş Türkçe analiz
+  belgeleri, Karahanlıca ve günümüz Türkçesi tematik beyit seçkileri,
+  kavram sözlüğü, akademik kaynakça, okuma planları ve özgün görsellerden
+  oluşan açık kaynaklı külliyat.
+keywords:
+  - Kutadgu Bilig
+  - Yusuf Has Hacib
+  - Karahanlı Türkçesi
+  - Türk-İslam Siyaset Düşüncesi
+  - Siyasetname
+  - Adalet Dairesi
+  - Kün Togdı
+  - Devlet Aklı
+license: "MIT AND CC-BY-SA-4.0"
+version: "1.0.0"
+date-released: "2026-12-08"
+references:
+  - type: book
+    title: "Kutadgu Bilig I: Metin"
+    authors:
+      - family-names: "Arat"
+        given-names: "Reşit Rahmeti"
+    publisher:
+      name: "Türk Dil Kurumu Yayınları"
+    year: 1947
+  - type: book
+    title: "Kutadgu Bilig II: Çeviri"
+    authors:
+      - family-names: "Arat"
+        given-names: "Reşit Rahmeti"
+    publisher:
+      name: "Türk Tarih Kurumu Yayınları"
+    year: 1959
+  - type: book
+    title: "Wisdom of Royal Glory (Kutadgu Bilig): A Turko-Islamic Mirror for Princes"
+    authors:
+      - family-names: "Dankoff"
+        given-names: "Robert"
+    publisher:
+      name: "The University of Chicago Press"
+    year: 1983

@@ -1,0 +1,1431 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig 85 Bab ve Ekler Atlası",
+    "total_babs": 85,
+    "count": 88,
+    "version": "1.0.0"
+  },
+  "acts": [
+    {
+      "id": "giris",
+      "title": "I. Perde: Giriş, Kozmoloji, Dil ve Bilgi",
+      "bab_range": "Bab 1–11",
+      "summary": "Tevhid, naat, Dört Halife ve Tabgaç Buğra Han övgülerinin ardından evrenin kozmolojik düzeni, insanın akıl ve bilgiyle kazandığı değer, dilin erdemi ve kitabın yazılış amacı anlatılır."
+    },
+    {
+      "id": "kut-donemi",
+      "title": "II. Perde: Kün Togdı ve Ay Toldı Dönemi (Kut'un Yükselişi)",
+      "bab_range": "Bab 12–21",
+      "summary": "Adaleti temsil eden Hükümdar Kün Togdı ile saadet ve talihi temsil eden Ay Toldı'nın karşılaşması, Kut ve Törü kavramlarının alegorik çözümlemesi, Ay Toldı'nın hastalığı, vasiyeti ve vefatı işlenir."
+    },
+    {
+      "id": "devlet-teskilati",
+      "title": "III. Perde: Ögdülmiş ve Devlet Teşkilatı",
+      "bab_range": "Bab 22–38",
+      "summary": "Aklı temsil eden Ögdülmiş'in vezir olmasıyla birlikte hükümdardan vezire, ordu komutanından elçi, kâtip, hazinedar ve saray görevlilerine kadar bütün devlet kadrolarının liyakat ve ahlak ilkeleri belirlenir."
+    },
+    {
+      "id": "uzlet-munazarasi",
+      "title": "IV. Perde: Odgurmış ile Münazara ve Toplumsal Düzen",
+      "bab_range": "Bab 39–67",
+      "summary": "Kanaat ve akıbeti temsil eden zahit Odgurmış'ın saraya daveti etrafında dünya hizmeti ile uzlet arasındaki büyük felsefi münazara yürütülür; ardından halkın hakları ve çeşitli toplumsal zümrelerle geçinme adabı ele alınır."
+    },
+    {
+      "id": "akibet-ve-kapanis",
+      "title": "V. Perde: Aile, Rüya Tabiri, Vefat ve Kapanış",
+      "bab_range": "Bab 68–85 ve Ek Manzumeler",
+      "summary": "Aile ve çocuk terbiyesi kurallarının ardından Ögdülmiş'in vicdani muhasebesi, Odgurmış'ın rüyası ve vefatı, Kün Togdı'nın adaletli idaresi, kitabın sonu ve Yusuf Has Hacib'in lirik ek manzumeleri yer alır."
+    }
+  ],
+  "items": [
+    {
+      "bab_no": 1,
+      "act_id": "giris",
+      "title": "Tanrı Teâlâ'nın Övgüsü (Tevhid)",
+      "beyit_range": "~1-33",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "tevhid",
+        "yaratılış",
+        "kudret"
+      ],
+      "summary": "Evreni, göğü, yeri ve canlıları yoktan var eden Tanrı'nın birliği, kudreti ve eşsizliği övülür."
+    },
+    {
+      "bab_no": 2,
+      "act_id": "giris",
+      "title": "Peygamber Aleyhisselâm'ın Övgüsü (Naat)",
+      "beyit_range": "~34-48",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "naat",
+        "peygamber",
+        "rehberlik"
+      ],
+      "summary": "İnsanlığa doğru yolu gösteren Hz. Muhammed'in fazileti, merhameti ve manevi önderliği anlatılır."
+    },
+    {
+      "bab_no": 3,
+      "act_id": "giris",
+      "title": "Dört Sahabenin Övgüsü",
+      "beyit_range": "~49-62",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "sahabe",
+        "sadakat",
+        "adalet"
+      ],
+      "summary": "Hz. Ebubekir, Hz. Ömer, Hz. Osman ve Hz. Ali'nin doğruluk, adalet, haya ve ilim vasıfları övülür."
+    },
+    {
+      "bab_no": 4,
+      "act_id": "giris",
+      "title": "Parlak Bahar Mevsimi ve Tabgaç Buğra Han'ın Övgüsü",
+      "beyit_range": "~63-123",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "bahar",
+        "hükümdar",
+        "methiye"
+      ],
+      "summary": "Tabiatın baharla dirilişi tasvir edilerek eserin sunulduğu Doğu Karahanlı hükümdarı Tabgaç Buğra Han'ın adaleti ve cömertliği övülür."
+    },
+    {
+      "bab_no": 5,
+      "act_id": "giris",
+      "title": "Yedi Gezegen ve On İki Burcun Beyanı",
+      "beyit_range": "~124-147",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "kozmoloji",
+        "gezegenler",
+        "burçlar"
+      ],
+      "summary": "Güneş, ay ve beş gezegen ile on iki burcun hareketleri üzerinden evrendeki ilahî düzen ve ölçü açıklanır."
+    },
+    {
+      "bab_no": 6,
+      "act_id": "giris",
+      "title": "İnsanoğlunun Değerinin Bilgi ve Akılda Olduğu",
+      "beyit_range": "~148-161",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "insan",
+        "bilig",
+        "ukuş"
+      ],
+      "summary": "İnsanı diğer varlıklardan üstün kılan temel niteliğin doğuştan gelen akıl (ukuş) ve sonradan kazanılan bilgi (bilig) olduğu vurgulanır."
+    },
+    {
+      "bab_no": 7,
+      "act_id": "giris",
+      "title": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "beyit_range": "~162-191",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "dil",
+        "söz",
+        "iletişim etiği"
+      ],
+      "summary": "Dilin insanı yüceltme veya felakete sürükleme gücü üzerinde durularak az, öz ve düşünerek konuşma öğütlenir."
+    },
+    {
+      "bab_no": 8,
+      "act_id": "giris",
+      "title": "Kitap Sahibinin Özrü",
+      "beyit_range": "~192-229",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "tevazu",
+        "edebiyat",
+        "amaç"
+      ],
+      "summary": "Müellif, kitabın Türkçe yazılma gerekçesini açıklar ve okuyucudan kusurları bağışlamasını diler."
+    },
+    {
+      "bab_no": 9,
+      "act_id": "giris",
+      "title": "İyilik Etmenin Övgüsü ve Faydaları",
+      "beyit_range": "~230-284",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "iyilik",
+        "erdem",
+        "kalıcı ad"
+      ],
+      "summary": "İyilik yapmanın bireye ve topluma kazandırdığı kalıcı değer, cömertlik ve hayır mirası anlatılır."
+    },
+    {
+      "bab_no": 10,
+      "act_id": "giris",
+      "title": "Bilgi ve Aklın Fazileti ve Faydaları",
+      "beyit_range": "~285-349",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "epistemoloji",
+        "akıl",
+        "bilgi"
+      ],
+      "summary": "Akıl karanlık gecede meşaleye, bilgi ise aydınlatan ışığa benzetilerek öğrenmenin zorunluluğu işlenir."
+    },
+    {
+      "bab_no": 11,
+      "act_id": "giris",
+      "title": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "beyit_range": "~350-397",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "kitabın adı",
+        "dört sütun",
+        "ihtiyarlık"
+      ],
+      "summary": "Eserin adının Kutadgu Bilig konulduğu açıklanır; dört alegorik karakter tanıtılır ve zamanın akışı dile getirilir."
+    },
+    {
+      "bab_no": 12,
+      "act_id": "kut-donemi",
+      "title": "Söz Başı: Hükümdar Kün Togdı'nın Sıfatı",
+      "beyit_range": "~398-460",
+      "speakers": [
+        "Yusuf Has Hacib",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "hükümdar",
+        "törü",
+        "adalet"
+      ],
+      "summary": "Adaleti ve doğru kanunu temsil eden Hükümdar Kün Togdı'nın yüksek ahlakı, kararlılığı ve ülke yönetimindeki başarısı tanıtılır."
+    },
+    {
+      "bab_no": 13,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Hükümdar Kün Togdı Hizmetine Gelişi",
+      "beyit_range": "~461-579",
+      "speakers": [
+        "Ay Toldı",
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "kut",
+        "hizmet",
+        "gurbet"
+      ],
+      "summary": "Bilgili ve yetenekli Ay Toldı'nın iyi bir hükümdara hizmet etmek amacıyla memleketinden ayrılıp Kün Togdı'nın şehrine gelişi anlatılır."
+    },
+    {
+      "bab_no": 14,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Hükümdar Kün Togdı ile Görüşmesi",
+      "beyit_range": "~580-660",
+      "speakers": [
+        "Kün Togdı",
+        "Ay Toldı"
+      ],
+      "themes": [
+        "huzura kabul",
+        "top metaforu",
+        "liyakat"
+      ],
+      "summary": "Hacibin aracılığıyla hükümdarın huzuruna çıkan Ay Toldı, yuvarlanan bir top üzerine oturarak ve yüzünü çevirerek ilk alegorik mesajını verir."
+    },
+    {
+      "bab_no": 15,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Hükümdar'a Kut'un Mahiyetini Anlatması",
+      "beyit_range": "~661-780",
+      "speakers": [
+        "Ay Toldı",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "kut",
+        "talih",
+        "değişkenlik"
+      ],
+      "summary": "Ay Toldı, top ve ay metaforlarıyla Kut'un (devlet ikbali ve talihin) değişken doğasını, korunması için gereken erdemleri açıklar."
+    },
+    {
+      "bab_no": 16,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Hükümdar'a Dilin Faziletini Anlatması",
+      "beyit_range": "~781-860",
+      "speakers": [
+        "Ay Toldı",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "dil",
+        "söz",
+        "sır saklama"
+      ],
+      "summary": "Saray ve devlet hizmetinde sözün ölçülü kullanılması, dinlemenin önceliği ve ketumiyetin önemi konuşulur."
+    },
+    {
+      "bab_no": 17,
+      "act_id": "kut-donemi",
+      "title": "Kün Togdı'nın Ay Toldı'ya Adaletin (Törü) Vasfını Anlatması",
+      "beyit_range": "~861-955",
+      "speakers": [
+        "Kün Togdı",
+        "Ay Toldı"
+      ],
+      "themes": [
+        "üç ayaklı taht",
+        "adalet",
+        "eşitlik"
+      ],
+      "summary": "Kün Togdı üç ayaklı gümüş taht, elindeki bıçak, sağındaki şeker ve solundaki acı otla adaletin tarafsız doğasını sergiler."
+    },
+    {
+      "bab_no": 18,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Hükümdar'a Büyüklerin Erdemini Sorması",
+      "beyit_range": "~956-1044",
+      "speakers": [
+        "Ay Toldı",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "erdem",
+        "alçakgönüllülük",
+        "devlet adamlığı"
+      ],
+      "summary": "Devlet büyüklerinde bulunması gereken ağırbaşlılık, tevazu, doğruluk ve hoşgörü hasletleri tartışılır."
+    },
+    {
+      "bab_no": 19,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Hastalanıp Vasiyet Etmesi",
+      "beyit_range": "~1045-1155",
+      "speakers": [
+        "Ay Toldı"
+      ],
+      "themes": [
+        "hastalık",
+        "geçicilik",
+        "vasiyet"
+      ],
+      "summary": "Vezirlik makamının zirvesindeyken hastalanan Ay Toldı, dünya nimetlerinin ve talihin faniliği üzerine derin düşüncelere dalar."
+    },
+    {
+      "bab_no": 20,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Oğlu Ögdülmiş'e Öğüt Vermesi",
+      "beyit_range": "~1156-1340",
+      "speakers": [
+        "Ay Toldı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "baba öğüdü",
+        "eğitim",
+        "ahlak"
+      ],
+      "summary": "Ölüm döşeğindeki Ay Toldı, oğlu Ögdülmiş'e doğruluk, takva, bilgi edinme ve insanlarla güzel geçinme üzerine vasiyetlerde bulunur."
+    },
+    {
+      "bab_no": 21,
+      "act_id": "kut-donemi",
+      "title": "Ay Toldı'nın Hükümdar'a Vasiyet Mektubu ve Ölümü",
+      "beyit_range": "~1341-1545",
+      "speakers": [
+        "Ay Toldı",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "veda mektubu",
+        "ölüm",
+        "emanet"
+      ],
+      "summary": "Ay Toldı hükümdara son nasihatlerini içeren vasiyet mektubunu yazar, oğlunu emanet eder ve hayata gözlerini yumar."
+    },
+    {
+      "bab_no": 22,
+      "act_id": "devlet-teskilati",
+      "title": "Kün Togdı'nın Ögdülmiş'i Çağırıp Görüşmesi",
+      "beyit_range": "~1546-1635",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "taziye",
+        "istişare",
+        "liyakat"
+      ],
+      "summary": "Hükümdar, Ay Toldı'nın vefatı üzerine Ögdülmiş'i saraya çağırır, ona babasının yerini hatırlatarak olgunluğunu sınar."
+    },
+    {
+      "bab_no": 23,
+      "act_id": "devlet-teskilati",
+      "title": "Ögdülmiş'in Hükümdar Hizmetine Girmesi",
+      "beyit_range": "~1636-1760",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "vezirlik",
+        "hizmet",
+        "sadakat"
+      ],
+      "summary": "Ögdülmiş devlet hizmetine kabul edilir, bilgi ve aklıyla kısa sürede hükümdarın en güvendiği danışman olur."
+    },
+    {
+      "bab_no": 24,
+      "act_id": "devlet-teskilati",
+      "title": "Ögdülmiş'in Hükümdar'a Aklın (Ukuş) Sıfatını Anlatması",
+      "beyit_range": "~1761-1920",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "ukuş",
+        "akıl",
+        "muhakeme"
+      ],
+      "summary": "Ögdülmiş aklın doğasını, nerede nasıl doğduğunu, insanı hatalardan nasıl koruduğunu ve bilginin akılla bütünleşmesini anlatır."
+    },
+    {
+      "bab_no": 25,
+      "act_id": "devlet-teskilati",
+      "title": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "beyit_range": "~1921-2180",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "hükümdar",
+        "adalet dairesi",
+        "tedbir"
+      ],
+      "summary": "İdeal hükümdarda bulunması gereken cesaret, akıl, cömertlik, uyanıklık ve meşhur Adalet Dairesi ilkesi ortaya konur."
+    },
+    {
+      "bab_no": 26,
+      "act_id": "devlet-teskilati",
+      "title": "Vezirliğe Layık Kişinin Nitelikleri",
+      "beyit_range": "~2181-2268",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "vezir",
+        "yönetim",
+        "güvenilirlik"
+      ],
+      "summary": "Hükümdarın gören gözü ve tutan eli olan vezirin akıllı, tok gözlü, hesap bilen ve sır saklayan nitelikleri tanımlanır."
+    },
+    {
+      "bab_no": 27,
+      "act_id": "devlet-teskilati",
+      "title": "Ordu Komutanlığına (Sübaşı) Layık Kişinin Nitelikleri",
+      "beyit_range": "~2269-2430",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "sübaşı",
+        "ordu",
+        "kılıç ve kalem"
+      ],
+      "summary": "Ordu komutanının yiğitliği, askeri doyuracak cömertliği, stratejik tedbiri ve kılıç-kalem dengesi açıklanır."
+    },
+    {
+      "bab_no": 28,
+      "act_id": "devlet-teskilati",
+      "title": "Uluğ Hacibliğe Layık Kişinin Nitelikleri",
+      "beyit_range": "~2431-2525",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "ulug hacib",
+        "protokol",
+        "hakemlik"
+      ],
+      "summary": "Saray protokolünü düzenleyen ve halkla hükümdar arasında köprü kuran baş mabeyincinin kültür ve tarafsızlık vasıfları sayılır."
+    },
+    {
+      "bab_no": 29,
+      "act_id": "devlet-teskilati",
+      "title": "Kapıcıbaşılığa (Kapug Başları) Layık Kişinin Nitelikleri",
+      "beyit_range": "~2526-2595",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "kapıcıbaşı",
+        "güvenlik",
+        "disiplin"
+      ],
+      "summary": "Sarayın giriş çıkış güvenliğini sağlayan görevlinin uyanıklığı, sadakati ve rüşvetten uzak duruşu vurgulanır."
+    },
+    {
+      "bab_no": 30,
+      "act_id": "devlet-teskilati",
+      "title": "Elçiliğe (Yalavaç) Layık Kişinin Nitelikleri",
+      "beyit_range": "~2596-2670",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "yalavaç",
+        "diplomasi",
+        "hitabet"
+      ],
+      "summary": "Devleti dışarıda temsil eden elçinin çok dil bilmesi, soğukkanlılığı, şiir ve hesap kültürü ile sır tutma gücü anlatılır."
+    },
+    {
+      "bab_no": 31,
+      "act_id": "devlet-teskilati",
+      "title": "Kâtipliğe (Bitigçi) Layık Kişinin Nitelikleri",
+      "beyit_range": "~2671-2745",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "bitigçi",
+        "kalem",
+        "devlet sırrı"
+      ],
+      "summary": "Resmî yazışmaları yürüten kâtibin güzel yazısı, belagati, dil hâkimiyeti ve mutlak ketumiyeti açıklanır."
+    },
+    {
+      "bab_no": 32,
+      "act_id": "devlet-teskilati",
+      "title": "Hazinedarlığa (Agıcı) Layık Kişinin Nitelikleri",
+      "beyit_range": "~2746-2820",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "agıcı",
+        "hazine",
+        "muhasebe"
+      ],
+      "summary": "Devlet maliyesini yöneten hazinedarın dürüstlüğü, haramdan sakınması ve kayıt tutma titizliği ele alınır."
+    },
+    {
+      "bab_no": 33,
+      "act_id": "devlet-teskilati",
+      "title": "Aşçıbaşılığa Layık Kişinin Nitelikleri",
+      "beyit_range": "~2821-2890",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "aşçıbaşı",
+        "sağlık",
+        "güven"
+      ],
+      "summary": "Hükümdarın sofrasından sorumlu aşçıbaşının temizliği, dürüstlüğü ve zehirlenmelere karşı tedbirli olması anlatılır."
+    },
+    {
+      "bab_no": 34,
+      "act_id": "devlet-teskilati",
+      "title": "Şarapçıbaşılığa (İdişçibaşı) Layık Kişinin Nitelikleri",
+      "beyit_range": "~2891-2955",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "idişçibaşı",
+        "saray düzeni",
+        "emanet"
+      ],
+      "summary": "İçecek ve şerbet işlerinden sorumlu görevlinin güvenilirliği, ölçülü davranışı ve dikkati vurgulanır."
+    },
+    {
+      "bab_no": 35,
+      "act_id": "devlet-teskilati",
+      "title": "Hizmetkârların (Tapugçılar) Beyler Üzerindeki Hakları",
+      "beyit_range": "~2956-3050",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "tapugçı",
+        "emek hakkı",
+        "ödül"
+      ],
+      "summary": "Devlete sadakatle hizmet eden görevlilerin geçimlerinin sağlanması, emeklerinin takdir edilmesi ve gözetilmesi anlatılır."
+    },
+    {
+      "bab_no": 36,
+      "act_id": "devlet-teskilati",
+      "title": "Hükümdarın Ögdülmiş'e Dünya İşleri Hakkında Söylemesi",
+      "beyit_range": "~3051-3115",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "istişare",
+        "devlet yönetimi",
+        "sorumluluk"
+      ],
+      "summary": "Kün Togdı, devlet işlerinin ağırlığından söz ederek tek başına yüklenemeyeceği sorumluluk için bilge bir yardımcıya duyduğu ihtiyacı dile getirir."
+    },
+    {
+      "bab_no": 37,
+      "act_id": "devlet-teskilati",
+      "title": "Ögdülmiş'in Beylere Hizmetin Usul ve Adabını Anlatması",
+      "beyit_range": "~3116-3250",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "saray adabı",
+        "hizmet etiği",
+        "teyakkuz"
+      ],
+      "summary": "Hükümdar hizmetinde bulunacak memurların protokol kuralları, saygı sınırları ve göreve bağlılık ilkeleri sıralanır."
+    },
+    {
+      "bab_no": 38,
+      "act_id": "devlet-teskilati",
+      "title": "Saray Mensuplarıyla (Kapugdaşılar) Geçinme Adabı",
+      "beyit_range": "~3251-3355",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "kurumsal uyum",
+        "kıskançlık",
+        "nezaket"
+      ],
+      "summary": "Aynı kapıda çalışan devlet görevlilerinin birbirleriyle rekabeti kine dönüştürmeden uyum içinde çalışmasının kuralları anlatılır."
+    },
+    {
+      "bab_no": 39,
+      "act_id": "uzlet-munazarasi",
+      "title": "Hükümdar Kün Togdı'nın Odgurmış'ı İstetmesi",
+      "beyit_range": "~3356-3430",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "odgurmış",
+        "zahit",
+        "davet"
+      ],
+      "summary": "Devlet kadrosunu güçlendirmek isteyen Kün Togdı, Ögdülmiş'in dağda yaşayan bilge akrabası Odgurmış'ı saraya davet etmeye karar verir."
+    },
+    {
+      "bab_no": 40,
+      "act_id": "uzlet-munazarasi",
+      "title": "Hükümdarın Odgurmış'a Mektup Yazıp Göndermesi",
+      "beyit_range": "~3431-3510",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "mektup",
+        "devlet çağrısı",
+        "hizmet"
+      ],
+      "summary": "Hükümdar, Odgurmış'a hitaben yazdığı mektupta bilgisinden ve faziletinden halkın yararlanması için şehre gelmesini ister."
+    },
+    {
+      "bab_no": 41,
+      "act_id": "uzlet-munazarasi",
+      "title": "Ögdülmiş'in Odgurmış'ı Ziyaret Edip Görüşmesi",
+      "beyit_range": "~3511-3600",
+      "speakers": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "themes": [
+        "ziyaret",
+        "dağ uzleti",
+        "karşılaşma"
+      ],
+      "summary": "Ögdülmiş dağa çıkarak Odgurmış'ın sade yaşantısını görür ve hükümdarın mektubunu iletir."
+    },
+    {
+      "bab_no": 42,
+      "act_id": "uzlet-munazarasi",
+      "title": "Odgurmış'ın Ögdülmiş'e Cevabı ve Uzleti Savunması",
+      "beyit_range": "~3601-3715",
+      "speakers": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "uzlet",
+        "kanaat",
+        "nefis"
+      ],
+      "summary": "Odgurmış, makam ve iktidarın insanı dünyaya bağlayıp manevi uyanıklığını körelttiğini savunarak daveti kabul etmek istemez."
+    },
+    {
+      "bab_no": 43,
+      "act_id": "uzlet-munazarasi",
+      "title": "Ögdülmiş'in Toplumsal Hizmetin Faziletini Anlatması",
+      "beyit_range": "~3716-3840",
+      "speakers": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "themes": [
+        "toplumsal fayda",
+        "hizmet",
+        "adalet"
+      ],
+      "summary": "Ögdülmiş, insanın insanlara faydalı olarak değer kazandığını, zalimden mazlumu korumanın uzletten üstün olduğunu savunur."
+    },
+    {
+      "bab_no": 44,
+      "act_id": "uzlet-munazarasi",
+      "title": "Odgurmış'ın Dünyanın Kusurlarını Anlatması",
+      "beyit_range": "~3841-3960",
+      "speakers": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "dünya eleştirisi",
+        "iktidar",
+        "fanilik"
+      ],
+      "summary": "Odgurmış dünya nimetlerinin vefasızlığını, saray entrikalarını ve ölüm gerçeğini hatırlatarak tezini güçlendirir."
+    },
+    {
+      "bab_no": 45,
+      "act_id": "uzlet-munazarasi",
+      "title": "Ögdülmiş ile Odgurmış'ın Karşılıklı Münazarası",
+      "beyit_range": "~3961-4090",
+      "speakers": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "themes": [
+        "diyalektik",
+        "dünya-ahiret dengesi",
+        "akıl"
+      ],
+      "summary": "İki bilge akraba aksiyon ile tefekkür arasındaki gerilimi tartışır; sonunda Odgurmış özür mektubu yazmayı kabul eder."
+    },
+    {
+      "bab_no": 46,
+      "act_id": "uzlet-munazarasi",
+      "title": "Odgurmış'ın Hükümdar'a Özür Mektubu Yazması",
+      "beyit_range": "~4091-4180",
+      "speakers": [
+        "Odgurmış"
+      ],
+      "themes": [
+        "mektup",
+        "nasihat",
+        "özür"
+      ],
+      "summary": "Odgurmış, Kün Togdı'ya saygısını sunan, ancak saraya gelmeme gerekçesini ve adalet öğütlerini içeren bir mektup kaleme alır."
+    },
+    {
+      "bab_no": 47,
+      "act_id": "uzlet-munazarasi",
+      "title": "Ögdülmiş'in Dönüşü ve Hükümdar'a Cevabı Bildirmesi",
+      "beyit_range": "~4181-4255",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "rapor",
+        "istişare",
+        "sabır"
+      ],
+      "summary": "Ögdülmiş şehre dönerek Odgurmış'ın mektubunu hükümdara sunar ve zahidin kanaatkâr tutumunu anlatır."
+    },
+    {
+      "bab_no": 48,
+      "act_id": "uzlet-munazarasi",
+      "title": "Hükümdarın Odgurmış'a İkinci Kez Mektup Göndermesi",
+      "beyit_range": "~4256-4340",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "ikinci davet",
+        "ısrar",
+        "hikmet"
+      ],
+      "summary": "Kün Togdı, görev teklif etmeden yalnızca sohbet ve hayır duası almak amacıyla Odgurmış'ı ikinci kez şehre davet eder."
+    },
+    {
+      "bab_no": 49,
+      "act_id": "uzlet-munazarasi",
+      "title": "Ögdülmiş'in İkinci Kez Odgurmış'a Gitmesi",
+      "beyit_range": "~4341-4430",
+      "speakers": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "themes": [
+        "ikna",
+        "dostluk",
+        "hakikat"
+      ],
+      "summary": "Ögdülmiş, Odgurmış'a kardeşlik ve misafirperverlik hakkını hatırlatarak sadece görüşmek üzere gelmesini rica eder."
+    },
+    {
+      "bab_no": 50,
+      "act_id": "uzlet-munazarasi",
+      "title": "Odgurmış'ın Şehre Gelmeyi Kabul Etmesi",
+      "beyit_range": "~4431-4510",
+      "speakers": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "kabul",
+        "yolculuk",
+        "tevazu"
+      ],
+      "summary": "Odgurmış, görev almamak şartıyla hükümdarın samimi davetini kırmaz ve Ögdülmiş ile birlikte şehre iner."
+    },
+    {
+      "bab_no": 51,
+      "act_id": "uzlet-munazarasi",
+      "title": "Odgurmış'ın Hükümdar Kün Togdı ile Görüşmesi",
+      "beyit_range": "~4511-4620",
+      "speakers": [
+        "Odgurmış",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "görüşme",
+        "hürmet",
+        "hakikat"
+      ],
+      "summary": "Kün Togdı zahit Odgurmış'ı büyük bir saygıyla karşılar; hükümdarlık ile zühdün ilk yüz yüze diyaloğu gerçekleşir."
+    },
+    {
+      "bab_no": 52,
+      "act_id": "uzlet-munazarasi",
+      "title": "Odgurmış'ın Hükümdar'a Öğüt ve Nasihat Vermesi",
+      "beyit_range": "~4621-4820",
+      "speakers": [
+        "Odgurmış",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "nasihat",
+        "ölüm bilinci",
+        "emanet"
+      ],
+      "summary": "Odgurmış, iktidarın geçici bir emanet olduğunu hatırlatarak hükümdara zalimi cezalandırmasını, mazlumu ve yoksulu korumasını öğütler."
+    },
+    {
+      "bab_no": 53,
+      "act_id": "uzlet-munazarasi",
+      "title": "Hükümdarın Odgurmış'ı Uğurlaması",
+      "beyit_range": "~4821-4900",
+      "speakers": [
+        "Kün Togdı",
+        "Odgurmış"
+      ],
+      "themes": [
+        "veda",
+        "saygı",
+        "dua"
+      ],
+      "summary": "Odgurmış görev ve hediye kabul etmeden dağdaki uzletine döner; Kün Togdı onun öğütlerinden derin biçimde etkilenir."
+    },
+    {
+      "bab_no": 54,
+      "act_id": "uzlet-munazarasi",
+      "title": "Hükümdar ile Ögdülmiş'in Memleket İdaresini Konuşması",
+      "beyit_range": "~4901-5020",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "idare",
+        "tedbir",
+        "kanun"
+      ],
+      "summary": "Odgurmış'ın ayrılışından sonra hükümdar ile vezir memleketin imarı, güvenliği ve hukukun işletilmesi üzerine sohbet eder."
+    },
+    {
+      "bab_no": 55,
+      "act_id": "uzlet-munazarasi",
+      "title": "Ögdülmiş'in Hükümdar'a İyi Ad Bırakma Yollarını Anlatması",
+      "beyit_range": "~5021-5110",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "edgü at",
+        "miras",
+        "cömertlik"
+      ],
+      "summary": "İnsanların ölümden sonra yalnızca bıraktıkları iyi ad ve adil eserlerle yaşayacağı vurgulanır."
+    },
+    {
+      "bab_no": 56,
+      "act_id": "uzlet-munazarasi",
+      "title": "Halkın Bey ve Beyin Halk Üzerindeki Hakları",
+      "beyit_range": "~5111-5215",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "toplumsal sözleşme",
+        "vergi",
+        "para ayarı"
+      ],
+      "summary": "Halkın temiz para, adalet ve yol güvenliği hakkı ile hükümdarın itaat, vergi ve sadakat hakkı karşılıklı sözleşme hâlinde tanımlanır."
+    },
+    {
+      "bab_no": 57,
+      "act_id": "uzlet-munazarasi",
+      "title": "Peygamber Soyundan Gelenler (Alevîler) ile Geçinme Adabı",
+      "beyit_range": "~5216-5260",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "saygı",
+        "seyyidler",
+        "toplumsal adab"
+      ],
+      "summary": "Peygamber soyundan gelenlere hürmet edilmesi, haklarının gözetilmesi ve gönüllerinin hoş tutulması öğütlenir."
+    },
+    {
+      "bab_no": 58,
+      "act_id": "uzlet-munazarasi",
+      "title": "Âlimler (Bilgeler) ile Geçinme Adabı",
+      "beyit_range": "~5261-5325",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "alimler",
+        "ilim",
+        "rehberlik"
+      ],
+      "summary": "Toplumun önündeki koçlara benzetilen âlimlere saygı gösterilmesi ve ilimlerinden faydalanılması gerektiği anlatılır."
+    },
+    {
+      "bab_no": 59,
+      "act_id": "uzlet-munazarasi",
+      "title": "Tabipler (Otaçılar) ile Geçinme Adabı",
+      "beyit_range": "~5326-5375",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "otaçı",
+        "tıp",
+        "sağlık"
+      ],
+      "summary": "Beden sağlığını koruyan tabiplerin toplum için vazgeçilmez olduğu ve kendilerine değer verilmesi gerektiği belirtilir."
+    },
+    {
+      "bab_no": 60,
+      "act_id": "uzlet-munazarasi",
+      "title": "Efsuncular (Muazzimler) ile Geçinme Adabı",
+      "beyit_range": "~5376-5415",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "muazzim",
+        "halk inancı",
+        "ölçülülük"
+      ],
+      "summary": "Dönemin halk hekimliği ve ruhsal telkin pratiklerini yürüten kesimine karşı ölçülü ve ihtiyatlı yaklaşım önerilir."
+    },
+    {
+      "bab_no": 61,
+      "act_id": "uzlet-munazarasi",
+      "title": "Rüya Tabircileri ile Geçinme Adabı",
+      "beyit_range": "~5416-5455",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "rüya tabiri",
+        "yorum",
+        "ihtiyat"
+      ],
+      "summary": "Rüya yorumlayan kimselere karşı saygılı ama temkinli olunması, hayra yormanın önemi vurgulanır."
+    },
+    {
+      "bab_no": 62,
+      "act_id": "uzlet-munazarasi",
+      "title": "Müneccimler ile Geçinme Adabı",
+      "beyit_range": "~5456-5500",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "müneccim",
+        "astronomi",
+        "hesap"
+      ],
+      "summary": "Yıldızların ve takvimin hesabını tutan müneccimlerin ilminden faydalanılması, ancak gayb iddialarına kapılınmaması öğütlenir."
+    },
+    {
+      "bab_no": 63,
+      "act_id": "uzlet-munazarasi",
+      "title": "Şairler ile Geçinme Adabı",
+      "beyit_range": "~5501-5555",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "şairler",
+        "söz sanatı",
+        "itibar"
+      ],
+      "summary": "Kılıçtan keskin dilli şairlerin gönüllerinin hoş tutulması, iyiliği yaymaları için desteklenmeleri anlatılır."
+    },
+    {
+      "bab_no": 64,
+      "act_id": "uzlet-munazarasi",
+      "title": "Çiftçiler (Tarıgçılar) ile Geçinme Adabı",
+      "beyit_range": "~5556-5615",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "tarıgçı",
+        "tarım",
+        "rızık"
+      ],
+      "summary": "Bütün canlıların gıda ve rızkını üreten çiftçilere yumuşak davranılması ve ağır vergilerle ezilmemeleri emredilir."
+    },
+    {
+      "bab_no": 65,
+      "act_id": "uzlet-munazarasi",
+      "title": "Tüccarlar (Satıgçılar) ile Geçinme Adabı",
+      "beyit_range": "~5616-5685",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "satıgçı",
+        "ticaret",
+        "kervan güvenliği"
+      ],
+      "summary": "Uzak diyarlardan mal getiren ve hükümdarın adını yayan tüccarların yol güvenliğinin sağlanması istenir."
+    },
+    {
+      "bab_no": 66,
+      "act_id": "uzlet-munazarasi",
+      "title": "Hayvan Yetiştiricileri (İgdişçiler) ile Geçinme Adabı",
+      "beyit_range": "~5686-5735",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "igdişçi",
+        "hayvancılık",
+        "dürüstlük"
+      ],
+      "summary": "Binek atı, et, süt ve yün sağlayan hayvancıların sade ve dürüst doğalarına uygun biçimde haklarının korunması anlatılır."
+    },
+    {
+      "bab_no": 67,
+      "act_id": "uzlet-munazarasi",
+      "title": "Zanaatkârlar (Uzlar) ve Yoksullar (Çıgaylar) ile Geçinme Adabı",
+      "beyit_range": "~5736-5830",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "uzlar",
+        "çıgaylar",
+        "sosyal dayanışma"
+      ],
+      "summary": "El emeğiyle üreten ustaların hakkının geciktirilmeden ödenmesi ve yoksullara merhametle yardım edilmesi öğütlenir."
+    },
+    {
+      "bab_no": 68,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Evlenme ve Eş Seçme Adabı",
+      "beyit_range": "~5831-5900",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "aile",
+        "evlilik",
+        "güzel huy"
+      ],
+      "summary": "Evlilikte mal veya dış görünüş yerine güzel huy, edep, dindarlık ve temiz soy aranması gerektiği anlatılır."
+    },
+    {
+      "bab_no": 69,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Çocuk Doğması ve Terbiye Edilmesi Adabı",
+      "beyit_range": "~5901-5955",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "çocuk eğitimi",
+        "edep",
+        "bilgi"
+      ],
+      "summary": "Oğul ve kız çocuklarına küçük yaştan itibaren evde bilgi, edep ve meslek öğretilmesinin önemi vurgulanır."
+    },
+    {
+      "bab_no": 70,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Hizmetkârlar ve Ev Halkı (Hadem) ile Geçinme Adabı",
+      "beyit_range": "~5956-5992",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "hadem",
+        "merhamet",
+        "ev düzeni"
+      ],
+      "summary": "Evin ve hizmetin düzenini sağlayan yardımcılara adaletli, merhametli ve ölçülü davranma ilkeleri verilir."
+    },
+    {
+      "bab_no": 71,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Davetlere Katılma ve Konukluk Adabı",
+      "beyit_range": "~5993-6050",
+      "speakers": [
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "themes": [
+        "ziyafet",
+        "konukseverlik",
+        "ölçü"
+      ],
+      "summary": "Başkalarını yemeğe davet etme, davete icabet etme, sofrada edep ve ikramda denge kuralları anlatılır."
+    },
+    {
+      "bab_no": 72,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Ögdülmiş'in Geçmiş İşlerine Tövbe ve Pişmanlık Duyması",
+      "beyit_range": "~6051-6120",
+      "speakers": [
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "tövbe",
+        "muhasebe",
+        "akıbet"
+      ],
+      "summary": "Devlet işlerinin yoğunluğu içinde ömrünü geçiren Ögdülmiş, içsel bir muhasebe yaparak akıbeti için kaygılanır."
+    },
+    {
+      "bab_no": 73,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Ögdülmiş'in Odgurmış'a Gidip Uzlet Arzusunu Danışması",
+      "beyit_range": "~6121-6195",
+      "speakers": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "themes": [
+        "danışma",
+        "uzlet",
+        "sorumluluk"
+      ],
+      "summary": "Ögdülmiş, devlet görevini bırakıp Odgurmış gibi dağa çekilmek istediğini söyler ve onun fikrini sorar."
+    },
+    {
+      "bab_no": 74,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Odgurmış'ın Ögdülmiş'i Halk İçinde Hizmete İkna Etmesi",
+      "beyit_range": "~6196-6265",
+      "speakers": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "sentez",
+        "topluma hizmet",
+        "ibadet"
+      ],
+      "summary": "Odgurmış, Ögdülmiş'in yerinin halkın yanı olduğunu söyleyerek adaletle devlet yönetmenin en büyük ibadet olduğunu bildirir."
+    },
+    {
+      "bab_no": 75,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Odgurmış'ın Hastalanması ve Ögdülmiş'i Çağırması",
+      "beyit_range": "~6266-6305",
+      "speakers": [
+        "Odgurmış",
+        "Küsemiş"
+      ],
+      "themes": [
+        "hastalık",
+        "veda",
+        "haberci"
+      ],
+      "summary": "Odgurmış ölümcül bir hastalığa yakalanır ve son görüşme için akrabası Ögdülmiş'e haber gönderir."
+    },
+    {
+      "bab_no": 76,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Ögdülmiş'in Hasta Odgurmış'ı Ziyareti",
+      "beyit_range": "~6306-6355",
+      "speakers": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "themes": [
+        "ziyaret",
+        "sabır",
+        "ahiret"
+      ],
+      "summary": "Ögdülmiş dağa çıkarak hasta Odgurmış'ın başucunda bulunur; ikisi ölüm ve ebedî âlem üzerine konuşur."
+    },
+    {
+      "bab_no": 77,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Odgurmış'ın Gördüğü Rüyayı Ögdülmiş'e Anlatması",
+      "beyit_range": "~6356-6395",
+      "speakers": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "rüya",
+        "elli basamak",
+        "su"
+      ],
+      "summary": "Odgurmış rüyasında elli basamaklı bir merdivenden çıkıp bir atlının verdiği suyu içerek göğe uçtuğunu anlatır."
+    },
+    {
+      "bab_no": 78,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Ögdülmiş'in Rüyayı Hayra Yormaya Çalışması",
+      "beyit_range": "~6396-6425",
+      "speakers": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "themes": [
+        "rüya tabiri",
+        "tevil",
+        "umut"
+      ],
+      "summary": "Ögdülmiş rüya tabiri ilminin kurallarını hatırlatarak akrabasına moral vermek amacıyla rüyayı iyiliğe ve yücelmeye yorar."
+    },
+    {
+      "bab_no": 79,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Odgurmış'ın Rüyanın Gerçek Tabirini Yapıp Veda Etmesi",
+      "beyit_range": "~6426-6465",
+      "speakers": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "gerçek tabir",
+        "teslimiyet",
+        "veda"
+      ],
+      "summary": "Odgurmış, elli basamağın elli yıllık ömrü, içilen suyun tükenen hayatı ve uçuşun ruhun göçünü simgelediğini açıklar."
+    },
+    {
+      "bab_no": 80,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Küsemiş'in Gelip Odgurmış'ın Vefatını Bildirmesi",
+      "beyit_range": "~6466-6485",
+      "speakers": [
+        "Küsemiş",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "küsemiş",
+        "vefat haberi",
+        "sadakat"
+      ],
+      "summary": "Odgurmış'ın sadık müridi Küsemiş şehre gelerek mürşidinin son anlarını, huzurlu teslimiyetini ve vefatını Ögdülmiş'e bildirir."
+    },
+    {
+      "bab_no": 81,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Ögdülmiş'in Odgurmış İçin Yas Tutması",
+      "beyit_range": "~6486-6498",
+      "speakers": [
+        "Ögdülmiş",
+        "Küsemiş"
+      ],
+      "themes": [
+        "yas",
+        "vefa",
+        "duygusallık"
+      ],
+      "summary": "Ögdülmiş sevgili akrabasının kaybı üzerine derin bir kedere kapılır ve cenaze vazifelerini yerine getirir."
+    },
+    {
+      "bab_no": 82,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Hükümdar Kün Togdı'nın Ögdülmiş'e Başsağlığı Dilemesi",
+      "beyit_range": "~6499-6508",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "taziye",
+        "sabır",
+        "teselli"
+      ],
+      "summary": "Hükümdar Kün Togdı veziri Ögdülmiş'i teselli ederek ölümün her canlı için kaçınılmaz olduğunu ve görevin devam ettiğini söyler."
+    },
+    {
+      "bab_no": 83,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Kün Togdı'nın Adalet ve Töre ile Memleketi Düzenlemesi",
+      "beyit_range": "~6509-6514",
+      "speakers": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "themes": [
+        "adalet",
+        "huzur",
+        "kurumsallık"
+      ],
+      "summary": "Hükümdar ile vezir, Odgurmış'ın manevi mirasını da gözeterek ülkeyi yıllarca refah ve adalet içinde yönetir."
+    },
+    {
+      "bab_no": 84,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Kitabın Sonu ve Dünya Hayatının Geçiciliği",
+      "beyit_range": "~6515-6518",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "konak metaforu",
+        "fanilik",
+        "kapanış"
+      ],
+      "summary": "Asıl hikâye dünyanın geçici bir konak olduğu uyarısıyla tamamlanır."
+    },
+    {
+      "bab_no": 85,
+      "act_id": "akibet-ve-kapanis",
+      "title": "Yusuf Has Hacib'in Son Öğütleri ve Duası",
+      "beyit_range": "~6519-6520",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "dua",
+        "öğüt",
+        "hatime"
+      ],
+      "summary": "Müellif okuyucularına hikmetle yaşamayı öğütleyip dua ederek ana metni 6520. beyitte bitirir."
+    },
+    {
+      "bab_no": "Ek-1",
+      "act_id": "akibet-ve-kapanis",
+      "title": "Gençliğe Ağıt ve İhtiyarlık Üzerine",
+      "beyit_range": "Ek Manzumeler (6521-6564)",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "gençliğe ağıt",
+        "ihtiyarlık",
+        "zaman"
+      ],
+      "summary": "44 beyitlik lirik ek manzumede gençliğin bulut ve tipi yeli gibi çabucak geçip gitmesine duyulan derin özlem anlatılır."
+    },
+    {
+      "bab_no": "Ek-2",
+      "act_id": "akibet-ve-kapanis",
+      "title": "Zamanın Bozukluğu ve Dostların Cefası Üzerine",
+      "beyit_range": "Ek Manzumeler (6565-6604)",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "vefa",
+        "toplumsal eleştiri",
+        "zaman"
+      ],
+      "summary": "40 beyitlik ikinci ek manzumede vefalı dostların azalması, cehaletin yayılması ve ahlaki çözülme eleştirilir."
+    },
+    {
+      "bab_no": "Ek-3",
+      "act_id": "akibet-ve-kapanis",
+      "title": "Kitabın Yazılış Tarihi, Şükür ve Müellifin Kendine Öğüdü",
+      "beyit_range": "Ek Manzumeler (6605-6645)",
+      "speakers": [
+        "Yusuf Has Hacib"
+      ],
+      "themes": [
+        "tarih",
+        "h462",
+        "nefis muhasebesi"
+      ],
+      "summary": "41 beyitlik son ekte eserin Hicri 462 (1069-1070) yılında tamamlandığı kaydedilir ve müellif kendi nefsine son öğütlerini verir."
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="night">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kutadgu Bilig — İnteraktif Devlet Aklı, Kavram ve Beyit Portalı</title>
+  <meta name="description" content="Yusuf Has Hacib'in 1069 tarihli eseri Kutadgu Bilig üzerine etkileşimli beyit kütüphanesi, Karahanlıca kavram sözlüğü, 85 bab atlası, Adalet Dairesi simülatörü ve bilgelik sınavı." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="manuscript-frame" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="46" height="46" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="13" y="13" width="38" height="38" stroke="currentColor" stroke-width="2" />
+            <rect x="13" y="13" width="38" height="38" transform="rotate(45 32 32)" stroke="currentColor" stroke-width="2" />
+            <circle cx="32" cy="32" r="10" stroke="currentColor" stroke-width="2" />
+            <circle cx="32" cy="32" r="3.5" fill="currentColor" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <p class="brand-kicker">Yusuf Has Hacib • H. 462 / M. 1069</p>
+          <h1>Kutadgu Bilig</h1>
+          <p class="brand-subtitle">Devlet Aklı, Adalet ve Erdem Külliyatı</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="corpus-stats" id="corpus-stats" aria-live="polite">
+          <span class="stat-pill">Yükleniyor…</span>
+        </div>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Tema değiştir">
+          <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
+          <span class="theme-label" id="theme-label">Gündüz: Parşömen</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="main-nav" aria-label="Portal modülleri">
+      <div class="container">
+        <div class="tab-list" role="tablist">
+          <button type="button" class="tab-btn is-active" role="tab" id="tab-btn-beyitler" aria-selected="true" aria-controls="panel-beyitler" data-tab="beyitler">
+            <span class="tab-num">I</span>
+            <span class="tab-title">Beyit Kütüphanesi</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-kavramlar" aria-selected="false" aria-controls="panel-kavramlar" data-tab="kavramlar">
+            <span class="tab-num">II</span>
+            <span class="tab-title">Kavram Sözlüğü</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-bablar" aria-selected="false" aria-controls="panel-bablar" data-tab="bablar">
+            <span class="tab-num">III</span>
+            <span class="tab-title">85 Bab Atlası</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-simulasyon" aria-selected="false" aria-controls="panel-simulasyon" data-tab="simulasyon">
+            <span class="tab-num">IV</span>
+            <span class="tab-title">Dört Sütun &amp; Adalet Dairesi</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-quiz" aria-selected="false" aria-controls="panel-quiz" data-tab="quiz">
+            <span class="tab-num">V</span>
+            <span class="tab-title">Bilgelik Sınavı</span>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <section id="data-alert" class="data-alert hidden" role="alert">
+      <div class="data-alert-head">
+        <h2>Veri Kaynağına Erişilemedi</h2>
+        <span class="badge badge-warn">Çevrimdışı / CORS Koruması</span>
+      </div>
+      <p id="data-alert-message">
+        Kutadgu Bilig JSON veri dosyaları doğrudan <code>file://</code> protokolü üzerinden tarayıcı güvenlik politikası nedeniyle okunamadı ve <code>data-bundle.js</code> bulunamadı.
+      </p>
+      <div class="data-alert-solutions">
+        <div class="solution-box">
+          <h3>Seçenek 1: Tek Komutla Yerel Sunucu Başlatın</h3>
+          <p>Depo kök dizininde terminal açıp şu komutu çalıştırın ve tarayıcıda <code>http://localhost:8000/web/</code> adresine gidin:</p>
+          <pre><code>python -m http.server 8000</code></pre>
+        </div>
+        <div class="solution-box">
+          <h3>Seçenek 2: Sunucusuz Açılış İçin Paketi Üretin</h3>
+          <p><code>file://</code> üzerinden doğrudan açabilmek için <code>web/data-bundle.js</code> dosyasını oluşturun:</p>
+          <pre><code>python tools/build_web_bundle.py</code></pre>
+        </div>
+      </div>
+      <div class="data-alert-actions">
+        <button type="button" id="retry-load-btn" class="btn btn-primary">Veriyi Yeniden Yükle</button>
+      </div>
+    </section>
+
+    <!-- MODÜL I: BEYİT KÜTÜPHANESİ -->
+    <section id="panel-beyitler" class="tab-panel is-active" role="tabpanel" aria-labelledby="tab-btn-beyitler">
+      <div class="section-intro">
+        <div>
+          <h2>Beyit Kütüphanesi</h2>
+          <p>Karahanlı Türkçesi aslı, günümüz Türkçesi aktarımı, İngilizce çevirisi ve şerh notlarıyla paralel beyit arşivi.</p>
+        </div>
+      </div>
+
+      <article class="wisdom-spotlight card-ornate" id="wisdom-spotlight" aria-live="polite">
+        <div class="spotlight-header">
+          <div class="spotlight-title-wrap">
+            <span class="ornament-dot" aria-hidden="true">✦</span>
+            <span class="spotlight-kicker">Günün &amp; Meclisin Hikmeti</span>
+          </div>
+          <div class="spotlight-actions">
+            <button type="button" id="new-wisdom-btn" class="btn btn-gold">Yeni Hikmet Getir</button>
+            <button type="button" id="copy-wisdom-btn" class="btn btn-outline">Panoya Kopyala</button>
+          </div>
+        </div>
+        <div id="wisdom-body" class="spotlight-body">
+          <p class="muted">Hikmet beyiti yükleniyor…</p>
+        </div>
+      </article>
+
+      <div class="toolbar card">
+        <div class="toolbar-row">
+          <div class="field field-grow">
+            <label for="beyit-search">Arama (Karahanlıca, Türkçe, İngilizce, yorum, etiket, beyit no)</label>
+            <input type="search" id="beyit-search" class="input" placeholder="Örn: törü, adalet, 2057, kılıç, bilig, Kün Togdı…" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="beyit-category">Kategori</label>
+            <select id="beyit-category" class="select">
+              <option value="all">Tüm Kategoriler</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="beyit-speaker">Konuşmacı</label>
+            <select id="beyit-speaker" class="select">
+              <option value="all">Tüm Konuşmacılar</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="toolbar-row toolbar-row-bottom">
+          <div class="view-switcher" role="group" aria-label="Metin görünüm modu">
+            <span class="field-inline-label">Görünüm:</span>
+            <button type="button" class="pill-btn is-active" data-view-mode="all">Hepsi</button>
+            <button type="button" class="pill-btn" data-view-mode="kar-tr">Karahanlıca + Türkçe</button>
+            <button type="button" class="pill-btn" data-view-mode="tr-en">Türkçe + İngilizce</button>
+          </div>
+          <div class="toolbar-meta">
+            <span id="beyit-count-info" class="count-info">0 beyit</span>
+            <button type="button" id="beyit-reset-btn" class="btn btn-ghost btn-sm">Filtreleri Sıfırla</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="beyit-grid" class="beyit-grid"></div>
+
+      <div id="beyit-pagination" class="pagination-bar hidden">
+        <button type="button" id="beyit-load-more" class="btn btn-outline">Daha Fazla Göster</button>
+        <button type="button" id="beyit-show-all" class="btn btn-ghost">Tümünü Göster</button>
+      </div>
+    </section>
+
+    <!-- MODÜL II: KAVRAM SÖZLÜĞÜ -->
+    <section id="panel-kavramlar" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-kavramlar" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Karahanlıca Kavram Sözlüğü</h2>
+          <p>Kutadgu Bilig'in siyaset, epistemoloji, ahlak, hukuk ve kozmoloji terminolojisi; köken ve karşıt çiftleriyle.</p>
+        </div>
+      </div>
+
+      <div class="toolbar card">
+        <div class="toolbar-row">
+          <div class="field field-grow">
+            <label for="kavram-search">Kavram Ara (Terim, varyant, anlam, etimoloji, karakter)</label>
+            <input type="search" id="kavram-search" class="input" placeholder="Örn: kut, törü, ukuş, bilig, kanaat, erdem…" autocomplete="off" />
+          </div>
+          <div class="toolbar-meta">
+            <span id="kavram-count-info" class="count-info">0 kavram</span>
+            <button type="button" id="kavram-reset-btn" class="btn btn-ghost btn-sm">Temizle</button>
+          </div>
+        </div>
+        <div class="domain-filters" id="kavram-domains" role="group" aria-label="Alan filtreleri"></div>
+      </div>
+
+      <div id="kavram-grid" class="kavram-grid"></div>
+    </section>
+
+    <!-- MODÜL III: 85 BAB ATLASI -->
+    <section id="panel-bablar" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-bablar" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>85 Bab Atlası</h2>
+          <p>Eserin 5 anlatı perdesine ayrılmış 85 bölümünün beyit aralıkları, konuşmacıları ve tematik özeti.</p>
+        </div>
+      </div>
+
+      <div class="toolbar card">
+        <div class="act-pills" id="bab-acts" role="group" aria-label="Anlatı perdeleri"></div>
+        <div id="act-summary-banner" class="act-summary-banner hidden"></div>
+        <div class="toolbar-row">
+          <div class="field field-grow">
+            <label for="bab-search">Bab Ara (Bab no, başlık, konuşmacı, tema, özet)</label>
+            <input type="search" id="bab-search" class="input" placeholder="Örn: 31, Adalet, Vezir, Rüya, Gençlik…" autocomplete="off" />
+          </div>
+          <div class="toolbar-meta">
+            <span id="bab-count-info" class="count-info">0 bab</span>
+            <button type="button" id="bab-reset-btn" class="btn btn-ghost btn-sm">Temizle</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="bab-grid" class="bab-grid"></div>
+    </section>
+
+    <!-- MODÜL IV: DÖRT SÜTUN & ADALET DAİRESİ SİMÜLATÖRÜ -->
+    <section id="panel-simulasyon" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-simulasyon" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Dört Sütun &amp; Adalet Dairesi Simülatörü</h2>
+          <p>Yusuf Has Hacib'in devlet ve ruh mimarisini oluşturan dört sütun ile 5 halkalı Adalet Dairesi (Beyit 2057–2058) üzerindeki nedensellik bağını test edin.</p>
+        </div>
+        <div class="sim-controls-top">
+          <button type="button" id="sim-break-btn" class="btn btn-danger">Çarkı Bozmaya Bas</button>
+          <button type="button" id="sim-restore-btn" class="btn btn-gold">Dengeyi Onar</button>
+        </div>
+      </div>
+
+      <div class="sim-layout">
+        <div class="sim-left">
+          <div class="card sim-section-card">
+            <div class="card-head-inline">
+              <h3>Dört Alegorik Sütun</h3>
+              <span class="muted-small">İncelemek veya sarsmak için bir sütun seçin</span>
+            </div>
+            <div id="pillars-grid" class="pillars-grid"></div>
+          </div>
+
+          <div class="card sim-section-card">
+            <div class="card-head-inline">
+              <h3>Adalet Dairesi (5 Halkalı Çark)</h3>
+              <span class="muted-small">Bir halkayı seçin veya kırın</span>
+            </div>
+            <div id="wheel-container" class="wheel-container"></div>
+          </div>
+        </div>
+
+        <aside class="sim-right">
+          <div id="sim-inspector" class="card-ornate sim-inspector" aria-live="polite">
+            <p class="muted">Simülatör verileri yükleniyor…</p>
+          </div>
+        </aside>
+      </div>
+
+      <div id="secondary-characters-wrap" class="card sim-secondary hidden">
+        <h3>Diğer Tarihsel ve Anlatı Kişilikleri</h3>
+        <div id="secondary-characters-grid" class="secondary-grid"></div>
+      </div>
+    </section>
+
+    <!-- MODÜL V: BİLGELİK SINAVI (QUIZ) -->
+    <section id="panel-quiz" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-quiz" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Bilgelik Sınavı</h2>
+          <p>Kavramlar, alegorik sütunlar, Adalet Dairesi ve seçme beyitlerden derlenen 10 soruluk has meclis imtihanı.</p>
+        </div>
+        <div>
+          <button type="button" id="quiz-restart-btn" class="btn btn-gold">Yeni Sınav Başlat</button>
+        </div>
+      </div>
+
+      <div id="quiz-stage" class="quiz-stage card-ornate">
+        <p class="muted">Sınav hazırlanıyor…</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>
+        <strong>Kutadgu Bilig Arşivi</strong> • Yusuf Has Hacib (1069) • Sıfır harici bağımlılıklı statik web portalı
+      </p>
+      <p class="footer-note">
+        <em>"Bilgi büyük bir deniz gibidir; içine dalanlar inci ve mercan çıkarır."</em>
+      </p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="data-bundle.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

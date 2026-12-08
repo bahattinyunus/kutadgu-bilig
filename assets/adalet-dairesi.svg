@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="circle-title circle-desc">
+  <title id="circle-title">Daire-i Adliye — Adalet Dairesi (Beyit 2057–2058)</title>
+  <desc id="circle-desc">Kutadgu Bilig Beyit 2057–2058'de formüle edilen Doğru Kanun, Halkın Refahı, Hazine ve Maliye, Güçlü Ordu ve Devletin Bekası döngüsünü ve dört sütunla bağını gösteren dairesel diyagram.</desc>
+
+  <defs>
+    <linearGradient id="bg-circle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+
+    <radialGradient id="core-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e3a5f" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </radialGradient>
+
+    <linearGradient id="ring-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#d4af37"/>
+      <stop offset="100%" stop-color="#b8860b"/>
+    </linearGradient>
+
+    <marker id="cycle-arrow" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0,1.5 L 8.5,5 L 0,8.5 L 2,5 z" fill="#f5d061"/>
+    </marker>
+  </defs>
+
+  <!-- Arka Plan ve Çerçeve -->
+  <rect width="900" height="560" fill="url(#bg-circle)"/>
+  <rect x="12" y="12" width="876" height="536" rx="8" fill="none" stroke="#d4af37" stroke-width="1.4" stroke-opacity="0.55"/>
+
+  <!-- Üst Başlık -->
+  <text x="450" y="42" text-anchor="middle" fill="#f5d061" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" letter-spacing="2">DAİRE-İ ADLİYE — ADALET DAİRESİ</text>
+  <text x="450" y="62" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">Devlet Yönetimi Çarkı ve Ekonomi Politik Nedensellik Zinciri (Beyit 2057–2060)</text>
+
+  <!-- Dairesel Arka Plan Çemberleri (Merkez: 450, 305) -->
+  <circle cx="450" cy="305" r="185" fill="none" stroke="#d4af37" stroke-width="1.2" stroke-opacity="0.22" stroke-dasharray="6 4"/>
+  <circle cx="450" cy="305" r="118" fill="none" stroke="#d4af37" stroke-width="0.9" stroke-opacity="0.35"/>
+
+  <!-- Merkezden Düğüm Noktalarına Radyal Bağ Çizgileri -->
+  <g stroke="#64748b" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.5">
+    <line x1="450" y1="197" x2="450" y2="156"/>
+    <line x1="552" y1="272" x2="588" y2="260"/>
+    <line x1="513" y1="392" x2="538" y2="424"/>
+    <line x1="387" y1="392" x2="362" y2="424"/>
+    <line x1="348" y1="272" x2="312" y2="260"/>
+  </g>
+
+  <!-- Saat Yönünde Dairesel Geçiş Okları (R=185) -->
+  <!-- 1 -> 2 (-66° ile -42° arası) -->
+  <path d="M 526,136 A 185,185 0 0,1 587,181" fill="none" stroke="url(#ring-gold)" stroke-width="2.4" marker-end="url(#cycle-arrow)"/>
+  <!-- 2 -> 3 (6° ile 30° arası) -->
+  <path d="M 634,324 A 185,185 0 0,1 610,398" fill="none" stroke="url(#ring-gold)" stroke-width="2.4" marker-end="url(#cycle-arrow)"/>
+  <!-- 3 -> 4 (78° ile 102° arası) -->
+  <path d="M 488,486 A 185,185 0 0,1 412,486" fill="none" stroke="url(#ring-gold)" stroke-width="2.4" marker-end="url(#cycle-arrow)"/>
+  <!-- 4 -> 5 (150° ile 174° arası) -->
+  <path d="M 290,398 A 185,185 0 0,1 266,324" fill="none" stroke="url(#ring-gold)" stroke-width="2.4" marker-end="url(#cycle-arrow)"/>
+  <!-- 5 -> 1 (222° ile 246° arası) -->
+  <path d="M 313,181 A 185,185 0 0,1 374,136" fill="none" stroke="url(#ring-gold)" stroke-width="2.4" marker-end="url(#cycle-arrow)"/>
+
+  <!-- MERKEZ MADALYON: Beyit 2057–2058 Özeti ve Dört Sütun Bağı -->
+  <g transform="translate(450,305)">
+    <circle cx="0" cy="0" r="108" fill="url(#core-glow)" stroke="url(#ring-gold)" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="100" fill="none" stroke="#f5d061" stroke-width="0.7" stroke-opacity="0.45"/>
+    <text x="0" y="-58" text-anchor="middle" fill="#f5d061" font-family="Georgia, serif" font-size="13.5" font-weight="bold">BEYİT 2057–2058</text>
+    <text x="0" y="-38" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11">Ordu, hazine, halk refahı</text>
+    <text x="0" y="-23" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', sans-serif" font-size="11">ve adil kanun birbirine bağlıdır.</text>
+
+    <line x1="-68" y1="-9" x2="68" y2="-9" stroke="#d4af37" stroke-width="0.8" stroke-opacity="0.6"/>
+
+    <text x="0" y="9" text-anchor="middle" fill="#fde68a" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="bold">DÖRT SÜTUN BAĞI</text>
+    <text x="0" y="25" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="10">Kün Togdı: Törü • Ay Toldı: Kut</text>
+    <text x="0" y="40" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="10">Ögdülmiş: Tedbir • Odgurmış: Vicdan</text>
+
+    <rect x="-74" y="52" width="148" height="22" rx="11" fill="#e11d48" fill-opacity="0.22" stroke="#fb7185" stroke-width="0.8"/>
+    <text x="0" y="66.5" text-anchor="middle" fill="#fda4af" font-family="'Segoe UI', sans-serif" font-size="9.5" font-weight="bold">Biri ihmal edilirse dördü çöker</text>
+  </g>
+
+  <!-- 1. HALKA (Üst, -90°): Doğru Kanun (Törü) -->
+  <g transform="translate(450,120)">
+    <rect x="-108" y="-34" width="216" height="68" rx="10" fill="#1e293b" stroke="#f5d061" stroke-width="1.8"/>
+    <circle cx="-84" cy="0" r="13" fill="#f5d061"/>
+    <text x="-84" y="4.5" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">1</text>
+    <text x="12" y="-8" text-anchor="middle" fill="#fef08a" font-family="Georgia, serif" font-size="14.5" font-weight="bold">Doğru Kanun (Törü)</text>
+    <text x="12" y="10" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">“Törü tüz kodun” — Hukuk güveni</text>
+    <text x="12" y="24" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10">Adil yasa &amp; yol asayişi</text>
+  </g>
+
+  <!-- 2. HALKA (Sağ Üst, -18°): Halkın Refahı -->
+  <g transform="translate(656,246)">
+    <rect x="-104" y="-34" width="208" height="68" rx="10" fill="#1e293b" stroke="#34d399" stroke-width="1.8"/>
+    <circle cx="-80" cy="0" r="13" fill="#34d399"/>
+    <text x="-80" y="4.5" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">2</text>
+    <text x="12" y="-8" text-anchor="middle" fill="#6ee7b7" font-family="Georgia, serif" font-size="14.5" font-weight="bold">Halkın Refahı</text>
+    <text x="12" y="10" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">“Bay kerek bu budun”</text>
+    <text x="12" y="24" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10">Üretim, ticaret ve zenginleşme</text>
+  </g>
+
+  <!-- 3. HALKA (Sağ Alt, 54°): Hazine & Maliye -->
+  <g transform="translate(576,448)">
+    <rect x="-104" y="-34" width="208" height="68" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.8"/>
+    <circle cx="-80" cy="0" r="13" fill="#38bdf8"/>
+    <text x="-80" y="4.5" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">3</text>
+    <text x="12" y="-8" text-anchor="middle" fill="#7dd3fc" font-family="Georgia, serif" font-size="14.5" font-weight="bold">Hazine &amp; Maliye</text>
+    <text x="12" y="10" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">“Köp tavar ne kerek”</text>
+    <text x="12" y="24" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10">Vergi geliri ve ayarlı gümüş para</text>
+  </g>
+
+  <!-- 4. HALKA (Sol Alt, 126°): Güçlü Ordu -->
+  <g transform="translate(324,448)">
+    <rect x="-104" y="-34" width="208" height="68" rx="10" fill="#1e293b" stroke="#fb7185" stroke-width="1.8"/>
+    <circle cx="-80" cy="0" r="13" fill="#fb7185"/>
+    <text x="-80" y="4.5" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">4</text>
+    <text x="12" y="-8" text-anchor="middle" fill="#fda4af" font-family="Georgia, serif" font-size="14.5" font-weight="bold">Güçlü Ordu (Sü)</text>
+    <text x="12" y="10" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">“Köp er at sü kerek”</text>
+    <text x="12" y="24" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10">Disiplinli asker ve sınır güvenliği</text>
+  </g>
+
+  <!-- 5. HALKA (Sol Üst, 198°): Devletin Bekası -->
+  <g transform="translate(244,246)">
+    <rect x="-104" y="-34" width="208" height="68" rx="10" fill="#1e293b" stroke="#a78bfa" stroke-width="1.8"/>
+    <circle cx="-80" cy="0" r="13" fill="#a78bfa"/>
+    <text x="-80" y="4.5" text-anchor="middle" fill="#0f172a" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold">5</text>
+    <text x="12" y="-8" text-anchor="middle" fill="#ddd6fe" font-family="Georgia, serif" font-size="14.5" font-weight="bold">Devletin Bekası</text>
+    <text x="12" y="10" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', sans-serif" font-size="11">“İlig tutguka” — Hükümranlık</text>
+    <text x="12" y="24" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10">İstikrar, düzen ve yeniden Törü</text>
+  </g>
+
+  <!-- Alt Karahanlıca Alıntı Bandı -->
+  <text x="450" y="522" text-anchor="middle" fill="#fde68a" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-style="italic">“İlig tutguka köp er at sü kerek / Bu sü tutguka köp tavar ne kerek / Bu neng alguka bay kerek bu budun / Budun baylıkınga törü tüz kodun”</text>
+  <text x="450" y="539" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', sans-serif" font-size="10.5">KUTADGU BİLİG • BEYİT 2057–2058 (REŞİT RAHMETİ ARAT NEŞRİ)</text>
+</svg>

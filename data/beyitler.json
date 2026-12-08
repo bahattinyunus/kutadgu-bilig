@@ -1,0 +1,2404 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Seçme Beyit ve Dörtlük Külliyatı",
+    "edition_basis": "Reşit Rahmeti Arat",
+    "count": 126,
+    "version": "1.0.0"
+  },
+  "items": [
+    {
+      "id": "kb-001",
+      "beyit_no": "152",
+      "bab": 6,
+      "bab_adi": "İnsanoğlunun Değerinin Bilgi ve Akılda Olduğu",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "bilig",
+        "saadet",
+        "epistemoloji"
+      ],
+      "karahanlica": "Bilig birle bilnur sa'adet yolı\nBilig bil sa'adet yolını bula",
+      "turkce": "Saadet yolu bilgi ile bilinir; bilgi edin ki saadet yolunu bulasın.",
+      "english": "The path to felicity is known through knowledge; acquire knowledge so that you may find the road to happiness.",
+      "commentary": "Yusuf Has Hacib, mutluluğu rastlantıya değil bilinçli bir öğrenme ve bilgi edinme sürecine bağlar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-002",
+      "beyit_no": "153",
+      "bab": 6,
+      "bab_adi": "İnsanoğlunun Değerinin Bilgi ve Akılda Olduğu",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "bilig",
+        "tengiz",
+        "yinçü"
+      ],
+      "karahanlica": "Bilig birle tengizke kirmek kerek\nYinçü mercan andın çıkarmak kerek",
+      "turkce": "Bilgi denize benzer; içine dalmak ve oradan inci ile mercan çıkarmak gerekir.",
+      "english": "Knowledge is like a deep sea; one must dive into it and bring forth pearls and coral.",
+      "commentary": "Bilginin pasif bir birikim değil, derinliklere dalmayı gerektiren zahmetli bir keşif olduğunu vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-003",
+      "beyit_no": "158",
+      "bab": 6,
+      "bab_adi": "İnsanoğlunun Değerinin Bilgi ve Akılda Olduğu",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "ukuş",
+        "bilig",
+        "dostluk"
+      ],
+      "karahanlica": "Ukuş ol sanga edgü öglüg adaş\nBilig ol sanga ol bagırsak kadaş",
+      "turkce": "Akıl senin için çok iyi ve merhametli bir dosttur; bilgi ise senin için çok şefkatli bir kardeştir.",
+      "english": "Intellect is a kind and well-wishing companion for you; knowledge is a compassionate sibling to you.",
+      "commentary": "Akıl (ukuş) ve bilginin (bilig) insanı dış tehlikelerden koruyan en yakın içsel müttefikler olduğunu anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-004",
+      "beyit_no": "288",
+      "bab": 10,
+      "bab_adi": "Bilgi ve Aklın Fazileti ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "ukuş",
+        "bilig",
+        "yücelik"
+      ],
+      "karahanlica": "Ukuş kayda bolsa ulugluk bulur\nBilig kimde bolsa bedüklük alur",
+      "turkce": "Akıl nerede olursa ululuk bulur; bilgi kimde olursa büyüklük kazanır.",
+      "english": "Wherever intellect resides, it attains nobility; whoever possesses knowledge achieves greatness.",
+      "commentary": "Eserde gerçek asalet ve büyüklüğün soy veya servetten değil, akıl ve bilgiden doğduğu savunulur.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-005",
+      "beyit_no": "303",
+      "bab": 10,
+      "bab_adi": "Bilgi ve Aklın Fazileti ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "ukuş",
+        "yula",
+        "bilig"
+      ],
+      "karahanlica": "Karanğku tüni ol ukuş bir yula\nBilig ol yarukluk yarutur yola",
+      "turkce": "Akıl karanlık gecede bir meşaledir; bilgi ise yolu aydınlatan bir ışıktır.",
+      "english": "Intellect is a torch in the dark night; knowledge is the radiance that illuminates the path.",
+      "commentary": "Karahanlı epistemolojisinin klasikleşmiş ışık ve meşale metaforu ile akıl-bilgi iş bölümünü özetler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-006",
+      "beyit_no": "Bab 6",
+      "bab": 6,
+      "bab_adi": "İnsanoğlunun Değerinin Bilgi ve Akılda Olduğu",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "yalnguk",
+        "değer",
+        "bilgisizlik"
+      ],
+      "karahanlica": "Bilig birle yalnguk bedüdi küni\nBiligsiz kişi ölmiş erdi tıngı",
+      "turkce": "İnsanoğlu bilgi ile yükselip şeref buldu; bilgisiz kişi ise diri iken ölü gibidir.",
+      "english": "Humanity rose in dignity through knowledge; an ignorant person is like one already dead.",
+      "commentary": "İnsanın biyolojik varlığını aşarak gerçek insanlık mertebesine ulaşmasını bilgiye bağlar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-007",
+      "beyit_no": "Bab 10",
+      "bab": 10,
+      "bab_adi": "Bilgi ve Aklın Fazileti ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "bilig",
+        "kalkan",
+        "korunma"
+      ],
+      "karahanlica": "Bilig birle kalkan tutar er başın\nBiligsiz yalınğ etke tegürür yaşın",
+      "turkce": "Bilgi insanın başını koruyan bir kalkandır; bilgisizlik ise okların hedefindeki çıplak bir vücuttur.",
+      "english": "Knowledge is a shield guarding a person's head; ignorance is an exposed body facing arrows.",
+      "commentary": "Bilginin bireyi hem siyasi tuzaklardan hem de ahlaki hatalardan koruyan zırh işlevi gördüğünü anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-008",
+      "beyit_no": "Bab 10",
+      "bab": 10,
+      "bab_adi": "Bilgi ve Aklın Fazileti ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "biligsiz",
+        "otaçı",
+        "hikmet"
+      ],
+      "karahanlica": "Biligsiz kişi barça iglig turur\nİgin emlemezse terek ök ölür",
+      "turkce": "Bilgisiz adam her zaman hastadır; hastalığı tedavi edilmezse insan çabuk ölür.",
+      "english": "The ignorant person is perpetually ill; if the ailment goes untreated, one perishes swiftly.",
+      "commentary": "Cehaleti manevi ve zihinsel bir hastalık olarak tanımlayarak alimlerin sözünü bunun şifası sayar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-009",
+      "beyit_no": "Bab 24",
+      "bab": 24,
+      "bab_adi": "Ögdülmiş'in Hükümdar'a Aklın (Ukuş) Sıfatını Anlatması",
+      "speaker": "Ögdülmiş",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "ukuş",
+        "nefis",
+        "dizgin"
+      ],
+      "karahanlica": "Ukuş ol bu nefske katıg bir yular\nYularnı boşutsa bu nefs yol azar",
+      "turkce": "Akıl nefsin dizginidir; dizgini gevşetirsen at seni uçuruma ve yanlış yola sürükler.",
+      "english": "Intellect is a firm bridle upon the ego; if you loosen the rein, the steed strays off the path.",
+      "commentary": "Ögdülmiş, Kün Togdı'ya aklı anlatırken onun tutkuları ve öfkeyi denetleyen öz denetim rolünü vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-010",
+      "beyit_no": "Bab 24",
+      "bab": 24,
+      "bab_adi": "Ögdülmiş'in Hükümdar'a Aklın (Ukuş) Sıfatını Anlatması",
+      "speaker": "Ögdülmiş",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "köngül",
+        "yinçü",
+        "amel"
+      ],
+      "karahanlica": "Köngül bir tengiz ol bilig yinçüsi\nÇıkarmasa asgı ne bolgay tüşi",
+      "turkce": "Gönül bir denizdir, bilgi onun dibindeki incidir; insan onu çıkarıp kullanmadıkça deniz dibinde kalmasının ne faydası vardır?",
+      "english": "The heart is a sea and knowledge is its pearl; if one does not bring it forth into action, what use is it lying on the seabed?",
+      "commentary": "Bilginin değerinin yalnızca zihinde saklanmasıyla değil, adalet ve iyilik olarak hayata aktarılmasıyla ölçüldüğünü savunur.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-011",
+      "beyit_no": "Bab 24",
+      "bab": 24,
+      "bab_adi": "Ögdülmiş'in Hükümdar'a Aklın (Ukuş) Sıfatını Anlatması",
+      "speaker": "Ögdülmiş",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "uygulama",
+        "bilge",
+        "adalet"
+      ],
+      "karahanlica": "Üküş bilmiş ermez biliglig kişi\nBiligin törü birle kılgan kişi",
+      "turkce": "Çok şey bilen değil, bildiğini yerinde ve adaletle uygulayan kişi gerçekten bilgedir.",
+      "english": "The truly wise person is not merely one who knows much, but one who applies knowledge with justice in due measure.",
+      "commentary": "Teorik malumat ile pratik bilgelik (hikmet) arasındaki farkı ortaya koyar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-012",
+      "beyit_no": "Bab 58",
+      "bab": 58,
+      "bab_adi": "Âlimler (Bilgeler) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "alim",
+        "suv",
+        "hikmet"
+      ],
+      "karahanlica": "Alimler sözi ol bu yerke su teg\nSu tegse üner köngül içinde beg",
+      "turkce": "Âlimlerin sözü toprak için su gibidir; su değince gönül toprağından hikmet yeşerir.",
+      "english": "The words of scholars are like water to the earth; when water touches it, wisdom sprouts from the soil of the heart.",
+      "commentary": "Toplumun entelektüel rehberleri olan âlimlerin sözlerinin ahlaki ve kültürel diriliş kaynağı olduğunu belirtir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-013",
+      "beyit_no": "Bab 10",
+      "bab": 10,
+      "bab_adi": "Bilgi ve Aklın Fazileti ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "soru sormak",
+        "öğrenme",
+        "bilgi"
+      ],
+      "karahanlica": "Bilig bilmedükni ayıtıp ögren\nUyalma soruğlı yarur köz köngül",
+      "turkce": "Öğrenmekten utanma; bilmediğini sormamak insanı ömür boyu karanlıkta bırakır.",
+      "english": "Do not be ashamed to learn; failing to ask what you do not know leaves one in darkness for a lifetime.",
+      "commentary": "Sorgulamanın ve öğrenme alçakgönüllülüğünün cehalet karanlığından çıkışın anahtarı olduğunu hatırlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-014",
+      "beyit_no": "Bab 6",
+      "bab": 6,
+      "bab_adi": "İnsanoğlunun Değerinin Bilgi ve Akılda Olduğu",
+      "speaker": "Yusuf Has Hacib",
+      "category": "akil-ve-bilgi",
+      "category_label": "Akıl ve Bilgi",
+      "tags": [
+        "dörtlük",
+        "bilig",
+        "ukuş"
+      ],
+      "karahanlica": "Bilig birle yalnguk öger öz küçin\nUkuş birle açar bu yolnıng uçın\nKişi bilmişinçe ağırlar ilin\nBiligsiz ne bilsün edgü iş için",
+      "turkce": "İnsanoğlu bilgi ile kendi gücünü yüceltir; akıl ile yolun ufkunu açar. Kişi bildiği ölçüde yurduna değer katar; bilgisiz olan iyi işin özünü nereden bilsin?",
+      "english": "Humankind elevates its strength through knowledge and opens the horizon of the path with intellect. One honors the realm in proportion to what one knows; how could the ignorant grasp the essence of worthy deeds?",
+      "commentary": "Eserin erken bablarında yer alan dörtlük geleneğinin akıl ve bilgi övgüsündeki yansımasını örnekler.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-015",
+      "beyit_no": "219",
+      "bab": 8,
+      "bab_adi": "Kitap Sahibinin Özrü",
+      "speaker": "Yusuf Has Hacib",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "ilig",
+        "adl",
+        "törü"
+      ],
+      "karahanlica": "İlig begler adl birle tutsa budun\nBayur el itilür tüzülse törü",
+      "turkce": "Beyler halkı adaletle yönetirse ülke zenginleşir, doğru kanun konulursa memleket düzene girer.",
+      "english": "If sovereigns govern the people with justice, the realm grows prosperous; if right law is established, the country is set in order.",
+      "commentary": "Devlet refahı ile hukuk düzeni arasındaki doğrudan sebep-sonuç ilişkisini ilk kez özetleyen temel beyitlerdendir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-016",
+      "beyit_no": "454",
+      "bab": 12,
+      "bab_adi": "Söz Başı: Hükümdar Kün Togdı'nın Sıfatı",
+      "speaker": "Yusuf Has Hacib",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "törü",
+        "küç",
+        "su ve ateş"
+      ],
+      "karahanlica": "Törü ol su teg akıtsa nimet üner\nKüç ol ot teg yakılsa küyer ne bar er",
+      "turkce": "Kanun su gibidir, akıtılırsa nimet yetişir; zulüm ise ateş gibidir, yaklaşılırsa ne varsa yanar.",
+      "english": "Law is like water—when made to flow, blessings sprout; tyranny is like fire—when brought near, all that exists burns.",
+      "commentary": "Hukukun yapıcı ve bereket getirici doğasını zulmün yakıcı ve yıkıcı niteliğiyle karşılaştırır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-017",
+      "beyit_no": "2057",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "adalet dairesi",
+        "sü",
+        "tavar"
+      ],
+      "karahanlica": "İlig tutguka köp er at sü kerek\nBu sü tutguka köp tavar ne kerek",
+      "turkce": "Memleket tutmak için çok asker ve ordu lazımdır; bu orduyu beslemek için çok mal ve servet gerektir.",
+      "english": "To hold a realm, many soldiers, horses, and an army are needed; to maintain this army, abundant wealth and resources are needed.",
+      "commentary": "Meşhur Adalet Dairesi formülünün ilk yarısıdır; askerî güvenlik ile mali güç arasındaki zorunlu bağı kurar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-018",
+      "beyit_no": "2058",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "adalet dairesi",
+        "budun",
+        "törü"
+      ],
+      "karahanlica": "Bu neng alguka bay kerek bu budun\nBudun baylıkınga törü tüz kodun",
+      "turkce": "Bu malı elde etmek için halkın zengin olması şarttır; halkın zengin olması için de doğru kanunlar konulmalıdır.",
+      "english": "To obtain this wealth, the people must be prosperous; for the people to prosper, just and upright laws must be enacted.",
+      "commentary": "Adalet Dairesi'ni tamamlayarak hazinenin kaynağını halkın refahına, halkın refahını ise adil kanunlara bağlar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-019",
+      "beyit_no": "2059-2060",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "sistem",
+        "çöküş",
+        "adalet dairesi"
+      ],
+      "karahanlica": "Bu tört nengke eksük bolursa biri\nTörütü buzulur bu beglik yeri",
+      "turkce": "Bu dört unsurdan biri ihmal edilirse dördü birden bozulur; düzen bozulunca beylik çözülür ve yıkılır.",
+      "english": "If even one of these four pillars is neglected, the entire order unravels and the sovereignty collapses.",
+      "commentary": "Siyaset ve iktisat unsurlarından tek birinin aksamasının bütün devlet sistemini çökerteceği uyarısını yapar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-020",
+      "beyit_no": "Bab 17",
+      "bab": 17,
+      "bab_adi": "Kün Togdı'nın Ay Toldı'ya Adaletin (Törü) Vasfını Anlatması",
+      "speaker": "Kün Togdı",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "üç ayaklı taht",
+        "tarafsızlık",
+        "denge"
+      ],
+      "karahanlica": "Üç adaklıg neng barça tüz turur kör\nTört adak bolursa biri egri yor",
+      "turkce": "Üç ayaklı olan her şey doğru ve düz durur; eğer dört ayak olursa biri eğri olur.",
+      "english": "Everything with three legs stands straight and steady; if it has four legs, one is liable to tilt.",
+      "commentary": "Kün Togdı'nın üç ayaklı gümüş tahtı, adaletin hiçbir tarafın lehine sarsılmayan mutlak dengesini simgeler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-021",
+      "beyit_no": "Bab 17",
+      "bab": 17,
+      "bab_adi": "Kün Togdı'nın Ay Toldı'ya Adaletin (Törü) Vasfını Anlatması",
+      "speaker": "Kün Togdı",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "güneş",
+        "eşitlik",
+        "hukuk"
+      ],
+      "karahanlica": "Mening tabiatım kün teg eksümez bütün\nYarukluk bir teg yorır barça budun",
+      "turkce": "Benim tabiatım güneş gibidir; eksilmez, bütündür. Işığım bütün halka eşit ulaşır; bey ile kul benim katımda birdir.",
+      "english": "My nature is like the sun—undiminished and whole; my light reaches all people equally, and lord and servant are one before me.",
+      "commentary": "Hükümdarın şahsi iradesinin değil, ayrım gözetmeyen evrensel hukukun üstünlüğünü ilan eder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-022",
+      "beyit_no": "Bab 17",
+      "bab": 17,
+      "bab_adi": "Kün Togdı'nın Ay Toldı'ya Adaletin (Törü) Vasfını Anlatması",
+      "speaker": "Kün Togdı",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "şeker",
+        "uragun",
+        "ceza ve koruma"
+      ],
+      "karahanlica": "Mazlûm kapugka kelse şeker teg tatar\nKüçemçi kişi körse uragun yutar",
+      "turkce": "Haksızlığa uğrayıp kapıma gelen mazlum sağ yanımdaki şeker gibi tat bulur; zulmeden ise sol yanımdaki acı ot gibi sert karşılık görür.",
+      "english": "The wronged who comes to my gate tastes sweetness like sugar; the oppressor encounters bitterness like medicinal herb.",
+      "commentary": "Adaletin iki yüzünü—mazlumu koruyucu şefkatini ve zalimi caydırıcı sertliğini—somut nesnelerle anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-023",
+      "beyit_no": "Bab 17",
+      "bab": 17,
+      "bab_adi": "Kün Togdı'nın Ay Toldı'ya Adaletin (Törü) Vasfını Anlatması",
+      "speaker": "Kün Togdı",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "bıçak",
+        "kararlılık",
+        "yargı"
+      ],
+      "karahanlica": "Eligdeki bıçak keser işleri\nKewetmez törü birle bitürür eri",
+      "turkce": "Elimdeki bıçak davaları kesip biçen kararlılığımdır; adalet arayanın işini bekletmeden çözerim.",
+      "english": "The knife in my hand is my resolve to cut through disputes; I settle the seeker's case without delay.",
+      "commentary": "Geciken adaletin adalet olmadığı ilkesini, yargının hızlı ve kesin karar mekanizması üzerinden ifade eder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-024",
+      "beyit_no": "Bab 56",
+      "bab": 56,
+      "bab_adi": "Halkın Bey ve Beyin Halk Üzerindeki Hakları",
+      "speaker": "Ögdülmiş",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "toplumsal sözleşme",
+        "para ayarı",
+        "yol güvenliği"
+      ],
+      "karahanlica": "Kümüş arıg tutgıl törü birle tüz\nYolıng emni bolsun kesilgü yavuz",
+      "turkce": "Memlekette gümüş paranın ayarı temiz kalsın; halkı adaletle yönet ve yol kesici haydutları ortadan kaldır.",
+      "english": "Keep the silver currency pure, govern with upright law, and clear all highways of brigands so roads remain safe.",
+      "commentary": "Halkın hükümdar üzerindeki üç temel hakkını (sağlam para, hukuk güvenliği, asayiş) özetler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-025",
+      "beyit_no": "Bab 56",
+      "bab": 56,
+      "bab_adi": "Halkın Bey ve Beyin Halk Üzerindeki Hakları",
+      "speaker": "Kün Togdı",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "vergi",
+        "itaat",
+        "sadakat"
+      ],
+      "karahanlica": "Yarlıgka ağır kıl hazine hakın\nDostumka dost bolgıl yagıka yagın",
+      "turkce": "Halk beyin emirlerine saygı göstermeli, hazine hakkı olan vergiyi vaktinde ödemeli; beyin dostuna dost, düşmanına düşman olmalıdır.",
+      "english": "The people must honor lawful decrees, pay treasury dues promptly, and stand as friend to the sovereign's friend and foe to the foe.",
+      "commentary": "Devlet ile toplum arasındaki karşılıklı yükümlülüklerin bey tarafındaki üç temel hakkını tanımlar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-026",
+      "beyit_no": "Bab 25",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "tedbir",
+        "teyakkuz",
+        "uyanıklık"
+      ],
+      "karahanlica": "İki neng turur el tutar begke baş\nBiri saklık ol birisi ög ukuş",
+      "turkce": "Memleketin direği iki şeydir: biri ihtiyatlılık (tedbir), diğeri uyanıklık. Uyanık olan bey memleketini korur; gafil olan mülkünü kaybeder.",
+      "english": "Two pillars uphold a ruler's realm: prudent foresight and constant vigilance; the alert sovereign keeps the land while the heedless loses it.",
+      "commentary": "Kriz yönetiminde proaktif tedbirin ve kurumsal teyakkuzun hayati rolünü ortaya koyar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-027",
+      "beyit_no": "Bab 52",
+      "bab": 52,
+      "bab_adi": "Odgurmış'ın Hükümdar'a Öğüt ve Nasihat Vermesi",
+      "speaker": "Odgurmış",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "emanet",
+        "zulüm",
+        "zalim"
+      ],
+      "karahanlica": "Bu beglik sanga bir emanet turur\nKüç itme budunka yazuk ol kalur",
+      "turkce": "Bu hükümdarlık sana verilmiş geçici bir emanettir; halka zulmetme, yoksa günahı ve vebali senin üstünde kalır.",
+      "english": "This sovereignty is a temporary trust placed in your hands; do not oppress the people, for the guilt will remain upon you.",
+      "commentary": "Odgurmış, iktidarı mutlak bir mülkiyet değil ahlaki sorumluluk doğuran bir emanet olarak tanımlar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-028",
+      "beyit_no": "Bab 25",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "devlet-ve-adalet",
+      "category_label": "Devlet ve Adalet",
+      "tags": [
+        "dörtlük",
+        "törü",
+        "küç"
+      ],
+      "karahanlica": "Törü birle turur bu elning tüzi\nTörü ketsa buzulur beglik özi\nKüç itgen beglerning kutı tınç batar\nKöni bolgan iligke budun köngül açar",
+      "turkce": "Ülkenin düzeni kanun ile ayakta durur; kanun giderse beyliğin özü bozulur. Zulüm eden beylerin ikbali sönüp batar; doğru olan hükümdara halk gönlünü açar.",
+      "english": "The order of the realm endures through law; once law departs, the essence of rule decays. The fortune of tyrannical lords sinks swiftly, while the people open their hearts to the upright sovereign.",
+      "commentary": "Meşruiyetin zorbalıkla değil halkın rızası ve hukukun sürekliliğiyle sağlanacağını dörtlük formunda özetler.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-029",
+      "beyit_no": "162",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "til",
+        "tilmaç",
+        "ukuş"
+      ],
+      "karahanlica": "Ukuşka biligke bu tilmaçı til\nYaruttaçı erni yorık tilni bil",
+      "turkce": "Akla ve bilgiye tercüman olan dildir; insanı aydınlatan, güzel ve akıcı dilin kıymetini bil.",
+      "english": "The tongue is the interpreter of intellect and knowledge; value eloquent, radiant speech that enlightens humankind.",
+      "commentary": "Dilin yalnızca bir ses aracı değil, zihindeki akıl ve bilgiyi topluma aktaran köprü olduğunu vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-030",
+      "beyit_no": "164",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "til",
+        "kut",
+        "tehlike"
+      ],
+      "karahanlica": "Kişig til ağırlar bulur kut kişi\nKişig til ucuzlar barır er başı",
+      "turkce": "İnsanı dil kıymetlendirir ve insan onunla saadet bulur; insanı dil kıymetten düşürür ve insanın dili yüzünden başı gider.",
+      "english": "Speech honors a person and brings them good fortune; speech degrades a person and can cost a person their head.",
+      "commentary": "İletişim etiğinin temel ikilemini—düşünülmüş sözün itibarı ile ölçüsüz sözün yıkıcılığını—tek beyitte toplar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-031",
+      "beyit_no": "165",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "arslan",
+        "til",
+        "dikkat"
+      ],
+      "karahanlica": "Til arslan turur kör eşikte yatur\nAya evlüg arslan başıngnı yeyür",
+      "turkce": "Bak, dil eşikte yatan bir aslan gibidir; ey ev sahibi dikkat et, bu aslan senin başını yer.",
+      "english": "Behold, the tongue is like a lion crouching at the threshold; take heed, householder, lest this lion devour your head.",
+      "commentary": "Kontrol edilmeyen konuşmanın sahibini nasıl içeriden tehdit ettiğini çarpıcı bir aslan metaforuyla anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-032",
+      "beyit_no": "182",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "dinleme",
+        "az konuşma",
+        "ukuş"
+      ],
+      "karahanlica": "Üküş tınğla sözni birer sözlegil\nUkuş birle sözle bilig birle kıl",
+      "turkce": "Sözü çok dinle fakat az konuş; sözü akıl ile söyle ve bilgi ile iş yap.",
+      "english": "Listen abundantly to speech, yet speak sparingly; speak with intellect and act with knowledge.",
+      "commentary": "Dinleme önceliğini, ölçülü konuşmayı ve söz-eylem bütünlüğünü özetleyen temel iletişim kuralıdır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-033",
+      "beyit_no": "Bab 7",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "sözün esareti",
+        "sır",
+        "ölçü"
+      ],
+      "karahanlica": "Agızda turur söz sening bendening\nÇıkıpsa agızdın bolur sen anıng",
+      "turkce": "Söz ağızda iken senin esirindir; ağızdan çıktıktan sonra sen onun esiri olursun.",
+      "english": "A word while in your mouth is your captive; once it leaves your mouth, you become its captive.",
+      "commentary": "Sözün geri alınamaz sorumluluğunu ve konuşmadan önce düşünmenin zorunluluğunu vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-034",
+      "beyit_no": "Bab 7",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "kulak",
+        "ağız",
+        "dinleme"
+      ],
+      "karahanlica": "İki kulkak berdi bir agız sanga\nİki tınğla bir sözle tegdi manga",
+      "turkce": "İki kulak ve bir ağız verilmesinin hikmeti şudur: iki dinle, bir söyle.",
+      "english": "Two ears and one mouth were granted to you so that you may listen twice and speak once.",
+      "commentary": "İnsan anatomisindeki denge üzerinden aktif dinlemenin konuşmadan iki kat daha önemli olduğunu çıkarır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-035",
+      "beyit_no": "Bab 16",
+      "bab": 16,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Dilin Faziletini Anlatması",
+      "speaker": "Ay Toldı",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "doğru söz",
+        "yalan",
+        "pişmanlık"
+      ],
+      "karahanlica": "Köni söz açığ ol singürmek yengil\nYalgan söz süçig ol songı ökünç bil",
+      "turkce": "Doğru söz acıdır fakat hazmı kolaydır; yalan söz tatlıdır fakat sonu pişmanlıktır.",
+      "english": "Truthful speech is bitter yet easy to digest; false speech is sweet yet ends in bitter regret.",
+      "commentary": "Ay Toldı, hükümdara gerçeğin geçici acılığına karşılık yalanın kalıcı tahribatını anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-036",
+      "beyit_no": "Bab 16",
+      "bab": 16,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Dilin Faziletini Anlatması",
+      "speaker": "Ay Toldı",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "sır saklama",
+        "ketumiyet",
+        "güven"
+      ],
+      "karahanlica": "Sırıngnı açıp aytma hîç bir kişi\nKöngülde yaşurgıl tutar er başı",
+      "turkce": "Sırrını kimseye açma, gönlünde sakla; sırrını saklayan kişi başını ve itibarını korur.",
+      "english": "Reveal your secret to no one; keep it concealed in your heart, for guarding one's secret preserves one's dignity.",
+      "commentary": "Devlet yönetiminde ve özel hayatta ketumiyetin temel bir güvenlik kalkanı olduğunu belirtir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-037",
+      "beyit_no": "Bab 16",
+      "bab": 16,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Dilin Faziletini Anlatması",
+      "speaker": "Ay Toldı",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "yerinde söz",
+        "itibar",
+        "zarafet"
+      ],
+      "karahanlica": "Yerinde söz aysa kişig kötürür\nYersiz sözlese er başını yeyür",
+      "turkce": "Sözü yerinde söyleyen kişi yükseklere çıkar; yersiz söylenen söz ise insanın başını eğer.",
+      "english": "Speech uttered in its proper place elevates a person; words spoken out of place bring one's downfall.",
+      "commentary": "Hitabette zaman, mekân ve muhatap bağlamını gözetmenin (belagat) hayati önemini vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-038",
+      "beyit_no": "Bab 7",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "kırıcı söz",
+        "kılıç yarası",
+        "nezaket"
+      ],
+      "karahanlica": "Yavlak til yarası kılıçdın katıg\nKılıç bütse bütmez bu tilning batıg",
+      "turkce": "Kaba ve kırıcı söz kılıç yarasından beterdir; kılıç yarası kapanır ama dil yarası kapanmaz.",
+      "english": "The wound of a harsh tongue is worse than a sword cut; a sword wound heals, but the wound of speech does not close.",
+      "commentary": "Sözlü şiddetin kalıcı psikolojik ve toplumsal yaralar açtığını hatırlatarak yumuşak dili savunur.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-039",
+      "beyit_no": "Bab 7",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "sükût",
+        "vakar",
+        "hikmet"
+      ],
+      "karahanlica": "Üküş sözlegüde sükût kılgu yeg\nKerek sözni aysa bolur erke beg",
+      "turkce": "Gereksiz yere çok konuşmaktansa susmak daha hayırlıdır; yalnızca gereken sözü söyleyen kişi itibar kazanır.",
+      "english": "Silence is better than excessive idle talk; only one who speaks what is necessary earns true respect.",
+      "commentary": "Gereksiz konuşmanın insanın vakarını tükettiğini, ölçülü sükûtun ise düşünceyi derinleştirdiğini ifade eder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-040",
+      "beyit_no": "Bab 31",
+      "bab": 31,
+      "bab_adi": "Kâtipliğe (Bitigçi) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "bitigçi",
+        "kalem",
+        "doğruluk"
+      ],
+      "karahanlica": "Bitigçi köni bolsa sözni biter\nYarlıg sırrını saklap elni tüzer",
+      "turkce": "Devlet kâtibi dürüst olursa sözü doğru yazar; ferman ve sırları saklayarak ülkenin düzenini korur.",
+      "english": "If the state scribe is upright, he records words faithfully; by guarding decrees and secrets, he keeps the realm in order.",
+      "commentary": "Yazılı iletişimde doğruluk, açıklık ve arşiv güvenliğinin bürokrasideki önemini vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-041",
+      "beyit_no": "Bab 16",
+      "bab": 16,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Dilin Faziletini Anlatması",
+      "speaker": "Kün Togdı",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "pişmanlık",
+        "düşünerek konuşma",
+        "akıl"
+      ],
+      "karahanlica": "Sözüg saklanıp aytıgıl ög birle\nÖkünç asgı yok söz çıkıpsa tile",
+      "turkce": "Sözü iyi düşünerek söyle; ağızdan çıktıktan sonra pişmanlık duymanın hiçbir faydası yoktur.",
+      "english": "Guard your speech and utter it with forethought; once words leave the tongue, remorse avails nothing.",
+      "commentary": "Hükümdar Kün Togdı, karar ve beyanlarında aceleci davranmamanın iletişim etiğindeki yerini pekiştirir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-042",
+      "beyit_no": "Bab 7",
+      "bab": 7,
+      "bab_adi": "Dilin Fazileti ve Kusurları, Fayda ve Zararları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dil-ve-iletisim",
+      "category_label": "Dil ve İletişim",
+      "tags": [
+        "dörtlük",
+        "til",
+        "söz"
+      ],
+      "karahanlica": "Kişi körki söz ol sözüngni süzüp\nKerekmez sözüg aytma könglüng üzüp\nTiligni küdezgil başıng saklasu\nBilig birle sözle yolungnı tüzüp",
+      "turkce": "İnsanın süsü sözüdür, sözünü süzerek söyle; gönlünü yoracak gereksiz lafı ağzına alma. Dilini gözet ki başını korusun; bilgi ile konuşup yolunu doğrult.",
+      "english": "Speech is the adornment of a person—filter your words before speaking and avoid needless talk that wearies the heart. Guard your tongue so it may guard your head; speak with knowledge and straighten your path.",
+      "commentary": "Dilin hem estetik hem de hayati koruyucu işlevini dörtlük ölçüsü içinde özetler.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-043",
+      "beyit_no": "220",
+      "bab": 8,
+      "bab_adi": "Kitap Sahibinin Özrü",
+      "speaker": "Yusuf Has Hacib",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "uvut",
+        "haya",
+        "kişilik"
+      ],
+      "karahanlica": "Kişilik başı ol bu uvut köni\nUvut kayda bolsa kişilik anı",
+      "turkce": "İnsanlığın başı haya (utanma duygusu) ve doğruluktur; haya nerede ise insanlık da oradadır.",
+      "english": "The crown of humanity is modesty and uprightness; wherever modesty dwells, true humanity dwells there too.",
+      "commentary": "Ahlaki sınır bilincini (uvut) insan olma onurunun temel ölçütü olarak konumlandırır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-044",
+      "beyit_no": "Bab 9",
+      "bab": 9,
+      "bab_adi": "İyilik Etmenin Övgüsü ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "doğruluk",
+        "ahlak",
+        "saadet"
+      ],
+      "karahanlica": "İki neng kerek erke kut bulguka\nBiri köni söz birisi edgü kılınç",
+      "turkce": "İnsana saadete erişmek için iki şey lazımdır: biri doğruluk, diğeri güzel ahlak.",
+      "english": "Two things are essential for a person to attain felicity: truthfulness and noble character.",
+      "commentary": "Mutluluğu dış koşullardan ziyade içsel dürüstlük ve karakter tutarlılığında arar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-045",
+      "beyit_no": "Bab 18",
+      "bab": 18,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Büyüklerin Erdemini Sorması",
+      "speaker": "Kün Togdı",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "kibir",
+        "tevazu",
+        "duman"
+      ],
+      "karahanlica": "Küvezlik tütün teg köke ağsa bar\nAlçaklık kişig kötürür kör aşar",
+      "turkce": "Kibir göğe yükselen bir duman gibidir, dağılır ve insanı alçaltır; alçakgönüllülük ise insanı yüceltir.",
+      "english": "Arrogance is like smoke rising to the sky—it scatters and lowers a person; humility elevates one to true heights.",
+      "commentary": "Kibrin geçici şişkinliğine karşın tevazunun kalıcı saygınlık kazandırdığını anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-046",
+      "beyit_no": "Bab 18",
+      "bab": 18,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Büyüklerin Erdemini Sorması",
+      "speaker": "Kün Togdı",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "övke",
+        "akıl",
+        "öfke"
+      ],
+      "karahanlica": "Övke birle kirme işke bir zaman\nÖvke kelse ukuş kaçar ol aman",
+      "turkce": "Öfke ve hiddetle işe girişme; öfke gelince akıl gider, ahmaklık baş gösterir.",
+      "english": "Never enter any undertaking in wrath; when anger arrives, intellect departs.",
+      "commentary": "Öfkenin muhakeme yetisini devre dışı bıraktığını belirterek yöneticilere soğukkanlılık tavsiye eder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-047",
+      "beyit_no": "Bab 20",
+      "bab": 20,
+      "bab_adi": "Ay Toldı'nın Oğlu Ögdülmiş'e Öğüt Vermesi",
+      "speaker": "Ay Toldı",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "sabır",
+        "serinmek",
+        "teenni"
+      ],
+      "karahanlica": "Serinmek açar barça belâ kapugın\nSeringen kişi bulur öz muradın",
+      "turkce": "Sabır her türlü belanın kapısını açan anahtardır; sabreden insan muradına erer.",
+      "english": "Patience is the key that unlocks every trial; whoever endures with patience attains their aim.",
+      "commentary": "Ay Toldı'nın oğlu Ögdülmiş'e bıraktığı ahlaki mirasın başında sabır ve teenni gelir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-048",
+      "beyit_no": "Bab 9",
+      "bab": 9,
+      "bab_adi": "İyilik Etmenin Övgüsü ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "akı",
+        "saran",
+        "cömertlik"
+      ],
+      "karahanlica": "Akılık atı ölmez ömür kalur\nSaranlık tirig erke ölüm salur",
+      "turkce": "Cömertlik ölümsüz bir addır; cimrilik ise insanı diri iken öldürür.",
+      "english": "Generosity leaves an undying name; miserliness kills a person while they are still alive.",
+      "commentary": "Cömertliği ölümsüz bir şeref, cimriliği ise ruhsal bir ölüm olarak niteler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-049",
+      "beyit_no": "Bab 42",
+      "bab": 42,
+      "bab_adi": "Odgurmış'ın Ögdülmiş'e Cevabı ve Uzleti Savunması",
+      "speaker": "Odgurmış",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "kanaat",
+        "hazine",
+        "zenginlik"
+      ],
+      "karahanlica": "Kanaat tükenmez bir hazine turur\nKanaat kılgan kişi bay ök bolur",
+      "turkce": "Kanaat tükenmez bir hazinedir; kanaatkâr insan her zaman zengindir.",
+      "english": "Contentment is an inexhaustible treasure; the person who practices contentment is forever wealthy.",
+      "commentary": "Odgurmış, dışsal servet biriktirme tutkusuna karşı içsel yeterlilik özgürlüğünü savunur.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-050",
+      "beyit_no": "Bab 20",
+      "bab": 20,
+      "bab_adi": "Ay Toldı'nın Oğlu Ögdülmiş'e Öğüt Vermesi",
+      "speaker": "Ay Toldı",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "acelecilik",
+        "sağlamlık",
+        "iş"
+      ],
+      "karahanlica": "İve kılgan işde hayır bolmagay\nSerinip kılgan iş berk turgay",
+      "turkce": "Acele ile yapılan işte hayır yoktur; sabır ve teenni ile yapılan iş sağlam olur.",
+      "english": "There is no lasting good in work done in haste; whatever is accomplished with patience endures firmly.",
+      "commentary": "Bireysel ve idari kararlarda telaşın hata doğurduğunu, ölçülü hızın ise kalıcılık getirdiğini söyler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-051",
+      "beyit_no": "Bab 44",
+      "bab": 44,
+      "bab_adi": "Odgurmış'ın Dünyanın Kusurlarını Anlatması",
+      "speaker": "Odgurmış",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "nefis",
+        "düşman",
+        "öz denetim"
+      ],
+      "karahanlica": "Bu nefs bir yagı ol seni aldayur\nAnı ög yuları birle baylayur",
+      "turkce": "Nefis bir düşmandır, seni aldatır; onu akıl zinciriyle bağla ve dizginle.",
+      "english": "The ego is an inner foe that deceives you; bind and bridle it with the chain of intellect.",
+      "commentary": "İnsanın en çetin mücadelesinin dış düşmanlarla değil kendi arzularıyla olduğunu vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-052",
+      "beyit_no": "Bab 9",
+      "bab": 9,
+      "bab_adi": "İyilik Etmenin Övgüsü ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "edgülük",
+        "iyilik",
+        "karşılık"
+      ],
+      "karahanlica": "Edgülük kılıp sal tengizke anı\nBalık bilmese bilir Halık anı",
+      "turkce": "İyilik yap, denize at; balık bilmezse Yaradan bilir.",
+      "english": "Do good and cast it into the sea; even if the fish do not know, the Creator surely knows.",
+      "commentary": "Karşılık beklemeden iyilik yapma ilkesini evrensel bir ahlak kuralı olarak dile getirir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-053",
+      "beyit_no": "Bab 44",
+      "bab": 44,
+      "bab_adi": "Odgurmış'ın Dünyanın Kusurlarını Anlatması",
+      "speaker": "Odgurmış",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "akarsu",
+        "mal",
+        "iyilik"
+      ],
+      "karahanlica": "Bu ajun nengi akgan suv teg keçer\nKişi kılgan edgü işi öçmez kalur",
+      "turkce": "Dünya malı akarsu gibidir, gelir ve geçer; insanın elinde kalan sadece yaptığı iyiliklerdir.",
+      "english": "Worldly wealth passes away like flowing water; all that remains to a person are the good deeds they have done.",
+      "commentary": "Maddi birikimin geçiciliğine karşılık ahlaki eylemin kalıcılığını vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-054",
+      "beyit_no": "Bab 72",
+      "bab": 72,
+      "bab_adi": "Ögdülmiş'in Geçmiş İşlerine Tövbe ve Pişmanlık Duyması",
+      "speaker": "Ögdülmiş",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "ökünç",
+        "tövbe",
+        "muhasebe"
+      ],
+      "karahanlica": "Keçürdüm ömürni bu dünyâ için\nÖkünçüm üküş ol ne kıldım özüm",
+      "turkce": "Ömrümü dünya işleri peşinde geçirdim; şimdi dönüp baktığımda vicdani muhasebem ağır basıyor.",
+      "english": "I spent my years pursuing worldly affairs; now in self-examination, my reckoning weighs heavy upon me.",
+      "commentary": "Ögdülmiş'in devlet makamının zirvesinde yaşadığı içsel uyanışı ve ahlaki sorgulamayı yansıtır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-055",
+      "beyit_no": "Bab 74",
+      "bab": 74,
+      "bab_adi": "Odgurmış'ın Ögdülmiş'i Halk İçinde Hizmete İkna Etmesi",
+      "speaker": "Odgurmış",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "hizmet",
+        "ibadet",
+        "toplum"
+      ],
+      "karahanlica": "Sening orning ol bu budun arası\nTörü birle kılgıl tapug yarası",
+      "turkce": "Senin yerin halkın yanıdır; adaletle hükmedip insanlara hizmet etmen senin gerçek ibadetindir.",
+      "english": "Your rightful place is among the people; governing with justice and serving humanity is your true devotion.",
+      "commentary": "Odgurmış, eserin büyük sentezini kurarak aktif toplumsal hizmeti uzletten üstün tutar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-056",
+      "beyit_no": "Bab 9",
+      "bab": 9,
+      "bab_adi": "İyilik Etmenin Övgüsü ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "erdem-ve-hayat",
+      "category_label": "Erdem ve Hayat",
+      "tags": [
+        "dörtlük",
+        "edgülük",
+        "erdem"
+      ],
+      "karahanlica": "Edgü bol erdemlig bolgıl kişi\nEdgülük birle itgil barça işi\nÖlür sen kalur ol bu edgü atıng\nTirik bolur ölgüçi edgü kişi",
+      "turkce": "İyi ol, erdemli ol ey insan; bütün işini iyilik ile düzenle. Sen ölsen de o güzel adın kalır; iyi insan ölse bile adı yaşamaya devam eder.",
+      "english": "Be good and virtuous, O human being; order all your deeds with benevolence. Though you die, your noble name endures; the virtuous person lives on even after death.",
+      "commentary": "İyi ad (edgü at) bırakmanın Kutadgu Bilig ahlakındaki ölümsüzlük anlayışını dörtlük biçiminde sunar.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-057",
+      "beyit_no": "4475",
+      "bab": 68,
+      "bab_adi": "Evlenme ve Eş Seçme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "evlilik",
+        "eş seçimi",
+        "tedbir"
+      ],
+      "karahanlica": "Alur bolsa sen emdi körklüg kişi\nKatıg saklanu al bu edgü eşin",
+      "turkce": "Eğer evlenmek istersen çok dikkatli ol ve iyi, asil huylu bir eş ara.",
+      "english": "If you intend to marry, exercise great care and seek a virtuous, noble-natured spouse.",
+      "commentary": "Aile kurumunu toplumun temel taşı görerek evlilik kararında ciddiyet ve öngörü tavsiye eder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-058",
+      "beyit_no": "4476",
+      "bab": 68,
+      "bab_adi": "Evlenme ve Eş Seçme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "soy",
+        "uvut",
+        "temizlik"
+      ],
+      "karahanlica": "Tözi urugı edgü aslı arıg\nUvutlug bolu kör bu takva barıg",
+      "turkce": "Alacak kimsenin soyu ve ailesi iyi olsun; kendisinin de haya ve takva sahibi, temiz olmasına dikkat et.",
+      "english": "Let the family stock be honorable and clean; look closely for modesty, piety, and moral purity.",
+      "commentary": "Eş seçiminde ahlaki temizlik ve edebin maddi çıkarların önünde tutulması gerektiğini söyler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-059",
+      "beyit_no": "4482",
+      "bab": 68,
+      "bab_adi": "Evlenme ve Eş Seçme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "kılınç",
+        "yüz güzelliği",
+        "huy"
+      ],
+      "karahanlica": "Yüz körki tileme kılınç edgü til\nKılınç edgü bolsa sevindürür bil",
+      "turkce": "Yüz güzelliği arama, güzel huy ara; huyu iyi olursa, seni ömür boyu memnun eder.",
+      "english": "Do not seek mere beauty of face—seek nobility of character; if character is good, it will bring you lifelong joy.",
+      "commentary": "Geçici dış görünüş yerine kalıcı karakter güzelliğini esas alan aile felsefesini ortaya koyar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-060",
+      "beyit_no": "4504",
+      "bab": 69,
+      "bab_adi": "Çocuk Doğması ve Terbiye Edilmesi Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "çocuk eğitimi",
+        "ev",
+        "terbiye"
+      ],
+      "karahanlica": "Seningdin togarsa ay teg ogul kız\nEvde igidgil çıkarma taşka iz",
+      "turkce": "Senden ay gibi bir oğul ya da kız olursa, evinde eğit, sokağa başıboş bırakma.",
+      "english": "If a moon-like son or daughter is born to you, educate them within the home rather than leaving them untended outside.",
+      "commentary": "Eğitim sorumluluğunun ilk olarak aile içinde başlaması gerektiğini vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-061",
+      "beyit_no": "4506",
+      "bab": 69,
+      "bab_adi": "Çocuk Doğması ve Terbiye Edilmesi Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "ogul",
+        "kız",
+        "edep ve bilgi"
+      ],
+      "karahanlica": "Ogulka kızka ögret edep bilig\nİki ajunda asgı bolur elig",
+      "turkce": "Oğula, kıza edep ve bilgi öğret; onlara yararı olur her iki dünyada.",
+      "english": "Teach manners and knowledge to both son and daughter; it will benefit them in both worlds.",
+      "commentary": "Eğitimde kız ve erkek çocukları birlikte anarak ahlak ile bilginin eşit derecede verilmesini emreder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-062",
+      "beyit_no": "4509",
+      "bab": 69,
+      "bab_adi": "Çocuk Doğması ve Terbiye Edilmesi Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "denetim",
+        "sorumluluk",
+        "gençlik"
+      ],
+      "karahanlica": "Yava kılma ogulnı boş koymagıl\nYava bolsa yazukı sanga tegil",
+      "turkce": "Oğlunu başıboş bırakma; yazık olur, kontrolsüz gider her yana.",
+      "english": "Do not leave your son unguided; if he goes astray without care, the ruin harms both him and you.",
+      "commentary": "Çocuk terbiyesinde sevgiyle birlikte düzenli rehberlik ve sınır koymanın gerekliliğini belirtir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-063",
+      "beyit_no": "Bab 20",
+      "bab": 20,
+      "bab_adi": "Ay Toldı'nın Oğlu Ögdülmiş'e Öğüt Vermesi",
+      "speaker": "Ay Toldı",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "çocukluk",
+        "eğitim",
+        "yaş ağaç"
+      ],
+      "karahanlica": "Kiçigde ögrense erdem bilig\nUlug bolsa egilmez kurug yıgaç teg",
+      "turkce": "Çocuk küçükken terbiye edilmezse büyüyünce eğri kalır; yaş ağaç eğilir ama kuru ağaç kırılır.",
+      "english": "If a child is not trained while young, they remain crooked when grown; green wood bends, whereas dry wood snaps.",
+      "commentary": "Erken yaşta eğitimin kalıcılığını ağaç metaforuyla ifade eden pedagojik bir ilkedir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-064",
+      "beyit_no": "Bab 64",
+      "bab": 64,
+      "bab_adi": "Çiftçiler (Tarıgçılar) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "tarıgçı",
+        "çiftçi",
+        "üretim"
+      ],
+      "karahanlica": "Tarıgçılar erür takı bir budun\nBulardın asıg körür barça adun",
+      "turkce": "Çiftçiler de başka bir topluluktur; bütün canlılar bunlardan yararlanır, yeme içme tadını insanlığa bunlar verir.",
+      "english": "Farmers are another vital class; all living beings benefit from them, for they provide nourishment to all humanity.",
+      "commentary": "Tarım üreticilerini insanlığın ortak rızık kaynağı olarak yüceltir ve emeğinin korunmasını ister.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-065",
+      "beyit_no": "Bab 64",
+      "bab": 64,
+      "bab_adi": "Çiftçiler (Tarıgçılar) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "çiftçi",
+        "vergi",
+        "merhamet"
+      ],
+      "karahanlica": "Tarıgçıka yumşak bolgıl katıg tutma\nHelâl rızk üner andın hakın unutma",
+      "turkce": "Helal ve temiz rızkın devamı için çiftçiye yumuşak davran, emeğini koru ve ağır yüklerle ezme.",
+      "english": "Treat farmers gently for the sake of lawful sustenance; protect their labor and do not crush them with heavy burdens.",
+      "commentary": "Üretici köylü sınıfının ağır vergi altında ezilmesinin ekonomik çöküşe yol açacağı uyarısını yapar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-066",
+      "beyit_no": "Bab 65",
+      "bab": 65,
+      "bab_adi": "Tüccarlar (Satıgçılar) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "satıgçı",
+        "tüccar",
+        "ticaret"
+      ],
+      "karahanlica": "Satıgçılar kezer bu ajun içre\nKeltürür dürlüg nengler el içre",
+      "turkce": "Tüccarlar dünyanın dört bir yanından nadir malları, ipeklileri ve incileri getirerek memleketi zenginleştirir.",
+      "english": "Merchants travel across the world and enrich the realm by bringing rare goods, silks, and pearls.",
+      "commentary": "Uluslararası kervan ticaretinin ülke refahı ve hükümdarın itibarı üzerindeki rolünü anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-067",
+      "beyit_no": "Bab 67",
+      "bab": 67,
+      "bab_adi": "Zanaatkârlar (Uzlar) ve Yoksullar (Çıgaylar) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "uzlar",
+        "zanaatkâr",
+        "ücret"
+      ],
+      "karahanlica": "Uzlar el emgeki birle itür iş\nHakın bermegil keç tapugın bilmiş",
+      "turkce": "Demirci, dokumacı ve marangoz gibi ustalar şehir hayatının direğidir; el emeğinin hakkını geciktirmeden ver.",
+      "english": "Artisans such as smiths, weavers, and carpenters are pillars of city life; pay the wages of their handiwork without delay.",
+      "commentary": "Üretim ve zanaat erbabının emek hakkının zamanında ödenmesini toplumsal adaletin gereği sayar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-068",
+      "beyit_no": "Bab 67",
+      "bab": 67,
+      "bab_adi": "Zanaatkârlar (Uzlar) ve Yoksullar (Çıgaylar) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "çıgay",
+        "yoksul",
+        "dayanışma"
+      ],
+      "karahanlica": "Çıgaylarnı körmegil közde ucuz\nÜleşgil nengdin bolsun ilde tüz",
+      "turkce": "Yoksulları hor görme, onlara merhametle yaklaş; elindeki nimetten pay ver ki toplumda kin değil huzur büyüsün.",
+      "english": "Do not look down upon the poor; approach them with compassion and share from your wealth so peace grows instead of resentment.",
+      "commentary": "Sosyal devlet anlayışının bir gereği olarak yoksullarla dayanışmanın toplumsal barışı koruduğunu belirtir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-069",
+      "beyit_no": "Bab 58",
+      "bab": 58,
+      "bab_adi": "Âlimler (Bilgeler) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "alimler",
+        "rehber",
+        "saygı"
+      ],
+      "karahanlica": "Alimler turur koy sürüsinde koç\nBular başlap elter köni yolka uç",
+      "turkce": "Âlimler, koyun sürüsünün önündeki koç gibidir; toplumu doğru yola ve hakikate onlar sevk eder.",
+      "english": "Scholars are like the lead ram before the flock; they guide society along the straight path toward truth.",
+      "commentary": "Bilim insanlarının toplumda yön gösterici öncülük görevini ve hak ettikleri saygıyı ifade eder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-070",
+      "beyit_no": "Bab 69",
+      "bab": 69,
+      "bab_adi": "Çocuk Doğması ve Terbiye Edilmesi Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "toplum-aile-ve-egitim",
+      "category_label": "Toplum, Aile ve Eğitim",
+      "tags": [
+        "dörtlük",
+        "miras",
+        "terbiye"
+      ],
+      "karahanlica": "Ogulka kalur bolsa altun kümüş\nBiter ol terek barça yel teg üşüş\nBilig birle erdem kodsa ata ogulka\nİki ajunda anıng bolur ögüş",
+      "turkce": "Oğula miras olarak altın ve gümüş kalırsa, rüzgâr gibi çabucak tükenip gider. Ama baba çocuğuna bilgi ve erdem bırakırsa, her iki dünyada övgü ve saadet onun olur.",
+      "english": "If gold and silver are left to a child as inheritance, they vanish swiftly like the wind. But if a parent leaves knowledge and virtue, honor and felicity belong to them in both worlds.",
+      "commentary": "Ailede kalıcı mirasın maddi servet değil ahlak ve eğitim olduğunu dörtlük formunda özetler.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-071",
+      "beyit_no": "350",
+      "bab": 11,
+      "bab_adi": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "kutadgu bilig",
+        "kut",
+        "kitabın adı"
+      ],
+      "karahanlica": "Kitâb atı urdum Kutadgu Bilig\nKutadsu okıglıka tutsu elig",
+      "turkce": "Kitabın adını Kutadgu Bilig koydum; okuyana kutlu olsun ve ona el uzatıp yol göstersin.",
+      "english": "I named this book Kutadgu Bilig; may it bring felicity to its reader and extend a guiding hand.",
+      "commentary": "Eserin başlığının anlamını ve okuyucuya hem bireysel hem siyasi saadet kazandırma amacını bildirir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-072",
+      "beyit_no": "351",
+      "bab": 11,
+      "bab_adi": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "iki ajun",
+        "bitig",
+        "rehber"
+      ],
+      "karahanlica": "Sözüm sözledim men bitidim bitig\nSunup iki ajunnı tutgu elig",
+      "turkce": "Ben sözümü söyledim ve kitabı yazdım; bu kitap uzanıp her iki dünyayı tutan bir eldir.",
+      "english": "I have spoken my words and written this book; it is a hand reaching out to grasp both worlds.",
+      "commentary": "Kutadgu Bilig'in dünya yönetimi ile manevi olgunluğu birbirinden ayırmayan bütüncül vizyonunu açıklar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-073",
+      "beyit_no": "352",
+      "bab": 11,
+      "bab_adi": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "kut",
+        "iki ajun",
+        "saadet"
+      ],
+      "karahanlica": "Kişi iki ajunnı tutsa kutun\nKutadmış bolur bu sözüm çın bütün",
+      "turkce": "İnsan her iki dünyayı kut (devlet/saadet) ile elinde tutarsa mesut olur; bu sözüm doğru ve dürüsttür.",
+      "english": "If a person holds both worlds through blessed fortune, they become truly happy; this word of mine is firm and true.",
+      "commentary": "Gerçek mutluluğun yalnızca dünyevi başarıyla değil iki dünya dengesiyle mümkün olduğunu vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-074",
+      "beyit_no": "353",
+      "bab": 11,
+      "bab_adi": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "kün togdı",
+        "alegori",
+        "söz başı"
+      ],
+      "karahanlica": "Bu Kün Togdı ilig tedim söz başı\nYörügin ayayın ey edgü kişi",
+      "turkce": "Sözün başında önce Kün Togdı hükümdardan bahsettim; ey iyi insan, bunu açıklayayım.",
+      "english": "At the opening of my discourse I spoke of King Kün Togdı; O virtuous one, let me explain its meaning.",
+      "commentary": "Eserin dört alegorik karakterden oluşan kavramsal mimarisini okuyucuya bizzat şairin ağzından tanıtır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-075",
+      "beyit_no": "355",
+      "bab": 11,
+      "bab_adi": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "kün togdı",
+        "ay toldı",
+        "törü ve kut"
+      ],
+      "karahanlica": "Bu Kün Togdı tegli törü ol köni\nBu Ay Toldı tegli kut ol kör anı",
+      "turkce": "Bu Kün Togdı dediğim doğrudan doğruya doğru kanundur; Ay Toldı ise kuttur, ona dikkat et.",
+      "english": "He whom I called Kün Togdı is upright law itself; he whom I called Ay Toldı is fortune—observe this well.",
+      "commentary": "Eserin merkezî denklemindeki ilk iki sütunu (Adalet ve Kut) açıkça tanımlar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-076",
+      "beyit_no": "357",
+      "bab": 11,
+      "bab_adi": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "odgurmış",
+        "akıbet",
+        "alegori"
+      ],
+      "karahanlica": "Takı birisi ol bu Odgurmışı\nMunu akıbet tep özüm yormışı",
+      "turkce": "Ondan sonraki Odgurmış'tır; onu da ben akıbet (sonuç ve vicdan) olarak yorumladım.",
+      "english": "Another of them is Odgurmış; I have interpreted him as the ultimate outcome and moral conscience.",
+      "commentary": "Zahid Odgurmış figürünün metindeki alegorik karşılığını kesinleştirir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-077",
+      "beyit_no": "1081",
+      "bab": 19,
+      "bab_adi": "Ay Toldı'nın Hastalanıp Vasiyet Etmesi",
+      "speaker": "Ay Toldı",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "kut",
+        "ay",
+        "değişkenlik"
+      ],
+      "karahanlica": "Bu kutka inanma yorır ol keçe\nTüner kün yarur ay tolar hem öçe",
+      "turkce": "Bu talih ve ikbale (kut) fazla güvenme, o geçip gider; gün kararır, ay dolar ve sonra yine söner.",
+      "english": "Do not place blind trust in this fortune, for it walks away and passes; the day darkens, the moon waxes full and then wanes.",
+      "commentary": "Ay Toldı'nın ölüm döşeğinde dile getirdiği bu beyit, Kut'un kozmik bir döngü gibi geçici olduğunu anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-078",
+      "beyit_no": "Bab 15",
+      "bab": 15,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Kut'un Mahiyetini Anlatması",
+      "speaker": "Ay Toldı",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "top metaforu",
+        "kut",
+        "hareket"
+      ],
+      "karahanlica": "Top teg yorır kut turugı yok anıng\nİnanma angar kör barır ol sening",
+      "turkce": "Kut yuvarlanan top gibidir, sabit durduğu bir yer yoktur; ona güvenip gaflete düşersen elinden kayıp gider.",
+      "english": "Fortune moves like a rolling ball and has no fixed resting place; trust it carelessly and it slips away from you.",
+      "commentary": "Ay Toldı'nın hükümdarın huzurunda top üzerine oturmasının felsefi gerekçesini açıklar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-079",
+      "beyit_no": "Bab 15",
+      "bab": 15,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Kut'un Mahiyetini Anlatması",
+      "speaker": "Ay Toldı",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "kutun korunması",
+        "erdem",
+        "dikkat"
+      ],
+      "karahanlica": "Bu kut kelgüsi asan tutgusı güç\nKüdezmese kutnı barır ol üşüç",
+      "turkce": "Kut'u elde etmekten daha zor olan şey onu erdem ve dikkatle korumaktır; gözetilmezse çabucak kaçar.",
+      "english": "Harder than attaining fortune is preserving it with virtue and care; left unguarded, it flees swiftly.",
+      "commentary": "İktidar ve başarının sürekliliğinin ilk kazanımdan daha büyük bir disiplin gerektirdiğini vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-080",
+      "beyit_no": "6520",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "ajun",
+        "konak",
+        "yolcu"
+      ],
+      "karahanlica": "Keçer bu ajun barça konuk turur\nKonuk tüşgü yerde neçe turgu ol",
+      "turkce": "Bu dünya geçicidir, herkes burada bir misafirdir; yolcu konakladığı yerde ne kadar kalabilir ki?",
+      "english": "This world passes away and all are merely guests here; how long can a traveler stay at a wayside inn?",
+      "commentary": "Ana metnin 6520. beyitteki kapanış cümlesidir; iktidar ve zamanın faniliğini sade bir konak imgesiyle mühürler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-081",
+      "beyit_no": "Bab 19",
+      "bab": 19,
+      "bab_adi": "Ay Toldı'nın Hastalanıp Vasiyet Etmesi",
+      "speaker": "Ay Toldı",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "ömür",
+        "geçen gün",
+        "fırsat"
+      ],
+      "karahanlica": "Keçen kün yanılmaz ömür yok turur\nFırsat elde iken edgü kılgu ol",
+      "turkce": "Giden gün geri gelmez, geçen ömür geri dönmez; fırsat elde iken iyilik yap.",
+      "english": "A bygone day never returns and spent life comes not back; do good while opportunity remains in your hand.",
+      "commentary": "Zamanın geri döndürülemez akışına karşı insanı ertelememeye ve aktif iyiliğe çağırır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-082",
+      "beyit_no": "Bab 11",
+      "bab": 11,
+      "bab_adi": "Kitabın Adı, Manası ve İhtiyarlık Üzerine",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "zaman",
+        "bugün",
+        "yarın"
+      ],
+      "karahanlica": "Bugünki işingni yarınka kodma\nYarın ne bolurın kişi bilmedi",
+      "turkce": "Bugünün işini yarına bırakma; yarın ne olacağını kimse bilemez.",
+      "english": "Do not leave today's task until tomorrow; no one knows what tomorrow will bring.",
+      "commentary": "Zamana karşı sorumluluk bilincini ve kararlı çalışmayı öğütler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-083",
+      "beyit_no": "Bab 5",
+      "bab": 5,
+      "bab_adi": "Yedi Gezegen ve On İki Burcun Beyanı",
+      "speaker": "Yusuf Has Hacib",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "yulduz",
+        "ökek",
+        "kozmik düzen"
+      ],
+      "karahanlica": "Yeti yulduz on iki ökek yorır\nBu gök düzeni birle ajun turur",
+      "turkce": "Yedi gezegen ve on iki burç belli bir ölçüyle döner; kâinat bu ilahî düzen üzere ayakta durur.",
+      "english": "The seven planets and twelve constellations move in measured course; the cosmos endures upon this divine order.",
+      "commentary": "Fiziksel evrendeki kozmik düzen ile devlet ve insan hayatındaki ölçü arasında bağ kurar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-084",
+      "beyit_no": "Bab 15",
+      "bab": 15,
+      "bab_adi": "Ay Toldı'nın Hükümdar'a Kut'un Mahiyetini Anlatması",
+      "speaker": "Ay Toldı",
+      "category": "kut-talih-ve-zaman",
+      "category_label": "Kut, Talih ve Zaman",
+      "tags": [
+        "dörtlük",
+        "ay",
+        "kut"
+      ],
+      "karahanlica": "Körgil bu ay nengke mengzer turur\nKörünüp hilâl teg tolup yer tutar\nTolun bolgaç ok yine eksilür\nBu kut tabiatı munda yorır",
+      "turkce": "Bak, bu ay neye benzer: önce ince bir hilal olarak görünür, sonra dolunay olup yerini tutar. Dolunay olunca da yine eksilmeye başlar; işte kutun tabiatı da böyle yürür.",
+      "english": "Behold what the moon resembles: first it appears as a slender crescent, then fills to full orb. Once full, it begins to wane again; such is the very course of fortune.",
+      "commentary": "Ay Toldı'nın kendi adıyla özdeşleşen ay metaforunu dörtlük formunda özetler.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-085",
+      "beyit_no": "2425",
+      "bab": 27,
+      "bab_adi": "Ordu Komutanlığına (Sübaşı) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "kılıç",
+        "kalem",
+        "devlet"
+      ],
+      "karahanlica": "Kılıç el alır hem yagını basar\nKalem el itür hem hazine yığar",
+      "turkce": "Kılıç memleket zapt eder ve düşmanı yener; kalem ise memleketi düzene koyar ve hazine toplar.",
+      "english": "The sword conquers lands and subdues the enemy; the pen orders the realm and gathers the treasury.",
+      "commentary": "Askerî güç ile sivil bürokrasinin birbirini tamamlayan çift kanat olduğunu anlatan ünlü beyittir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-086",
+      "beyit_no": "2599-2600",
+      "bab": 30,
+      "bab_adi": "Elçiliğe (Yalavaç) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "yalavaç",
+        "elçi",
+        "diplomasi"
+      ],
+      "karahanlica": "Üküş iş itilür yalavaç bile\nKerek er yalavaç ukuşlug bile",
+      "turkce": "Pek çok devlet işi elçiler aracılığıyla görülür; bu yüzden gönderilecek elçi son derece akıllı, temkinli ve bilgili olmalıdır.",
+      "english": "Many affairs of state are settled through envoys; therefore the envoy dispatched must be exceedingly wise, prudent, and learned.",
+      "commentary": "Dış politikada müzakere ve temsil gücünün askerî çatışmadan önce geldiğini vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-087",
+      "beyit_no": "2631-2632",
+      "bab": 30,
+      "bab_adi": "Elçiliğe (Yalavaç) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "elçi",
+        "ilim",
+        "çok yönlülük"
+      ],
+      "karahanlica": "Bilig bilse barça tilig sözlese\nŞi'ir tıp hisâb heyetin közlese",
+      "turkce": "Elçi çok dil bilmeli, sözün inceliğine hâkim olmalı; şiirden, tıptan, hesap ve astronomi ilminden haberdar bulunmalıdır.",
+      "english": "An envoy should know many languages and master subtle speech; he should be versed in poetry, medicine, arithmetic, and astronomy.",
+      "commentary": "11. yüzyıl Karahanlı diplomasisinde elçiden beklenen geniş entelektüel donanımı gözler önüne serer.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-088",
+      "beyit_no": "4065",
+      "bab": 45,
+      "bab_adi": "Ögdülmiş ile Odgurmış'ın Karşılıklı Münazarası",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "sübaşı",
+        "hacib",
+        "ılımğa"
+      ],
+      "karahanlica": "Kayusı sü başı kayusı hâcib\nKayusı ılımğa bolur söz açıp",
+      "turkce": "Kimi ordu komutanı (sübaşı), kimi baş mabeyinci (hâcib), kimi de hükümdarın sır tevdi ettiği kâtibi (ılımğa) olur.",
+      "english": "Some serve as army commander, some as grand chamberlain, and some as trusted state secretary handling royal correspondence.",
+      "commentary": "Devlet teşkilatındaki uzmanlaşmış kadro dağılımını ve kurumsal iş bölümünü örnekler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-089",
+      "beyit_no": "Bab 25",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "liyakat",
+        "ehliyet",
+        "yönetim"
+      ],
+      "karahanlica": "İşig ehline ber ehilsizni kov\nEhilsiz kişi iş buzar kılur yov",
+      "turkce": "İşi ehline ver, ehil olmayanı işe yaklaştırma; ehil olmayan kişi işi bozar ve seni de zarara sokar.",
+      "english": "Entrust office to the qualified and keep the unqualified away; an incompetent person ruins the work and brings harm upon you.",
+      "commentary": "Kutadgu Bilig'in bürokrasi ve insan kaynakları siyasetindeki en temel liyakat kuralıdır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-090",
+      "beyit_no": "Bab 26",
+      "bab": 26,
+      "bab_adi": "Vezirliğe Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "vezir",
+        "gören göz",
+        "emanet"
+      ],
+      "karahanlica": "Vezîr ol iligning körür közi hem\nTutar eligi ol buzulsa nizam",
+      "turkce": "Vezir hükümdarın gören gözü ve tutan elidir; vezir bozulursa memleketin düzeni bozulur.",
+      "english": "The vizier is the seeing eye and grasping hand of the sovereign; if the vizier grows corrupt, the realm's order collapses.",
+      "commentary": "Yürütme organının başı olan vezirin ahlaki ve zihinsel kalitesinin bütün devleti belirlediğini açıklar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-091",
+      "beyit_no": "Bab 27",
+      "bab": 27,
+      "bab_adi": "Ordu Komutanlığına (Sübaşı) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "sübaşı",
+        "asker",
+        "cömertlik"
+      ],
+      "karahanlica": "Sü başı yigit hem sak bolgu kerek\nSüke neng üleşip tok tutgu kerek",
+      "turkce": "Ordu komutanı hem yiğit hem tedbirli olmalıdır; askeri mal ve ikramla doyurmayan komutan savaş günü yalnız kalır.",
+      "english": "The army commander must be both brave and prudent; one who fails to supply and reward the troops stands alone on the day of battle.",
+      "commentary": "Askerî liderliğin yalnızca cesaretle değil lojistik ve cömertlikle mümkün olduğunu vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-092",
+      "beyit_no": "Bab 30",
+      "bab": 30,
+      "bab_adi": "Elçiliğe (Yalavaç) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "yalavaç",
+        "soğukkanlılık",
+        "vakar"
+      ],
+      "karahanlica": "Övke tutmasa til yumşak yorıtsa\nSırın saklap ilning vakarın tutsa",
+      "turkce": "Elçi karşısındakinin öfkesine kapılmamalı; soğukkanlı, güler yüzlü, sır saklayan ve devletin vakarını koruyan biri olmalıdır.",
+      "english": "An envoy must not yield to another's anger; he must remain composed, gracious, discreet, and mindful of the state's dignity.",
+      "commentary": "Diplomatik krizlerde duygusal tepki yerine stratejik sükûnetin önemini gösterir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-093",
+      "beyit_no": "Bab 28",
+      "bab": 28,
+      "bab_adi": "Uluğ Hacibliğe Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "ulug hacib",
+        "protokol",
+        "hakkaniyet"
+      ],
+      "karahanlica": "Uluğ hâcib işni köni tutgu ol\nHalk ile ilig arası köprü bolgu ol",
+      "turkce": "Uluğ Hacib işleri doğrulukla yürütmeli; halk ile hükümdar arasında adil bir köprü olmalıdır.",
+      "english": "The Grand Chamberlain must conduct affairs with uprightness and serve as an equitable bridge between the people and the sovereign.",
+      "commentary": "Müellif Yusuf Has Hacib'in de taşıdığı Haciblik makamının saray ile toplum arasındaki aracı rolünü tanımlar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-094",
+      "beyit_no": "Bab 29",
+      "bab": 29,
+      "bab_adi": "Kapıcıbaşılığa (Kapug Başları) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "kapıcıbaşı",
+        "rüşvet",
+        "güvenlik"
+      ],
+      "karahanlica": "Kapug başlar er sak köni bolgu ol\nRüşvet almasa kapug emni bolgu ol",
+      "turkce": "Kapıcıbaşı uyanık, dürüst ve rüşvetten uzak durmalıdır ki sarayın kapısı ve devletin güvenliği korunsun.",
+      "english": "The chief gatekeeper must be vigilant, honest, and untouched by bribery so the court gate and state security remain intact.",
+      "commentary": "İdari yolsuzluk ve rüşvetin devlet kapısından içeri sızmaması için ilk güvenlik hattını vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-095",
+      "beyit_no": "Bab 32",
+      "bab": 32,
+      "bab_adi": "Hazinedarlığa (Agıcı) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "agıcı",
+        "hazine",
+        "muhasebe"
+      ],
+      "karahanlica": "Agıcı hisâb bilge arıg bolgu ol\nHaramdin yırak turup neng saklagu ol",
+      "turkce": "Hazinedar hesap ve yazı bilmeli, haramdan sakınmalı ve devlet malını titizlikle korumalıdır.",
+      "english": "The treasurer must master accounting and writing, shun unlawful gain, and safeguard public wealth with diligence.",
+      "commentary": "Kamu maliyesinde şeffaf kayıt tutma ve dürüstlük ilkelerini ortaya koyar.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-096",
+      "beyit_no": "Bab 25",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "şarap",
+        "gaflet",
+        "çöküş"
+      ],
+      "karahanlica": "Bor içse begler oyun birle turup\nYagıka açılur bu elning kapug",
+      "turkce": "Hükümdar şarap ve eğlenceye dalarsa, devletin kapısı düşmana açılır.",
+      "english": "If sovereigns sink into wine and revelry, the gates of the realm swing open to the enemy.",
+      "commentary": "Liderin kişisel zaaflarının ve eğlence düşkünlüğünün doğrudan ulusal güvenlik zafiyetine yol açacağını belirtir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-097",
+      "beyit_no": "Bab 25",
+      "bab": 25,
+      "bab_adi": "Beyliğe Layık Hükümdarın Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "dalkavuk",
+        "istişare",
+        "doğru söz"
+      ],
+      "karahanlica": "Yalakçı kişini yırak tut özüng\nKöni aytgan erke kulak tut sözüng",
+      "turkce": "Devlet işinde dalkavuğu değil, doğruyu cesurca söyleyen bilgeyi yanında tut.",
+      "english": "In statecraft, keep flatterers far away and keep beside you the wise counselor who speaks the truth courageously.",
+      "commentary": "Sağlıklı karar alma sürecinin önündeki en büyük engelin dalkavukluk olduğunu vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-098",
+      "beyit_no": "Bab 27",
+      "bab": 27,
+      "bab_adi": "Ordu Komutanlığına (Sübaşı) Layık Kişinin Nitelikleri",
+      "speaker": "Ögdülmiş",
+      "category": "savas-diplomasi-ve-liyakat",
+      "category_label": "Savaş, Diplomasi ve Liyakat",
+      "tags": [
+        "dörtlük",
+        "kılıç",
+        "kalem"
+      ],
+      "karahanlica": "Kılıç birle erler yagı başın yer\nKalem birle bitigçi el işin tüzer\nİki neng tüzülse bu beglik turur\nBiri küç keser biri neng yığar",
+      "turkce": "Kılıç ile yiğitler düşmanın başını ezer; kalem ile kâtip memleket işini düzene koyar. Bu iki şey dengelenirse beylik ayakta durur; biri zorbalığı keser, biri hazineyi toplar.",
+      "english": "With the sword warriors crush the foe; with the pen the scribe orders the affairs of state. When these two are balanced, sovereignty endures—one cuts down aggression, the other gathers wealth.",
+      "commentary": "Askerî ve idari güç arasındaki kurumsal dengeyi dörtlük formunda özetler.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-099",
+      "beyit_no": "Bab 10",
+      "bab": 10,
+      "bab_adi": "Bilgi ve Aklın Fazileti ve Faydaları",
+      "speaker": "Yusuf Has Hacib",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "bilgisiz dost",
+        "zarar",
+        "seçicilik"
+      ],
+      "karahanlica": "Biligsiz kişi birle bolma adaş\nAnıng dostlukı ol yagıdın yadaş",
+      "turkce": "Bilgisiz ile dost olma; onun dostluğu düşmanlıktan daha zararlıdır.",
+      "english": "Do not befriend the ignorant person; their friendship causes greater harm than open enmity.",
+      "commentary": "Akıl ve öngörüden yoksun dostun iyi niyetle bile büyük felaketlere yol açabileceğini uyarır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-100",
+      "beyit_no": "Bab 20",
+      "bab": 20,
+      "bab_adi": "Ay Toldı'nın Oğlu Ögdülmiş'e Öğüt Vermesi",
+      "speaker": "Ay Toldı",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "dostluk",
+        "dar gün",
+        "vefa"
+      ],
+      "karahanlica": "İnang dost kergek iş tüşse yırak\nKörür sen bu dostlar körünür katıg",
+      "turkce": "Gerçek dost bolluk gününde değil, başa bir darlık ve zorluk geldiğinde belli olur.",
+      "english": "A true friend is revealed not in days of ease, but when hardship and trial befall you.",
+      "commentary": "Samimi vefa ile çıkara dayalı yüzeysel yakınlığı birbirinden ayırır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-101",
+      "beyit_no": "Bab 38",
+      "bab": 38,
+      "bab_adi": "Saray Mensuplarıyla (Kapugdaşılar) Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "kapugdaşı",
+        "nezaket",
+        "iş arkadaşlığı"
+      ],
+      "karahanlica": "Kapugdaşı birle tirilgil tüzün\nKini tutmagıl bolma yavlak sözün",
+      "turkce": "Aynı kapıda görev yaptığın arkadaşlarınla nezaketle geçin; kin gütme ve kırıcı söz söyleme.",
+      "english": "Live harmoniously with your fellow court officials; harbor no malice and utter no hurtful words.",
+      "commentary": "Kurumsal çalışma ortamında kıskançlığı önleyip iş birliğini koruma adabını öğretir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-102",
+      "beyit_no": "Bab 49",
+      "bab": 49,
+      "bab_adi": "Ögdülmiş'in İkinci Kez Odgurmış'a Gitmesi",
+      "speaker": "Ögdülmiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "kadaş",
+        "ziyaret",
+        "gönül alma"
+      ],
+      "karahanlica": "Kadaşlık hakın tut barıp kör anı\nKöngül açsa dostluk yarutur canı",
+      "turkce": "Akrabalık ve dostluk hakkını gözet, hal hatır sor; içten bir buluşma gönülleri aydınlatır.",
+      "english": "Uphold the bond of kinship and friendship by visiting; sincere fellowship illuminates the soul.",
+      "commentary": "Ögdülmiş'in Odgurmış'ı şehre davet ederken insani bağların manevi değerini öne çıkarmasını yansıtır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-103",
+      "beyit_no": "Bab 71",
+      "bab": 71,
+      "bab_adi": "Davetlere Katılma ve Konukluk Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "ziyafet",
+        "konukseverlik",
+        "ikram"
+      ],
+      "karahanlica": "Konuk kelse evke güler yüz bile\nAşıng ber özüngde ne bar bolsa ol",
+      "turkce": "Evine konuk geldiğinde güler yüzle karşıla; elinde ne varsa gönülden ikram et.",
+      "english": "When a guest arrives at your home, welcome them with a cheerful face and share generously what you have.",
+      "commentary": "Türk-İslam konukseverlik adabında ikramın ölçüsünü samimiyet ve güler yüz olarak belirler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-104",
+      "beyit_no": "Bab 70",
+      "bab": 70,
+      "bab_adi": "Hizmetkârlar ve Ev Halkı (Hadem) ile Geçinme Adabı",
+      "speaker": "Ögdülmiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "hadem",
+        "merhamet",
+        "adalet"
+      ],
+      "karahanlica": "Hadem kul karabaşka itme küçüg\nOlar hem kişi ol közün kör tüzüg",
+      "turkce": "Emrindeki hizmetkârlara zulmetme; onlar da insandır, haklarını gözet ve yumuşak davran.",
+      "english": "Do not oppress household servants and retainers; they too are human beings—regard their rights with fairness.",
+      "commentary": "Hiyerarşik ilişkilerde güçsüz olana karşı merhamet ve hukuk sınırını koruma çağrısıdır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-105",
+      "beyit_no": "Bab 55",
+      "bab": 55,
+      "bab_adi": "Ögdülmiş'in Hükümdar'a İyi Ad Bırakma Yollarını Anlatması",
+      "speaker": "Ögdülmiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "edgü at",
+        "insan sevgisi",
+        "kalıcılık"
+      ],
+      "karahanlica": "Kişi köngli alsa tüzün söz bile\nKalur edgü atı bu ajun ile",
+      "turkce": "İnsanların gönlünü güzel söz ve iyilikle kazanan kişinin adı bu dünyada saygıyla anılır.",
+      "english": "Whoever wins people's hearts with gentle words and kindness leaves a lasting honorable name in the world.",
+      "commentary": "Toplumsal itibarın zorla değil gönül kazanmakla inşa edildiğini vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-106",
+      "beyit_no": "Bab 20",
+      "bab": 20,
+      "bab_adi": "Ay Toldı'nın Oğlu Ögdülmiş'e Öğüt Vermesi",
+      "speaker": "Ay Toldı",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "kötü arkadaş",
+        "ahlak",
+        "etki"
+      ],
+      "karahanlica": "Yavlak eş bile birge turmagıl sen\nKılınçı yukar ol sanga körse sen",
+      "turkce": "Kötü huylu kimseyle arkadaşlık etme; farkında olmadan onun kötü huyu sana da bulaşır.",
+      "english": "Do not keep company with one of corrupt character; without noticing, their ill traits will rub off on you.",
+      "commentary": "İnsanın çevresindeki arkadaş grubunun ahlaki gelişim üzerindeki belirleyici etkisine dikkat çeker.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-107",
+      "beyit_no": "Bab 37",
+      "bab": 37,
+      "bab_adi": "Ögdülmiş'in Beylere Hizmetin Usul ve Adabını Anlatması",
+      "speaker": "Ögdülmiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "emanet",
+        "doğruluk",
+        "güven"
+      ],
+      "karahanlica": "Kişike inanıp sırıng bermegil\nİnanglıg kişi tapıp angar açgıl",
+      "turkce": "Herkese hemen güvenip sırrını verme; önce sadakatini sınadığın dürüst insanla dost ol.",
+      "english": "Do not hastily trust everyone with your secret; first find a person of proven loyalty before opening your heart.",
+      "commentary": "İnsan ilişkilerinde safdillik yerine sınanmış güveni esas alan temkinli dostluk anlayışını anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-108",
+      "beyit_no": "Bab 80",
+      "bab": 80,
+      "bab_adi": "Küsemiş'in Gelip Odgurmış'ın Vefatını Bildirmesi",
+      "speaker": "Küsemiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "küsemiş",
+        "vefa",
+        "sadakat"
+      ],
+      "karahanlica": "Ustadım barıp kördi akıbet yolın\nKöngül birle tuttum sözining kolın",
+      "turkce": "Mürşidim Odgurmış hakikat yoluna göçtü; ben onun son vasiyetini ve dostluk emanetini gönülden taşıyorum.",
+      "english": "My master Odgurmış has departed on the eternal path; with all my heart I hold fast to his final counsel and bond.",
+      "commentary": "Odgurmış'ın sadık müridi Küsemiş'in vefat haberini getirirken sergilediği vefa ve edebi temsil eder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-109",
+      "beyit_no": "Bab 81",
+      "bab": 81,
+      "bab_adi": "Ögdülmiş'in Odgurmış İçin Yas Tutması",
+      "speaker": "Küsemiş",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "küsemiş",
+        "ölüm",
+        "teslimiyet"
+      ],
+      "karahanlica": "Sözüngizni aydı vasıyet kılıp\nKöni yol tutung tep dua kılıp",
+      "turkce": "Son nefesinde size selam ve vasiyet bıraktı; doğruluktan ayrılmamanız için dua ederek gözlerini yumdu.",
+      "english": "With his final breath he left greetings and counsel for you, praying that you hold fast to the upright path.",
+      "commentary": "Küsemiş, iki bilge akraba arasındaki son manevi köprüyü kurarak sadakat görevini yerine getirir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-110",
+      "beyit_no": "Bab 82",
+      "bab": 82,
+      "bab_adi": "Hükümdar Kün Togdı'nın Ögdülmiş'e Başsağlığı Dilemesi",
+      "speaker": "Kün Togdı",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "taziye",
+        "teselli",
+        "kardeşlik"
+      ],
+      "karahanlica": "Köngül buzma dostum ölüm hak turur\nTirik kalgan erke işig kılgu ol",
+      "turkce": "Üzülme dostum, ölüm her canlı için haktır; hayatta kalana düşen görev sabırla işine ve halka hizmete devam etmektir.",
+      "english": "Do not break your heart, my friend, for death is certain; the duty of the living is to persevere in service to the people.",
+      "commentary": "Hükümdar Kün Togdı'nın yas tutan veziri Ögdülmiş'e gösterdiği insani şefkat ve liderlik tesellisidir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-111",
+      "beyit_no": "Bab 45",
+      "bab": 45,
+      "bab_adi": "Ögdülmiş ile Odgurmış'ın Karşılıklı Münazarası",
+      "speaker": "Odgurmış",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "çıkar dostluğu",
+        "samimiyet",
+        "yalnızlık"
+      ],
+      "karahanlica": "Tavar birle kelgen bu dostluk kaçar\nKöngül birle sevgen ömürce turar",
+      "turkce": "Mal ve makam için kurulan dostluk çıkar bitince dağılır; gönülden seven gerçek dost ömür boyu kalır.",
+      "english": "Friendship built on wealth and rank flees when gain ceases; true affection from the heart endures for life.",
+      "commentary": "Çıkar temelli ilişkiler ile hasbi muhabbet arasındaki farkı vurgular.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-112",
+      "beyit_no": "Bab 20",
+      "bab": 20,
+      "bab_adi": "Ay Toldı'nın Oğlu Ögdülmiş'e Öğüt Vermesi",
+      "speaker": "Ay Toldı",
+      "category": "dostluk-vefa-ve-insan-iliskileri",
+      "category_label": "Dostluk, Vefa ve İnsan İlişkileri",
+      "tags": [
+        "dörtlük",
+        "dost",
+        "vefa"
+      ],
+      "karahanlica": "Edgü dost tapılsa başıngnı bergil\nYavlak dost bolursa yırak turgıl\nKişi kıymeti ol dostı birle\nKöni dost köngülke yarukluk berür",
+      "turkce": "İyi bir dost bulursan uğruna başını ver; kötü bir dost çıkarsa ondan uzak dur. İnsanın kıymeti dostuyla ölçülür; dürüst dost gönle aydınlık verir.",
+      "english": "If you find a worthy friend, give your very life for them; if a friend is wicked, keep far away. A person's worth is measured by their companions; an upright friend brings light to the heart.",
+      "commentary": "Doğru dost seçiminin insanın ruhsal dinginliği ve karakteri üzerindeki etkisini dörtlükle anlatır.",
+      "is_dortluk": true
+    },
+    {
+      "id": "kb-113",
+      "beyit_no": "5993",
+      "bab": 78,
+      "bab_adi": "Ögdülmiş'in Rüyayı Hayra Yormaya Çalışması",
+      "speaker": "Ögdülmiş",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "rüya tabiri",
+        "ilim",
+        "yörig"
+      ],
+      "karahanlica": "Tüşüg yorguka bilmek erse kerek\nBu yörig ilmini bilmek kerek",
+      "turkce": "Rüyayı yorabilmek için, önce bu tabir ilmini çok iyi bilmek lâzımdır.",
+      "english": "To interpret a dream rightly, one must first thoroughly know the science of dream interpretation.",
+      "commentary": "Türk edebiyatının ilk sistemli rüya tabiri sahnesinde yorumun rastgele değil bir ilimle yapılacağını belirtir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-114",
+      "beyit_no": "5995",
+      "bab": 78,
+      "bab_adi": "Ögdülmiş'in Rüyayı Hayra Yormaya Çalışması",
+      "speaker": "Ögdülmiş",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "tüş",
+        "bilge",
+        "gecikmeme"
+      ],
+      "karahanlica": "Biligsizke açıp ayıtma tüşüg\nBiligligke aytgıl keçek kılma işüg",
+      "turkce": "Rüyayı bilgisize açıp anlatma; rüyanı bilene sor ve bunu geciktirme.",
+      "english": "Do not disclose your dream to the ignorant; ask one who knows and do not delay the matter.",
+      "commentary": "Rüyanın ehil olmayan kişilerce yanlış yorumlanmasının zihni kaygıya sürükleyeceğini uyarır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-115",
+      "beyit_no": "5996",
+      "bab": 78,
+      "bab_adi": "Ögdülmiş'in Rüyayı Hayra Yormaya Çalışması",
+      "speaker": "Ögdülmiş",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "gece rüyası",
+        "gündüz rüyası",
+        "yörig"
+      ],
+      "karahanlica": "Tün içre körünmiş tüş yörigi adın\nKündüz körse tüşni bolur ol adın",
+      "turkce": "Gece gördüğün rüyanın tabiri başka, gündüz gördüğün rüyanın tabiri başkadır.",
+      "english": "The interpretation of a dream seen by night is one thing, and that of a dream seen by day is quite another.",
+      "commentary": "Tabir metodolojisinde rüyanın görüldüğü zaman diliminin anlamı değiştiren bir ölçüt olduğunu gösterir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-116",
+      "beyit_no": "Bab 78",
+      "bab": 78,
+      "bab_adi": "Ögdülmiş'in Rüyayı Hayra Yormaya Çalışması",
+      "speaker": "Ögdülmiş",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "tevil",
+        "psikoloji",
+        "hayra yorma"
+      ],
+      "karahanlica": "Tüşüg yormagıl sen buşup kaygura\nKişi tüşni neçök yorsa anda barur",
+      "turkce": "Rüyayı rastgele ve kaygıyla yorma; insan rüyayı nasıl yorarsa çoğu zaman öyle çıkar.",
+      "english": "Do not interpret a dream in anxiety or at random; as a person interprets a dream, so it often unfolds.",
+      "commentary": "Yorumun insanın beklenti ve ruh halini şekillendiren psikolojik etkisine dikkat çeker.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-117",
+      "beyit_no": "Bab 77",
+      "bab": 77,
+      "bab_adi": "Odgurmış'ın Gördüğü Rüyayı Ögdülmiş'e Anlatması",
+      "speaker": "Odgurmış",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "elli basamak",
+        "şatu",
+        "rüya"
+      ],
+      "karahanlica": "Elig basamaklıg şatu kördüm men\nTöpesinge çıkıp suv içtim men",
+      "turkce": "Rüyamda elli basamaklı yüksek bir merdiven gördüm; tepesine çıkıp atlı birinin verdiği suyu sonuna kadar içtim.",
+      "english": "In my dream I saw a ladder of fifty steps; climbing to its summit, I drank the water offered by a rider to the very last drop.",
+      "commentary": "Odgurmış'ın yaklaşan vefatını sembolize eden elli basamak ve su imgesini anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-118",
+      "beyit_no": "Bab 79",
+      "bab": 79,
+      "bab_adi": "Odgurmış'ın Rüyanın Gerçek Tabirini Yapıp Veda Etmesi",
+      "speaker": "Odgurmış",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "ölüm tabiri",
+        "ömür",
+        "göğe uçuş"
+      ],
+      "karahanlica": "Elig basamak ol mening yaşlarım\nSuv tükenip kökke uçar canlarım",
+      "turkce": "Elli basamaklı merdiven benim ömür yıllarımdır; suyu sonuna kadar içmem ömrümün tükendiğini, göğe uçmam ise ruhumun göçeceğini gösterir.",
+      "english": "The fifty steps are the years of my life; drinking the water dry signifies my span is spent, and soaring skyward shows my soul's departure.",
+      "commentary": "Odgurmış, Ögdülmiş'in iyimser yorumunu düzelterek kendi ölümünü sükûnet ve teslimiyetle çözümler.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-119",
+      "beyit_no": "6521",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-1: Gençliğe Ağıt)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "gençliğe ağıt",
+        "bulıt",
+        "tipi yeli"
+      ],
+      "karahanlica": "Keçer bulut teg yigitlik keçürdüm\nTüpi yeli teg bu ömrüg tükettim",
+      "turkce": "Geçen bulut gibi gençliği geçirdim; tipi yeli eser gibi ömrü tükettim.",
+      "english": "Like a passing cloud I let youth slip away; like a blowing blizzard wind I spent my life.",
+      "commentary": "Gençliğe Ağıt ek manzumesinin açılışında zamanın hızını doğanın en geçici imgeleriyle resmeder.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-120",
+      "beyit_no": "6522",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-1: Gençliğe Ağıt)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "pişmanlık",
+        "gençlik",
+        "lirik ağıt"
+      ],
+      "karahanlica": "Esirger men özüm esirger men anı\nTutumadım erken kaçurdum anı",
+      "turkce": "Acırım gençliğime, acırım gençliğime; tutamadım ben onu, elimden çabuk kaçırdım.",
+      "english": "I grieve for my youth, alas I grieve for it; I could not hold it fast and let it slip swiftly away.",
+      "commentary": "Tekrarlanan nida ile Türk edebiyatında zamanın geri döndürülemezliğine yakılmış en güçlü ağıtlardan biridir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-121",
+      "beyit_no": "Bab 85 (Ek-1)",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-1: Gençliğe Ağıt)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "ihtiyarlık",
+        "ak saç",
+        "bükülen boy"
+      ],
+      "karahanlica": "Kara saçlarım kugu tüy teg bolup\nTüzün boyum ya teg egildi körüp",
+      "turkce": "Kara saçlarım ak kesildi, kuğu tüyüne döndü; dik duran boyum yay gibi büküldü.",
+      "english": "My black hair has turned white like swan down; my upright stature has bent like a bow.",
+      "commentary": "Yaşlılığın bedensel izlerini yalın ve çarpıcı benzetmelerle dile getirir.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-122",
+      "beyit_no": "Bab 85 (Ek-1)",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-1: Gençliğe Ağıt)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "kuş",
+        "gece",
+        "gençlik"
+      ],
+      "karahanlica": "Yigitlik uçar kuş tutılmaz eli\nKarılık tüner tün kaçılmaz yoli",
+      "turkce": "Gençlik uçan bir kuştur, bir kez uçtu mu geri çağrılmaz; ihtiyarlık ise çöken karanlık bir gecedir, ondan kaçılmaz.",
+      "english": "Youth is a flying bird that cannot be caught once flown; old age is a descending dark night from which there is no escape.",
+      "commentary": "İnsan ömrünün iki kutbunu uçup giden kuş ve kaçınılmaz gece imgeleriyle karşılaştırır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-123",
+      "beyit_no": "6565",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-2: Zamanın Bozukluğu)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "vefa arayışı",
+        "dünya",
+        "zamanın bozukluğu"
+      ],
+      "karahanlica": "Turayın barayın keze dünyânı\nVefâlıg kişi kim bar erse bulayın",
+      "turkce": "Kalkayım, gideyim, bütün dünyayı gezeyim; vefalı kim kalmışsa dünyada onu bulayım.",
+      "english": "Let me rise, set out, and wander the whole world; whoever remains faithful on earth, let me find them.",
+      "commentary": "Zamanın Bozukluğu manzumesinin başında müellifin çağındaki ahlaki yalnızlığını ve vefa özlemini haykırır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-124",
+      "beyit_no": "6566",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-2: Zamanın Bozukluğu)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "gerçek insan",
+        "arayış",
+        "hüzün"
+      ],
+      "karahanlica": "Çın er tapılmaz boldı kayda tiläyin\nTilep tapılursa anı bir köreyin",
+      "turkce": "Gerçek insan bulunmaz oldu, nerede arayayım? Aramakla bulunursa onu bir göreyim.",
+      "english": "A true human being is no longer to be found—where should I search? If found by seeking, let me behold them once.",
+      "commentary": "Bilgi ve erdem sahibi dürüst insanların azalmasına duyulan entelektüel ve ahlaki hüznü anlatır.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-125",
+      "beyit_no": "Bab 85 (Ek-2)",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-2: Zamanın Bozukluğu)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "cehalet",
+        "bozulma",
+        "toplum eleştirisi"
+      ],
+      "karahanlica": "Bilig kadri azdı cehâlet törge\nKöni sözlegen er kalur yalnguz yerge",
+      "turkce": "Bilginin değeri azaldı, cehalet baş köşeye oturdu; doğru söz söyleyen yalnız kaldı.",
+      "english": "The worth of knowledge has dwindled while ignorance takes the seat of honor; the speaker of truth is left alone.",
+      "commentary": "Müellif, kendi dönemindeki liyakat erozyonuna ve doğru sözlü insanların yalnızlaştırılmasına karşı uyarıda bulunur.",
+      "is_dortluk": false
+    },
+    {
+      "id": "kb-126",
+      "beyit_no": "Bab 85 (Ek-2)",
+      "bab": 85,
+      "bab_adi": "Yusuf Has Hacib'in Son Öğütleri ve Duası (Ek-2: Zamanın Bozukluğu)",
+      "speaker": "Yusuf Has Hacib",
+      "category": "ruya-tabiri-ve-agitlar",
+      "category_label": "Rüya Tabiri ve Ağıtlar",
+      "tags": [
+        "dörtlük",
+        "umut",
+        "hakikat"
+      ],
+      "karahanlica": "Ümid kesmegil ey köngül çın sözdin\nAyrılmagıl hiç sen köni tüz izdin\nKeçer bu yavlak kün kalur edgü at\nSong söz bolur hakikat törü özdin",
+      "turkce": "Yine de umudunu kesme ey gönül doğru sözden; hiç ayrılma sen adalet ve doğruluk izinden. Geçer bu kötü günler, kalır güzel ad; son söz her zaman hakikatin ve adaletindir.",
+      "english": "Yet do not lose hope, O heart, in truthful speech; never stray from the path of justice and rectitude. These dark days pass while a noble name endures; the final word always belongs to truth and law.",
+      "commentary": "Eserin sonundaki karamsar çağ eleştirisini umut, sebat ve hakikat inancıyla bağlayan dörtlüktür.",
+      "is_dortluk": true
+    }
+  ]
+}

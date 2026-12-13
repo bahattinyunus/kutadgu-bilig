@@ -7,6 +7,8 @@
 
   const PAGE_SIZE = 24;
   const THEME_STORAGE_KEY = 'kutadgu-bilig-theme';
+  const FAV_STORAGE_KEY = 'kutadgu-bilig-favorites-v1';
+  const VALID_TABS = ['beyitler', 'kavramlar', 'bablar', 'simulasyon', 'munazaralar', 'analitik', 'quiz'];
 
   const RANKS = [
     { min: 0, max: 2, title: 'Yolcu', note: 'Kutadgu Bilig kapısından içeri ilk adımını attın. Kavram sözlüğü ve beyitlerle yolunu aydınlatabilirsin.' },
@@ -45,9 +47,14 @@
       beyitler: [],
       kavramlar: [],
       bablar: { acts: [], items: [] },
-      karakterler: { pillars: [], adalet_dairesi: [], secondary_characters: [] }
+      karakterler: { pillars: [], adalet_dairesi: [], secondary_characters: [] },
+      munazaralar: []
     },
     activeTab: 'beyitler',
+    favorites: {
+      beyitler: new Set(),
+      kavramlar: new Set()
+    },
 
     // Modül 1: Beyit Kütüphanesi
     beyitFilters: {
@@ -55,7 +62,8 @@
       category: 'all',
       speaker: 'all',
       viewMode: 'all',
-      babFilter: null
+      babFilter: null,
+      onlyFavs: false
     },
     beyitVisibleCount: PAGE_SIZE,
     currentWisdom: null,
@@ -63,7 +71,8 @@
     // Modül 2: Kavram Sözlüğü
     kavramFilters: {
       query: '',
-      domain: 'all'
+      domain: 'all',
+      onlyFavs: false
     },
 
     // Modül 3: 85 Bab Atlası
@@ -80,7 +89,13 @@
       brokenRingStep: null
     },
 
-    // Modül 5: Bilgelik Sınavı
+    // Modül 5: Büyük Münazaralar
+    munazara: {
+      activeId: null,
+      langMode: 'all'
+    },
+
+    // Modül 7: Bilgelik Sınavı
     quiz: {
       questions: [],
       currentIndex: 0,
@@ -269,6 +284,12 @@
       ? raw.karakterler.secondary_characters
       : [];
 
+    const munazaraItems = Array.isArray(raw?.munazaralar?.items)
+      ? raw.munazaralar.items
+      : Array.isArray(raw?.munazaralar)
+        ? raw.munazaralar
+        : [];
+
     return {
       beyitler: beyitItems,
       kavramlar: kavramItems,
@@ -277,8 +298,46 @@
         pillars,
         adalet_dairesi: adaletDairesi,
         secondary_characters: secondaryCharacters
-      }
+      },
+      munazaralar: munazaraItems
     };
+  }
+
+  function loadFavorites() {
+    try {
+      const raw = localStorage.getItem(FAV_STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (Array.isArray(parsed?.beyitler)) {
+        state.favorites.beyitler = new Set(parsed.beyitler.map(String));
+      }
+      if (Array.isArray(parsed?.kavramlar)) {
+        state.favorites.kavramlar = new Set(parsed.kavramlar.map(String));
+      }
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function saveFavorites() {
+    try {
+      localStorage.setItem(
+        FAV_STORAGE_KEY,
+        JSON.stringify({
+          beyitler: [...state.favorites.beyitler],
+          kavramlar: [...state.favorites.kavramlar]
+        })
+      );
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function updateFavoriteBadges() {
+    const bCount = document.getElementById('beyit-fav-count');
+    const kCount = document.getElementById('kavram-fav-count');
+    if (bCount) bCount.textContent = String(state.favorites.beyitler.size);
+    if (kCount) kCount.textContent = String(state.favorites.kavramlar.size);
   }
 
   async function fetchJsonStrict(path) {
@@ -300,13 +359,14 @@
     }
 
     try {
-      const [beyitler, kavramlar, bablar, karakterler] = await Promise.all([
+      const [beyitler, kavramlar, bablar, karakterler, munazaralar] = await Promise.all([
         fetchJsonStrict('../data/beyitler.json'),
         fetchJsonStrict('../data/kavramlar.json'),
         fetchJsonStrict('../data/bablar.json'),
-        fetchJsonStrict('../data/karakterler.json')
+        fetchJsonStrict('../data/karakterler.json'),
+        fetchJsonStrict('../data/munazaralar.json').catch(() => ({ items: [] }))
       ]);
-      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler });
+      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler, munazaralar });
       onDataReady();
     } catch (err) {
       console.error('Veri yükleme hatası:', err);
@@ -323,29 +383,34 @@
   }
 
   function onDataReady() {
+    updateFavoriteBadges();
     renderHeaderStats();
     initBeyitModule();
     initKavramModule();
     initBabModule();
     initSimModule();
+    initMunazaraModule();
+    initAnalyticsModule();
     buildQuiz();
   }
 
   function renderHeaderStats() {
     const statsEl = document.getElementById('corpus-stats');
     if (!statsEl) return;
-    const { beyitler, kavramlar, bablar } = state.data;
+    const { beyitler, kavramlar, bablar, munazaralar } = state.data;
     statsEl.innerHTML = `
       <span class="stat-pill">${beyitler.length} Beyit</span>
       <span class="stat-pill">${kavramlar.length} Kavram</span>
       <span class="stat-pill">${bablar.items.length} Bab</span>
+      ${munazaralar.length ? `<span class="stat-pill">${munazaralar.length} Münazara</span>` : ''}
     `;
   }
 
   // =========================================================================
-  // Sekme (Tab) Geçişleri
+  // Sekme (Tab) Geçişleri & URL Hash Derin Bağlantı
   // =========================================================================
-  function switchTab(tabKey) {
+  function switchTab(tabKey, pushHash = true) {
+    if (!VALID_TABS.includes(tabKey)) return;
     state.activeTab = tabKey;
     document.querySelectorAll('.tab-btn').forEach((btn) => {
       const isTarget = btn.dataset.tab === tabKey;
@@ -361,6 +426,13 @@
         panel.setAttribute('hidden', '');
       }
     });
+    if (pushHash && window.location.hash !== `#${tabKey}`) {
+      try {
+        history.replaceState(null, '', `#${tabKey}`);
+      } catch (_) {
+        // ignore history restrictions
+      }
+    }
   }
 
   function initTabs() {
@@ -368,6 +440,18 @@
       btn.addEventListener('click', () => {
         switchTab(btn.dataset.tab);
       });
+    });
+
+    const initialHash = window.location.hash.replace(/^#/, '').trim();
+    if (VALID_TABS.includes(initialHash)) {
+      switchTab(initialHash, false);
+    }
+
+    window.addEventListener('hashchange', () => {
+      const target = window.location.hash.replace(/^#/, '').trim();
+      if (VALID_TABS.includes(target) && target !== state.activeTab) {
+        switchTab(target, false);
+      }
     });
   }
 
@@ -485,10 +569,11 @@
   }
 
   function getFilteredBeyitler() {
-    const { query, category, speaker, babFilter } = state.beyitFilters;
+    const { query, category, speaker, babFilter, onlyFavs } = state.beyitFilters;
     const q = norm(query.trim());
 
     return state.data.beyitler.filter((b) => {
+      if (onlyFavs && !state.favorites.beyitler.has(String(b.id ?? b.beyit_no))) return false;
       if (category !== 'all' && b.category !== category) return false;
       if (speaker !== 'all' && b.speaker !== speaker) return false;
       if (babFilter !== null && Number(b.bab) !== Number(babFilter)) return false;
@@ -539,6 +624,8 @@
 
     grid.innerHTML = visible.map((b) => {
       const tags = toArray(b.tags);
+      const bKey = String(b.id ?? b.beyit_no);
+      const isFav = state.favorites.beyitler.has(bKey);
       return `
         <article class="card beyit-card">
           <div class="beyit-card-head">
@@ -580,9 +667,14 @@
             <div class="tag-list">
               ${tags.map((t) => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('')}
             </div>
-            <button type="button" class="btn btn-outline btn-sm copy-beyit-btn" data-beyit-id="${escapeHtml(b.id ?? b.beyit_no)}">
-              Kopyala
-            </button>
+            <div class="card-actions-inline">
+              <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" data-fav-beyit="${escapeHtml(bKey)}" aria-pressed="${isFav ? 'true' : 'false'}" title="${isFav ? 'Favorilerden çıkar' : 'Favorilere ekle'}">
+                ${isFav ? '★' : '☆'}
+              </button>
+              <button type="button" class="btn btn-outline btn-sm copy-beyit-btn" data-beyit-id="${escapeHtml(bKey)}">
+                Kopyala
+              </button>
+            </div>
           </div>
         </article>
       `;
@@ -662,16 +754,68 @@
           category: 'all',
           speaker: 'all',
           viewMode: 'all',
-          babFilter: null
+          babFilter: null,
+          onlyFavs: false
         };
         state.beyitVisibleCount = PAGE_SIZE;
         if (searchEl) searchEl.value = '';
         if (catEl) catEl.value = 'all';
         if (spkEl) spkEl.value = 'all';
+        const favToggle = document.getElementById('beyit-fav-toggle');
+        if (favToggle) {
+          favToggle.classList.remove('is-active');
+          favToggle.setAttribute('aria-pressed', 'false');
+        }
         document.querySelectorAll('[data-view-mode]').forEach((b) => {
           b.classList.toggle('is-active', b.dataset.viewMode === 'all');
         });
         renderBeyitGrid();
+      });
+    }
+
+    const favToggleBtn = document.getElementById('beyit-fav-toggle');
+    if (favToggleBtn && !favToggleBtn.dataset.bound) {
+      favToggleBtn.dataset.bound = '1';
+      favToggleBtn.addEventListener('click', () => {
+        state.beyitFilters.onlyFavs = !state.beyitFilters.onlyFavs;
+        favToggleBtn.classList.toggle('is-active', state.beyitFilters.onlyFavs);
+        favToggleBtn.setAttribute('aria-pressed', state.beyitFilters.onlyFavs ? 'true' : 'false');
+        state.beyitVisibleCount = PAGE_SIZE;
+        renderBeyitGrid();
+      });
+    }
+
+    const exportBtn = document.getElementById('beyit-export-btn');
+    if (exportBtn && !exportBtn.dataset.bound) {
+      exportBtn.dataset.bound = '1';
+      exportBtn.addEventListener('click', () => {
+        const list = getFilteredBeyitler();
+        if (!list.length) {
+          showToast('Dışa aktarılacak beyit bulunamadı.');
+          return;
+        }
+        const mdLines = [
+          `# Kutadgu Bilig Çalışma Defteri (${list.length} Beyit)`,
+          ''
+        ];
+        list.forEach((b) => {
+          mdLines.push(`## Beyit ${b.beyit_no ?? b.id}${b.speaker ? ` — ${b.speaker}` : ''}`);
+          if (b.karahanlica) mdLines.push(`> *${String(b.karahanlica).replace(/\n/g, ' / ')}*`);
+          if (b.turkce) mdLines.push(`- **Türkçe:** ${b.turkce}`);
+          if (b.english) mdLines.push(`- **English:** ${b.english}`);
+          if (b.commentary) mdLines.push(`- **Yorum:** ${b.commentary}`);
+          mdLines.push('');
+        });
+        const blob = new Blob([mdLines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = state.beyitFilters.onlyFavs ? 'kutadgu-favorilerim.md' : 'kutadgu-beyit-seckisi.md';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast(`${list.length} beyit Markdown olarak indirildi.`);
       });
     }
 
@@ -708,6 +852,21 @@
     if (grid && !grid.dataset.bound) {
       grid.dataset.bound = '1';
       grid.addEventListener('click', (e) => {
+        const favBtn = e.target.closest('[data-fav-beyit]');
+        if (favBtn) {
+          const key = favBtn.dataset.favBeyit;
+          if (state.favorites.beyitler.has(key)) {
+            state.favorites.beyitler.delete(key);
+            showToast('Beyit favorilerden çıkarıldı.');
+          } else {
+            state.favorites.beyitler.add(key);
+            showToast('Beyit favorilere eklendi.');
+          }
+          saveFavorites();
+          updateFavoriteBadges();
+          renderBeyitGrid();
+          return;
+        }
         const btn = e.target.closest('.copy-beyit-btn');
         if (!btn) return;
         const targetId = btn.dataset.beyitId;
@@ -758,8 +917,10 @@
 
     const q = norm(state.kavramFilters.query.trim());
     const dom = state.kavramFilters.domain;
+    const onlyFavs = state.kavramFilters.onlyFavs;
 
     const filtered = state.data.kavramlar.filter((k) => {
+      if (onlyFavs && !state.favorites.kavramlar.has(String(k.id ?? k.term))) return false;
       if (dom !== 'all' && (k.domain || 'genel') !== dom) return false;
       if (!q) return true;
       const variants = toArray(k.variants).join(' ');
@@ -789,6 +950,8 @@
       const pairStr = formatPair(k.pair);
       const pairTerm = extractPairTerm(k.pair);
       const relChars = toArray(k.related_character);
+      const kKey = String(k.id ?? k.term);
+      const isFav = state.favorites.kavramlar.has(kKey);
 
       return `
         <article class="card kavram-card">
@@ -797,7 +960,12 @@
               <h3 class="kavram-term">${escapeHtml(k.term)}</h3>
               ${variants.length ? `<p class="kavram-variants">Varyantlar: ${escapeHtml(variants.join(', '))}</p>` : ''}
             </div>
-            <span class="badge">${escapeHtml(k.domain_label || k.domain || 'Genel')}</span>
+            <div class="card-actions-inline">
+              <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" data-fav-kavram="${escapeHtml(kKey)}" aria-pressed="${isFav ? 'true' : 'false'}" title="${isFav ? 'Favorilerden çıkar' : 'Favorilere ekle'}">
+                ${isFav ? '★' : '☆'}
+              </button>
+              <span class="badge">${escapeHtml(k.domain_label || k.domain || 'Genel')}</span>
+            </div>
           </div>
 
           <div class="kavram-meanings">
@@ -854,9 +1022,25 @@
     if (resetEl && !resetEl.dataset.bound) {
       resetEl.dataset.bound = '1';
       resetEl.addEventListener('click', () => {
-        state.kavramFilters = { query: '', domain: 'all' };
+        state.kavramFilters = { query: '', domain: 'all', onlyFavs: false };
         if (searchEl) searchEl.value = '';
+        const kFavToggle = document.getElementById('kavram-fav-toggle');
+        if (kFavToggle) {
+          kFavToggle.classList.remove('is-active');
+          kFavToggle.setAttribute('aria-pressed', 'false');
+        }
         renderKavramDomains();
+        renderKavramGrid();
+      });
+    }
+
+    const kFavToggleBtn = document.getElementById('kavram-fav-toggle');
+    if (kFavToggleBtn && !kFavToggleBtn.dataset.bound) {
+      kFavToggleBtn.dataset.bound = '1';
+      kFavToggleBtn.addEventListener('click', () => {
+        state.kavramFilters.onlyFavs = !state.kavramFilters.onlyFavs;
+        kFavToggleBtn.classList.toggle('is-active', state.kavramFilters.onlyFavs);
+        kFavToggleBtn.setAttribute('aria-pressed', state.kavramFilters.onlyFavs ? 'true' : 'false');
         renderKavramGrid();
       });
     }
@@ -864,11 +1048,27 @@
     if (grid && !grid.dataset.bound) {
       grid.dataset.bound = '1';
       grid.addEventListener('click', (e) => {
+        const favBtn = e.target.closest('[data-fav-kavram]');
+        if (favBtn) {
+          const key = favBtn.dataset.favKavram;
+          if (state.favorites.kavramlar.has(key)) {
+            state.favorites.kavramlar.delete(key);
+            showToast('Kavram favorilerden çıkarıldı.');
+          } else {
+            state.favorites.kavramlar.add(key);
+            showToast('Kavram favorilere eklendi.');
+          }
+          saveFavorites();
+          updateFavoriteBadges();
+          renderKavramGrid();
+          return;
+        }
         const btn = e.target.closest('.kavram-pair-jump');
         if (!btn) return;
         const term = btn.dataset.pairTerm || '';
         if (!term) return;
         state.kavramFilters.domain = 'all';
+        state.kavramFilters.onlyFavs = false;
         state.kavramFilters.query = term;
         if (searchEl) searchEl.value = term;
         renderKavramDomains();
@@ -1631,12 +1831,449 @@
   }
 
   // =========================================================================
+  // MODÜL V: BÜYÜK MÜNAZARALAR (DRAMATİK DİYALOG TİYATROSU)
+  // =========================================================================
+  const SPEAKER_COLORS = {
+    'kun-togdi': '#f59e0b',
+    'ay-toldi': '#38bdf8',
+    'ogdulmis': '#10b981',
+    'odgurmis': '#a78bfa'
+  };
+
+  function renderMunazaraSelector() {
+    const container = document.getElementById('munazara-selector');
+    if (!container) return;
+    const list = state.data.munazaralar;
+    if (!list.length) {
+      container.innerHTML = '<span class="muted-small">Münazara verisi bulunamadı.</span>';
+      return;
+    }
+    if (!state.munazara.activeId) {
+      state.munazara.activeId = list[0].id;
+    }
+    container.innerHTML = list.map((m) => {
+      const active = m.id === state.munazara.activeId ? 'is-active' : '';
+      return `
+        <button type="button" class="pill-btn ${active}" data-mun-id="${escapeHtml(m.id)}">
+          Sahne ${escapeHtml(m.scene_no)}: ${escapeHtml(m.participants.join(' ↔ '))}
+        </button>
+      `;
+    }).join('');
+  }
+
+  function renderMunazaraStage() {
+    const stage = document.getElementById('munazara-stage');
+    if (!stage) return;
+    const scene = state.data.munazaralar.find((m) => m.id === state.munazara.activeId) || state.data.munazaralar[0];
+    if (!scene) {
+      stage.innerHTML = '<div class="empty-state">Münazara sahneleri henüz yüklenmedi.</div>';
+      return;
+    }
+
+    const mode = state.munazara.langMode;
+    const showKar = mode === 'all' || mode === 'kar-tr';
+    const showTr = mode === 'all' || mode === 'kar-tr' || mode === 'tr-en';
+    const showEn = mode === 'all' || mode === 'tr-en';
+
+    const firstSpeakerId = scene.turns?.[0]?.speaker_id || '';
+
+    stage.innerHTML = `
+      <article class="card-ornate munazara-header-card">
+        <div class="munazara-meta-row">
+          <span class="beyit-no-badge">Sahne ${escapeHtml(scene.scene_no)}</span>
+          <span class="badge">${escapeHtml(scene.bab_range || '')}</span>
+          ${(scene.participants || []).map((p) => `<span class="badge badge-lapis">${escapeHtml(p)}</span>`).join('')}
+        </div>
+        <h3 style="margin: 0.25rem 0 0;">${escapeHtml(scene.title)}</h3>
+        ${scene.subtitle ? `<p class="muted" style="margin: 0;">${escapeHtml(scene.subtitle)}</p>` : ''}
+        ${scene.setting ? `<p style="margin: 0.25rem 0 0;">${escapeHtml(scene.setting)}</p>` : ''}
+        ${(scene.concepts || []).length ? `
+          <div class="munazara-meta-row" style="margin-top: 0.35rem;">
+            <span class="muted-small">Anahtar Kavramlar:</span>
+            ${scene.concepts.map((c) => `<button type="button" class="pill-btn mun-concept-jump" data-concept="${escapeHtml(c)}">${escapeHtml(c)}</button>`).join('')}
+          </div>
+        ` : ''}
+      </article>
+
+      <div class="munazara-turns">
+        ${(scene.turns || []).map((t) => {
+          const accent = SPEAKER_COLORS[t.speaker_id] || '#d4af37';
+          const isRight = t.speaker_id && t.speaker_id !== firstSpeakerId;
+          return `
+            <article class="dialogue-turn ${isRight ? 'turn-right' : ''}" style="--turn-accent: ${accent}">
+              <div class="dialogue-turn-head">
+                <span class="dialogue-speaker">
+                  <span class="speaker-dot"></span>
+                  ${escapeHtml(t.speaker)}
+                  ${t.role ? `<span class="muted-small" style="font-weight: 400;">— ${escapeHtml(t.role)}</span>` : ''}
+                </span>
+                ${t.ref ? `<span class="badge">${escapeHtml(t.ref)}</span>` : ''}
+              </div>
+              <div class="beyit-texts">
+                ${showKar && t.karahanlica ? `
+                  <div class="lang-block">
+                    <span class="lang-label">Karahanlıca</span>
+                    <p class="verse-text verse-karahanli">${escapeHtml(t.karahanlica)}</p>
+                  </div>` : ''}
+                ${showTr && t.turkce ? `
+                  <div class="lang-block">
+                    <span class="lang-label">Türkçe</span>
+                    <p class="verse-text verse-turkce">${escapeHtml(t.turkce)}</p>
+                  </div>` : ''}
+                ${showEn && t.english ? `
+                  <div class="lang-block">
+                    <span class="lang-label">English</span>
+                    <p class="verse-text verse-english">${escapeHtml(t.english)}</p>
+                  </div>` : ''}
+              </div>
+            </article>
+          `;
+        }).join('')}
+      </div>
+
+      ${scene.synthesis ? `
+        <article class="munazara-synthesis">
+          <h4>Felsefi Sentez</h4>
+          <p style="margin: 0;">${escapeHtml(scene.synthesis)}</p>
+        </article>
+      ` : ''}
+    `;
+  }
+
+  function initMunazaraModule() {
+    renderMunazaraSelector();
+    renderMunazaraStage();
+
+    const selector = document.getElementById('munazara-selector');
+    if (selector && !selector.dataset.bound) {
+      selector.dataset.bound = '1';
+      selector.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-mun-id]');
+        if (!btn) return;
+        state.munazara.activeId = btn.dataset.munId;
+        renderMunazaraSelector();
+        renderMunazaraStage();
+      });
+    }
+
+    const langSwitch = document.getElementById('munazara-lang-switch');
+    if (langSwitch && !langSwitch.dataset.bound) {
+      langSwitch.dataset.bound = '1';
+      langSwitch.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-mun-lang]');
+        if (!btn) return;
+        state.munazara.langMode = btn.dataset.munLang;
+        langSwitch.querySelectorAll('[data-mun-lang]').forEach((b) => {
+          b.classList.toggle('is-active', b === btn);
+        });
+        renderMunazaraStage();
+      });
+    }
+
+    const stage = document.getElementById('munazara-stage');
+    if (stage && !stage.dataset.bound) {
+      stage.dataset.bound = '1';
+      stage.addEventListener('click', (e) => {
+        const chip = e.target.closest('.mun-concept-jump');
+        if (!chip) return;
+        const term = chip.dataset.concept || '';
+        state.kavramFilters = { query: term, domain: 'all', onlyFavs: false };
+        const kSearch = document.getElementById('kavram-search');
+        if (kSearch) kSearch.value = term;
+        renderKavramDomains();
+        renderKavramGrid();
+        switchTab('kavramlar');
+      });
+    }
+  }
+
+  // =========================================================================
+  // MODÜL VI: KÜLLİYAT ANALİTİK & MÜTEKARİB ARUZ LABORATUVARI
+  // =========================================================================
+  const ARUZ_VOWELS = new Set('aeıioöuüâîûAEIİOÖUÜÂÎÛ');
+  const ARUZ_LONG = new Set('âîûÂÎÛ');
+  const MUTEKARIB_TEMPLATE = ['.', '-', '-', '.', '-', '-', '.', '-', '-', '.', '-'];
+  const ARUZ_FEET_NAMES = ["fe'ûlün", "fe'ûlün", "fe'ûlün", "fe'ûl"];
+  const ARUZ_PRESET_LINES = [
+    'Bilig birle tengizke kirmek kerek',
+    'İlig tutguka köp er at sü kerek',
+    'Karanğku tüni ol ukuş bir yula',
+    'Kılıç el alır hem yagını basar',
+    'Keçer bu ajun barça konuk turur'
+  ];
+
+  function syllabifyWord(word) {
+    const clean = word.replace(/[^A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû]/g, '');
+    if (!clean) return [];
+    const vPos = [];
+    for (let i = 0; i < clean.length; i += 1) {
+      if (ARUZ_VOWELS.has(clean[i])) vPos.push(i);
+    }
+    if (vPos.length <= 1) return [clean];
+
+    const out = [];
+    let start = 0;
+    for (let i = 0; i < vPos.length - 1; i += 1) {
+      const v1 = vPos[i];
+      const v2 = vPos[i + 1];
+      const between = v2 - v1 - 1;
+      let cut;
+      if (between === 0) cut = v2;
+      else if (between === 1) cut = v1 + 1;
+      else cut = v2 - 1;
+      out.push(clean.slice(start, cut));
+      start = cut;
+    }
+    out.push(clean.slice(start));
+    return out.filter(Boolean);
+  }
+
+  function analyzeAruz(line) {
+    const words = String(line || '').trim().split(/\s+/).filter(Boolean);
+    const syllables = [];
+    const pattern = [];
+    words.forEach((w) => {
+      syllabifyWord(w).forEach((syl) => {
+        syllables.push(syl);
+        const endsVowel = ARUZ_VOWELS.has(syl[syl.length - 1]);
+        const hasLong = [...syl].some((c) => ARUZ_LONG.has(c));
+        pattern.push(hasLong || !endsVowel ? '-' : '.');
+      });
+    });
+    if (pattern.length) pattern[pattern.length - 1] = '-';
+
+    const cmpLen = Math.min(pattern.length, MUTEKARIB_TEMPLATE.length);
+    let hits = 0;
+    for (let i = 0; i < cmpLen; i += 1) {
+      if (pattern[i] === MUTEKARIB_TEMPLATE[i]) hits += 1;
+    }
+    const denom = Math.max(pattern.length, MUTEKARIB_TEMPLATE.length, 1);
+    const score = Math.round((hits / denom) * 1000) / 10;
+    return { syllables, pattern, score };
+  }
+
+  function renderAruzOutput(line) {
+    const outEl = document.getElementById('aruz-output');
+    if (!outEl) return;
+    if (!String(line || '').trim()) {
+      outEl.innerHTML = '<p class="muted-small">Çözümlemek için yukarıya bir Karahanlıca veya Türkçe dize yazın.</p>';
+      return;
+    }
+
+    const { syllables, pattern, score } = analyzeAruz(line);
+    const groups = [];
+    for (let g = 0; g < Math.max(4, Math.ceil(syllables.length / 3)); g += 1) {
+      const start = g * 3;
+      const chunk = syllables.slice(start, start + 3);
+      if (!chunk.length) break;
+      const footName = ARUZ_FEET_NAMES[g] || 'ek';
+      const cardsHtml = chunk.map((syl, idx) => {
+        const absIdx = start + idx;
+        const mark = pattern[absIdx];
+        const expected = MUTEKARIB_TEMPLATE[absIdx];
+        const cls = expected ? (mark === expected ? 'is-match' : 'is-mismatch') : '';
+        return `
+          <div class="aruz-syl-card ${cls}" title="Beklenen: ${expected === '.' ? 'Açık (•)' : expected === '-' ? 'Kapalı (–)' : 'Fazla hece'}">
+            <span class="aruz-syl-text">${escapeHtml(syl)}</span>
+            <span class="aruz-syl-mark">${mark === '.' ? '•' : '–'}</span>
+          </div>
+        `;
+      }).join('');
+      groups.push(`
+        <div>
+          <div class="aruz-foot-group">${cardsHtml}</div>
+          <div class="aruz-foot-label">${escapeHtml(footName)}</div>
+        </div>
+      `);
+    }
+
+    outEl.innerHTML = `
+      <div class="aruz-summary-bar">
+        <span><strong>${syllables.length} hece</strong> (Mütekarib ideal: 11 hece)</span>
+        <span class="aruz-score-pill">Mütekarib Uyumu: %${score}</span>
+      </div>
+      <div class="aruz-syllables-grid">${groups.join('')}</div>
+    `;
+  }
+
+  function renderAnalyticsCharts() {
+    const grid = document.getElementById('analytics-grid');
+    if (!grid) return;
+
+    const countBy = (items, keyFn, labelFn) => {
+      const map = new Map();
+      items.forEach((it) => {
+        const k = keyFn(it);
+        if (!k) return;
+        const prev = map.get(k) || { key: k, label: labelFn(it), count: 0 };
+        prev.count += 1;
+        map.set(k, prev);
+      });
+      return [...map.values()].sort((a, b) => b.count - a.count);
+    };
+
+    const catStats = countBy(state.data.beyitler, (b) => b.category || 'diger', (b) => b.category_label || b.category || 'Diğer');
+    const spkStats = countBy(state.data.beyitler, (b) => b.speaker || 'Anonim', (b) => b.speaker || 'Anonim').slice(0, 8);
+    const domStats = countBy(state.data.kavramlar, (k) => k.domain || 'genel', (k) => k.domain_label || k.domain || 'Genel');
+    const actMap = new Map((state.data.bablar.acts || []).map((a) => [a.id, a.title]));
+    const actStats = countBy(state.data.bablar.items, (b) => b.act_id || 'diger', (b) => (actMap.get(b.act_id) || b.act_id).split(':')[0]);
+
+    const buildChartCard = (title, subtitle, rows, actionType) => {
+      const max = Math.max(...rows.map((r) => r.count), 1);
+      return `
+        <article class="card analytics-card">
+          <div>
+            <h3 style="margin: 0;">${escapeHtml(title)}</h3>
+            <p class="muted-small" style="margin: 0.2rem 0 0;">${escapeHtml(subtitle)}</p>
+          </div>
+          <div class="bar-chart">
+            ${rows.map((r) => `
+              <button type="button" class="bar-row" data-chart-action="${actionType}" data-chart-key="${escapeHtml(r.key)}" title="${escapeHtml(r.label)} (${r.count}) — filtrelemek için tıklayın">
+                <span class="bar-label">${escapeHtml(r.label)}</span>
+                <span class="bar-track"><span class="bar-fill" style="width: ${Math.round((r.count / max) * 100)}%"></span></span>
+                <span class="bar-value">${r.count}</span>
+              </button>
+            `).join('')}
+          </div>
+        </article>
+      `;
+    };
+
+    grid.innerHTML = [
+      buildChartCard('Beyit Kategorileri Dağılımı', 'İlgili kategoriye gitmek için bir çubuğa tıklayın', catStats, 'beyit-cat'),
+      buildChartCard('Konuşmacı Bazlı Beyitler', 'Karakterin beyitlerini filtrelemek için tıklayın', spkStats, 'beyit-spk'),
+      buildChartCard('Kavram Sözlüğü Alanları', 'Alan filtresiyle sözlüğe geçmek için tıklayın', domStats, 'kavram-dom'),
+      buildChartCard('5 Anlatı Perdesi (88 Bölüm)', 'Perdenin bablarını açmak için tıklayın', actStats, 'bab-act')
+    ].join('');
+  }
+
+  function initAnalyticsModule() {
+    const presetsEl = document.getElementById('aruz-presets');
+    const inputEl = document.getElementById('aruz-input');
+    const randBtn = document.getElementById('aruz-random-btn');
+    const grid = document.getElementById('analytics-grid');
+
+    if (presetsEl && !presetsEl.dataset.bound) {
+      presetsEl.dataset.bound = '1';
+      presetsEl.innerHTML = ARUZ_PRESET_LINES.map((line) => (
+        `<button type="button" class="pill-btn aruz-preset-btn" data-line="${escapeHtml(line)}">${escapeHtml(line)}</button>`
+      )).join('');
+      presetsEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.aruz-preset-btn');
+        if (!btn || !inputEl) return;
+        inputEl.value = btn.dataset.line;
+        renderAruzOutput(inputEl.value);
+      });
+    }
+
+    if (inputEl && !inputEl.dataset.bound) {
+      inputEl.dataset.bound = '1';
+      inputEl.addEventListener('input', () => renderAruzOutput(inputEl.value));
+    }
+
+    if (randBtn && !randBtn.dataset.bound) {
+      randBtn.dataset.bound = '1';
+      randBtn.addEventListener('click', () => {
+        const pool = state.data.beyitler.filter((b) => b.karahanlica);
+        if (!pool.length || !inputEl) return;
+        const chosen = pool[Math.floor(Math.random() * pool.length)];
+        const firstLine = String(chosen.karahanlica).split('\n')[0].trim();
+        inputEl.value = firstLine;
+        renderAruzOutput(firstLine);
+      });
+    }
+
+    if (grid && !grid.dataset.bound) {
+      grid.dataset.bound = '1';
+      grid.addEventListener('click', (e) => {
+        const row = e.target.closest('[data-chart-action]');
+        if (!row) return;
+        const action = row.dataset.chartAction;
+        const key = row.dataset.chartKey;
+
+        if (action === 'beyit-cat') {
+          state.beyitFilters.category = key;
+          const catEl = document.getElementById('beyit-category');
+          if (catEl) catEl.value = key;
+          renderBeyitGrid();
+          switchTab('beyitler');
+        } else if (action === 'beyit-spk') {
+          state.beyitFilters.speaker = key;
+          const spkEl = document.getElementById('beyit-speaker');
+          if (spkEl) spkEl.value = key;
+          renderBeyitGrid();
+          switchTab('beyitler');
+        } else if (action === 'kavram-dom') {
+          state.kavramFilters.domain = key;
+          renderKavramDomains();
+          renderKavramGrid();
+          switchTab('kavramlar');
+        } else if (action === 'bab-act') {
+          state.babFilters.actId = key;
+          renderBabActs();
+          renderBabGrid();
+          switchTab('bablar');
+        }
+      });
+    }
+
+    if (inputEl) renderAruzOutput(inputEl.value);
+    renderAnalyticsCharts();
+  }
+
+  // =========================================================================
+  // Klavye Kısayolları
+  // =========================================================================
+  function initKeyboardShortcuts() {
+    document.addEventListener('keydown', (e) => {
+      const tag = (document.activeElement?.tagName || '').toLowerCase();
+      const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select';
+
+      if (e.key === 'Escape' && isTyping) {
+        document.activeElement.blur();
+        return;
+      }
+
+      if (isTyping || e.ctrlKey || e.metaKey || e.altKey) return;
+
+      if (e.key === '/') {
+        const searchMap = {
+          beyitler: 'beyit-search',
+          kavramlar: 'kavram-search',
+          bablar: 'bab-search',
+          analitik: 'aruz-input'
+        };
+        const targetId = searchMap[state.activeTab];
+        const el = targetId ? document.getElementById(targetId) : null;
+        if (el) {
+          e.preventDefault();
+          el.focus();
+        }
+        return;
+      }
+
+      if (e.key === 't' || e.key === 'T') {
+        const toggleBtn = document.getElementById('theme-toggle');
+        if (toggleBtn) toggleBtn.click();
+        return;
+      }
+
+      const num = Number(e.key);
+      if (num >= 1 && num <= VALID_TABS.length) {
+        switchTab(VALID_TABS[num - 1]);
+      }
+    });
+  }
+
+  // =========================================================================
   // Başlatma
   // =========================================================================
   function init() {
+    loadFavorites();
     initTheme();
     initTabs();
     initQuizEvents();
+    initKeyboardShortcuts();
 
     const retryBtn = document.getElementById('retry-load-btn');
     if (retryBtn) {

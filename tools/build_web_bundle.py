@@ -17,6 +17,10 @@ DATA_FILES = (
     ("karakterler", "karakterler.json"),
 )
 
+OPTIONAL_DATA_FILES = (
+    ("munazaralar", "munazaralar.json"),
+)
+
 
 def configure_stdio() -> None:
     """Windows konsollarında UTF-8 çıktısını güvenli hâle getirir."""
@@ -51,6 +55,12 @@ def build_bundle(
         raise FileNotFoundError(
             f"Eksik veri dosyaları nedeniyle web paketi oluşturulamadı: {missing_str}"
         )
+
+    for key, filename in OPTIONAL_DATA_FILES:
+        file_path = data_dir / filename
+        if file_path.is_file():
+            with file_path.open("r", encoding="utf-8") as fh:
+                bundle[key] = json.load(fh)
 
     out_file.parent.mkdir(parents=True, exist_ok=True)
     serialized = json.dumps(bundle, ensure_ascii=False, indent=None)

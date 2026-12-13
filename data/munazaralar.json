@@ -1,0 +1,285 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Büyük Diyalog ve Münazara Sahneleri",
+    "edition_basis": "Reşit Rahmeti Arat",
+    "count": 5,
+    "version": "1.0.0"
+  },
+  "items": [
+    {
+      "id": "mun-01",
+      "scene_no": 1,
+      "title": "Kün Togdı ile Ay Toldı'nın İlk Karşılaşması",
+      "subtitle": "Top Metaforu, Üç Ayaklı Taht ve Kut'un Doğası",
+      "bab_range": "Bab 15–18",
+      "act_id": "kut-donemi",
+      "participants": ["Kün Togdı", "Ay Toldı"],
+      "participant_ids": ["kun-togdi", "ay-toldi"],
+      "concepts": ["Törü", "Kut", "Köni", "Ukuş"],
+      "setting": "Hükümdar Kün Togdı, sarayına kabul ettiği Ay Toldı'yı sınamak ister. Ay Toldı altına yuvarlak bir top koyup oturur, yüzünü çevirir ve gözlerini yumar; bu sembolik jest üzerine iktidar ve talih arasındaki ilk büyük sorgulama başlar.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (İlig)",
+          "ref": "Bab 17 — İligin Ay Toldı'ya Sorusu",
+          "karahanlica": "Neçük top üze sen olturdunğ körüp\nYüzüngni çevürdünğ közüngni yumup",
+          "turkce": "Neden bir topun üzerine oturdun; neden yüzünü çevirip gözlerini yumdun?",
+          "english": "Why did you sit upon a rolling ball, turning your face away and closing your eyes?"
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Ay Toldı",
+          "speaker_id": "ay-toldi",
+          "role": "Vezir (Kut Temsilcisi)",
+          "ref": "Bab 18 — Top ve Kut'un Tabiatı",
+          "karahanlica": "Bu top teg turur kör bu kut belgüsi\nKayıp yumalanur turur yok küsi\nKözüm yumdugum ol men körklügmü men\nKörüp tutsa bolmaz bu kutnı bil sen",
+          "turkce": "Bak, bu talihin (kut) nişanı bir top gibidir; kayıp yuvarlanır, bir yerde sabit durmaz. Gözümü yummam da şundandır: ben kime baktığımı seçmem; bil ki bu kut görülüp de zorla elde tutulacak bir şey değildir.",
+          "english": "Behold, fortune (kut) is like this ball: it slips and rolls, never resting in one place. I closed my eyes because fortune does not choose by sight; know that kut cannot be seized by force."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (İlig)",
+          "ref": "Bab 17 — Üç Ayaklı Taht ve Adalet",
+          "karahanlica": "Üç adaklıg neng barça tüz turur\nTört adak bolur erse biri egrür\nSagarım şeker ol mazlumka kelip\nSolumda uragun zalımka berip\nMeninğ katımda oglum yad bir turur\nKöni törü üzre ikisi bir bolur",
+          "turkce": "Üç ayaklı olan her şey doğru ve düz durur; dört ayaklı olursa biri mutlaka eğrilir. Sağ yanımdaki şeker kapıma gelen mazlum içindir; sol yanımdaki acı ot (uragun) zalime verilir. Benim katımda kendi oğlum ile yabancı yolcu birdir; doğru kanun karşısında ikisi de eşittir.",
+          "english": "Whatever stands on three legs stands level and firm; if it has four, one will wobble. The sugar on my right is for the wronged who seek refuge; the bitter herb on my left is for the oppressor. Before just law, my own son and a foreign traveler are equal."
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Ay Toldı",
+          "speaker_id": "ay-toldi",
+          "role": "Vezir (Kut Temsilcisi)",
+          "ref": "Bab 18 — Dolunay ve Akıl Bağı",
+          "karahanlica": "Bu ay birle menzer mening bu kılım\nKalı tolsa eksür körür sen yolım\nBu kut kelse berk tut ukuş birle bag\nUkuşsuz kut ol kör keçe turgu yag",
+          "turkce": "Benim tabiatım tıpkı ay gibidir; dolunay hâline gelince tekrar eksilmeye başlar, görürsün. Bu kut geldiğinde onu akıl (ukuş) bağıyla sıkı tut; akılsızın elindeki ikbal çabuk uçup gider.",
+          "english": "My nature is like the moon: once full, it begins to wane. When fortune arrives, bind it firmly with intellect (ukuş); fortune in foolish hands swiftly vanishes."
+        }
+      ],
+      "synthesis": "Hareketli talih (top/dolunay) ile sabit hukuk (üç ayaklı taht/güneş) karşı karşıya gelir. Devlet yalnız şans ve güçle ayakta kalamaz; kut ancak ayrım yapmayan hukuk (köni törü) ve akıl (ukuş) bağıyla kalıcı düzene dönüşür."
+    },
+    {
+      "id": "mun-02",
+      "scene_no": 2,
+      "title": "Ay Toldı'nın Ölüm Döşeğinde Vasiyeti",
+      "subtitle": "Şahsi Talihin Vefatı ve Kurumsal Aklın Devri",
+      "bab_range": "Bab 19–21",
+      "act_id": "kut-donemi",
+      "participants": ["Ay Toldı", "Ögdülmiş", "Kün Togdı"],
+      "participant_ids": ["ay-toldi", "ogdulmis", "kun-togdi"],
+      "concepts": ["Kut", "Bilig", "Ukuş", "Törü", "Bitig"],
+      "setting": "Zirveye ulaşan Ay Toldı, temsil ettiği dolunay gibi ansızın ağır bir hastalığa yakalanır. Ölüm döşeğinde önce küçük oğlu Ögdülmiş'e bireysel ahlak vasiyeti verir, ardından Kün Togdı'ya siyasi etik mektubu (bitig) yazar.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Ay Toldı",
+          "speaker_id": "ay-toldi",
+          "role": "Vezir (Ölüm Döşeğinde)",
+          "ref": "Beyit 1081 — Bab 19",
+          "karahanlica": "Bu kutka inanma yorır ol keçe\nTüner kün yarur ay tolar hem öçe",
+          "turkce": "Bu talih ve ikbale (kut) güvenme, yürür gider; gün kararır, ay dolar ve sonra yine söner.",
+          "english": "Do not trust in fortune (kut), for it passes away; daylight darkens, and the moon fills only to wane."
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Ay Toldı",
+          "speaker_id": "ay-toldi",
+          "role": "Baba (Ögdülmiş'e Vasiyet)",
+          "ref": "Bab 19 — Oğluna Ahlak Öğüdü",
+          "karahanlica": "Ogul men barır men sen kalgu turur\nBayat emrini tut köngül tüz kılur\nTilig berk tutungıl yavuz sözleme\nYavuz er bile turup iş işlemegil\nUkuş birle sözle bilig birle kıl",
+          "turkce": "Oğul, ben gidiyorum, sen burada kalacaksın; Tanrı'nın emrini tut ve gönlünü doğru kıl. Dilini sıkı tut, kötü söz söyleme; kötü insanlarla düşüp kalkarak iş yapma. Sözünü akılla söyle ve işini bilgiyle gör.",
+          "english": "My son, I am departing while you remain; keep God's command and make your heart upright. Guard your tongue from evil speech, shun wicked company, speak with intellect and act with knowledge."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Oğlu (Geleceğin Veziri)",
+          "ref": "Bab 19 — Ayrılık ve Sorumluluk",
+          "karahanlica": "Ata sen barır sen men yalnguz kalıp\nKalı kılgu men iş biliglig bolup",
+          "turkce": "Baba, sen gidiyorsun ve ben yalnız kalıyorum; senin yokluğunda bilgi ve edeple nasıl yol alacağım?",
+          "english": "Father, you are leaving and I am left alone; how shall I find my way with knowledge in your absence?"
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Ay Toldı",
+          "speaker_id": "ay-toldi",
+          "role": "Vezir (Kün Togdı'ya Vasiyet Mektubu)",
+          "ref": "Bab 21 — İligke Bitig",
+          "karahanlica": "İnanma bu dünyaka küç kılma hîç\nBu ajun keçer ol kalır edgü iş\nTörü tüz yorıtgıl budun bay bolur\nOgulnı sanga kodtum tapugçı bolur",
+          "turkce": "Bu dünyaya güvenip sakın zulüm (küç) etme; dünya geçicidir, geriye yalnız iyi iş kalır. Doğru kanunu yürüt ki halk zenginleşsin; oğlum Ögdülmiş'i de sana emanet ettim, sana sadık bir hizmetkâr (tapugçı) olacaktır.",
+          "english": "Never trust this fleeting world and commit no tyranny; only righteous deeds endure. Uphold just law so the people prosper; I entrust my son Ögdülmiş to your faithful service."
+        }
+      ],
+      "synthesis": "Şahsi talih (Ay Toldı) ölümlüdür; devletin sürekliliği, ikbalin yerini eğitimli kurumsal akla (Ögdülmiş) ve yazılı hukuki mirasa (bitig) bırakmasına bağlıdır. Vasiyet, özel erdem ile kamusal adaleti tek çizgide birleştirir."
+    },
+    {
+      "id": "mun-03",
+      "scene_no": 3,
+      "title": "Kün Togdı ile Ögdülmiş'in Devlet Yönetimi Sohbeti",
+      "subtitle": "Adalet Dairesi, Kılıç–Kalem Dengesi ve Halk Hakları",
+      "bab_range": "Bab 22–38",
+      "act_id": "devlet-teskilati",
+      "participants": ["Kün Togdı", "Ögdülmiş"],
+      "participant_ids": ["kun-togdi", "ogdulmis"],
+      "concepts": ["Törü", "Budun", "Tavar", "Sü", "Buyruk"],
+      "setting": "Vezirliğe yükselen Ögdülmiş, hükümdar Kün Togdı'nın soruları üzerine ideal devletin ekonomi politiğini, bürokrasi mimarisini, kılıç–kalem iş bölümünü ve hükümdar ile halk arasındaki karşılıklı hakları sistemli biçimde ortaya koyar.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (İlig)",
+          "ref": "Bab 22 / 30 — Devletin Bekası Sorusu",
+          "karahanlica": "Ayıttı ilig emdi aydı sözüg\nNeçük tutgu beglik köni kıl tüzüg",
+          "turkce": "Hükümdar sordu ve sözü açtı: Beylik ve devlet nasıl elde tutulur, düzen nasıl doğru ve adil kılınır?",
+          "english": "The sovereign asked and opened discourse: How is sovereignty preserved and righteous order maintained?"
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl ve Bilgi)",
+          "ref": "Beyit 2057–2060 — Adalet Dairesi",
+          "karahanlica": "İlig tutguka köp er at sü kerek\nBu sü tutguka köp tavar ne kerek\nBu neng alguka bay kerek bu budun\nBudun baylıkınga törü tüz kodun\nBulardan birisi kalı olsa kem\nTörti bile kalur beglik erir hem",
+          "turkce": "Memleket tutmak için çok asker ve ordu lazımdır; orduyu beslemek için çok mal gerektir. Bu malı almak için halkın zengin olması şarttır; halkın zenginleşmesi için de adil kanunlar konulmalıdır. Bu dört unsurdan biri ihmal edilirse dördü birden çöker ve beylik eriyip yıkılır.",
+          "english": "To hold a realm requires a great army; to sustain an army requires great wealth; to gain that wealth the people must prosper; for the people to prosper, just law must be established. If any one fails, all four collapse and sovereignty dissolves."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl ve Bilgi)",
+          "ref": "Beyit 2425 — Kılıç ve Kalem Dengesi",
+          "karahanlica": "Kılıç el alır hem yagını basar\nKalem el itür hem hazine yığar",
+          "turkce": "Kılıç memleket fetheder ve düşmanı bastırır; kalem ise memleketi düzene koyar ve hazine toplar.",
+          "english": "The sword conquers lands and subdues the enemy; the pen orders the realm and gathers the treasury."
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Halkın Üç Hakkı)",
+          "ref": "Bab 38 — Karşılıklı Toplumsal Sözleşme",
+          "karahanlica": "Budun hakkı üç ol ilig üstüne\nBiri arıg tutgıl gümüş neng küne\nİkinç tüz törü kıl küç etme hîç\nÜçünç yolnı emn tut yagı keske geç",
+          "turkce": "Halkın hükümdar üzerinde üç hakkı vardır: Birincisi paranın (gümüşün) ayarını temiz tutmak; ikincisi eşit kanun uygulayıp zulüm etmemek; üçüncüsü yolları eşkıyadan temizleyip güvenli kılmaktır.",
+          "english": "The people hold three rights over the ruler: first, keep the silver coinage pure; second, enforce equal law without oppression; third, keep the highways safe from brigands."
+        }
+      ],
+      "synthesis": "Devlet yönetimi ilahi bir keyfiyet değil; para istikrarı, hukuk eşitliği, yol güvenliği, vergi ve liyakat üzerine kurulu iki taraflı bir toplumsal sözleşmedir. Adalet Dairesi ile ekonomi-politik ve kılıç–kalem dengesi tek bir sistem teorisinde birleşir."
+    },
+    {
+      "id": "mun-04",
+      "scene_no": 4,
+      "title": "Ögdülmiş ile Odgurmış'ın Büyük Dünya vs. Uzlet Münazarası",
+      "subtitle": "Toplumsal Hizmet Tezi ile Münzevi Vicdan Antitezinin Sentezi",
+      "bab_range": "Bab 39–50 & 63–67",
+      "act_id": "uzlet-munazarasi",
+      "participants": ["Ögdülmiş", "Odgurmış"],
+      "participant_ids": ["ogdulmis", "odgurmis"],
+      "concepts": ["Akıbet", "Kanaat", "Törü", "Tapug", "Budun"],
+      "setting": "Hükümdar Kün Togdı, dağda inzivada yaşayan zahit Odgurmış'ı saraya davet etmek için akrabası Ögdülmiş'i elçi gönderir. Türk düşünce tarihinin en derin felsefi diyalektiği olan kamu hizmeti ile uzlet münazarası başlar.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Kamu Hizmeti Tezi)",
+          "ref": "Bab 42–44 — Topluma Faydanın Üstünlüğü",
+          "karahanlica": "Kişi edgüsi ol kişike asıg\nKişike asıgsız bolur ol yasıg\nKelip ilig birle törü kıl köni\nTul öksüz çıgayka bolur sen öni",
+          "turkce": "İnsanların en hayırlısı insanlara faydalı olandır; insanlara faydası dokunmayan kişi zarardadır. Gel, hükümdarla birlikte adil kanunlar uygula; dul, yetim ve yoksullara bizzat dayanak ol.",
+          "english": "The best of people is the one most beneficial to others; one useless to humanity is at a loss. Come serve with the king to enact just law and become a shield for widows, orphans, and the poor."
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Uzlet ve Akıbet Antitezi)",
+          "ref": "Bab 43–45 — İktidarın Yozlaştırıcı Tehlikesi",
+          "karahanlica": "Bu dünya işi kör kişini alar\nKöngülni bulandur ölügke salar\nTapug kılsa begke başınğ korku ol\nKana'at bile men turur men bu yol",
+          "turkce": "Bak, bu dünya ve iktidar işleri insanı aldatır; gönlü bulandırıp ahireti unutturur. Beye hizmet etmek başı tehlikeye atmaktır; ben kanaat ve ibadet yolunda kalarak bu tehlikeden uzak dururum.",
+          "english": "See how worldly power deceives humankind, clouding the heart and blinding one to death. Serving a prince puts one's head in peril; I remain upon the path of contentment and devotion."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Toplum İçinde Arınma)",
+          "ref": "Bab 46 — Bireysel vs. Toplumsal Kurtuluş",
+          "karahanlica": "Müsülman kişi birle katlıp yorı\nKüçüglükni koyup edgü iş körü\nKalı tagda tursanğ özüng kurtulur\nKalı el içinde kamug kurtulur",
+          "turkce": "İnsanların arasına katılıp yürü; güçlükten kaçmak yerine iyilik ve adalet üret. Dağda yalnız kalırsan belki yalnızca kendi nefsini kurtarırsın; ama toplum içinde hizmet edersen bütün halk kurtuluşa erer.",
+          "english": "Walk among the community and cultivate justice rather than fleeing hardship. If you stay on the mountain you may save only yourself; if you serve within the realm, the entire people may be saved."
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Büyük Sentez Öğüdü)",
+          "ref": "Bab 65–66 — Ögdülmiş'i Şehre Geri Gönderişi",
+          "karahanlica": "Seninğ ornınğ ol bu budunka köni\nKöni törü kılgu sening bu küni\nSen bunda turup el işin tüz kılur\nTapug ol sanga bu Bayat bildürür",
+          "turkce": "Senin yerin bu halkın yanıdır; bugün adil kanunu yürütmek senin görevindir. Sen burada kalıp devlet işini doğru yürütürsen, bil ki bu kamu hizmeti senin için en büyük ibadettir (tapug).",
+          "english": "Your true station is beside this people; upholding just law today is your duty. If you remain and order public affairs uprightly, know that God counts such service as the highest worship."
+        }
+      ],
+      "synthesis": "Yusuf Has Hacib iki kutuptan hiçbirini silmez: Odgurmış saraya girmeyi reddederek vicdanın iktidardan bağımsız kalmasını sağlar; ancak Ögdülmiş'in dağa çekilmesini önleyerek adil kamu hizmetinin bizzat ibadet değerinde olduğunu mühürler."
+    },
+    {
+      "id": "mun-05",
+      "scene_no": 5,
+      "title": "Odgurmış'ın Rüyası, Tabiri ve Son Vedası",
+      "subtitle": "Türk Edebiyatının İlk Edebî Rüya Tabiri ve Akıbetin Mühürlenişi",
+      "bab_range": "Bab 68–76",
+      "act_id": "akibet-ve-kapanis",
+      "participants": ["Odgurmış", "Ögdülmiş"],
+      "participant_ids": ["odgurmis", "ogdulmis"],
+      "concepts": ["Tüş", "Akıbet", "Bilig", "Ajun"],
+      "setting": "Dağdaki uzletinde ağır hastalanan Odgurmış, Ögdülmiş'i çağırarak elli basamaklı merdiven rüyasını anlatır. Ögdülmiş önce rüya tabirinin bilimsel ilkelerini sıralayıp iyimser bir yorum yapar; Odgurmış ise hakikati sükûnetle açar.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Tabir İlminin Metodolojisi)",
+          "ref": "Beyit 5993, 5995–5996 — Bab 71",
+          "karahanlica": "Bu tüş yorguka kör biliglig kerek\nTüşüg yormak ilmin biligli kerek\nBiligsizke açma tüşüngni ayıp\nBiligligke aytgıl keçekme tıyıp\nTünin körse tüşüg yörügi adın\nKündüz körse tüşüg yörügi adın",
+          "turkce": "Bak, rüyayı yorabilmek için bilgili olmak ve tabir ilmini bilmek gerekir. Rüyanı bilgisize açma; geciktirmeden ehline sor. Gece görülen rüyanın tabiri başka, gündüz görülen rüyanın tabiri başkadır.",
+          "english": "To interpret a dream requires deep knowledge of the science of interpretation. Never reveal your dream to the ignorant; consult a master without delay, for night dreams and day dreams carry distinct meanings."
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Elli Basamaklı Merdiven Rüyası)",
+          "ref": "Beyit 6033 ve devamı — Bab 71",
+          "karahanlica": "Şatu kördüm elli adakı bedük\nAgıp çıktım üstün körüp men kedük\nBir atlıg kelip berdi bir ayka suv\nİçip kandım andın uçup kökke tuv",
+          "turkce": "Elli basamaklı yüksek ve geniş bir merdiven (şatu) gördüm; tırmanıp en tepesine çıktım. Orada atlı biri bana bir kap su uzattı; suyunu sonuna kadar içip kandım ve göğe doğru uçup kayboldum.",
+          "english": "I saw a tall ladder (şatu) of fifty rungs and climbed to its summit. A rider handed me a cup of water; I drank it to the last drop, quenched my thirst, and soared straight up into the sky."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Teselli Amaçlı İyimser Yorum)",
+          "ref": "Bab 71 — İyimser Tabir",
+          "karahanlica": "Bu tüş edgü tüş ol sevüngil kadaş\nBedüklük bulur sen uluglukka aş",
+          "turkce": "Bu çok güzel bir rüyadır, sevin kardeşim; bu merdiven senin dünyada yücelik ve itibar kazanacağına işarettir.",
+          "english": "This is an auspicious dream, rejoice my brother; it signifies that you shall ascend to honor and high renown."
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Gerçek Yorum ve Son Veda)",
+          "ref": "Bab 71–72 & Beyit 6520 Bağlamı",
+          "karahanlica": "Bu elli adak ol mening elli yaş\nTükedi suvım kör barır men kadaş\nÖlüm bir kapug ol kamug kirgüçi\nAnuk tur anınga ey edgü kişi\nKeçer bu ajun barça konuk turur\nKonuk tüşgü yerde neçe turgu ol",
+          "turkce": "Bu elli basamak benim elli yıllık ömrümdür; suyum tükendi, artık göçüyorum kardeşim. Ölüm herkesin gireceği bir kapıdır; ey iyi insan, ona şimdiden hazır dur. Bu dünya geçicidir, herkes burada bir misafirdir; yolcu konakladığı yerde ne kadar kalabilir ki?",
+          "english": "Those fifty rungs are my fifty years of life; my water is spent, brother, and I am departing. Death is a gate through which all must pass—be prepared, O noble soul. This world is transient and all are guests; how long can a traveler linger at an inn?"
+        }
+      ],
+      "synthesis": "Elli basamaklı merdiven (elli yıllık ömür), tükenen su (tamamlanan rızık) ve göğe yükseliş, Odgurmış'ın baştan beri savunduğu akıbet hakikatini mühürler. Ölümü korkuyla değil dingin bir bilinçle karşılayan Odgurmış'ın mirası, geride kalan Kün Togdı ve Ögdülmiş'in adaletli yönetimine ahlaki pusula olur."
+    }
+  ]
+}

@@ -12,6 +12,7 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 | `kavramlar.json` | **90** | 5 ana alanda 18'er Karahanlıca terim, etimoloji, eşlenik/karşıt kavram ve bağlam. |
 | `bablar.json` | **88** | 5 dramatik perde altında 85 babın tamamı + 3 ek manzume (`Ek-1`, `Ek-2`, `Ek-3`). |
 | `karakterler.json` | **4 + 5 + 3** | 4 ana alegorik sütun, 5 halkalı Adalet Dairesi ve 3 ikincil tarihî/edebî figür. |
+| `munazaralar.json` | **5 sahne** | 5 büyük dramatik felsefi münazara sahnesi (toplam 20 karşılıklı konuşma turu, paralel çeviri ve sentez). |
 
 ### Kategori ve Alan Dağılımları
 
@@ -72,6 +73,12 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 - **`pillars`:** 4 ana sütun (`kun-togdi`, `ay-toldi`, `ogdulmis`, `odgurmis`); `id`, `name`, `meaning`, `role`, `principle`, `symbol`, `color`, `description`, `failure_mode`, `key_quote`.
 - **`adalet_dairesi`:** 5 halka (`toru`, `refah`, `hazine`, `ordu`, `beka`); `id`, `step`, `title`, `karahanlica`, `description`, `if_broken`.
 - **`secondary_characters`:** Küsemiş, Yusuf Has Hacib ve Tabgaç Buğra Han (`id`, `name`, `role`, `description`).
+
+### 5. `munazaralar.json`
+Üst yapı: `{ "meta": { "title", "edition_basis", "count", "version" }, "items": [...] }`
+
+- **`items`:** 5 dramatik felsefi münazara sahnesi (`id`, `scene_no`, `title`, `subtitle`, `bab_range`, `act_id`, `participants`, `participant_ids`, `concepts`, `setting`, `turns[]`, `synthesis`).
+- **`turns[]`:** Her konuşma turu için `turn_no`, `speaker`, `speaker_id`, `role`, `ref`, `karahanlica`, `turkce`, `english`.
 
 ---
 

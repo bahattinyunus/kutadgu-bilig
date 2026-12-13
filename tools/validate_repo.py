@@ -146,12 +146,25 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                 ("ad", ("ad", "name")),
             ],
         },
+        {
+            "filename": "munazaralar.json",
+            "optional": True,
+            "array_keys": ("items", "munazaralar", "debates"),
+            "id_keys": ("id",),
+            "require_meta_count": True,
+            "item_rules": [
+                ("baslik", ("title", "baslik")),
+                ("diyalog turlari", ("turns",)),
+            ],
+        },
     ]
 
     for spec in specs:
         filename = spec["filename"]
         path = data_dir / filename
         if not path.is_file():
+            if spec.get("optional"):
+                continue
             errors.append(f"[JSON] Eksik veri dosyası: {path}")
             continue
 
@@ -335,6 +348,33 @@ def validate_web_files(root_dir: Path) -> tuple[list[str], int]:
         if not content.strip():
             errors.append(f"[WEB] {rel_path} dosyası boş.")
             continue
+
+        if rel_path == "web/data-bundle.js":
+            stripped = content.strip()
+            prefix = "window.KUTADGU_DATA = "
+            if not stripped.startswith(prefix) or not stripped.endswith(";"):
+                errors.append(
+                    "[WEB] web/data-bundle.js beklenen 'window.KUTADGU_DATA = {...};' biçiminde değil."
+                )
+                continue
+            try:
+                bundle_json = json.loads(stripped[len(prefix) : -1])
+                if not isinstance(bundle_json, dict):
+                    errors.append("[WEB] web/data-bundle.js kök nesnesi sözlük (object) olmalıdır.")
+                    continue
+                for required_key in ("beyitler", "kavramlar", "bablar", "karakterler"):
+                    if required_key not in bundle_json:
+                        errors.append(
+                            f"[WEB] web/data-bundle.js içinde zorunlu '{required_key}' anahtarı eksik."
+                        )
+                if (root_dir / "data" / "munazaralar.json").is_file() and "munazaralar" not in bundle_json:
+                    errors.append(
+                        "[WEB] data/munazaralar.json mevcut ancak web/data-bundle.js içinde 'munazaralar' anahtarı yok. "
+                        "Lütfen 'python tools/build_web_bundle.py' çalıştırın."
+                    )
+            except json.JSONDecodeError as exc:
+                errors.append(f"[WEB] web/data-bundle.js geçersiz JSON gövdesi içeriyor: {exc}")
+                continue
 
         valid_count += 1
 

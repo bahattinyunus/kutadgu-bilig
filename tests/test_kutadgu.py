@@ -236,6 +236,91 @@ class TestKutadguCLI(unittest.TestCase):
         self.assertEqual(rc_search, 0)
         self.assertIn("Kün Togdı", buf.getvalue())
 
+        # daily (deterministik) ve --json
+        buf1 = io.StringIO()
+        with contextlib.redirect_stdout(buf1):
+            rc_d1 = kutadgu_cli.main(["daily", "--date", "2026-12-13", "--json"], root_dir=self.root)
+        buf2 = io.StringIO()
+        with contextlib.redirect_stdout(buf2):
+            rc_d2 = kutadgu_cli.main(["daily", "--date", "2026-12-13", "--json"], root_dir=self.root)
+        self.assertEqual(rc_d1, 0)
+        self.assertEqual(rc_d2, 0)
+        self.assertEqual(buf1.getvalue(), buf2.getvalue())
+        self.assertIn("id", json.loads(buf1.getvalue()))
+
+        # aruz çözümleyici
+        buf_aruz = io.StringIO()
+        with contextlib.redirect_stdout(buf_aruz):
+            rc_aruz = kutadgu_cli.main(
+                ["aruz", "Bilig birle tengizke kirmek kerek", "--json"],
+                root_dir=self.root,
+            )
+        self.assertEqual(rc_aruz, 0)
+        aruz_res = json.loads(buf_aruz.getvalue())
+        self.assertEqual(aruz_res["syllable_count"], 11)
+        self.assertGreaterEqual(aruz_res["match_score"], 70.0)
+
+        # export (markdown, csv, json)
+        export_md = self.root / "out.md"
+        buf_exp = io.StringIO()
+        with contextlib.redirect_stdout(buf_exp):
+            rc_exp = kutadgu_cli.main(
+                ["export", "--dataset", "beyitler", "--query", "2057", "--format", "markdown", "--output", str(export_md)],
+                root_dir=self.root,
+            )
+        self.assertEqual(rc_exp, 0)
+        self.assertTrue(export_md.is_file())
+        self.assertIn("Beyit 2057", export_md.read_text(encoding="utf-8"))
+
+        buf_csv = io.StringIO()
+        with contextlib.redirect_stdout(buf_csv):
+            rc_csv = kutadgu_cli.main(
+                ["export", "--dataset", "kavramlar", "--format", "csv"],
+                root_dir=self.root,
+            )
+        self.assertEqual(rc_csv, 0)
+        self.assertIn("id,term,turkce", buf_csv.getvalue())
+
+    def test_debate_command_with_munazaralar(self) -> None:
+        mun_payload = {
+            "meta": {"count": 1, "version": "1.0.0"},
+            "items": [
+                {
+                    "id": "mun-01",
+                    "scene_no": 1,
+                    "title": "Kün Togdı ve Ay Toldı",
+                    "subtitle": "Top ve Taht",
+                    "bab_range": "Bab 15-18",
+                    "participants": ["Kün Togdı", "Ay Toldı"],
+                    "concepts": ["Törü", "Kut"],
+                    "setting": "İlk karşılaşma.",
+                    "turns": [
+                        {
+                            "turn_no": 1,
+                            "speaker": "Kün Togdı",
+                            "karahanlica": "Neçük top üze sen olturdunğ körüp",
+                            "turkce": "Neden top üzerine oturdun?",
+                        }
+                    ],
+                    "synthesis": "Adalet ve talih dengesi.",
+                }
+            ],
+        }
+        (self.root / "data" / "munazaralar.json").write_text(
+            json.dumps(mun_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        build_web_bundle.build_bundle(root_dir=self.root)
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kutadgu_cli.main(["debate", "1"], root_dir=self.root)
+        self.assertEqual(rc, 0)
+        self.assertIn("Kün Togdı ve Ay Toldı", buf.getvalue())
+        self.assertIn("Adalet ve talih dengesi.", buf.getvalue())
+
+        report = validate_repo.validate_all(self.root)
+        self.assertTrue(report["ok"], msg=f"Beklenmeyen hatalar: {report['errors']}")
+
 
 class TestBuildWebBundle(unittest.TestCase):
     def test_build_bundle_success_and_missing_error(self) -> None:
@@ -342,6 +427,7 @@ class TestRealRepositoryIntegration(unittest.TestCase):
         self.assertGreater(stats["kavram_count"], 0)
         self.assertGreater(stats["bab_count"], 0)
         self.assertGreater(stats["karakter_count"], 0)
+        self.assertEqual(stats["munazara_count"], 5)
 
 
 if __name__ == "__main__":

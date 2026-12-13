@@ -58,8 +58,16 @@
             <span class="tab-num">IV</span>
             <span class="tab-title">Dört Sütun &amp; Adalet Dairesi</span>
           </button>
-          <button type="button" class="tab-btn" role="tab" id="tab-btn-quiz" aria-selected="false" aria-controls="panel-quiz" data-tab="quiz">
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-munazaralar" aria-selected="false" aria-controls="panel-munazaralar" data-tab="munazaralar">
             <span class="tab-num">V</span>
+            <span class="tab-title">Büyük Münazaralar</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-analitik" aria-selected="false" aria-controls="panel-analitik" data-tab="analitik">
+            <span class="tab-num">VI</span>
+            <span class="tab-title">Analitik &amp; Aruz Lab</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-quiz" aria-selected="false" aria-controls="panel-quiz" data-tab="quiz">
+            <span class="tab-num">VII</span>
             <span class="tab-title">Bilgelik Sınavı</span>
           </button>
         </div>
@@ -146,6 +154,8 @@
             <button type="button" class="pill-btn" data-view-mode="tr-en">Türkçe + İngilizce</button>
           </div>
           <div class="toolbar-meta">
+            <button type="button" id="beyit-fav-toggle" class="pill-btn" aria-pressed="false" title="Sadece favori beyitleri göster">★ Favoriler (<span id="beyit-fav-count">0</span>)</button>
+            <button type="button" id="beyit-export-btn" class="btn btn-outline btn-sm" title="Favorileri veya filtrelenmiş beyitleri Markdown olarak indir">Dışa Aktar (.md)</button>
             <span id="beyit-count-info" class="count-info">0 beyit</span>
             <button type="button" id="beyit-reset-btn" class="btn btn-ghost btn-sm">Filtreleri Sıfırla</button>
           </div>
@@ -176,6 +186,7 @@
             <input type="search" id="kavram-search" class="input" placeholder="Örn: kut, törü, ukuş, bilig, kanaat, erdem…" autocomplete="off" />
           </div>
           <div class="toolbar-meta">
+            <button type="button" id="kavram-fav-toggle" class="pill-btn" aria-pressed="false" title="Sadece favori kavramları göster">★ Favoriler (<span id="kavram-fav-count">0</span>)</button>
             <span id="kavram-count-info" class="count-info">0 kavram</span>
             <button type="button" id="kavram-reset-btn" class="btn btn-ghost btn-sm">Temizle</button>
           </div>
@@ -258,7 +269,66 @@
       </div>
     </section>
 
-    <!-- MODÜL V: BİLGELİK SINAVI (QUIZ) -->
+    <!-- MODÜL V: BÜYÜK MÜNAZARALAR (DRAMATİK DİYALOG TİYATROSU) -->
+    <section id="panel-munazaralar" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-munazaralar" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Büyük Münazaralar &amp; Diyalog Tiyatrosu</h2>
+          <p>Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış arasındaki 5 kurucu felsefi tartışmayı Karahanlıca, Türkçe ve İngilizce paralel metinle inceleyin.</p>
+        </div>
+        <div class="view-switcher" role="group" aria-label="Münazara dil görünümü" id="munazara-lang-switch">
+          <button type="button" class="pill-btn is-active" data-mun-lang="all">Hepsi</button>
+          <button type="button" class="pill-btn" data-mun-lang="kar-tr">Karahanlıca + TR</button>
+          <button type="button" class="pill-btn" data-mun-lang="tr-en">TR + EN</button>
+        </div>
+      </div>
+
+      <div class="toolbar card">
+        <div id="munazara-selector" class="act-pills" role="group" aria-label="Münazara sahneleri"></div>
+      </div>
+
+      <div id="munazara-stage" class="munazara-stage">
+        <p class="muted">Münazara sahneleri yükleniyor…</p>
+      </div>
+    </section>
+
+    <!-- MODÜL VI: KÜLLİYAT ANALİTİK & ARUZ LABORATUVARI -->
+    <section id="panel-analitik" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-analitik" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Külliyat Analitik &amp; Mütekarib Aruz Laboratuvarı</h2>
+          <p>Veri külliyatının tematik dağılımını etkileşimli grafiklerle keşfedin ve Karahanlıca dizeleri <em>fe'ûlün fe'ûlün fe'ûlün fe'ûl</em> kalıbında çözümleyin.</p>
+        </div>
+      </div>
+
+      <article class="card-ornate aruz-lab">
+        <div class="card-head-inline">
+          <h3>Mütekarib Aruz Takti Laboratuvarı</h3>
+          <span class="badge">fe'ûlün fe'ûlün fe'ûlün fe'ûl (• – – | • – – | • – – | • –)</span>
+        </div>
+        <p class="muted-small" style="margin: 0.35rem 0 0.9rem;">
+          Bir Karahanlıca dize yazın veya örnek dizelerden birini seçin; araç heceleri ayırır, açık (•) / kapalı (–) hece yapısını çıkarır ve 11 hecelik Mütekarib kalıbıyla uyum oranını hesaplar.
+        </p>
+
+        <div class="aruz-presets" id="aruz-presets"></div>
+
+        <div class="toolbar-row" style="margin-top: 0.85rem;">
+          <div class="field field-grow">
+            <label for="aruz-input">Çözümlenecek Karahanlıca / Türkçe Dize</label>
+            <input type="text" id="aruz-input" class="input" value="Bilig birle tengizke kirmek kerek" placeholder="Örn: İlig tutguka köp er at sü kerek" autocomplete="off" />
+          </div>
+          <button type="button" id="aruz-random-btn" class="btn btn-gold" style="align-self: flex-end;">Rastgele Beyitten Al</button>
+        </div>
+
+        <div id="aruz-output" class="aruz-output" aria-live="polite"></div>
+      </article>
+
+      <div class="analytics-grid" id="analytics-grid">
+        <p class="muted">Külliyat analitikleri hesaplanıyor…</p>
+      </div>
+    </section>
+
+    <!-- MODÜL VII: BİLGELİK SINAVI (QUIZ) -->
     <section id="panel-quiz" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-quiz" hidden>
       <div class="section-intro">
         <div>
@@ -283,6 +353,9 @@
       </p>
       <p class="footer-note">
         <em>"Bilgi büyük bir deniz gibidir; içine dalanlar inci ve mercan çıkarır."</em>
+      </p>
+      <p class="footer-shortcuts">
+        Kısayollar: <kbd>/</kbd> Ara • <kbd>1</kbd>–<kbd>7</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Temizle
       </p>
     </div>
   </footer>

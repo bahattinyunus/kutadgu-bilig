@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 440" width="1160" height="440" role="img" aria-labelledby="acts-title acts-desc">
+  <title id="acts-title">Kutadgu Bilig 85 Bab — Beş Anlatı Perdesi ve Üç Ek Mimari Haritası</title>
+  <desc id="acts-desc">Kutadgu Bilig eserinin 85 babını ve 3 ek manzumesini beş anlatı perdesine ayıran görsel zaman çizelgesi.</desc>
+
+  <defs>
+    <linearGradient id="bg-acts" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="act-card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="spine-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="25%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="75%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Arka Plan -->
+  <rect width="1160" height="440" rx="18" fill="url(#bg-acts)"/>
+  <rect x="14" y="14" width="1132" height="412" rx="14" fill="none" stroke="#d4af37" stroke-opacity="0.32" stroke-width="1.5"/>
+
+  <!-- Başlık -->
+  <text x="580" y="52" text-anchor="middle" fill="#f5d061" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-weight="bold" letter-spacing="1.2">
+    KUTADGU BİLİG — 85 BAB VE 5 ANLATI PERDESİ MİMARİSİ
+  </text>
+  <text x="580" y="76" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    6.645 Beyit • 173 Dörtlük • 85 Bab + 3 Lirik Ek Manzume (Reşit Rahmeti Arat Eleştirel Neşri)
+  </text>
+
+  <!-- Ana Akış Çizgisi -->
+  <line x1="76" y1="118" x2="1084" y2="118" stroke="url(#spine-grad)" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Düğüm Noktaları -->
+  <circle cx="130" cy="118" r="10" fill="#f59e0b" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="355" cy="118" r="10" fill="#38bdf8" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="580" cy="118" r="10" fill="#10b981" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="805" cy="118" r="10" fill="#a78bfa" stroke="#0f172a" stroke-width="3"/>
+  <circle cx="1030" cy="118" r="10" fill="#f43f5e" stroke="#0f172a" stroke-width="3"/>
+
+  <!-- PERDE I -->
+  <g transform="translate(30, 144)">
+    <rect width="200" height="232" rx="12" fill="url(#act-card)" stroke="#f59e0b" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="200" height="6" rx="3" fill="#f59e0b"/>
+    <text x="100" y="34" text-anchor="middle" fill="#fbbf24" font-family="Georgia, serif" font-size="13" font-weight="bold">I. PERDE</text>
+    <text x="100" y="54" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">Giriş, Kozmoloji</text>
+    <text x="100" y="72" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">Dil ve Bilgi</text>
+    <rect x="46" y="84" width="108" height="22" rx="11" fill="#f59e0b" fill-opacity="0.16"/>
+    <text x="100" y="99" text-anchor="middle" fill="#fcd34d" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">Bab 1 – 11</text>
+    <text x="100" y="130" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Tevhid, Naat &amp; Methiye</text>
+    <text x="100" y="148" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">7 Gezegen &amp; 12 Burç</text>
+    <text x="100" y="166" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Akıl, Bilgi ve Dil Etiği</text>
+    <text x="100" y="184" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">4 Alegorinin İlanı</text>
+    <text x="100" y="216" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">~Beyit 1 – 397</text>
+  </g>
+
+  <!-- PERDE II -->
+  <g transform="translate(255, 144)">
+    <rect width="200" height="232" rx="12" fill="url(#act-card)" stroke="#38bdf8" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="200" height="6" rx="3" fill="#38bdf8"/>
+    <text x="100" y="34" text-anchor="middle" fill="#7dd3fc" font-family="Georgia, serif" font-size="13" font-weight="bold">II. PERDE</text>
+    <text x="100" y="54" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">Kün Togdı &amp; Ay Toldı</text>
+    <text x="100" y="72" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">(Kut'un Yükselişi)</text>
+    <rect x="42" y="84" width="116" height="22" rx="11" fill="#38bdf8" fill-opacity="0.16"/>
+    <text x="100" y="99" text-anchor="middle" fill="#bae6fd" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">Bab 12 – 21</text>
+    <text x="100" y="130" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Top &amp; Dolunay Alegorisi</text>
+    <text x="100" y="148" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">3 Ayaklı Gümüş Taht</text>
+    <text x="100" y="166" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Ay Toldı'nın Hastalığı</text>
+    <text x="100" y="184" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Vasiyet ve Bitig (Mektup)</text>
+    <text x="100" y="216" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">~Beyit 398 – 1547</text>
+  </g>
+
+  <!-- PERDE III -->
+  <g transform="translate(480, 144)">
+    <rect width="200" height="232" rx="12" fill="url(#act-card)" stroke="#10b981" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="200" height="6" rx="3" fill="#10b981"/>
+    <text x="100" y="34" text-anchor="middle" fill="#6ee7b7" font-family="Georgia, serif" font-size="13" font-weight="bold">III. PERDE</text>
+    <text x="100" y="54" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">Ögdülmiş &amp;</text>
+    <text x="100" y="72" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">Devlet Teşkilatı</text>
+    <rect x="42" y="84" width="116" height="22" rx="11" fill="#10b981" fill-opacity="0.16"/>
+    <text x="100" y="99" text-anchor="middle" fill="#a7f3d0" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">Bab 22 – 38</text>
+    <text x="100" y="130" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Adalet Dairesi (2057)</text>
+    <text x="100" y="148" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Vezir, Sübaşı, Hacib</text>
+    <text x="100" y="166" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Elçi, Kâtip, Hazinedar</text>
+    <text x="100" y="184" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Kılıç–Kalem &amp; Liyakat</text>
+    <text x="100" y="216" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">~Beyit 1548 – 3185</text>
+  </g>
+
+  <!-- PERDE IV -->
+  <g transform="translate(705, 144)">
+    <rect width="200" height="232" rx="12" fill="url(#act-card)" stroke="#a78bfa" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="200" height="6" rx="3" fill="#a78bfa"/>
+    <text x="100" y="34" text-anchor="middle" fill="#c4b5fd" font-family="Georgia, serif" font-size="13" font-weight="bold">IV. PERDE</text>
+    <text x="100" y="54" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">Odgurmış Münazarası</text>
+    <text x="100" y="72" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">&amp; Toplumsal Düzen</text>
+    <rect x="42" y="84" width="116" height="22" rx="11" fill="#a78bfa" fill-opacity="0.16"/>
+    <text x="100" y="99" text-anchor="middle" fill="#ddd6fe" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">Bab 39 – 67</text>
+    <text x="100" y="130" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Kamu Hizmeti vs. Uzlet</text>
+    <text x="100" y="148" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Halkın &amp; Beyin 3 Hakkı</text>
+    <text x="100" y="166" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Zümrelerle Geçinme</text>
+    <text x="100" y="184" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Aile &amp; Çocuk Terbiyesi</text>
+    <text x="100" y="216" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">~Beyit 3186 – 5650</text>
+  </g>
+
+  <!-- PERDE V -->
+  <g transform="translate(930, 144)">
+    <rect width="200" height="232" rx="12" fill="url(#act-card)" stroke="#f43f5e" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect width="200" height="6" rx="3" fill="#f43f5e"/>
+    <text x="100" y="34" text-anchor="middle" fill="#fda4af" font-family="Georgia, serif" font-size="13" font-weight="bold">V. PERDE</text>
+    <text x="100" y="54" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">Rüya Tabiri, Vefat</text>
+    <text x="100" y="72" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="bold">&amp; 3 Lirik Ek</text>
+    <rect x="34" y="84" width="132" height="22" rx="11" fill="#f43f5e" fill-opacity="0.16"/>
+    <text x="100" y="99" text-anchor="middle" fill="#fecdd3" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">Bab 68 – 85 + Ek 1–3</text>
+    <text x="100" y="130" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">50 Basamaklı Rüya</text>
+    <text x="100" y="148" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Odgurmış'ın Vedası</text>
+    <text x="100" y="166" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Gençliğe Ağıt (Ek-1)</text>
+    <text x="100" y="184" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="11.5">Zamanın Bozukluğu</text>
+    <text x="100" y="216" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">~Beyit 5651 – 6645</text>
+  </g>
+
+  <!-- Alt Bilgi Şeridi -->
+  <text x="580" y="408" text-anchor="middle" fill="#d4af37" font-family="Georgia, serif" font-size="12.5" font-style="italic">
+    "Bu dört neng üze sözledim men sözüg / Okısa açılur yitürgil közüg." — Yusuf Has Hacib (Beyit 358)
+  </text>
+</svg>

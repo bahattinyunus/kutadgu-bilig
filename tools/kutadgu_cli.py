@@ -308,6 +308,12 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
         munazara_raw = load_json(munazara_path)
         munazara_count = len(_extract_list(munazara_raw, ("items", "munazaralar", "debates")))
 
+    makam_path = data_dir / "makamlar.json"
+    makam_count = 0
+    if makam_path.is_file():
+        makam_raw = load_json(makam_path)
+        makam_count = len(_extract_list(makam_raw, ("items", "makamlar", "offices")))
+
     return {
         "total_couplet_entries": len(beyitler_list),
         "beyit_count": beyit_count,
@@ -317,6 +323,7 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
         "bab_count": len(bablar_list),
         "karakter_count": len(karakterler_list),
         "munazara_count": munazara_count,
+        "makam_count": makam_count,
     }
 
 
@@ -433,6 +440,24 @@ def analyze_aruz_line(line: str) -> dict[str, Any]:
     denom = max(len(pattern), len(template), 1)
     score = round((exact_hits / denom) * 100, 1)
 
+    diagnostics: list[dict[str, Any]] = []
+    imale_count = 0
+    zihaf_count = 0
+    for idx, syl in enumerate(syllables):
+        actual = pattern[idx]
+        if idx >= len(template):
+            diagnostics.append({"index": idx + 1, "syllable": syl, "actual": actual, "expected": None, "status": "extra", "hint": "Kalıp dışı fazla hece"})
+            continue
+        expected = template[idx]
+        if actual == expected:
+            diagnostics.append({"index": idx + 1, "syllable": syl, "actual": actual, "expected": expected, "status": "match", "hint": "Uyumlu"})
+        elif expected == "-" and actual == ".":
+            imale_count += 1
+            diagnostics.append({"index": idx + 1, "syllable": syl, "actual": actual, "expected": expected, "status": "imale", "hint": "İmale (açık hece uzatılır)"})
+        else:
+            zihaf_count += 1
+            diagnostics.append({"index": idx + 1, "syllable": syl, "actual": actual, "expected": expected, "status": "zihaf", "hint": "Zihaf (kapalı hece kısaltılır)"})
+
     grouped_pattern = " | ".join(
         " ".join(pattern[i : i + 3]) for i in range(0, len(pattern), 3)
     )
@@ -445,7 +470,223 @@ def analyze_aruz_line(line: str) -> dict[str, Any]:
         "expected_meter": "fe'ûlün fe'ûlün fe'ûlün fe'ûl (. - - | . - - | . - - | . -)",
         "expected_syllables": 11,
         "match_score": score,
+        "imale_count": imale_count,
+        "zihaf_count": zihaf_count,
+        "diagnostics": diagnostics,
     }
+
+
+def analyze_aruz_couplet(text: str) -> dict[str, Any]:
+    """Birden fazla dizeyi (satır sonu veya '/' ile ayrılmış) tek tek çözümler."""
+    raw_lines = [seg.strip() for seg in re.split(r"[\n/]+", text) if seg.strip()]
+    results = [analyze_aruz_line(line) for line in raw_lines]
+    avg_score = round(sum(r["match_score"] for r in results) / len(results), 1) if results else 0.0
+    return {
+        "lines": results,
+        "line_count": len(results),
+        "average_score": avg_score,
+        "expected_meter": "fe'ûlün fe'ûlün fe'ûlün fe'ûl (. - - | . - - | . - - | . -)",
+    }
+
+
+def find_offices(
+    offices: list[dict[str, Any]] | dict[str, Any],
+    query: str | None = None,
+    wing: str | None = None,
+) -> list[dict[str, Any]]:
+    """Devlet teşkilatı makamlarında arama ve kanat filtresi yapar."""
+    items = _extract_list(offices, ("items", "makamlar", "offices"))
+    filtered: list[dict[str, Any]] = []
+    for item in items:
+        if wing:
+            item_wing = _as_text(item.get("wing"))
+            item_wlabel = _as_text(item.get("wing_label"))
+            if not (_equals_ci(item_wing, wing) or _contains_ci(item_wlabel, wing)):
+                continue
+        if query and query.strip():
+            clean_q = query.strip()
+            searchable = [
+                _as_text(item.get("id")),
+                _as_text(item.get("order")),
+                _as_text(item.get("title")),
+                _as_text(item.get("karahanlica")),
+                _as_text(item.get("wing_label")),
+                _as_text(item.get("related_pillar")),
+                _as_text(item.get("role_summary")),
+                _as_text(item.get("modern_karsilik")),
+                " ".join(str(x) for x in item.get("liyakat_sartlari", [])),
+                " ".join(str(x) for x in item.get("kirmizi_cizgiler", [])),
+            ]
+            if not any(_contains_ci(f, clean_q) for f in searchable):
+                continue
+        filtered.append(item)
+    return filtered
+
+
+def format_office(item: dict[str, Any]) -> str:
+    """Bir devlet makamı kaydını okunabilir biçimde döner."""
+    order = _as_text(item.get("order", "-"))
+    title = _as_text(item.get("title"))
+    kar = _as_text(item.get("karahanlica"))
+    wing_label = _as_text(item.get("wing_label"))
+    bab_label = _as_text(item.get("bab_label"))
+    pillar = _as_text(item.get("related_pillar"))
+    lines = [f"[{order}] {title} ({kar})"]
+    if wing_label:
+        lines.append(f"  Kanat        : {wing_label}")
+    if bab_label:
+        lines.append(f"  Bölüm        : {bab_label}")
+    if pillar:
+        lines.append(f"  Alegori Sütun: {pillar}")
+    summary = _as_text(item.get("role_summary"))
+    if summary:
+        lines.append(f"  Görev        : {summary}")
+    liyakat = item.get("liyakat_sartlari", [])
+    if liyakat:
+        lines.append(f"  Liyakat      : {'; '.join(str(x) for x in liyakat)}")
+    cizgiler = item.get("kirmizi_cizgiler", [])
+    if cizgiler:
+        lines.append(f"  Kırmızı Çizgi: {'; '.join(str(x) for x in cizgiler)}")
+    modern = _as_text(item.get("modern_karsilik"))
+    if modern:
+        lines.append(f"  Modern       : {modern}")
+    quote = _as_text(item.get("key_quote"))
+    if quote:
+        lines.append(f"  Alıntı       : {quote}")
+    return "\n".join(lines)
+
+
+def compute_concordance(
+    couplets: list[dict[str, Any]] | dict[str, Any],
+    top: int = 20,
+    min_len: int = 3,
+) -> list[dict[str, Any]]:
+    """Karahanlıca beyit metinlerinde sözcük sıklık analizi (konkordans) yapar."""
+    items = _extract_list(couplets, ("beyitler", "items", "couplets"))
+    counts: dict[str, int] = {}
+    refs: dict[str, list[str]] = {}
+    token_re = re.compile(r"[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû'’-]+")
+    stopwords = {"bir", "hem", "takı", "munu", "sen", "men", "kim", "bol"}
+
+    for item in items:
+        text = _get_karahanli(item)
+        if not text:
+            continue
+        ref = _as_text(_first_present(item, ("beyit_no", "no", "id")))
+        for raw_tok in token_re.findall(text):
+            cleaned = _fold_turkish(raw_tok.strip("-'’"))
+            if len(cleaned) < max(1, min_len) or cleaned in stopwords:
+                continue
+            counts[cleaned] = counts.get(cleaned, 0) + 1
+            bucket = refs.setdefault(cleaned, [])
+            if ref and ref not in bucket and len(bucket) < 3:
+                bucket.append(ref)
+
+    ranked = sorted(counts.items(), key=lambda kv: (-kv[1], kv[0]))[: max(1, top)]
+    return [{"word": w, "count": c, "sample_refs": refs.get(w, [])} for w, c in ranked]
+
+
+def format_concordance(rows: list[dict[str, Any]]) -> str:
+    """Konkordans sıklık listesini okunabilir tablo olarak biçimlendirir."""
+    lines = ["=== Karahanlıca Konkordans (Sözcük Sıklığı) ==="]
+    for idx, row in enumerate(rows, start=1):
+        refs_str = ", ".join(row["sample_refs"])
+        lines.append(f"  {idx:>2}. {row['word']:<16} {row['count']:>3} kez  (Örn: {refs_str})")
+    return "\n".join(lines)
+
+
+def build_quiz_questions(
+    root_dir: Path | None = None,
+    count: int = 5,
+    seed: int | None = None,
+) -> list[dict[str, Any]]:
+    """Veri setlerinden deterministik veya rastgele çoktan seçmeli bilgelik soruları üretir."""
+    root = _resolve_root(root_dir)
+    data_dir = root / "data"
+    rng = random.Random(seed)
+    pool: list[dict[str, Any]] = []
+
+    def _make_q(prompt: str, correct: str, candidates: list[str], explanation: str) -> dict[str, Any] | None:
+        uniq: list[str] = []
+        seen = {_fold_turkish(correct)}
+        shuffled = list(candidates)
+        rng.shuffle(shuffled)
+        for cand in shuffled:
+            key = _fold_turkish(cand)
+            if not cand or key in seen:
+                continue
+            seen.add(key)
+            uniq.append(cand)
+            if len(uniq) == 3:
+                break
+        if len(uniq) < 3:
+            return None
+        opts = [correct, *uniq]
+        rng.shuffle(opts)
+        return {
+            "prompt": prompt,
+            "options": opts,
+            "correct_index": opts.index(correct),
+            "answer": correct,
+            "explanation": explanation,
+        }
+
+    kav_path = data_dir / "kavramlar.json"
+    if kav_path.is_file():
+        kav_items = _extract_list(load_json(kav_path), ("kavramlar", "items", "concepts"))
+        meanings = [_as_text(_first_present(k, ("turkce", "turkce_anlam"))) for k in kav_items]
+        for k in kav_items:
+            terim = _as_text(_first_present(k, ("term", "terim")))
+            tr = _as_text(_first_present(k, ("turkce", "turkce_anlam")))
+            ctx = _as_text(_first_present(k, ("context", "baglam")))
+            if terim and tr:
+                q = _make_q(
+                    f"Karahanlıca '{terim}' kavramının günümüz Türkçesi karşılığı nedir?",
+                    tr,
+                    meanings,
+                    f"{terim}: {tr}. {ctx}".strip(),
+                )
+                if q:
+                    pool.append(q)
+
+    mak_path = data_dir / "makamlar.json"
+    if mak_path.is_file():
+        mak_items = _extract_list(load_json(mak_path), ("items", "makamlar", "offices"))
+        titles = [_as_text(m.get("title")) for m in mak_items]
+        for m in mak_items:
+            kar = _as_text(m.get("karahanlica"))
+            title = _as_text(m.get("title"))
+            role = _as_text(m.get("role_summary"))
+            if kar and title:
+                q = _make_q(
+                    f"Devlet teşkilatında '{kar}' unvanı hangi makamı ifade eder?",
+                    title,
+                    titles,
+                    f"{kar} = {title}. {role}".strip(),
+                )
+                if q:
+                    pool.append(q)
+
+    kar_path = data_dir / "karakterler.json"
+    if kar_path.is_file():
+        kar_raw = load_json(kar_path)
+        pillars = _extract_list(kar_raw, ("pillars", "karakterler"))
+        p_names = [_as_text(p.get("name", p.get("ad"))) for p in pillars]
+        for p in pillars:
+            name = _as_text(p.get("name", p.get("ad")))
+            principle = _as_text(p.get("principle", p.get("sembol")))
+            if name and principle:
+                q = _make_q(
+                    f"Kutadgu Bilig'de '{principle}' ilkesini temsil eden sütun kimdir?",
+                    name,
+                    p_names,
+                    f"{name}: {principle}.",
+                )
+                if q:
+                    pool.append(q)
+
+    rng.shuffle(pool)
+    return pool[: max(1, count)]
 
 
 def export_items(
@@ -472,6 +713,38 @@ def export_items(
                         "english": _as_text(_first_present(item, ("english", "ingilizce"))),
                         "domain_label": _as_text(item.get("domain_label")),
                         "related_character": _as_text(item.get("related_character")),
+                    }
+                )
+        elif dataset == "bablar":
+            fieldnames = ["bab_no", "act_id", "title", "beyit_range", "speakers", "summary"]
+            writer = csv.DictWriter(buf, fieldnames=fieldnames)
+            writer.writeheader()
+            for item in items:
+                writer.writerow(
+                    {
+                        "bab_no": _as_text(_first_present(item, ("bab_no", "no", "id"))),
+                        "act_id": _as_text(item.get("act_id")),
+                        "title": _as_text(_first_present(item, ("title", "baslik"))),
+                        "beyit_range": _as_text(_first_present(item, ("beyit_range", "beyit_araligi"))),
+                        "speakers": ", ".join(str(x) for x in item.get("speakers", [])),
+                        "summary": _as_text(_first_present(item, ("summary", "ozet"))),
+                    }
+                )
+        elif dataset == "makamlar":
+            fieldnames = ["id", "order", "title", "karahanlica", "wing_label", "bab", "related_pillar", "modern_karsilik"]
+            writer = csv.DictWriter(buf, fieldnames=fieldnames)
+            writer.writeheader()
+            for item in items:
+                writer.writerow(
+                    {
+                        "id": _as_text(item.get("id")),
+                        "order": _as_text(item.get("order")),
+                        "title": _as_text(item.get("title")),
+                        "karahanlica": _as_text(item.get("karahanlica")),
+                        "wing_label": _as_text(item.get("wing_label")),
+                        "bab": _as_text(item.get("bab")),
+                        "related_pillar": _as_text(item.get("related_pillar")),
+                        "modern_karsilik": _as_text(item.get("modern_karsilik")),
                     }
                 )
         else:
@@ -507,6 +780,30 @@ def export_items(
                 lines.append(f"- **İngilizce:** {eng}")
             if ctx:
                 lines.append(f"- **Bağlam:** {ctx}")
+            lines.append("")
+    elif dataset == "bablar":
+        for item in items:
+            no = _as_text(_first_present(item, ("bab_no", "no", "id")))
+            title = _as_text(_first_present(item, ("title", "baslik")))
+            brange = _as_text(_first_present(item, ("beyit_range", "beyit_araligi")))
+            summary = _as_text(_first_present(item, ("summary", "ozet")))
+            lines.append(f"## Bab {no}: {title}")
+            if brange:
+                lines.append(f"- **Beyit Aralığı:** {brange}")
+            if summary:
+                lines.append(f"- **Özet:** {summary}")
+            lines.append("")
+    elif dataset == "makamlar":
+        for item in items:
+            title = _as_text(item.get("title"))
+            kar = _as_text(item.get("karahanlica"))
+            role = _as_text(item.get("role_summary"))
+            modern = _as_text(item.get("modern_karsilik"))
+            lines.append(f"## {title} ({kar})")
+            if role:
+                lines.append(f"- **Görev:** {role}")
+            if modern:
+                lines.append(f"- **Modern Karşılık:** {modern}")
             lines.append("")
     else:
         for item in items:
@@ -642,6 +939,22 @@ def format_debate(item: dict[str, Any]) -> str:
 
 def format_aruz(result: dict[str, Any]) -> str:
     """Aruz takti çözümleme sonucunu okunabilir biçimde döner."""
+    if "lines" in result:
+        lines = [
+            f"=== Kutadgu Bilig Çok Satırlı Aruz Takti ({result['line_count']} dize) ===",
+            f"Beklenen Kalıp  : {result['expected_meter']}",
+            f"Ortalama Uyum   : %{result['average_score']}",
+        ]
+        for idx, item in enumerate(result["lines"], start=1):
+            lines.append(f"\n({idx}) {item['line']}")
+            lines.append(f"    Heceler ({item['syllable_count']:>2})  : {' - '.join(item['syllables'])}")
+            lines.append(f"    Ölçü Deseni   : {item['pattern_str']}")
+            lines.append(
+                f"    Uyum Skoru    : %{item['match_score']} "
+                f"(İmale: {item.get('imale_count', 0)}, Zihaf: {item.get('zihaf_count', 0)})"
+            )
+        return "\n".join(lines)
+
     lines = [
         "=== Kutadgu Bilig Aruz Takti (Mütekarib) ===",
         f"Dize            : {result['line']}",
@@ -650,6 +963,8 @@ def format_aruz(result: dict[str, Any]) -> str:
         f"Beklenen Kalıp  : {result['expected_meter']}",
         f"Uyum Skoru      : %{result['match_score']}",
     ]
+    if "imale_count" in result or "zihaf_count" in result:
+        lines.append(f"İmale / Zihaf   : {result.get('imale_count', 0)} imale, {result.get('zihaf_count', 0)} zihaf")
     return "\n".join(lines)
 
 
@@ -666,6 +981,8 @@ def format_stats(stats: dict[str, Any]) -> str:
     ]
     if stats.get("munazara_count"):
         lines.append(f"Münazara Sayısı    : {stats['munazara_count']}")
+    if stats.get("makam_count"):
+        lines.append(f"Devlet Makamı      : {stats['makam_count']}")
     lines.append("Kategori Dağılımı  :")
     for slug, count in stats["categories"].items():
         lines.append(f"  - {slug}: {count}")
@@ -717,14 +1034,31 @@ def build_parser() -> argparse.ArgumentParser:
     p_debate.add_argument("query", nargs="?", default=None, help="Sahne no (1..5), karakter veya anahtar kelime.")
     p_debate.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
 
-    p_aruz = subparsers.add_parser("aruz", help="Bir Karahanlıca/Türkçe dizenin Mütekarib aruz taktiğini analiz eder.")
-    p_aruz.add_argument("line", help="Çözümlenecek dize (tırnak içinde).")
+    p_aruz = subparsers.add_parser("aruz", help="Bir Karahanlıca/Türkçe dize veya beyitin Mütekarib aruz taktiğini analiz eder.")
+    p_aruz.add_argument("line", help="Çözümlenecek dize veya '/' ile ayrılmış beyit.")
     p_aruz.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
 
-    p_export = subparsers.add_parser("export", help="Beyit veya kavramları Markdown, CSV veya JSON olarak dışa aktarır.")
+    p_office = subparsers.add_parser("office", help="Karahanlı devlet teşkilatı makamlarını, kırmızı çizgileri ve toplumsal sözleşmeyi sorgular.")
+    p_office.add_argument("query", nargs="?", default=None, help="Makam adı, Karahanlıca unvan veya anahtar kelime.")
+    p_office.add_argument("--wing", help="Yönetişim kanadı slug veya adı ile filtrele.")
+    p_office.add_argument("--red-lines", action="store_true", help="5 ortak kırmızı çizgiyi listele.")
+    p_office.add_argument("--contract", action="store_true", help="Bab 38 karşılıklı 3+3 toplumsal sözleşmeyi göster.")
+    p_office.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
+
+    p_conc = subparsers.add_parser("concordance", help="Karahanlıca beyitlerde sözcük sıklık analizi (konkordans) yapar.")
+    p_conc.add_argument("--top", type=int, default=20, help="Gösterilecek en sık sözcük sayısı.")
+    p_conc.add_argument("--min-len", type=int, default=3, help="En az karakter uzunluğu.")
+    p_conc.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
+
+    p_quiz = subparsers.add_parser("quiz", help="Terminalde çoktan seçmeli bilgelik sınavı üretir veya çalıştırır.")
+    p_quiz.add_argument("--count", type=int, default=5, help="Soru sayısı.")
+    p_quiz.add_argument("--seed", type=int, default=None, help="Deterministik rastgelelik tohumu.")
+    p_quiz.add_argument("--json", action="store_true", help="Soruları JSON olarak yazdır.")
+
+    p_export = subparsers.add_parser("export", help="Beyit, kavram, bab veya makamları Markdown, CSV veya JSON olarak dışa aktarır.")
     p_export.add_argument(
         "--dataset",
-        choices=("beyitler", "kavramlar"),
+        choices=("beyitler", "kavramlar", "bablar", "makamlar"),
         default="beyitler",
         help="Dışa aktarılacak veri seti.",
     )
@@ -841,11 +1175,84 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
             return 0
 
         if args.command == "aruz":
-            result = analyze_aruz_line(args.line)
+            if "\n" in args.line or "/" in args.line:
+                result = analyze_aruz_couplet(args.line)
+            else:
+                result = analyze_aruz_line(args.line)
             if args.json:
                 print(json.dumps(result, ensure_ascii=False, indent=2))
             else:
                 print(format_aruz(result))
+            return 0
+
+        if args.command == "office":
+            data = load_json(data_dir / "makamlar.json")
+            if args.red_lines:
+                red_lines = data.get("red_lines", []) if isinstance(data, dict) else []
+                if args.json:
+                    print(json.dumps(red_lines, ensure_ascii=False, indent=2))
+                else:
+                    print("=== 5 Ortak Kırmızı Çizgi ===")
+                    for idx, rl in enumerate(red_lines, start=1):
+                        print(f"  {idx}. {rl.get('term')} ({rl.get('karahanlica')}): {rl.get('risk')}")
+                return 0
+            if args.contract:
+                contract = data.get("social_contract", {}) if isinstance(data, dict) else {}
+                if args.json:
+                    print(json.dumps(contract, ensure_ascii=False, indent=2))
+                else:
+                    print(f"=== {contract.get('title', 'Toplumsal Sözleşme')} ===")
+                    print("\nHalkın Bey Üzerindeki Hakları:")
+                    for idx, h in enumerate(contract.get("halkin_haklari", []), start=1):
+                        print(f"  {idx}. {h.get('title')} — {h.get('detail')}")
+                    print("\nBeyin Halk Üzerindeki Hakları:")
+                    for idx, b in enumerate(contract.get("beyin_haklari", []), start=1):
+                        print(f"  {idx}. {b.get('title')} — {b.get('detail')}")
+                return 0
+            results = find_offices(data, query=args.query, wing=args.wing)
+            if args.json:
+                print(json.dumps(results, ensure_ascii=False, indent=2))
+                return 0
+            if not results:
+                print("Eşleşen devlet makamı bulunamadı.")
+                return 0
+            for idx, item in enumerate(results, start=1):
+                if idx > 1:
+                    print()
+                print(format_office(item))
+            return 0
+
+        if args.command == "concordance":
+            data = load_json(data_dir / "beyitler.json")
+            rows = compute_concordance(data, top=args.top, min_len=args.min_len)
+            if args.json:
+                print(json.dumps(rows, ensure_ascii=False, indent=2))
+            else:
+                print(format_concordance(rows))
+            return 0
+
+        if args.command == "quiz":
+            questions = build_quiz_questions(root_dir=root, count=args.count, seed=args.seed)
+            if args.json:
+                print(json.dumps(questions, ensure_ascii=False, indent=2))
+                return 0
+            score = 0
+            letters = ("A", "B", "C", "D")
+            print(f"=== Kutadgu Bilig Terminal Bilgelik Sınavı ({len(questions)} Soru) ===")
+            for idx, q in enumerate(questions, start=1):
+                print(f"\nSoru {idx}: {q['prompt']}")
+                for opt_idx, opt in enumerate(q["options"]):
+                    print(f"  {letters[opt_idx]}) {opt}")
+                try:
+                    raw_ans = input("Cevabınız (A/B/C/D): ").strip().upper()
+                except EOFError:
+                    raw_ans = ""
+                if raw_ans in letters and letters.index(raw_ans) == q["correct_index"]:
+                    score += 1
+                    print(f"  Doğru! {q['explanation']}")
+                else:
+                    print(f"  Doğru cevap: {letters[q['correct_index']]}) {q['answer']} — {q['explanation']}")
+            print(f"\nSonuç: {score} / {len(questions)}")
             return 0
 
         if args.command == "export":
@@ -856,6 +1263,16 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
                     if args.query.strip()
                     else _extract_list(raw, ("kavramlar", "items", "concepts"))
                 )
+            elif args.dataset == "bablar":
+                raw = load_json(data_dir / "bablar.json")
+                items = (
+                    find_bab(raw, args.query)
+                    if args.query.strip()
+                    else _extract_list(raw, ("bablar", "items", "chapters"))
+                )
+            elif args.dataset == "makamlar":
+                raw = load_json(data_dir / "makamlar.json")
+                items = find_offices(raw, query=args.query)
             else:
                 raw = load_json(data_dir / "beyitler.json")
                 items = search_couplets(raw, args.query, limit=args.limit)

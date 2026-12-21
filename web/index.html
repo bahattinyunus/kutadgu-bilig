@@ -32,6 +32,10 @@
         <div class="corpus-stats" id="corpus-stats" aria-live="polite">
           <span class="stat-pill">Yükleniyor…</span>
         </div>
+        <button type="button" id="open-cmd-palette" class="btn btn-outline btn-sm cmd-trigger-btn" aria-label="Hızlı arama komut paletini aç">
+          <span>Hızlı Ara</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
         <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Tema değiştir">
           <span class="theme-icon" id="theme-icon" aria-hidden="true">☀</span>
           <span class="theme-label" id="theme-label">Gündüz: Parşömen</span>
@@ -69,6 +73,10 @@
           <button type="button" class="tab-btn" role="tab" id="tab-btn-quiz" aria-selected="false" aria-controls="panel-quiz" data-tab="quiz">
             <span class="tab-num">VII</span>
             <span class="tab-title">Bilgelik Sınavı</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-teskilat" aria-selected="false" aria-controls="panel-teskilat" data-tab="teskilat">
+            <span class="tab-num">VIII</span>
+            <span class="tab-title">Devlet Teşkilatı</span>
           </button>
         </div>
       </div>
@@ -114,9 +122,10 @@
         <div class="spotlight-header">
           <div class="spotlight-title-wrap">
             <span class="ornament-dot" aria-hidden="true">✦</span>
-            <span class="spotlight-kicker">Günün &amp; Meclisin Hikmeti</span>
+            <span class="spotlight-kicker" id="wisdom-kicker">Günün &amp; Meclisin Hikmeti</span>
           </div>
           <div class="spotlight-actions">
+            <button type="button" id="daily-wisdom-btn" class="btn btn-outline btn-sm">Günün Beyti</button>
             <button type="button" id="new-wisdom-btn" class="btn btn-gold">Yeni Hikmet Getir</button>
             <button type="button" id="copy-wisdom-btn" class="btn btn-outline">Panoya Kopyala</button>
           </div>
@@ -156,6 +165,7 @@
           <div class="toolbar-meta">
             <button type="button" id="beyit-fav-toggle" class="pill-btn" aria-pressed="false" title="Sadece favori beyitleri göster">★ Favoriler (<span id="beyit-fav-count">0</span>)</button>
             <button type="button" id="beyit-export-btn" class="btn btn-outline btn-sm" title="Favorileri veya filtrelenmiş beyitleri Markdown olarak indir">Dışa Aktar (.md)</button>
+            <button type="button" id="beyit-export-csv-btn" class="btn btn-outline btn-sm" title="Filtrelenmiş beyitleri CSV olarak indir">CSV</button>
             <span id="beyit-count-info" class="count-info">0 beyit</span>
             <button type="button" id="beyit-reset-btn" class="btn btn-ghost btn-sm">Filtreleri Sıfırla</button>
           </div>
@@ -314,8 +324,8 @@
 
         <div class="toolbar-row" style="margin-top: 0.85rem;">
           <div class="field field-grow">
-            <label for="aruz-input">Çözümlenecek Karahanlıca / Türkçe Dize</label>
-            <input type="text" id="aruz-input" class="input" value="Bilig birle tengizke kirmek kerek" placeholder="Örn: İlig tutguka köp er at sü kerek" autocomplete="off" />
+            <label for="aruz-input">Çözümlenecek Karahanlıca / Türkçe Dize veya Beyit (Her satır ayrı dize)</label>
+            <textarea id="aruz-input" rows="2" class="input aruz-textarea" placeholder="Örn:&#10;Bilig birle tengizke kirmek kerek&#10;Yinçü mercan andın çıkarmak kerek" autocomplete="off">Bilig birle tengizke kirmek kerek</textarea>
           </div>
           <button type="button" id="aruz-random-btn" class="btn btn-gold" style="align-self: flex-end;">Rastgele Beyitten Al</button>
         </div>
@@ -344,6 +354,52 @@
         <p class="muted">Sınav hazırlanıyor…</p>
       </div>
     </section>
+
+    <!-- MODÜL VIII: DEVLET TEŞKİLATI & TOPLUMSAL SÖZLEŞME -->
+    <section id="panel-teskilat" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-teskilat" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Karahanlı Devlet Teşkilatı &amp; Toplumsal Sözleşme</h2>
+          <p>Bab 25–37'de tanımlanan 12 liyakat makamı, 4 yönetişim kanadı, yan yana makam karşılaştırıcı, Bab 38 karşılıklı 3+3 haklar sözleşmesi ve 5 ortak kırmızı çizgi.</p>
+        </div>
+      </div>
+
+      <div class="toolbar card">
+        <div class="act-pills" id="makam-wings" role="group" aria-label="Yönetişim kanatları"></div>
+        <div class="toolbar-row">
+          <div class="field field-grow">
+            <label for="makam-search">Makam Ara (Ad, Karahanlıca unvan, liyakat, modern karşılık)</label>
+            <input type="search" id="makam-search" class="input" placeholder="Örn: Agıcı, Yalavaç, Sübaşı, CEO, sır saklama…" autocomplete="off" />
+          </div>
+          <div class="toolbar-meta">
+            <span id="makam-count-info" class="count-info">0 makam</span>
+            <button type="button" id="makam-reset-btn" class="btn btn-ghost btn-sm">Temizle</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="makam-grid" class="makam-grid"></div>
+
+      <article class="card-ornate makam-compare-card">
+        <div class="card-head-inline">
+          <h3>Makam Karşılaştırıcı</h3>
+          <span class="muted-small">İki devlet makamının liyakat ve kırmızı çizgilerini yan yana inceleyin</span>
+        </div>
+        <div class="toolbar-row" style="margin-top: 0.75rem;">
+          <div class="field field-grow">
+            <label for="makam-compare-a">Birinci Makam</label>
+            <select id="makam-compare-a" class="select"></select>
+          </div>
+          <div class="field field-grow">
+            <label for="makam-compare-b">İkinci Makam</label>
+            <select id="makam-compare-b" class="select"></select>
+          </div>
+        </div>
+        <div id="makam-compare-result" class="makam-compare-result"></div>
+      </article>
+
+      <div id="social-contract-stage" class="social-contract-stage"></div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -355,10 +411,28 @@
         <em>"Bilgi büyük bir deniz gibidir; içine dalanlar inci ve mercan çıkarır."</em>
       </p>
       <p class="footer-shortcuts">
-        Kısayollar: <kbd>/</kbd> Ara • <kbd>1</kbd>–<kbd>7</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Temizle
+        Kısayollar: <kbd>Ctrl+K</kbd> Hızlı Ara • <kbd>/</kbd> Modül Ara • <kbd>1</kbd>–<kbd>8</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Kapat
       </p>
     </div>
   </footer>
+
+  <!-- GLOBAL KOMUT PALETİ (Ctrl+K) -->
+  <div id="cmd-palette" class="cmd-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="cmd-palette-title">
+    <div class="cmd-backdrop" data-cmd-close="1"></div>
+    <div class="cmd-dialog card-ornate">
+      <div class="cmd-head">
+        <span id="cmd-palette-title" class="spotlight-kicker">Külliyatta Hızlı Arama</span>
+        <button type="button" class="btn btn-ghost btn-sm" id="cmd-palette-close" aria-label="Kapat">Esc</button>
+      </div>
+      <input type="search" id="cmd-palette-input" class="input cmd-input" placeholder="Beyit, kavram, bab, münazara veya devlet makamı arayın…" autocomplete="off" />
+      <div id="cmd-palette-results" class="cmd-results" role="listbox" aria-label="Arama sonuçları"></div>
+      <div class="cmd-foot muted-small">
+        <span><kbd>↑</kbd> <kbd>↓</kbd> Gezin</span>
+        <span><kbd>Enter</kbd> Git</span>
+        <span><kbd>Esc</kbd> Kapat</span>
+      </div>
+    </div>
+  </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 

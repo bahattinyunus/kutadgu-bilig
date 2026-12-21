@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 540" width="1160" height="540" role="img" aria-labelledby="dt-title dt-desc">
+  <title id="dt-title">Kutadgu Bilig — Karahanlı Devlet Teşkilatı, 12 Makam ve Toplumsal Sözleşme</title>
+  <desc id="dt-desc">Kutadgu Bilig Bab 25–38 temelinde 4 yönetişim kanadındaki 12 devlet makamını, 3+3 toplumsal sözleşmeyi ve 5 kırmızı çizgiyi gösteren mimari diyagram.</desc>
+
+  <defs>
+    <linearGradient id="bg-dt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="card-dt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.98"/>
+    </linearGradient>
+    <linearGradient id="gold-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d4af37"/>
+      <stop offset="50%" stop-color="#f5d061"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Arka Plan ve Çerçeve -->
+  <rect width="1160" height="540" rx="18" fill="url(#bg-dt)"/>
+  <rect x="14" y="14" width="1132" height="512" rx="14" fill="none" stroke="#d4af37" stroke-opacity="0.34" stroke-width="1.5"/>
+
+  <!-- Başlık -->
+  <text x="580" y="50" text-anchor="middle" fill="#f5d061" font-family="Georgia, 'Times New Roman', serif" font-size="23" font-weight="bold" letter-spacing="1.1">
+    KUTADGU BİLİG — KARAHANLI DEVLET TEŞKİLATI VE TOPLUMSAL SÖZLEŞME
+  </text>
+  <text x="580" y="74" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    4 Yönetişim Kanadı • 12 Liyakat Makamı (Bab 25–37) • 3+3 Toplumsal Sözleşme (Bab 38) • 5 Kırmızı Çizgi
+  </text>
+  <line x1="120" y1="90" x2="1040" y2="90" stroke="url(#gold-bar)" stroke-opacity="0.55" stroke-width="1.5"/>
+
+  <!-- KANAT 1: EGEMENLİK VE İCRA -->
+  <g transform="translate(32, 112)">
+    <rect width="260" height="232" rx="12" fill="url(#card-dt)" stroke="#f59e0b" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect width="260" height="6" rx="3" fill="#f59e0b"/>
+    <text x="130" y="31" text-anchor="middle" fill="#fbbf24" font-family="Georgia, serif" font-size="13" font-weight="bold">EGEMENLİK &amp; İCRA KANADI</text>
+    <text x="130" y="49" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Kanun Koyma, Koordinasyon &amp; Hizmet</text>
+
+    <rect x="14" y="64" width="232" height="46" rx="8" fill="#0b1224" stroke="#f59e0b" stroke-opacity="0.28"/>
+    <text x="26" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">1. Hükümdar (İlig / Beg)</text>
+    <text x="26" y="101" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 25 • Köni Törü &amp; Kün Togdı</text>
+
+    <rect x="14" y="118" width="232" height="46" rx="8" fill="#0b1224" stroke="#f59e0b" stroke-opacity="0.28"/>
+    <text x="26" y="138" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">2. Vezir (Buyruk / Vezîr)</text>
+    <text x="26" y="155" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 26 • İcra Başı &amp; Ögdülmiş</text>
+
+    <rect x="14" y="172" width="232" height="46" rx="8" fill="#0b1224" stroke="#f59e0b" stroke-opacity="0.28"/>
+    <text x="26" y="192" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">12. Hizmet Erbabı (Tapugçı)</text>
+    <text x="26" y="209" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 35 • Emek Hakkı &amp; Sadakat</text>
+  </g>
+
+  <!-- KANAT 2: KILIÇ, ORDU VE GÜVENLİK -->
+  <g transform="translate(310, 112)">
+    <rect width="260" height="232" rx="12" fill="url(#card-dt)" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect width="260" height="6" rx="3" fill="#38bdf8"/>
+    <text x="130" y="31" text-anchor="middle" fill="#7dd3fc" font-family="Georgia, serif" font-size="13" font-weight="bold">KILIÇ &amp; GÜVENLİK KANADI</text>
+    <text x="130" y="49" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Savunma, İstihbarat &amp; Saray Emniyeti</text>
+
+    <rect x="14" y="64" width="232" height="68" rx="8" fill="#0b1224" stroke="#38bdf8" stroke-opacity="0.28"/>
+    <text x="26" y="86" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">3. Ordu Komutanı (Sübaşı)</text>
+    <text x="26" y="104" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 27 • Seçkin Birlik, İhtiyat</text>
+    <text x="26" y="120" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Gözcüler &amp; Kılıç–Kalem Dengesi</text>
+
+    <rect x="14" y="142" width="232" height="72" rx="8" fill="#0b1224" stroke="#38bdf8" stroke-opacity="0.28"/>
+    <text x="26" y="164" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">5. Kapıcıbaşı (Kapug Başları)</text>
+    <text x="26" y="182" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 29 • Giriş–Çıkış Disiplini</text>
+    <text x="26" y="198" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10">Rüşvetsizlik &amp; Uyanık Nöbet</text>
+  </g>
+
+  <!-- KANAT 3: KALEM, DİPLOMASİ VE PROTOKOL -->
+  <g transform="translate(588, 112)">
+    <rect width="260" height="232" rx="12" fill="url(#card-dt)" stroke="#10b981" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect width="260" height="6" rx="3" fill="#10b981"/>
+    <text x="130" y="31" text-anchor="middle" fill="#6ee7b7" font-family="Georgia, serif" font-size="13" font-weight="bold">KALEM &amp; DİPLOMASİ KANADI</text>
+    <text x="130" y="49" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Temsil, Yazışma &amp; Protokol Süzgeci</text>
+
+    <rect x="14" y="64" width="232" height="46" rx="8" fill="#0b1224" stroke="#10b981" stroke-opacity="0.28"/>
+    <text x="26" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">4. Baş Mabeyinci (Uluğ Hacib)</text>
+    <text x="26" y="101" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 28 • Halk–Saray Köprüsü</text>
+
+    <rect x="14" y="118" width="232" height="46" rx="8" fill="#0b1224" stroke="#10b981" stroke-opacity="0.28"/>
+    <text x="26" y="138" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">6. Elçi / Diplomat (Yalavaç)</text>
+    <text x="26" y="155" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 30 • Çok Dillilik &amp; Müzakere</text>
+
+    <rect x="14" y="172" width="232" height="46" rx="8" fill="#0b1224" stroke="#10b981" stroke-opacity="0.28"/>
+    <text x="26" y="192" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="bold">7. Kâtip (Bitigçi / Ilımga)</text>
+    <text x="26" y="209" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Bab 31 • Arşiv &amp; Sır Tutma</text>
+  </g>
+
+  <!-- KANAT 4: HAZİNE, MALİYE VE SARAY -->
+  <g transform="translate(866, 112)">
+    <rect width="262" height="232" rx="12" fill="url(#card-dt)" stroke="#a78bfa" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect width="262" height="6" rx="3" fill="#a78bfa"/>
+    <text x="131" y="31" text-anchor="middle" fill="#c4b5fd" font-family="Georgia, serif" font-size="13" font-weight="bold">HAZİNE &amp; SARAY KANADI</text>
+    <text x="131" y="49" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Maliye, Sağlık &amp; Mahrem Güvenlik</text>
+
+    <rect x="14" y="64" width="234" height="35" rx="7" fill="#0b1224" stroke="#a78bfa" stroke-opacity="0.28"/>
+    <text x="24" y="86" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">8. Hazinedar (Agıcı) — Bab 32</text>
+
+    <rect x="14" y="105" width="234" height="35" rx="7" fill="#0b1224" stroke="#a78bfa" stroke-opacity="0.28"/>
+    <text x="24" y="127" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">9. Aşçıbaşı — Bab 33</text>
+
+    <rect x="14" y="146" width="234" height="35" rx="7" fill="#0b1224" stroke="#a78bfa" stroke-opacity="0.28"/>
+    <text x="24" y="168" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">10. Şarapçıbaşı (İdişçi) — Bab 34</text>
+
+    <rect x="14" y="187" width="234" height="35" rx="7" fill="#0b1224" stroke="#a78bfa" stroke-opacity="0.28"/>
+    <text x="24" y="209" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">11. Döşekçi (Töşekçi) — Bab 37</text>
+  </g>
+
+  <!-- ALT ŞERİT SOL: 3+3 TOPLUMSAL SÖZLEŞME -->
+  <g transform="translate(32, 366)">
+    <rect width="628" height="140" rx="12" fill="url(#card-dt)" stroke="#d4af37" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="22" y="28" fill="#f5d061" font-family="Georgia, serif" font-size="14" font-weight="bold">3+3 TOPLUMSAL SÖZLEŞME (BAB 38)</text>
+
+    <text x="22" y="54" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">Halkın Bey Üzerindeki 3 Hakkı</text>
+    <text x="22" y="75" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">1. Arıg Gümüş — Temiz ayarlı, sağlam para</text>
+    <text x="22" y="95" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">2. Tüz Törü — Eşit kanun, zulümsüz yargı</text>
+    <text x="22" y="115" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">3. Emn Yol — Güvenli yollar &amp; asayiş</text>
+
+    <line x1="322" y1="42" x2="322" y2="124" stroke="#d4af37" stroke-opacity="0.3" stroke-width="1"/>
+
+    <text x="342" y="54" fill="#6ee7b7" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="bold">Beyin Halk Üzerindeki 3 Hakkı</text>
+    <text x="342" y="75" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">1. Hukuka Saygı — Adil töreye riayet</text>
+    <text x="342" y="95" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">2. Vergi &amp; Hazine — Ortak hizmet finansmanı</text>
+    <text x="342" y="115" fill="#e2e8f0" font-family="Segoe UI, Arial, sans-serif" font-size="11">3. Siyasi Sadakat — Dış tehdide karşı birlik</text>
+  </g>
+
+  <!-- ALT ŞERİT SAĞ: 5 ORTAK KIRMIZI ÇİZGİ -->
+  <g transform="translate(680, 366)">
+    <rect width="448" height="140" rx="12" fill="url(#card-dt)" stroke="#f43f5e" stroke-opacity="0.6" stroke-width="1.5"/>
+    <text x="22" y="28" fill="#fda4af" font-family="Georgia, serif" font-size="14" font-weight="bold">5 ORTAK KIRMIZI ÇİZGİ</text>
+    <text x="22" y="48" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="10.5">Tüm makam sahiplerini devletten düşüren zaaflar</text>
+
+    <g font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="bold">
+      <rect x="22" y="64" width="124" height="28" rx="14" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-opacity="0.5"/>
+      <text x="84" y="82" text-anchor="middle" fill="#fecdd3">1. İçki (Bor)</text>
+
+      <rect x="158" y="64" width="124" height="28" rx="14" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-opacity="0.5"/>
+      <text x="220" y="82" text-anchor="middle" fill="#fecdd3">2. Rüşvet</text>
+
+      <rect x="294" y="64" width="132" height="28" rx="14" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-opacity="0.5"/>
+      <text x="360" y="82" text-anchor="middle" fill="#fecdd3">3. Kibir (Küvezlik)</text>
+
+      <rect x="52" y="100" width="166" height="28" rx="14" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-opacity="0.5"/>
+      <text x="135" y="118" text-anchor="middle" fill="#fecdd3">4. Acelecilik (İveklik)</text>
+
+      <rect x="232" y="100" width="160" height="28" rx="14" fill="#f43f5e" fill-opacity="0.16" stroke="#f43f5e" stroke-opacity="0.5"/>
+      <text x="312" y="118" text-anchor="middle" fill="#fecdd3">5. Yalan (Yalgan)</text>
+    </g>
+  </g>
+</svg>

@@ -8,7 +8,8 @@
   const PAGE_SIZE = 24;
   const THEME_STORAGE_KEY = 'kutadgu-bilig-theme';
   const FAV_STORAGE_KEY = 'kutadgu-bilig-favorites-v1';
-  const VALID_TABS = ['beyitler', 'kavramlar', 'bablar', 'simulasyon', 'munazaralar', 'analitik', 'quiz'];
+  const QUIZ_STATS_STORAGE_KEY = 'kutadgu-bilig-quiz-stats-v1';
+  const VALID_TABS = ['beyitler', 'kavramlar', 'bablar', 'simulasyon', 'munazaralar', 'analitik', 'quiz', 'teskilat'];
 
   const RANKS = [
     { min: 0, max: 2, title: 'Yolcu', note: 'Kutadgu Bilig kapısından içeri ilk adımını attın. Kavram sözlüğü ve beyitlerle yolunu aydınlatabilirsin.' },
@@ -48,7 +49,8 @@
       kavramlar: [],
       bablar: { acts: [], items: [] },
       karakterler: { pillars: [], adalet_dairesi: [], secondary_characters: [] },
-      munazaralar: []
+      munazaralar: [],
+      makamlar: { wings: [], items: [], red_lines: [], social_contract: null }
     },
     activeTab: 'beyitler',
     favorites: {
@@ -67,6 +69,7 @@
     },
     beyitVisibleCount: PAGE_SIZE,
     currentWisdom: null,
+    currentWisdomLabel: 'Günün Hikmeti',
 
     // Modül 2: Kavram Sözlüğü
     kavramFilters: {
@@ -85,7 +88,7 @@
     sim: {
       focusType: 'pillar', // 'pillar' | 'ring'
       focusId: null,
-      brokenPillarId: null,
+      brokenPillarIds: new Set(),
       brokenRingStep: null
     },
 
@@ -103,6 +106,26 @@
       answered: false,
       selectedOption: null,
       finished: false
+    },
+    quizStats: {
+      bestScore: 0,
+      bestRank: 'Yolcu',
+      completed: 0
+    },
+
+    // Modül 8: Devlet Teşkilatı
+    teskilat: {
+      wing: 'all',
+      query: '',
+      compareA: '',
+      compareB: ''
+    },
+
+    // Global Komut Paleti
+    cmdPalette: {
+      isOpen: false,
+      results: [],
+      activeIndex: 0
     }
   };
 
@@ -290,6 +313,17 @@
         ? raw.munazaralar
         : [];
 
+    const makamWings = Array.isArray(raw?.makamlar?.wings) ? raw.makamlar.wings : [];
+    const makamItems = Array.isArray(raw?.makamlar?.items)
+      ? raw.makamlar.items
+      : Array.isArray(raw?.makamlar)
+        ? raw.makamlar
+        : [];
+    const makamRedLines = Array.isArray(raw?.makamlar?.red_lines) ? raw.makamlar.red_lines : [];
+    const socialContract = raw?.makamlar?.social_contract && typeof raw.makamlar.social_contract === 'object'
+      ? raw.makamlar.social_contract
+      : null;
+
     return {
       beyitler: beyitItems,
       kavramlar: kavramItems,
@@ -299,7 +333,13 @@
         adalet_dairesi: adaletDairesi,
         secondary_characters: secondaryCharacters
       },
-      munazaralar: munazaraItems
+      munazaralar: munazaraItems,
+      makamlar: {
+        wings: makamWings,
+        items: makamItems,
+        red_lines: makamRedLines,
+        social_contract: socialContract
+      }
     };
   }
 
@@ -340,6 +380,58 @@
     if (kCount) kCount.textContent = String(state.favorites.kavramlar.size);
   }
 
+  function loadQuizStats() {
+    try {
+      const raw = localStorage.getItem(QUIZ_STATS_STORAGE_KEY);
+      if (!raw) return;
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === 'object') {
+        state.quizStats = {
+          bestScore: Number(parsed.bestScore) || 0,
+          bestRank: typeof parsed.bestRank === 'string' && parsed.bestRank ? parsed.bestRank : 'Yolcu',
+          completed: Number(parsed.completed) || 0
+        };
+      }
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function saveQuizStats() {
+    try {
+      localStorage.setItem(QUIZ_STATS_STORAGE_KEY, JSON.stringify(state.quizStats));
+    } catch (_) {
+      // ignore storage errors
+    }
+  }
+
+  function syncBeyitFilterControls() {
+    const searchEl = document.getElementById('beyit-search');
+    const catEl = document.getElementById('beyit-category');
+    const spkEl = document.getElementById('beyit-speaker');
+    const favToggle = document.getElementById('beyit-fav-toggle');
+    if (searchEl) searchEl.value = state.beyitFilters.query || '';
+    if (catEl) catEl.value = state.beyitFilters.category || 'all';
+    if (spkEl) spkEl.value = state.beyitFilters.speaker || 'all';
+    if (favToggle) {
+      favToggle.classList.toggle('is-active', Boolean(state.beyitFilters.onlyFavs));
+      favToggle.setAttribute('aria-pressed', state.beyitFilters.onlyFavs ? 'true' : 'false');
+    }
+    document.querySelectorAll('[data-view-mode]').forEach((b) => {
+      b.classList.toggle('is-active', b.dataset.viewMode === state.beyitFilters.viewMode);
+    });
+  }
+
+  function syncKavramFilterControls() {
+    const searchEl = document.getElementById('kavram-search');
+    const favToggle = document.getElementById('kavram-fav-toggle');
+    if (searchEl) searchEl.value = state.kavramFilters.query || '';
+    if (favToggle) {
+      favToggle.classList.toggle('is-active', Boolean(state.kavramFilters.onlyFavs));
+      favToggle.setAttribute('aria-pressed', state.kavramFilters.onlyFavs ? 'true' : 'false');
+    }
+  }
+
   async function fetchJsonStrict(path) {
     const response = await fetch(path, { cache: 'no-store' });
     if (!response.ok) {
@@ -359,14 +451,15 @@
     }
 
     try {
-      const [beyitler, kavramlar, bablar, karakterler, munazaralar] = await Promise.all([
+      const [beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar] = await Promise.all([
         fetchJsonStrict('../data/beyitler.json'),
         fetchJsonStrict('../data/kavramlar.json'),
         fetchJsonStrict('../data/bablar.json'),
         fetchJsonStrict('../data/karakterler.json'),
-        fetchJsonStrict('../data/munazaralar.json').catch(() => ({ items: [] }))
+        fetchJsonStrict('../data/munazaralar.json').catch(() => ({ items: [] })),
+        fetchJsonStrict('../data/makamlar.json').catch(() => ({ wings: [], items: [], red_lines: [], social_contract: null }))
       ]);
-      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler, munazaralar });
+      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar });
       onDataReady();
     } catch (err) {
       console.error('Veri yükleme hatası:', err);
@@ -391,18 +484,20 @@
     initSimModule();
     initMunazaraModule();
     initAnalyticsModule();
+    initTeskilatModule();
     buildQuiz();
   }
 
   function renderHeaderStats() {
     const statsEl = document.getElementById('corpus-stats');
     if (!statsEl) return;
-    const { beyitler, kavramlar, bablar, munazaralar } = state.data;
+    const { beyitler, kavramlar, bablar, munazaralar, makamlar } = state.data;
     statsEl.innerHTML = `
       <span class="stat-pill">${beyitler.length} Beyit</span>
       <span class="stat-pill">${kavramlar.length} Kavram</span>
       <span class="stat-pill">${bablar.items.length} Bab</span>
       ${munazaralar.length ? `<span class="stat-pill">${munazaralar.length} Münazara</span>` : ''}
+      ${makamlar.items.length ? `<span class="stat-pill">${makamlar.items.length} Makam</span>` : ''}
     `;
   }
 
@@ -471,6 +566,30 @@
     return lines.join('\n');
   }
 
+  function getDailyWisdomIndex(length) {
+    const today = new Date().toISOString().slice(0, 10);
+    const seed = `kutadgu-bilig:${today}`;
+    let hash = 2166136261;
+    for (let i = 0; i < seed.length; i += 1) {
+      hash ^= seed.charCodeAt(i);
+      hash = Math.imul(hash, 16777619);
+    }
+    return Math.abs(hash) % length;
+  }
+
+  function pickDailyWisdom() {
+    const items = state.data.beyitler;
+    if (!items.length) {
+      state.currentWisdom = null;
+      renderWisdomSpotlight();
+      return;
+    }
+    const today = new Date().toISOString().slice(0, 10);
+    state.currentWisdom = items[getDailyWisdomIndex(items.length)];
+    state.currentWisdomLabel = `Günün Beyti (${today})`;
+    renderWisdomSpotlight();
+  }
+
   function pickRandomWisdom() {
     const items = state.data.beyitler;
     if (!items.length) {
@@ -483,12 +602,15 @@
       next = items[(items.indexOf(next) + 1) % items.length];
     }
     state.currentWisdom = next;
+    state.currentWisdomLabel = 'Meclisten Rastgele Hikmet';
     renderWisdomSpotlight();
   }
 
   function renderWisdomSpotlight() {
     const bodyEl = document.getElementById('wisdom-body');
     const copyBtn = document.getElementById('copy-wisdom-btn');
+    const kickerEl = document.getElementById('wisdom-kicker');
+    if (kickerEl) kickerEl.textContent = state.currentWisdomLabel || 'Günün & Meclisin Hikmeti';
     if (!bodyEl) return;
 
     const b = state.currentWisdom;
@@ -665,9 +787,10 @@
 
           <div class="beyit-card-foot">
             <div class="tag-list">
-              ${tags.map((t) => `<span class="tag-chip">#${escapeHtml(t)}</span>`).join('')}
+              ${tags.map((t) => `<button type="button" class="tag-chip" data-tag-jump="${escapeHtml(t)}" title="#${escapeHtml(t)} etiketine göre filtrele">#${escapeHtml(t)}</button>`).join('')}
             </div>
             <div class="card-actions-inline">
+              ${b.karahanlica ? `<button type="button" class="btn btn-ghost btn-sm aruz-jump-btn" data-aruz-text="${escapeHtml(b.karahanlica)}" title="Mütekarib Aruz Laboratuvarında çözümle">Aruz</button>` : ''}
               <button type="button" class="fav-btn ${isFav ? 'is-fav' : ''}" data-fav-beyit="${escapeHtml(bKey)}" aria-pressed="${isFav ? 'true' : 'false'}" title="${isFav ? 'Favorilerden çıkar' : 'Favorilere ekle'}">
                 ${isFav ? '★' : '☆'}
               </button>
@@ -694,7 +817,8 @@
 
   function initBeyitModule() {
     populateBeyitFilters();
-    pickRandomWisdom();
+    pickDailyWisdom();
+    syncBeyitFilterControls();
     renderBeyitGrid();
 
     const searchEl = document.getElementById('beyit-search');
@@ -819,6 +943,50 @@
       });
     }
 
+    const exportCsvBtn = document.getElementById('beyit-export-csv-btn');
+    if (exportCsvBtn && !exportCsvBtn.dataset.bound) {
+      exportCsvBtn.dataset.bound = '1';
+      exportCsvBtn.addEventListener('click', () => {
+        const list = getFilteredBeyitler();
+        if (!list.length) {
+          showToast('Dışa aktarılacak beyit bulunamadı.');
+          return;
+        }
+        const csvCell = (val) => `"${String(val ?? '').replace(/"/g, '""').replace(/\r?\n/g, ' / ')}"`;
+        const rows = [
+          ['id', 'beyit_no', 'bab', 'speaker', 'category', 'karahanlica', 'turkce', 'english'].join(',')
+        ];
+        list.forEach((b) => {
+          rows.push([
+            csvCell(b.id),
+            csvCell(b.beyit_no),
+            csvCell(b.bab),
+            csvCell(b.speaker),
+            csvCell(b.category),
+            csvCell(b.karahanlica),
+            csvCell(b.turkce),
+            csvCell(b.english)
+          ].join(','));
+        });
+        const blob = new Blob([`\uFEFF${rows.join('\n')}`], { type: 'text/csv;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = state.beyitFilters.onlyFavs ? 'kutadgu-favorilerim.csv' : 'kutadgu-beyit-seckisi.csv';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+        showToast(`${list.length} beyit CSV olarak indirildi.`);
+      });
+    }
+
+    const dailyWisdomBtn = document.getElementById('daily-wisdom-btn');
+    if (dailyWisdomBtn && !dailyWisdomBtn.dataset.bound) {
+      dailyWisdomBtn.dataset.bound = '1';
+      dailyWisdomBtn.addEventListener('click', pickDailyWisdom);
+    }
+
     if (newWisdomBtn && !newWisdomBtn.dataset.bound) {
       newWisdomBtn.dataset.bound = '1';
       newWisdomBtn.addEventListener('click', pickRandomWisdom);
@@ -852,6 +1020,27 @@
     if (grid && !grid.dataset.bound) {
       grid.dataset.bound = '1';
       grid.addEventListener('click', (e) => {
+        const tagBtn = e.target.closest('[data-tag-jump]');
+        if (tagBtn) {
+          const tag = tagBtn.dataset.tagJump || '';
+          state.beyitFilters.query = tag;
+          state.beyitFilters.onlyFavs = false;
+          state.beyitFilters.babFilter = null;
+          state.beyitVisibleCount = PAGE_SIZE;
+          syncBeyitFilterControls();
+          renderBeyitGrid();
+          showToast(`"#${tag}" etiketi filtrelendi.`);
+          return;
+        }
+        const aruzBtn = e.target.closest('.aruz-jump-btn');
+        if (aruzBtn) {
+          const text = aruzBtn.dataset.aruzText || '';
+          const aruzInput = document.getElementById('aruz-input');
+          if (aruzInput) aruzInput.value = text;
+          renderAruzOutput(text);
+          switchTab('analitik');
+          return;
+        }
         const favBtn = e.target.closest('[data-fav-beyit]');
         if (favBtn) {
           const key = favBtn.dataset.favBeyit;
@@ -986,6 +1175,9 @@
 
           ${k.etymology ? `<p class="kavram-detail"><strong>Köken:</strong> ${escapeHtml(k.etymology)}</p>` : ''}
           ${k.context ? `<p class="kavram-detail"><strong>Bağlam:</strong> ${escapeHtml(k.context)}</p>` : ''}
+          <div style="margin-top: auto; padding-top: 0.35rem;">
+            <button type="button" class="btn btn-outline btn-sm kavram-beyit-jump" data-beyit-term="${escapeHtml(k.term)}">İlgili Beyitleri Ara →</button>
+          </div>
         </article>
       `;
     }).join('');
@@ -1063,6 +1255,23 @@
           renderKavramGrid();
           return;
         }
+        const beyitJump = e.target.closest('.kavram-beyit-jump');
+        if (beyitJump) {
+          const term = beyitJump.dataset.beyitTerm || '';
+          state.beyitFilters = {
+            query: term,
+            category: 'all',
+            speaker: 'all',
+            viewMode: state.beyitFilters.viewMode,
+            babFilter: null,
+            onlyFavs: false
+          };
+          state.beyitVisibleCount = PAGE_SIZE;
+          syncBeyitFilterControls();
+          renderBeyitGrid();
+          switchTab('beyitler');
+          return;
+        }
         const btn = e.target.closest('.kavram-pair-jump');
         if (!btn) return;
         const term = btn.dataset.pairTerm || '';
@@ -1070,7 +1279,7 @@
         state.kavramFilters.domain = 'all';
         state.kavramFilters.onlyFavs = false;
         state.kavramFilters.query = term;
-        if (searchEl) searchEl.value = term;
+        syncKavramFilterControls();
         renderKavramDomains();
         renderKavramGrid();
       });
@@ -1237,15 +1446,11 @@
           category: 'all',
           speaker: 'all',
           viewMode: state.beyitFilters.viewMode,
-          babFilter: babNo
+          babFilter: babNo,
+          onlyFavs: false
         };
         state.beyitVisibleCount = PAGE_SIZE;
-        const beyitSearch = document.getElementById('beyit-search');
-        const beyitCat = document.getElementById('beyit-category');
-        const beyitSpk = document.getElementById('beyit-speaker');
-        if (beyitSearch) beyitSearch.value = '';
-        if (beyitCat) beyitCat.value = 'all';
-        if (beyitSpk) beyitSpk.value = 'all';
+        syncBeyitFilterControls();
         renderBeyitGrid();
         switchTab('beyitler');
       });
@@ -1292,7 +1497,7 @@
 
     grid.innerHTML = pillars.map((p) => {
       const isSelected = state.sim.focusType === 'pillar' && String(state.sim.focusId) === String(p.id);
-      const isBroken = String(state.sim.brokenPillarId) === String(p.id);
+      const isBroken = state.sim.brokenPillarIds.has(String(p.id));
       const accentStyle = p.color && !isBroken ? `style="border-top: 3px solid ${escapeHtml(p.color)};"` : '';
       const sigil = getPillarSigil(p);
 
@@ -1321,6 +1526,9 @@
 
     const brokenStep = state.sim.brokenRingStep;
     const isBroken = brokenStep !== null;
+    const brokenPillarCount = state.sim.brokenPillarIds.size;
+    const healthScore = Math.max(0, 100 - (brokenPillarCount * 20) - (isBroken ? 40 : 0));
+    const healthColor = healthScore >= 80 ? 'var(--success)' : healthScore >= 40 ? 'var(--gold)' : 'var(--danger)';
 
     const nodesHtml = ring.map((stepObj) => {
       const isSelected = state.sim.focusType === 'ring' && Number(state.sim.focusId) === Number(stepObj.step);
@@ -1336,17 +1544,26 @@
       `;
     }).join('');
 
-    const statusBadge = isBroken || state.sim.brokenPillarId
-      ? '<span class="badge badge-warn">Sistem Dengesi Bozuldu</span>'
-      : '<span class="badge badge-success">Adalet Dairesi İşliyor</span>';
+    const statusBadge = isBroken || brokenPillarCount > 0
+      ? `<span class="badge badge-warn">Sistem Dengesi Bozuldu (${healthScore}%)</span>`
+      : '<span class="badge badge-success">Adalet Dairesi İşliyor (100%)</span>';
 
     const statusText = isBroken
-      ? `Halka ${brokenStep} koptuğu için 5 halkalı nedensellik zinciri çöktü.`
-      : state.sim.brokenPillarId
-        ? 'Seçili devlet sütunu sarsıldığı için yönetişim dengesi tehlikede.'
+      ? `Halka ${brokenStep} koptuğu için 5 halkalı nedensellik zinciri çöktü.${brokenPillarCount ? ` Ayrıca ${brokenPillarCount} sütun sarsıldı.` : ''}`
+      : brokenPillarCount > 0
+        ? `${brokenPillarCount} devlet sütunu sarsıldığı için yönetişim dengesi tehlikede.`
         : 'Kanun, halk, hazine, ordu ve beka halkaları birbirini besliyor (Beyit 2057–2058).';
 
     container.innerHTML = `
+      <div class="health-meter">
+        <div class="health-meter-head">
+          <span>Devlet Sağlığı Göstergesi</span>
+          <span style="color: ${healthColor};">%${healthScore}</span>
+        </div>
+        <div class="health-bar-track">
+          <div class="health-bar-fill" style="width: ${healthScore}%; background: ${healthColor};"></div>
+        </div>
+      </div>
       <div class="wheel-ring">${nodesHtml}</div>
       <div class="wheel-status-bar">
         <span>${escapeHtml(statusText)}</span>
@@ -1418,7 +1635,7 @@
       return;
     }
 
-    const isBroken = String(state.sim.brokenPillarId) === String(pillar.id);
+    const isBroken = state.sim.brokenPillarIds.has(String(pillar.id));
     const quoteStr = formatKeyQuote(pillar.key_quote);
 
     inspector.innerHTML = `
@@ -1530,7 +1747,11 @@
           state.sim.brokenRingStep = Number(state.sim.brokenRingStep) === step ? null : step;
         } else {
           const pid = String(state.sim.focusId);
-          state.sim.brokenPillarId = String(state.sim.brokenPillarId) === pid ? null : pid;
+          if (state.sim.brokenPillarIds.has(pid)) {
+            state.sim.brokenPillarIds.delete(pid);
+          } else {
+            state.sim.brokenPillarIds.add(pid);
+          }
         }
         renderSimulatorAll();
       });
@@ -1541,7 +1762,7 @@
       breakBtn.addEventListener('click', () => {
         const r = state.data.karakterler.adalet_dairesi;
         if (state.sim.focusType === 'pillar' && state.sim.focusId) {
-          state.sim.brokenPillarId = String(state.sim.focusId);
+          state.sim.brokenPillarIds.add(String(state.sim.focusId));
           if (r.length && state.sim.brokenRingStep === null) {
             state.sim.brokenRingStep = r[0].step;
           }
@@ -1560,7 +1781,7 @@
     if (restoreBtn && !restoreBtn.dataset.bound) {
       restoreBtn.dataset.bound = '1';
       restoreBtn.addEventListener('click', () => {
-        state.sim.brokenPillarId = null;
+        state.sim.brokenPillarIds.clear();
         state.sim.brokenRingStep = null;
         renderSimulatorAll();
         showToast('Devlet ve Adalet Dairesi dengesi onarıldı ✓');
@@ -1684,6 +1905,36 @@
       }
     }
 
+    // 5. Devlet teşkilatı (makamlar) ve münazara soruları
+    const makamItems = state.data.makamlar?.items || [];
+    if (makamItems.length >= 4) {
+      const mTitles = makamItems.map((m) => m.title);
+      for (const m of shuffle(makamItems).slice(0, 2)) {
+        const qMak = makeOptionQuestion(
+          `Karahanlı devlet teşkilatında "${m.karahanlica}" unvanı aşağıdaki hangi makamı ifade eder?`,
+          m.role_summary || '',
+          m.title,
+          mTitles,
+          `${m.karahanlica} = ${m.title} (${m.bab_label || ''}). Modern karşılık: ${m.modern_karsilik || ''}`.trim()
+        );
+        if (qMak) questions.push(qMak);
+      }
+    }
+
+    const munItems = state.data.munazaralar || [];
+    if (munItems.length >= 4) {
+      const munTitles = munItems.map((m) => m.title);
+      const pickedMun = shuffle(munItems)[0];
+      const qMun = makeOptionQuestion(
+        `"${(pickedMun.participants || []).join(' ↔ ')}" tarafları arasındaki hangi büyük münazara aşağıdaki sentezle özetlenir?`,
+        pickedMun.synthesis || pickedMun.subtitle || '',
+        pickedMun.title,
+        munTitles,
+        `${pickedMun.title} (${pickedMun.bab_range || ''}).`
+      );
+      if (qMun) questions.push(qMun);
+    }
+
     // 10 soruya tamamla (yedek bankayla)
     const picked = shuffle(questions).slice(0, 10);
     for (const fb of FALLBACK_QUIZ_BANK) {
@@ -1716,10 +1967,19 @@
       return;
     }
 
+    const recordHtml = `
+      <div class="quiz-record-bar">
+        <span class="badge">Tamamlanan Sınav: ${state.quizStats.completed}</span>
+        <span class="badge badge-lapis">En Yüksek Puan: ${state.quizStats.bestScore} / 10</span>
+        <span class="badge badge-success">En Yüksek Rütbe: ${escapeHtml(state.quizStats.bestRank)}</span>
+      </div>
+    `;
+
     if (finished) {
       const rank = getRankForScore(score);
       const pct = Math.round((score / questions.length) * 100);
       stage.innerHTML = `
+        ${recordHtml}
         <div class="quiz-summary">
           <span class="badge">İmtihan Tamamlandı</span>
           <div class="rank-seal">Rütbeniz: ${escapeHtml(rank.title)}</div>
@@ -1745,6 +2005,7 @@
     const letters = ['A', 'B', 'C', 'D'];
 
     stage.innerHTML = `
+      ${recordHtml}
       <div class="quiz-progress-row">
         <span>Soru ${currentIndex + 1} / ${questions.length}</span>
         <span>Puan: ${score}</span>
@@ -1814,6 +2075,12 @@
         if (e.target.id === 'quiz-next-btn') {
           if (state.quiz.currentIndex + 1 >= state.quiz.questions.length) {
             state.quiz.finished = true;
+            state.quizStats.completed += 1;
+            if (state.quiz.score >= state.quizStats.bestScore) {
+              state.quizStats.bestScore = state.quiz.score;
+              state.quizStats.bestRank = getRankForScore(state.quiz.score).title;
+            }
+            saveQuizStats();
           } else {
             state.quiz.currentIndex += 1;
             state.quiz.answered = false;
@@ -1978,8 +2245,7 @@
         if (!chip) return;
         const term = chip.dataset.concept || '';
         state.kavramFilters = { query: term, domain: 'all', onlyFavs: false };
-        const kSearch = document.getElementById('kavram-search');
-        if (kSearch) kSearch.value = term;
+        syncKavramFilterControls();
         renderKavramDomains();
         renderKavramGrid();
         switchTab('kavramlar');
@@ -2052,48 +2318,102 @@
     return { syllables, pattern, score };
   }
 
-  function renderAruzOutput(line) {
+  function renderAruzOutput(rawText) {
     const outEl = document.getElementById('aruz-output');
     if (!outEl) return;
-    if (!String(line || '').trim()) {
-      outEl.innerHTML = '<p class="muted-small">Çözümlemek için yukarıya bir Karahanlıca veya Türkçe dize yazın.</p>';
+    const lines = String(rawText || '').split(/\r?\n/).map((l) => l.trim()).filter(Boolean);
+    if (!lines.length) {
+      outEl.innerHTML = '<p class="muted-small">Çözümlemek için yukarıya bir Karahanlıca veya Türkçe dize (veya 2 satırlık beyit) yazın.</p>';
       return;
     }
 
-    const { syllables, pattern, score } = analyzeAruz(line);
-    const groups = [];
-    for (let g = 0; g < Math.max(4, Math.ceil(syllables.length / 3)); g += 1) {
-      const start = g * 3;
-      const chunk = syllables.slice(start, start + 3);
-      if (!chunk.length) break;
-      const footName = ARUZ_FEET_NAMES[g] || 'ek';
-      const cardsHtml = chunk.map((syl, idx) => {
-        const absIdx = start + idx;
-        const mark = pattern[absIdx];
-        const expected = MUTEKARIB_TEMPLATE[absIdx];
-        const cls = expected ? (mark === expected ? 'is-match' : 'is-mismatch') : '';
-        return `
-          <div class="aruz-syl-card ${cls}" title="Beklenen: ${expected === '.' ? 'Açık (•)' : expected === '-' ? 'Kapalı (–)' : 'Fazla hece'}">
-            <span class="aruz-syl-text">${escapeHtml(syl)}</span>
-            <span class="aruz-syl-mark">${mark === '.' ? '•' : '–'}</span>
+    const lineResults = lines.map((line) => {
+      const { syllables, pattern, score } = analyzeAruz(line);
+      let imale = 0;
+      let zihaf = 0;
+      const groups = [];
+      for (let g = 0; g < Math.max(4, Math.ceil(syllables.length / 3)); g += 1) {
+        const start = g * 3;
+        const chunk = syllables.slice(start, start + 3);
+        if (!chunk.length) break;
+        const footName = ARUZ_FEET_NAMES[g] || 'ek';
+        const cardsHtml = chunk.map((syl, idx) => {
+          const absIdx = start + idx;
+          const mark = pattern[absIdx];
+          const expected = MUTEKARIB_TEMPLATE[absIdx];
+          let cls = '';
+          let title = 'Fazla hece';
+          if (expected) {
+            if (mark === expected) {
+              cls = 'is-match';
+              title = 'Uyumlu';
+            } else if (expected === '-' && mark === '.') {
+              cls = 'is-mismatch';
+              imale += 1;
+              title = 'İmale (açık hece uzatılır)';
+            } else {
+              cls = 'is-mismatch';
+              zihaf += 1;
+              title = 'Zihaf (kapalı hece kısaltılır)';
+            }
+          }
+          return `
+            <div class="aruz-syl-card ${cls}" title="${escapeHtml(title)}">
+              <span class="aruz-syl-text">${escapeHtml(syl)}</span>
+              <span class="aruz-syl-mark">${mark === '.' ? '•' : '–'}</span>
+            </div>
+          `;
+        }).join('');
+        groups.push(`
+          <div>
+            <div class="aruz-foot-group">${cardsHtml}</div>
+            <div class="aruz-foot-label">${escapeHtml(footName)}</div>
           </div>
-        `;
-      }).join('');
-      groups.push(`
-        <div>
-          <div class="aruz-foot-group">${cardsHtml}</div>
-          <div class="aruz-foot-label">${escapeHtml(footName)}</div>
-        </div>
-      `);
-    }
+        `);
+      }
+      return { line, syllables, score, imale, zihaf, groups };
+    });
+
+    const avgScore = Math.round((lineResults.reduce((acc, r) => acc + r.score, 0) / lineResults.length) * 10) / 10;
 
     outEl.innerHTML = `
-      <div class="aruz-summary-bar">
-        <span><strong>${syllables.length} hece</strong> (Mütekarib ideal: 11 hece)</span>
-        <span class="aruz-score-pill">Mütekarib Uyumu: %${score}</span>
-      </div>
-      <div class="aruz-syllables-grid">${groups.join('')}</div>
+      ${lineResults.length > 1 ? `
+        <div class="aruz-summary-bar">
+          <span><strong>${lineResults.length} mısra</strong> birlikte çözümlendi</span>
+          <span class="aruz-score-pill">Ortalama Uyum: %${avgScore}</span>
+        </div>
+      ` : ''}
+      ${lineResults.map((r, i) => `
+        <div class="aruz-line-block">
+          <div class="aruz-summary-bar">
+            <span>${lineResults.length > 1 ? `<strong>Mısra ${i + 1}:</strong> ` : ''}<strong>${r.syllables.length} hece</strong> (ideal: 11)</span>
+            <div class="aruz-diag-badges">
+              <span class="badge">${r.imale} imale</span>
+              <span class="badge">${r.zihaf} zihaf</span>
+              <span class="aruz-score-pill">Uyum: %${r.score}</span>
+            </div>
+          </div>
+          <div class="aruz-syllables-grid">${r.groups.join('')}</div>
+        </div>
+      `).join('')}
     `;
+  }
+
+  function computeWebConcordance(limit = 16) {
+    const counts = new Map();
+    const stopwords = new Set(['bir', 'hem', 'takı', 'munu', 'sen', 'men', 'kim', 'bol']);
+    state.data.beyitler.forEach((b) => {
+      const txt = String(b.karahanlica || '');
+      const tokens = txt.match(/[A-Za-zÇĞİÖŞÜçğıöşüÂÎÛâîû'’-]+/g) || [];
+      tokens.forEach((tok) => {
+        const clean = tok.replace(/^[-'’]+|[-'’]+$/g, '').toLocaleLowerCase('tr');
+        if (clean.length < 3 || stopwords.has(clean)) return;
+        counts.set(clean, (counts.get(clean) || 0) + 1);
+      });
+    });
+    return [...counts.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'tr'))
+      .slice(0, limit);
   }
 
   function renderAnalyticsCharts() {
@@ -2117,6 +2437,7 @@
     const domStats = countBy(state.data.kavramlar, (k) => k.domain || 'genel', (k) => k.domain_label || k.domain || 'Genel');
     const actMap = new Map((state.data.bablar.acts || []).map((a) => [a.id, a.title]));
     const actStats = countBy(state.data.bablar.items, (b) => b.act_id || 'diger', (b) => (actMap.get(b.act_id) || b.act_id).split(':')[0]);
+    const concordance = computeWebConcordance(16);
 
     const buildChartCard = (title, subtitle, rows, actionType) => {
       const max = Math.max(...rows.map((r) => r.count), 1);
@@ -2139,11 +2460,29 @@
       `;
     };
 
+    const concordanceCard = concordance.length ? `
+      <article class="card analytics-card concordance-card">
+        <div>
+          <h3 style="margin: 0;">Karahanlıca Konkordans (En Sık Geçen 16 Sözcük)</h3>
+          <p class="muted-small" style="margin: 0.2rem 0 0;">İlgili beyitleri Beyit Kütüphanesinde açmak için bir sözcüğe tıklayın</p>
+        </div>
+        <div class="concordance-grid">
+          ${concordance.map(([word, count]) => `
+            <button type="button" class="word-chip" data-chart-action="beyit-word" data-chart-key="${escapeHtml(word)}">
+              <span>${escapeHtml(word)}</span>
+              <span class="word-chip-count">${count}</span>
+            </button>
+          `).join('')}
+        </div>
+      </article>
+    ` : '';
+
     grid.innerHTML = [
       buildChartCard('Beyit Kategorileri Dağılımı', 'İlgili kategoriye gitmek için bir çubuğa tıklayın', catStats, 'beyit-cat'),
       buildChartCard('Konuşmacı Bazlı Beyitler', 'Karakterin beyitlerini filtrelemek için tıklayın', spkStats, 'beyit-spk'),
       buildChartCard('Kavram Sözlüğü Alanları', 'Alan filtresiyle sözlüğe geçmek için tıklayın', domStats, 'kavram-dom'),
-      buildChartCard('5 Anlatı Perdesi (88 Bölüm)', 'Perdenin bablarını açmak için tıklayın', actStats, 'bab-act')
+      buildChartCard('5 Anlatı Perdesi (88 Bölüm)', 'Perdenin bablarını açmak için tıklayın', actStats, 'bab-act'),
+      concordanceCard
     ].join('');
   }
 
@@ -2177,9 +2516,8 @@
         const pool = state.data.beyitler.filter((b) => b.karahanlica);
         if (!pool.length || !inputEl) return;
         const chosen = pool[Math.floor(Math.random() * pool.length)];
-        const firstLine = String(chosen.karahanlica).split('\n')[0].trim();
-        inputEl.value = firstLine;
-        renderAruzOutput(firstLine);
+        inputEl.value = String(chosen.karahanlica).trim();
+        renderAruzOutput(inputEl.value);
       });
     }
 
@@ -2192,19 +2530,26 @@
         const key = row.dataset.chartKey;
 
         if (action === 'beyit-cat') {
-          state.beyitFilters.category = key;
-          const catEl = document.getElementById('beyit-category');
-          if (catEl) catEl.value = key;
+          state.beyitFilters = { query: '', category: key, speaker: 'all', viewMode: state.beyitFilters.viewMode, babFilter: null, onlyFavs: false };
+          state.beyitVisibleCount = PAGE_SIZE;
+          syncBeyitFilterControls();
           renderBeyitGrid();
           switchTab('beyitler');
         } else if (action === 'beyit-spk') {
-          state.beyitFilters.speaker = key;
-          const spkEl = document.getElementById('beyit-speaker');
-          if (spkEl) spkEl.value = key;
+          state.beyitFilters = { query: '', category: 'all', speaker: key, viewMode: state.beyitFilters.viewMode, babFilter: null, onlyFavs: false };
+          state.beyitVisibleCount = PAGE_SIZE;
+          syncBeyitFilterControls();
+          renderBeyitGrid();
+          switchTab('beyitler');
+        } else if (action === 'beyit-word') {
+          state.beyitFilters = { query: key, category: 'all', speaker: 'all', viewMode: state.beyitFilters.viewMode, babFilter: null, onlyFavs: false };
+          state.beyitVisibleCount = PAGE_SIZE;
+          syncBeyitFilterControls();
           renderBeyitGrid();
           switchTab('beyitler');
         } else if (action === 'kavram-dom') {
-          state.kavramFilters.domain = key;
+          state.kavramFilters = { query: '', domain: key, onlyFavs: false };
+          syncKavramFilterControls();
           renderKavramDomains();
           renderKavramGrid();
           switchTab('kavramlar');
@@ -2222,10 +2567,483 @@
   }
 
   // =========================================================================
+  // MODÜL VIII: KARAHANLI DEVLET TEŞKİLATI & TOPLUMSAL SÖZLEŞME
+  // =========================================================================
+  const WING_COLORS = {
+    'egemenlik-ve-icra': '#f59e0b',
+    'kilic-ve-guvenlik': '#38bdf8',
+    'kalem-ve-diplomasi': '#10b981',
+    'hazine-ve-saray': '#a78bfa'
+  };
+
+  function renderMakamWings() {
+    const el = document.getElementById('makam-wings');
+    if (!el) return;
+    const { wings, items } = state.data.makamlar;
+    const pills = [
+      `<button type="button" class="pill-btn ${state.teskilat.wing === 'all' ? 'is-active' : ''}" data-wing-id="all">Tüm Kanatlar (${items.length})</button>`
+    ];
+    wings.forEach((w) => {
+      const cnt = items.filter((m) => m.wing === w.id).length;
+      const active = state.teskilat.wing === w.id ? 'is-active' : '';
+      pills.push(
+        `<button type="button" class="pill-btn ${active}" data-wing-id="${escapeHtml(w.id)}">${escapeHtml(w.label)} (${cnt})</button>`
+      );
+    });
+    el.innerHTML = pills.join('');
+  }
+
+  function renderMakamGrid() {
+    const grid = document.getElementById('makam-grid');
+    const countInfo = document.getElementById('makam-count-info');
+    if (!grid || !countInfo) return;
+    const items = state.data.makamlar.items || [];
+    const q = norm(state.teskilat.query.trim());
+    const wing = state.teskilat.wing;
+
+    const filtered = items.filter((m) => {
+      if (wing !== 'all' && m.wing !== wing) return false;
+      if (!q) return true;
+      const hay = norm([
+        m.title, m.karahanlica, m.wing_label, m.related_pillar,
+        m.role_summary, m.modern_karsilik,
+        toArray(m.liyakat_sartlari).join(' '),
+        toArray(m.kirmizi_cizgiler).join(' ')
+      ].join(' '));
+      return hay.includes(q);
+    });
+
+    countInfo.textContent = `${filtered.length} / ${items.length} makam`;
+    if (!filtered.length) {
+      grid.innerHTML = '<div class="empty-state">Arama ölçütlerinize uyan devlet makamı bulunamadı.</div>';
+      return;
+    }
+
+    grid.innerHTML = filtered.map((m) => {
+      const wingColor = WING_COLORS[m.wing] || '#d4af37';
+      return `
+        <article class="card makam-card" style="--wing-color: ${wingColor}">
+          <div class="makam-head">
+            <div>
+              <h3 class="makam-title">${escapeHtml(m.order)}. ${escapeHtml(m.title)}</h3>
+              <p class="kavram-variants">${escapeHtml(m.karahanlica || '')}</p>
+            </div>
+            <span class="badge">${escapeHtml(m.related_pillar || '')}</span>
+          </div>
+          <div class="muted-small">${escapeHtml(m.wing_label || '')} • ${escapeHtml(m.bab_label || '')}</div>
+          <p style="margin: 0;">${escapeHtml(m.role_summary || '')}</p>
+          <div>
+            <strong class="muted-small">Liyakat Şartları:</strong>
+            <ul class="makam-list">
+              ${toArray(m.liyakat_sartlari).map((l) => `<li>${escapeHtml(l)}</li>`).join('')}
+            </ul>
+          </div>
+          <div>
+            <strong class="muted-small" style="color: var(--danger);">Kırmızı Çizgiler:</strong>
+            <div class="tag-list" style="margin-top: 0.3rem;">
+              ${toArray(m.kirmizi_cizgiler).map((c) => `<span class="badge badge-warn">${escapeHtml(c)}</span>`).join('')}
+            </div>
+          </div>
+          <p class="kavram-detail"><strong>Modern Karşılık:</strong> ${escapeHtml(m.modern_karsilik || '—')}</p>
+          ${m.key_quote ? `<div class="commentary-box"><em>"${escapeHtml(m.key_quote)}"</em><br/><span class="muted-small">${escapeHtml(m.key_ref || '')}</span></div>` : ''}
+          ${m.bab ? `
+            <div style="margin-top: auto;">
+              <button type="button" class="btn btn-outline btn-sm makam-jump-bab" data-bab-no="${escapeHtml(m.bab)}">Bab ${escapeHtml(m.bab)}'i Atlas'ta Aç →</button>
+            </div>
+          ` : ''}
+        </article>
+      `;
+    }).join('');
+  }
+
+  function renderMakamCompare() {
+    const selA = document.getElementById('makam-compare-a');
+    const selB = document.getElementById('makam-compare-b');
+    const out = document.getElementById('makam-compare-result');
+    if (!selA || !selB || !out) return;
+    const items = state.data.makamlar.items || [];
+    if (!items.length) {
+      out.innerHTML = '<p class="muted">Karşılaştırılacak makam verisi bulunamadı.</p>';
+      return;
+    }
+
+    if (!selA.options.length) {
+      const opts = items.map((m) => `<option value="${escapeHtml(m.id)}">${escapeHtml(m.order)}. ${escapeHtml(m.title)} (${escapeHtml(m.karahanlica)})</option>`).join('');
+      selA.innerHTML = opts;
+      selB.innerHTML = opts;
+      state.teskilat.compareA = items[0].id;
+      state.teskilat.compareB = items[Math.min(7, items.length - 1)].id;
+      selA.value = state.teskilat.compareA;
+      selB.value = state.teskilat.compareB;
+    }
+
+    const mA = items.find((m) => m.id === state.teskilat.compareA) || items[0];
+    const mB = items.find((m) => m.id === state.teskilat.compareB) || items[items.length - 1];
+    const renderCol = (m) => `
+      <div class="compare-col">
+        <div class="makam-head">
+          <h4 class="makam-title" style="font-size: 1.05rem;">${escapeHtml(m.title)} (${escapeHtml(m.karahanlica)})</h4>
+          <span class="badge">${escapeHtml(m.related_pillar)}</span>
+        </div>
+        <div class="muted-small">${escapeHtml(m.wing_label)} • Bab ${escapeHtml(m.bab)}</div>
+        <p style="margin: 0; font-size: 0.9rem;">${escapeHtml(m.role_summary)}</p>
+        <div><strong class="muted-small">Liyakat:</strong><ul class="makam-list">${toArray(m.liyakat_sartlari).map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul></div>
+        <div><strong class="muted-small" style="color: var(--danger);">Kırmızı Çizgiler:</strong><ul class="makam-list">${toArray(m.kirmizi_cizgiler).map((x) => `<li>${escapeHtml(x)}</li>`).join('')}</ul></div>
+        <div class="muted-small"><strong>Modern:</strong> ${escapeHtml(m.modern_karsilik)}</div>
+      </div>
+    `;
+    out.innerHTML = renderCol(mA) + renderCol(mB);
+  }
+
+  function renderSocialContract() {
+    const stage = document.getElementById('social-contract-stage');
+    if (!stage) return;
+    const { social_contract: sc, red_lines: redLines } = state.data.makamlar;
+    if (!sc && !redLines.length) {
+      stage.innerHTML = '';
+      return;
+    }
+
+    const contractHtml = sc ? `
+      <article class="card">
+        <h3 style="margin: 0 0 0.25rem; font-family: var(--font-serif); color: var(--text-accent);">${escapeHtml(sc.title)}</h3>
+        <p class="muted-small" style="margin: 0 0 0.85rem;">${escapeHtml(sc.intro || '')}</p>
+        <h4 style="margin: 0 0 0.45rem; font-size: 0.92rem;">Halkın Bey Üzerindeki 3 Hakkı</h4>
+        ${(sc.halkin_haklari || []).map((h, i) => `
+          <div class="contract-item">
+            <strong>${i + 1}. ${escapeHtml(h.title)}</strong>
+            <div class="verse-karahanli" style="font-size: 0.88rem;">${escapeHtml(h.karahanlica)}</div>
+            <div class="muted-small">${escapeHtml(h.detail)}</div>
+          </div>
+        `).join('')}
+        <h4 style="margin: 0.8rem 0 0.45rem; font-size: 0.92rem;">Beyin Halk Üzerindeki 3 Hakkı</h4>
+        ${(sc.beyin_haklari || []).map((b, i) => `
+          <div class="contract-item">
+            <strong>${i + 1}. ${escapeHtml(b.title)}</strong>
+            <div class="verse-karahanli" style="font-size: 0.88rem;">${escapeHtml(b.karahanlica)}</div>
+            <div class="muted-small">${escapeHtml(b.detail)}</div>
+          </div>
+        `).join('')}
+      </article>
+    ` : '';
+
+    const redLinesHtml = redLines.length ? `
+      <article class="card">
+        <h3 style="margin: 0 0 0.25rem; font-family: var(--font-serif); color: var(--danger);">5 Ortak Kırmızı Çizgi</h3>
+        <p class="muted-small" style="margin: 0 0 0.5rem;">Bütün devlet görevlilerinde iktidarı ve itibarı içeriden çökerten beş temel zaaf:</p>
+        <div class="redline-grid">
+          ${redLines.map((rl, i) => `
+            <div class="redline-card">
+              <strong style="color: var(--text-primary);">${i + 1}. ${escapeHtml(rl.term)} (${escapeHtml(rl.karahanlica)})</strong>
+              <p class="muted-small" style="margin: 0.35rem 0 0.2rem;">${escapeHtml(rl.risk)}</p>
+              <p class="muted-small" style="margin: 0; font-style: italic;">Modern: ${escapeHtml(rl.modern_parallel)}</p>
+            </div>
+          `).join('')}
+        </div>
+      </article>
+    ` : '';
+
+    stage.innerHTML = contractHtml + redLinesHtml;
+  }
+
+  function initTeskilatModule() {
+    renderMakamWings();
+    renderMakamGrid();
+    renderMakamCompare();
+    renderSocialContract();
+
+    const wingsEl = document.getElementById('makam-wings');
+    const searchEl = document.getElementById('makam-search');
+    const resetEl = document.getElementById('makam-reset-btn');
+    const gridEl = document.getElementById('makam-grid');
+    const selA = document.getElementById('makam-compare-a');
+    const selB = document.getElementById('makam-compare-b');
+
+    if (wingsEl && !wingsEl.dataset.bound) {
+      wingsEl.dataset.bound = '1';
+      wingsEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-wing-id]');
+        if (!btn) return;
+        state.teskilat.wing = btn.dataset.wingId;
+        renderMakamWings();
+        renderMakamGrid();
+      });
+    }
+
+    if (searchEl && !searchEl.dataset.bound) {
+      searchEl.dataset.bound = '1';
+      searchEl.addEventListener('input', (e) => {
+        state.teskilat.query = e.target.value;
+        renderMakamGrid();
+      });
+    }
+
+    if (resetEl && !resetEl.dataset.bound) {
+      resetEl.dataset.bound = '1';
+      resetEl.addEventListener('click', () => {
+        state.teskilat.wing = 'all';
+        state.teskilat.query = '';
+        if (searchEl) searchEl.value = '';
+        renderMakamWings();
+        renderMakamGrid();
+      });
+    }
+
+    if (selA && !selA.dataset.bound) {
+      selA.dataset.bound = '1';
+      selA.addEventListener('change', (e) => {
+        state.teskilat.compareA = e.target.value;
+        renderMakamCompare();
+      });
+    }
+
+    if (selB && !selB.dataset.bound) {
+      selB.dataset.bound = '1';
+      selB.addEventListener('change', (e) => {
+        state.teskilat.compareB = e.target.value;
+        renderMakamCompare();
+      });
+    }
+
+    if (gridEl && !gridEl.dataset.bound) {
+      gridEl.dataset.bound = '1';
+      gridEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.makam-jump-bab');
+        if (!btn) return;
+        const babNo = btn.dataset.babNo;
+        state.babFilters = { query: String(babNo), actId: 'all' };
+        const babSearch = document.getElementById('bab-search');
+        if (babSearch) babSearch.value = String(babNo);
+        renderBabActs();
+        renderBabGrid();
+        switchTab('bablar');
+      });
+    }
+  }
+
+  // =========================================================================
+  // Global Komut Paleti (Ctrl+K)
+  // =========================================================================
+  function searchCommandPalette(query) {
+    const q = norm(String(query || '').trim());
+    const results = [];
+
+    if (!q) {
+      state.data.kavramlar.slice(0, 3).forEach((k) => {
+        results.push({ type: 'Kavram', title: k.term, sub: k.turkce, action: () => jumpToKavram(k.term) });
+      });
+      state.data.makamlar.items.slice(0, 3).forEach((m) => {
+        results.push({ type: 'Makam', title: `${m.title} (${m.karahanlica})`, sub: m.modern_karsilik, action: () => jumpToMakam(m.title) });
+      });
+      state.data.munazaralar.slice(0, 2).forEach((d) => {
+        results.push({ type: 'Münazara', title: `Sahne ${d.scene_no}: ${d.title}`, sub: d.bab_range, action: () => jumpToMunazara(d.id) });
+      });
+      return results;
+    }
+
+    state.data.beyitler.forEach((b) => {
+      if (results.length >= 24) return;
+      const hay = norm(`${b.beyit_no} ${b.karahanlica} ${b.turkce} ${b.english} ${b.speaker}`);
+      if (hay.includes(q)) {
+        results.push({
+          type: 'Beyit',
+          title: `Beyit ${b.beyit_no ?? b.id} — ${b.speaker || ''}`,
+          sub: b.turkce || b.karahanlica,
+          action: () => {
+            state.beyitFilters = { query: String(b.beyit_no ?? b.id), category: 'all', speaker: 'all', viewMode: state.beyitFilters.viewMode, babFilter: null, onlyFavs: false };
+            state.beyitVisibleCount = PAGE_SIZE;
+            syncBeyitFilterControls();
+            renderBeyitGrid();
+            switchTab('beyitler');
+          }
+        });
+      }
+    });
+
+    state.data.kavramlar.forEach((k) => {
+      if (results.length >= 24) return;
+      if (norm(`${k.term} ${k.turkce} ${k.english} ${k.etymology}`).includes(q)) {
+        results.push({ type: 'Kavram', title: k.term, sub: k.turkce, action: () => jumpToKavram(k.term) });
+      }
+    });
+
+    state.data.bablar.items.forEach((b) => {
+      if (results.length >= 24) return;
+      if (norm(`${b.bab_no} ${b.title} ${b.summary}`).includes(q)) {
+        results.push({
+          type: 'Bab',
+          title: `Bab ${b.bab_no}: ${b.title}`,
+          sub: b.beyit_range || '',
+          action: () => {
+            state.babFilters = { query: String(b.bab_no), actId: 'all' };
+            const bs = document.getElementById('bab-search');
+            if (bs) bs.value = String(b.bab_no);
+            renderBabActs();
+            renderBabGrid();
+            switchTab('bablar');
+          }
+        });
+      }
+    });
+
+    state.data.makamlar.items.forEach((m) => {
+      if (results.length >= 24) return;
+      if (norm(`${m.title} ${m.karahanlica} ${m.modern_karsilik} ${m.role_summary}`).includes(q)) {
+        results.push({ type: 'Makam', title: `${m.title} (${m.karahanlica})`, sub: m.modern_karsilik, action: () => jumpToMakam(m.title) });
+      }
+    });
+
+    state.data.munazaralar.forEach((d) => {
+      if (results.length >= 24) return;
+      if (norm(`${d.title} ${d.subtitle} ${(d.participants || []).join(' ')}`).includes(q)) {
+        results.push({ type: 'Münazara', title: `Sahne ${d.scene_no}: ${d.title}`, sub: d.bab_range, action: () => jumpToMunazara(d.id) });
+      }
+    });
+
+    return results.slice(0, 14);
+  }
+
+  function jumpToKavram(term) {
+    state.kavramFilters = { query: term, domain: 'all', onlyFavs: false };
+    syncKavramFilterControls();
+    renderKavramDomains();
+    renderKavramGrid();
+    switchTab('kavramlar');
+  }
+
+  function jumpToMakam(title) {
+    state.teskilat.wing = 'all';
+    state.teskilat.query = title;
+    const ms = document.getElementById('makam-search');
+    if (ms) ms.value = title;
+    renderMakamWings();
+    renderMakamGrid();
+    switchTab('teskilat');
+  }
+
+  function jumpToMunazara(id) {
+    state.munazara.activeId = id;
+    renderMunazaraSelector();
+    renderMunazaraStage();
+    switchTab('munazaralar');
+  }
+
+  function renderCmdResults() {
+    const el = document.getElementById('cmd-palette-results');
+    if (!el) return;
+    if (!state.cmdPalette.results.length) {
+      el.innerHTML = '<div class="empty-state" style="padding: 1.2rem;">Sonuç bulunamadı.</div>';
+      return;
+    }
+    el.innerHTML = state.cmdPalette.results.map((r, i) => `
+      <button type="button" class="cmd-item ${i === state.cmdPalette.activeIndex ? 'is-active' : ''}" data-cmd-idx="${i}" role="option" aria-selected="${i === state.cmdPalette.activeIndex ? 'true' : 'false'}">
+        <span class="cmd-item-main">
+          <span class="cmd-item-title">${escapeHtml(r.title)}</span>
+          <span class="cmd-item-sub">${escapeHtml(r.sub || '')}</span>
+        </span>
+        <span class="badge">${escapeHtml(r.type)}</span>
+      </button>
+    `).join('');
+  }
+
+  function openCmdPalette() {
+    const modal = document.getElementById('cmd-palette');
+    const input = document.getElementById('cmd-palette-input');
+    if (!modal || !input) return;
+    state.cmdPalette.isOpen = true;
+    modal.classList.remove('hidden');
+    input.value = '';
+    state.cmdPalette.results = searchCommandPalette('');
+    state.cmdPalette.activeIndex = 0;
+    renderCmdResults();
+    setTimeout(() => input.focus(), 10);
+  }
+
+  function closeCmdPalette() {
+    const modal = document.getElementById('cmd-palette');
+    if (!modal) return;
+    state.cmdPalette.isOpen = false;
+    modal.classList.add('hidden');
+  }
+
+  function initCommandPalette() {
+    const openBtn = document.getElementById('open-cmd-palette');
+    const closeBtn = document.getElementById('cmd-palette-close');
+    const modal = document.getElementById('cmd-palette');
+    const input = document.getElementById('cmd-palette-input');
+    const resultsEl = document.getElementById('cmd-palette-results');
+
+    if (openBtn && !openBtn.dataset.bound) {
+      openBtn.dataset.bound = '1';
+      openBtn.addEventListener('click', openCmdPalette);
+    }
+    if (closeBtn && !closeBtn.dataset.bound) {
+      closeBtn.dataset.bound = '1';
+      closeBtn.addEventListener('click', closeCmdPalette);
+    }
+    if (modal && !modal.dataset.bound) {
+      modal.dataset.bound = '1';
+      modal.addEventListener('click', (e) => {
+        if (e.target.dataset.cmdClose === '1') closeCmdPalette();
+      });
+    }
+    if (input && !input.dataset.bound) {
+      input.dataset.bound = '1';
+      input.addEventListener('input', () => {
+        state.cmdPalette.results = searchCommandPalette(input.value);
+        state.cmdPalette.activeIndex = 0;
+        renderCmdResults();
+      });
+      input.addEventListener('keydown', (e) => {
+        const len = state.cmdPalette.results.length;
+        if (e.key === 'Escape') {
+          e.preventDefault();
+          closeCmdPalette();
+        } else if (e.key === 'ArrowDown' && len) {
+          e.preventDefault();
+          state.cmdPalette.activeIndex = (state.cmdPalette.activeIndex + 1) % len;
+          renderCmdResults();
+        } else if (e.key === 'ArrowUp' && len) {
+          e.preventDefault();
+          state.cmdPalette.activeIndex = (state.cmdPalette.activeIndex - 1 + len) % len;
+          renderCmdResults();
+        } else if (e.key === 'Enter' && len) {
+          e.preventDefault();
+          const chosen = state.cmdPalette.results[state.cmdPalette.activeIndex];
+          closeCmdPalette();
+          if (chosen?.action) chosen.action();
+        }
+      });
+    }
+    if (resultsEl && !resultsEl.dataset.bound) {
+      resultsEl.dataset.bound = '1';
+      resultsEl.addEventListener('click', (e) => {
+        const item = e.target.closest('[data-cmd-idx]');
+        if (!item) return;
+        const chosen = state.cmdPalette.results[Number(item.dataset.cmdIdx)];
+        closeCmdPalette();
+        if (chosen?.action) chosen.action();
+      });
+    }
+  }
+
+  // =========================================================================
   // Klavye Kısayolları
   // =========================================================================
   function initKeyboardShortcuts() {
     document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        if (state.cmdPalette.isOpen) closeCmdPalette();
+        else openCmdPalette();
+        return;
+      }
+
+      if (state.cmdPalette.isOpen) {
+        if (e.key === 'Escape') closeCmdPalette();
+        return;
+      }
+
       const tag = (document.activeElement?.tagName || '').toLowerCase();
       const isTyping = tag === 'input' || tag === 'textarea' || tag === 'select';
 
@@ -2241,7 +3059,8 @@
           beyitler: 'beyit-search',
           kavramlar: 'kavram-search',
           bablar: 'bab-search',
-          analitik: 'aruz-input'
+          analitik: 'aruz-input',
+          teskilat: 'makam-search'
         };
         const targetId = searchMap[state.activeTab];
         const el = targetId ? document.getElementById(targetId) : null;
@@ -2270,9 +3089,11 @@
   // =========================================================================
   function init() {
     loadFavorites();
+    loadQuizStats();
     initTheme();
     initTabs();
     initQuizEvents();
+    initCommandPalette();
     initKeyboardShortcuts();
 
     const retryBtn = document.getElementById('retry-load-btn');

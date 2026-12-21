@@ -157,6 +157,18 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                 ("diyalog turlari", ("turns",)),
             ],
         },
+        {
+            "filename": "makamlar.json",
+            "optional": True,
+            "array_keys": ("items", "makamlar", "offices"),
+            "id_keys": ("id",),
+            "require_meta_count": True,
+            "item_rules": [
+                ("baslik", ("title", "baslik")),
+                ("karahanlica", ("karahanlica", "karahanli")),
+                ("liyakat_sartlari", ("liyakat_sartlari",)),
+            ],
+        },
     ]
 
     for spec in specs:
@@ -245,6 +257,12 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                         f"[JSON] {filename}[{idx}] (id={item_id!r}) için zorunlu '{label}' alanı eksik/boş."
                     )
 
+        if filename == "makamlar.json":
+            if "red_lines" in payload and not isinstance(payload["red_lines"], list):
+                errors.append("[JSON] makamlar.json içinde 'red_lines' alanı liste olmalıdır.")
+            if "social_contract" in payload and not isinstance(payload["social_contract"], dict):
+                errors.append("[JSON] makamlar.json içinde 'social_contract' alanı nesne (dict) olmalıdır.")
+
     return errors, counts
 
 
@@ -323,6 +341,82 @@ def validate_svg_assets(root_dir: Path) -> tuple[list[str], int]:
     return errors, len(svg_files)
 
 
+def validate_cross_references(root_dir: Path) -> list[str]:
+    """Veri dosyaları arasındaki bab ve karakter kimliği çapraz referanslarını doğrular."""
+    errors: list[str] = []
+    data_dir = root_dir / "data"
+
+    def _load(name: str) -> dict[str, Any] | None:
+        path = data_dir / name
+        if not path.is_file():
+            return None
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            return payload if isinstance(payload, dict) else None
+        except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+            return None
+
+    bablar_data = _load("bablar.json")
+    beyitler_data = _load("beyitler.json")
+    karakterler_data = _load("karakterler.json")
+    munazaralar_data = _load("munazaralar.json")
+    makamlar_data = _load("makamlar.json")
+
+    valid_babs: set[int] = set()
+    if bablar_data:
+        _, bab_items = _find_items_array(bablar_data, ("bablar", "items", "chapters"))
+        for b in bab_items or []:
+            if not isinstance(b, dict):
+                continue
+            raw_no = b.get("bab_no", b.get("no", b.get("number")))
+            if isinstance(raw_no, int) and not isinstance(raw_no, bool):
+                valid_babs.add(raw_no)
+            elif isinstance(raw_no, str) and raw_no.strip().isdigit():
+                valid_babs.add(int(raw_no.strip()))
+
+    if valid_babs and beyitler_data:
+        _, beyit_items = _find_items_array(beyitler_data, ("beyitler", "items", "couplets"))
+        for item in beyit_items or []:
+            if not isinstance(item, dict):
+                continue
+            bab_val = item.get("bab")
+            if isinstance(bab_val, int) and not isinstance(bab_val, bool) and bab_val not in valid_babs:
+                errors.append(
+                    f"[REF] beyitler.json ({item.get('id')!r}) geçersiz bab referansı: {bab_val}"
+                )
+
+    if valid_babs and makamlar_data:
+        _, makam_items = _find_items_array(makamlar_data, ("items", "makamlar", "offices"))
+        for item in makam_items or []:
+            if not isinstance(item, dict):
+                continue
+            bab_val = item.get("bab")
+            if isinstance(bab_val, int) and not isinstance(bab_val, bool) and bab_val not in valid_babs:
+                errors.append(
+                    f"[REF] makamlar.json ({item.get('id')!r}) geçersiz bab referansı: {bab_val}"
+                )
+
+    if karakterler_data and munazaralar_data:
+        _, pillar_items = _find_items_array(karakterler_data, ("pillars", "karakterler", "items", "characters"))
+        valid_pillar_ids = {
+            str(p.get("id")).strip()
+            for p in (pillar_items or [])
+            if isinstance(p, dict) and p.get("id") is not None
+        }
+        if valid_pillar_ids:
+            _, mun_items = _find_items_array(munazaralar_data, ("items", "munazaralar", "debates"))
+            for m in mun_items or []:
+                if not isinstance(m, dict):
+                    continue
+                for pid in m.get("participant_ids", []) or []:
+                    if str(pid).strip() not in valid_pillar_ids:
+                        errors.append(
+                            f"[REF] munazaralar.json ({m.get('id')!r}) geçersiz participant_id: {pid!r}"
+                        )
+
+    return errors
+
+
 def validate_web_files(root_dir: Path) -> tuple[list[str], int]:
     """web/index.html, styles.css, app.js ve data-bundle.js dosyalarının varlığını ve doluluğunu doğrular."""
     errors: list[str] = []
@@ -367,11 +461,43 @@ def validate_web_files(root_dir: Path) -> tuple[list[str], int]:
                         errors.append(
                             f"[WEB] web/data-bundle.js içinde zorunlu '{required_key}' anahtarı eksik."
                         )
-                if (root_dir / "data" / "munazaralar.json").is_file() and "munazaralar" not in bundle_json:
-                    errors.append(
-                        "[WEB] data/munazaralar.json mevcut ancak web/data-bundle.js içinde 'munazaralar' anahtarı yok. "
-                        "Lütfen 'python tools/build_web_bundle.py' çalıştırın."
-                    )
+                optional_bundle_specs = (
+                    ("munazaralar", "munazaralar.json", ("items", "munazaralar", "debates")),
+                    ("makamlar", "makamlar.json", ("items", "makamlar", "offices")),
+                )
+                for key, fname, arr_keys in optional_bundle_specs:
+                    if (root_dir / "data" / fname).is_file() and key not in bundle_json:
+                        errors.append(
+                            f"[WEB] data/{fname} mevcut ancak web/data-bundle.js içinde '{key}' anahtarı yok. "
+                            "Lütfen 'python tools/build_web_bundle.py' çalıştırın."
+                        )
+
+                # Bayat paket (stale bundle) kontrolü
+                freshness_specs = (
+                    ("beyitler", "beyitler.json", ("beyitler", "items", "couplets")),
+                    ("kavramlar", "kavramlar.json", ("kavramlar", "items", "concepts")),
+                    ("bablar", "bablar.json", ("bablar", "items", "chapters")),
+                    ("karakterler", "karakterler.json", ("pillars", "karakterler", "items", "characters")),
+                    *optional_bundle_specs,
+                )
+                for key, fname, arr_keys in freshness_specs:
+                    src_path = root_dir / "data" / fname
+                    if key not in bundle_json or not src_path.is_file():
+                        continue
+                    try:
+                        src_payload = json.loads(src_path.read_text(encoding="utf-8"))
+                    except (OSError, UnicodeDecodeError, json.JSONDecodeError):
+                        continue
+                    if not isinstance(src_payload, dict) or not isinstance(bundle_json.get(key), dict):
+                        continue
+                    _, src_items = _find_items_array(src_payload, arr_keys)
+                    _, bnd_items = _find_items_array(bundle_json[key], arr_keys)
+                    if src_items is not None and bnd_items is not None and len(src_items) != len(bnd_items):
+                        errors.append(
+                            f"[WEB] Bayat paket ({key}): data/{fname}={len(src_items)} kayıt, "
+                            f"web/data-bundle.js={len(bnd_items)} kayıt. "
+                            "Lütfen 'python tools/build_web_bundle.py' çalıştırın."
+                        )
             except json.JSONDecodeError as exc:
                 errors.append(f"[WEB] web/data-bundle.js geçersiz JSON gövdesi içeriyor: {exc}")
                 continue
@@ -386,16 +512,18 @@ def validate_all(root_dir: Path | None = None) -> dict[str, Any]:
     root = Path(root_dir).resolve() if root_dir is not None else DEFAULT_ROOT
 
     json_errors, json_counts = validate_json_data(root)
+    ref_errors = validate_cross_references(root)
     md_errors, md_stats = validate_markdown_links(root)
     svg_errors, svg_count = validate_svg_assets(root)
     web_errors, web_count = validate_web_files(root)
 
-    all_errors = json_errors + md_errors + svg_errors + web_errors
+    all_errors = json_errors + ref_errors + md_errors + svg_errors + web_errors
     return {
         "ok": len(all_errors) == 0,
         "errors": all_errors,
         "summary": {
             "json_counts": json_counts,
+            "cross_ref_errors": len(ref_errors),
             "markdown_files": md_stats["files"],
             "markdown_links_checked": md_stats["links"],
             "svg_files": svg_count,
@@ -413,6 +541,7 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
 
     print("=== Kutadgu Bilig Depo Doğrulama Raporu ===")
     print(f"JSON dosyaları        : {summary['json_counts']}")
+    print(f"Çapraz referanslar    : {summary.get('cross_ref_errors', 0)} hata")
     print(
         f"Markdown bağlantıları : {summary['markdown_files']} dosya, "
         f"{summary['markdown_links_checked']} göreli link kontrol edildi"

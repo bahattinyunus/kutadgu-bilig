@@ -281,6 +281,150 @@ class TestKutadguCLI(unittest.TestCase):
         self.assertEqual(rc_csv, 0)
         self.assertIn("id,term,turkce", buf_csv.getvalue())
 
+        # export (bablar)
+        buf_bab_csv = io.StringIO()
+        with contextlib.redirect_stdout(buf_bab_csv):
+            rc_bab = kutadgu_cli.main(
+                ["export", "--dataset", "bablar", "--format", "csv"],
+                root_dir=self.root,
+            )
+        self.assertEqual(rc_bab, 0)
+        self.assertIn("bab_no,act_id,title", buf_bab_csv.getvalue())
+
+        # çok satırlı aruz (imale/zihaf tanısı dahil)
+        buf_aruz_multi = io.StringIO()
+        with contextlib.redirect_stdout(buf_aruz_multi):
+            rc_am = kutadgu_cli.main(
+                ["aruz", "Bilig birle tengizke kirmek kerek / İlig tutguka köp er at sü kerek", "--json"],
+                root_dir=self.root,
+            )
+        self.assertEqual(rc_am, 0)
+        am_res = json.loads(buf_aruz_multi.getvalue())
+        self.assertEqual(am_res["line_count"], 2)
+        self.assertIn("diagnostics", am_res["lines"][0])
+        self.assertIn("average_score", am_res)
+
+        # konkordans
+        buf_conc = io.StringIO()
+        with contextlib.redirect_stdout(buf_conc):
+            rc_conc = kutadgu_cli.main(["concordance", "--top", "5", "--json"], root_dir=self.root)
+        self.assertEqual(rc_conc, 0)
+        conc_rows = json.loads(buf_conc.getvalue())
+        self.assertTrue(len(conc_rows) > 0)
+        self.assertIn("word", conc_rows[0])
+
+    def test_office_and_quiz_commands(self) -> None:
+        mak_payload = {
+            "meta": {"count": 4, "version": "1.0.0"},
+            "wings": [{"id": "egemenlik-ve-icra", "label": "Egemenlik ve İcra"}],
+            "items": [
+                {
+                    "id": "mak-01",
+                    "order": 1,
+                    "title": "Hükümdar",
+                    "karahanlica": "İlig",
+                    "wing": "egemenlik-ve-icra",
+                    "wing_label": "Egemenlik ve İcra",
+                    "bab": 1,
+                    "related_pillar": "Kün Togdı",
+                    "role_summary": "Adaleti tesis eder.",
+                    "liyakat_sartlari": ["Akıl", "Adalet"],
+                },
+                {
+                    "id": "mak-02",
+                    "order": 2,
+                    "title": "Vezir",
+                    "karahanlica": "Buyruk",
+                    "wing": "egemenlik-ve-icra",
+                    "wing_label": "Egemenlik ve İcra",
+                    "bab": 1,
+                    "related_pillar": "Ögdülmiş",
+                    "role_summary": "İcrayı yönetir.",
+                    "liyakat_sartlari": ["Bilgi", "Ketumiyet"],
+                },
+                {
+                    "id": "mak-03",
+                    "order": 3,
+                    "title": "Hazinedar",
+                    "karahanlica": "Agıcı",
+                    "wing": "hazine-ve-saray",
+                    "wing_label": "Hazine ve Saray",
+                    "bab": 1,
+                    "related_pillar": "Ay Toldı",
+                    "role_summary": "Mali disiplini sağlar.",
+                    "liyakat_sartlari": ["Dürüstlük", "Hesap"],
+                },
+                {
+                    "id": "mak-04",
+                    "order": 4,
+                    "title": "Elçi",
+                    "karahanlica": "Yalavaç",
+                    "wing": "kalem-ve-diplomasi",
+                    "wing_label": "Kalem ve Diplomasi",
+                    "bab": 1,
+                    "related_pillar": "Ögdülmiş",
+                    "role_summary": "Dış temsil yürütür.",
+                    "liyakat_sartlari": ["Hitabet", "Dil"],
+                },
+            ],
+            "red_lines": [{"id": "rl-1", "term": "İçki", "karahanlica": "Bor", "risk": "Akıl perdelenir."}],
+            "social_contract": {
+                "bab": 38,
+                "title": "Toplumsal Sözleşme",
+                "halkin_haklari": [{"title": "Sağlam Para", "detail": "Arıg gümüş."}],
+                "beyin_haklari": [{"title": "Vergi", "detail": "Ortak hizmet."}],
+            },
+        }
+        (self.root / "data" / "makamlar.json").write_text(
+            json.dumps(mak_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        build_web_bundle.build_bundle(root_dir=self.root)
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc = kutadgu_cli.main(["office", "agıcı", "--json"], root_dir=self.root)
+        self.assertEqual(rc, 0)
+        self.assertEqual(json.loads(buf.getvalue())[0]["id"], "mak-03")
+
+        buf_w = io.StringIO()
+        with contextlib.redirect_stdout(buf_w):
+            rc_w = kutadgu_cli.main(["office", "--wing", "egemenlik-ve-icra", "--json"], root_dir=self.root)
+        self.assertEqual(rc_w, 0)
+        self.assertEqual(len(json.loads(buf_w.getvalue())), 2)
+
+        buf_rl = io.StringIO()
+        with contextlib.redirect_stdout(buf_rl):
+            rc_rl = kutadgu_cli.main(["office", "--red-lines"], root_dir=self.root)
+        self.assertEqual(rc_rl, 0)
+        self.assertIn("Bor", buf_rl.getvalue())
+
+        buf_sc = io.StringIO()
+        with contextlib.redirect_stdout(buf_sc):
+            rc_sc = kutadgu_cli.main(["office", "--contract"], root_dir=self.root)
+        self.assertEqual(rc_sc, 0)
+        self.assertIn("Sağlam Para", buf_sc.getvalue())
+
+        buf_exp = io.StringIO()
+        with contextlib.redirect_stdout(buf_exp):
+            rc_exp = kutadgu_cli.main(["export", "--dataset", "makamlar", "--format", "csv"], root_dir=self.root)
+        self.assertEqual(rc_exp, 0)
+        self.assertIn("Agıcı", buf_exp.getvalue())
+
+        # deterministik quiz
+        q1 = io.StringIO()
+        q2 = io.StringIO()
+        with contextlib.redirect_stdout(q1):
+            rc_q1 = kutadgu_cli.main(["quiz", "--count", "3", "--seed", "42", "--json"], root_dir=self.root)
+        with contextlib.redirect_stdout(q2):
+            rc_q2 = kutadgu_cli.main(["quiz", "--count", "3", "--seed", "42", "--json"], root_dir=self.root)
+        self.assertEqual(rc_q1, 0)
+        self.assertEqual(rc_q2, 0)
+        self.assertEqual(q1.getvalue(), q2.getvalue())
+        self.assertEqual(len(json.loads(q1.getvalue())), 3)
+
+        report = validate_repo.validate_all(self.root)
+        self.assertTrue(report["ok"], msg=f"Beklenmeyen hatalar: {report['errors']}")
+
     def test_debate_command_with_munazaralar(self) -> None:
         mun_payload = {
             "meta": {"count": 1, "version": "1.0.0"},
@@ -403,6 +547,32 @@ class TestValidateRepo(unittest.TestCase):
             self.assertIn("geçersiz XML", joined)
             self.assertIn("styles.css dosyası boş", joined)
 
+    def test_validate_detects_stale_bundle_and_bad_cross_ref(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            _create_synthetic_repo(root)
+
+            # Beyit kaydına geçersiz bab referansı ekle ve bundle'ı yenilemeden bırak
+            beyit_path = root / "data" / "beyitler.json"
+            payload = json.loads(beyit_path.read_text(encoding="utf-8"))
+            payload["beyitler"].append(
+                {
+                    "id": "kb-bad",
+                    "beyit_no": 9999,
+                    "bab": 999,
+                    "category": "akil-ve-bilgi",
+                    "turkce": "Geçersiz bab testi.",
+                }
+            )
+            payload["meta"]["count"] = len(payload["beyitler"])
+            beyit_path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+
+            report = validate_repo.validate_all(root)
+            self.assertFalse(report["ok"])
+            joined = "\n".join(report["errors"])
+            self.assertIn("Bayat paket", joined)
+            self.assertIn("geçersiz bab referansı: 999", joined)
+
 
 class TestRealRepositoryIntegration(unittest.TestCase):
     def test_full_repo_when_data_and_web_exist(self) -> None:
@@ -411,6 +581,8 @@ class TestRealRepositoryIntegration(unittest.TestCase):
             REPO_ROOT / "data" / "kavramlar.json",
             REPO_ROOT / "data" / "bablar.json",
             REPO_ROOT / "data" / "karakterler.json",
+            REPO_ROOT / "data" / "makamlar.json",
+            REPO_ROOT / "docs" / "15-ekonomi-maliye-ve-toplumsal-sozlesme.md",
             REPO_ROOT / "web" / "index.html",
             REPO_ROOT / "web" / "styles.css",
             REPO_ROOT / "web" / "app.js",
@@ -421,6 +593,7 @@ class TestRealRepositoryIntegration(unittest.TestCase):
 
         report = validate_repo.validate_all(REPO_ROOT)
         self.assertTrue(report["ok"], msg=f"Depo doğrulama hataları: {report['errors']}")
+        self.assertGreaterEqual(report["summary"]["svg_files"], 5)
 
         stats = kutadgu_cli.get_stats(REPO_ROOT)
         self.assertGreater(stats["total_couplet_entries"], 0)
@@ -428,6 +601,7 @@ class TestRealRepositoryIntegration(unittest.TestCase):
         self.assertGreater(stats["bab_count"], 0)
         self.assertGreater(stats["karakter_count"], 0)
         self.assertEqual(stats["munazara_count"], 5)
+        self.assertEqual(stats["makam_count"], 12)
 
 
 if __name__ == "__main__":

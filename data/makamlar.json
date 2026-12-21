@@ -1,0 +1,431 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Karahanlı Devlet Teşkilatı, 12 Makam ve Toplumsal Sözleşme",
+    "edition_basis": "Reşit Rahmeti Arat",
+    "count": 12,
+    "version": "1.0.0"
+  },
+  "wings": [
+    {
+      "id": "egemenlik-ve-icra",
+      "label": "Egemenlik ve İcra Kanadı",
+      "description": "Adaletin tesisi, kanun koyma, stratejik yönetim ve halkla devlet arasındaki hizmet bağını temsil eden üst yönetim kadroları."
+    },
+    {
+      "id": "kilic-ve-guvenlik",
+      "label": "Kılıç, Ordu ve Güvenlik Kanadı",
+      "description": "Dış sınırların savunulması, harekât disiplini, istihbarat gözcülüğü ve saray giriş-çıkış güvenliğini sağlayan koruyucu kadrolar."
+    },
+    {
+      "id": "kalem-ve-diplomasi",
+      "label": "Kalem, Diplomasi ve Protokol Kanadı",
+      "description": "Dış temsil, müzakere, resmî yazışma, arşiv hafızası, sır saklama ve saray protokolüyle devlet aklını kurumsallaştıran kadrolar."
+    },
+    {
+      "id": "hazine-ve-saray",
+      "label": "Hazine, Maliye ve Saray Hizmetleri Kanadı",
+      "description": "Kamu maliyesinin şeffaf yönetimi, bütçe disiplini ile hükümdarın sağlık, sofra ve dinlenme güvenliğini sağlayan güven temelli kadrolar."
+    }
+  ],
+  "items": [
+    {
+      "id": "mak-01",
+      "order": 1,
+      "title": "Hükümdar",
+      "karahanlica": "İlig / Beg",
+      "wing": "egemenlik-ve-icra",
+      "wing_label": "Egemenlik ve İcra Kanadı",
+      "bab": 25,
+      "bab_label": "Bab 25 — Beyliğe Layık Hükümdarın Nitelikleri",
+      "related_pillar": "Kün Togdı",
+      "role_summary": "Adaleti (köni törü) tesis eden, kanun koyan, halkın refahını ve ülkenin bekasını gözeten en yüksek siyasi ve hukuki otoritedir.",
+      "liyakat_sartlari": [
+        "Yüksek akıl (ukuş) ve derin bilgi (bilig) ile doğru karar verme",
+        "Cesaret ve uyanıklık (saklık) içinde devleti sürekli gözetme",
+        "Hayâ (uvut), tevazu ve doğruluk ile halka örnek olma",
+        "Cömertlik (akılık) ile liyakatli kadroları ve halkı destekleme",
+        "Öfke kontrolü ve adalette kendi oğlu ile yabancıyı eşit tutma"
+      ],
+      "kirmizi_cizgiler": [
+        "Zulüm (küç) ve keyfî yargı",
+        "İçki (bor) ve gaflet meclisleri",
+        "Kibir (küvezlik) ve danışmadan karar alma",
+        "Acelecilik (iveklik) ve yalan"
+      ],
+      "modern_karsilik": "Devlet Başkanı / Yönetim Kurulu Başkanı / Başyönetici (CEO)",
+      "key_ref": "Beyit 2057–2058 (Adalet Dairesi)",
+      "key_quote": "İlig tutguka köp er at sü kerek / Bu sü tutguka köp tavar ne kerek / Bu neng alguka bay kerek bu budun / Budun baylıkınga törü tüz kodun."
+    },
+    {
+      "id": "mak-02",
+      "order": 2,
+      "title": "Vezir",
+      "karahanlica": "Buyruk / Vezîr",
+      "wing": "egemenlik-ve-icra",
+      "wing_label": "Egemenlik ve İcra Kanadı",
+      "bab": 26,
+      "bab_label": "Bab 26 — Vezirliğe Layık Kişinin Nitelikleri",
+      "related_pillar": "Ögdülmiş",
+      "role_summary": "Hükümdarın gören gözü, tutan eli ve konuşan dilidir; bütün idari icrayı, mali ve siyasi koordinasyonu yürütür.",
+      "liyakat_sartlari": [
+        "Soylu ahlak, derin akıl (ukuş) ve keskin muhakeme gücü",
+        "Hesap, yazı (bitig) ve devlet maliyesinde yüksek yetkinlik",
+        "Tok gözlülük (kanaat) ve her türlü rüşvete karşı bağışıklık",
+        "Mutlak ketumiyet ve devlet sırrını koruma disiplini",
+        "Mazluma şefkat ve merhamet, zalime karşı kararlı duruş"
+      ],
+      "kirmizi_cizgiler": [
+        "Tamahkârlık ve haksız kazanç",
+        "Devlet sırrını ifşa etmek",
+        "Kibirle halkı ve memurları aşağılamak",
+        "İçki ve öz denetim kaybı"
+      ],
+      "modern_karsilik": "Başbakan / İcra Kurulu Başkanı / Operasyon Direktörü (COO)",
+      "key_ref": "Bab 26 — Vezirlik Makamı",
+      "key_quote": "Vezir, hükümdarın gören gözü ve tutan elidir; vezir bozulursa bütün memleketin düzeni bozulur."
+    },
+    {
+      "id": "mak-03",
+      "order": 3,
+      "title": "Ordu Komutanı",
+      "karahanlica": "Sübaşı",
+      "wing": "kilic-ve-guvenlik",
+      "wing_label": "Kılıç, Ordu ve Güvenlik Kanadı",
+      "bab": 27,
+      "bab_label": "Bab 27 — Ordu Komutanlığına Layık Kişinin Nitelikleri",
+      "related_pillar": "Ögdülmiş",
+      "role_summary": "Ülkenin savunması, askerî harekât disiplini, istihbarat gözcülüğü ve lojistik hazırlığından sorumlu kılıç kanadının başıdır.",
+      "liyakat_sartlari": [
+        "Yiğitlik ile ihtiyatlı stratejik tedbirin dengesi",
+        "Askeri mal, silah ve ikramla doyuracak cömertlik",
+        "Kalabalık yerine az fakat seçkin ve itaatli birlik disiplini",
+        "Gözcüler ve öncü karakollarla gece-gündüz istihbarat güvenliği",
+        "Barış ve müzakere yolunu tüketmeden kılıca sarılmama"
+      ],
+      "kirmizi_cizgiler": [
+        "Düşmanı küçümsemek ve gaflet içinde uyumak",
+        "Askerin hakkını yemek ve cimrilik etmek",
+        "Öfke ve acelecilikle plansız hücum etmek",
+        "Kalemi (hukuk ve düzeni) bütünüyle dışlamak"
+      ],
+      "modern_karsilik": "Genelkurmay Başkanı / Savunma ve Güvenlik Direktörü",
+      "key_ref": "Beyit 2425 (Kılıç ve Kalem)",
+      "key_quote": "Kılıç el alır hem yagını basar / Kalem el itür hem hazine yığar."
+    },
+    {
+      "id": "mak-04",
+      "order": 4,
+      "title": "Baş Mabeyinci",
+      "karahanlica": "Uluğ Hacib",
+      "wing": "kalem-ve-diplomasi",
+      "wing_label": "Kalem, Diplomasi ve Protokol Kanadı",
+      "bab": 28,
+      "bab_label": "Bab 28 — Uluğ Hacibliğe Layık Kişinin Nitelikleri",
+      "related_pillar": "Kün Togdı",
+      "role_summary": "Saray protokolünü düzenleyen, halk ile hükümdar arasında adil bir köprü ve liyakat süzgeci kuran yüksek danışmanlık makamıdır (Yusuf Has Hacib'in bizzat aldığı unvan).",
+      "liyakat_sartlari": [
+        "Keskin gözlem yeteneği ve insan sarraflığı",
+        "Yumuşak, ölçülü ve gönül kazanan dil",
+        "Töre, protokol ve saray adabında kusursuz bilgi",
+        "Tarafsızlık; güçlüye eğilip zayıfın sesini kesmeme",
+        "Halkın derdini hükümdara dürüstçe iletme cesareti"
+      ],
+      "kirmizi_cizgiler": [
+        "Rüşvetle huzura adam kabul etmek",
+        "Yandaşlık ve akrabayı kayırmak",
+        "Sert, kibirli ve kırıcı üslup",
+        "Halkın şikâyetlerini saraydan gizlemek"
+      ],
+      "modern_karsilik": "Cumhurbaşkanlığı / Özel Kalem Müdürü / Kurumsal İlişkiler ve Başdanışman",
+      "key_ref": "Bab 28 — Uluğ Haciblik",
+      "key_quote": "Hacib, sarayın kapısı ve töresinin bekçisidir; halkın şikâyetini adaletle hükümdara taşır."
+    },
+    {
+      "id": "mak-05",
+      "order": 5,
+      "title": "Kapıcıbaşı",
+      "karahanlica": "Kapug Başları",
+      "wing": "kilic-ve-guvenlik",
+      "wing_label": "Kılıç, Ordu ve Güvenlik Kanadı",
+      "bab": 29,
+      "bab_label": "Bab 29 — Kapıcıbaşılığa Layık Kişinin Nitelikleri",
+      "related_pillar": "Kün Togdı",
+      "role_summary": "Sarayın ve yönetim merkezinin giriş-çıkış güvenliğini, nöbet disiplinini ve ilk istihbarat süzgecini yöneten emniyet görevlisidir.",
+      "liyakat_sartlari": [
+        "Sürekli uyanıklık ve nöbet düzeninde gevşememe",
+        "Rüşvetsizlik ve emanete mutlak sadakat",
+        "Güler yüzlü ciddiyet ve dengeli disiplin",
+        "Gelen gideni tanıyıp niyetini sezme dikkati"
+      ],
+      "kirmizi_cizgiler": [
+        "Rüşvet karşılığı kapıyı gevşetmek",
+        "İçki ve görev başında dikkatsizlik",
+        "Gelen konuklara ve halka kaba davranmak"
+      ],
+      "modern_karsilik": "Güvenlik Amiri / Fiziksel ve Erişim Güvenliği Yöneticisi (CSO)",
+      "key_ref": "Bab 29 — Kapıcıbaşılık",
+      "key_quote": "Kapıdaki gözcü uyanık, dürüst ve rüşvetsiz olursa sarayın içi ve dışı güven içinde olur."
+    },
+    {
+      "id": "mak-06",
+      "order": 6,
+      "title": "Elçi / Diplomat",
+      "karahanlica": "Yalavaç",
+      "wing": "kalem-ve-diplomasi",
+      "wing_label": "Kalem, Diplomasi ve Protokol Kanadı",
+      "bab": 30,
+      "bab_label": "Bab 30 — Elçiliğe Layık Kişinin Nitelikleri",
+      "related_pillar": "Ögdülmiş",
+      "role_summary": "Devleti yabancı saraylarda temsil eden, müzakereleri yürüten, kültür ve bilgi derinliğiyle devletin itibarını koruyan diplomasi elçisidir.",
+      "liyakat_sartlari": [
+        "Çok dillilik, yazı okuma ve sözün inceliklerine hâkimiyet",
+        "Hitabet gücü, soğukkanlılık ve zarif üslup",
+        "Şiir, hesap, satranç ve astronomi gibi yüksek kültür donanımı",
+        "Devlet sırrını saklama ve karşı tarafı dikkatle okuma",
+        "Şahsi menfaatten uzak, ülkesinin itibarını önceleyen vakar"
+      ],
+      "kirmizi_cizgiler": [
+        "İçki meclislerinde dilini gevşetmek",
+        "Aceleci ve öfkeli tepkiler vermek",
+        "Yalan söyleyip güvenilirliğini yitirmek",
+        "Yabancı hediyelere ve tamaha kapılmak"
+      ],
+      "modern_karsilik": "Büyükelçi / Dışişleri ve Stratejik Müzakere Direktörü",
+      "key_ref": "Beyit 2599–2600, 2631",
+      "key_quote": "Üküş iş körür bu yalavaç kişi / Yalavaç biliglig kerek ey başı / Kamug til bilip söz yörügin bilür."
+    },
+    {
+      "id": "mak-07",
+      "order": 7,
+      "title": "Kâtip / Sır Kâtibi",
+      "karahanlica": "Bitigçi / Ilımga",
+      "wing": "kalem-ve-diplomasi",
+      "wing_label": "Kalem, Diplomasi ve Protokol Kanadı",
+      "bab": 31,
+      "bab_label": "Bab 31 — Kâtipliğe Layık Kişinin Nitelikleri",
+      "related_pillar": "Ögdülmiş",
+      "role_summary": "Devletin resmî yazışmalarını, antlaşmalarını, arşiv hafızasını ve gizli kayıtlarını yürüten kalem kanadının bel kemiğidir.",
+      "liyakat_sartlari": [
+        "Güzel yazı, sağlam dilbilgisi ve belagat",
+        "Mutlak ketumiyet ve devlet sırrını koruma yemini",
+        "Dürüstlük, kalem namusu ve belge doğruluğu",
+        "Düzenli kayıt ve kurumsal arşiv disiplini"
+      ],
+      "kirmizi_cizgiler": [
+        "Belgeleri tahrif etmek veya yalan yazmak",
+        "Gizli devlet yazışmalarını sızdırmak",
+        "Hırs ve çıkar karşılığı kalemini satmak",
+        "İçki ile zihin berraklığını yitirmek"
+      ],
+      "modern_karsilik": "Genel Sekreter / Hukuk Müşaviri / Bilgi Güvenliği ve Kurumsal Hafıza Yöneticisi",
+      "key_ref": "Beyit 2425, 4065",
+      "key_quote": "Kalem el itür hem hazine yığar."
+    },
+    {
+      "id": "mak-08",
+      "order": 8,
+      "title": "Hazinedar",
+      "karahanlica": "Agıcı",
+      "wing": "hazine-ve-saray",
+      "wing_label": "Hazine, Maliye ve Saray Hizmetleri Kanadı",
+      "bab": 32,
+      "bab_label": "Bab 32 — Hazinedarlığa Layık Kişinin Nitelikleri",
+      "related_pillar": "Ay Toldı",
+      "role_summary": "Devletin gelir-gider dengesini, bütçe disiplinini, vergi kayıtlarını ve hazine varlıklarını titizlikle koruyan maliye sorumlusudur.",
+      "liyakat_sartlari": [
+        "Matematik, muhasebe ve kayıt tutmada yüksek titizlik",
+        "Haramdan sakınma ve mutlak mali dürüstlük",
+        "Cimrilikle savurganlık arasında dengeli bütçe yönetimi",
+        "Gelir ve gideri günü gününe yazılı kaydetme disiplini"
+      ],
+      "kirmizi_cizgiler": [
+        "Rüşvet ve kamu malına el uzatmak",
+        "Kayıtsız harcama ve keyfî israf",
+        "Tamahkârlık ve halkı ezerek vergi toplama"
+      ],
+      "modern_karsilik": "Maliye Bakanı / Hazine ve Mali İşler Direktörü (CFO)",
+      "key_ref": "Bab 32 — Hazinedarlık ve Muhasebe",
+      "key_quote": "Hazineyi koruyan el temiz, hesabı açık ve kaydı tam olmalıdır; emanet edilen mal bütün halkın emeğidir."
+    },
+    {
+      "id": "mak-09",
+      "order": 9,
+      "title": "Aşçıbaşı",
+      "karahanlica": "Aşçıbaşı",
+      "wing": "hazine-ve-saray",
+      "wing_label": "Hazine, Maliye ve Saray Hizmetleri Kanadı",
+      "bab": 33,
+      "bab_label": "Bab 33 — Aşçıbaşılığa Layık Kişinin Nitelikleri",
+      "related_pillar": "Odgurmış",
+      "role_summary": "Hükümdarın ve saray meclisinin beslenme sağlığını, sofra temizliğini ve zehirlenmelere karşı güvenliğini sağlayan güven temelli makamdır.",
+      "liyakat_sartlari": [
+        "Sarsılmaz dürüstlük ve sadakat",
+        "Gıda ve mutfak düzeninde yüksek temizlik bilinci",
+        "Zehirlenme ve sabotaja karşı sürekli tedbir",
+        "Sofra adabı ve misafirperverlikte titizlik"
+      ],
+      "kirmizi_cizgiler": [
+        "Temizlik ve denetimde ihmal",
+        "Yabancı ve güvenilmez ellere sofra emanet etmek",
+        "Açgözlülük ve malzeme israfı"
+      ],
+      "modern_karsilik": "Sağlık, Gıda Güvenliği ve İş Sürekliliği Sorumlusu",
+      "key_ref": "Bab 33 — Aşçıbaşılık",
+      "key_quote": "Hükümdarın bedeni sağlam olmazsa devletin işi aksar; sofranın başı güvenilir ve temiz olmalıdır."
+    },
+    {
+      "id": "mak-10",
+      "order": 10,
+      "title": "Şarapçıbaşı",
+      "karahanlica": "İdişçibaşı",
+      "wing": "hazine-ve-saray",
+      "wing_label": "Hazine, Maliye ve Saray Hizmetleri Kanadı",
+      "bab": 34,
+      "bab_label": "Bab 34 — Şarapçıbaşılığa Layık Kişinin Nitelikleri",
+      "related_pillar": "Odgurmış",
+      "role_summary": "İçecek, şerbet ve meclis güvenliğinden sorumlu; ölçülülük ve ketumiyetiyle sarayın itibarını koruyan görevlidir.",
+      "liyakat_sartlari": [
+        "Ölçülülük ve nefis kontrolü",
+        "Sarsılmaz sadakat ve güvenilirlik",
+        "Meclis içi sözlerde mutlak ketumiyet",
+        "İçeceklerin temizlik ve güvenliğine dikkat"
+      ],
+      "kirmizi_cizgiler": [
+        "Sarhoşluk ve öz denetim kaybı",
+        "Meclis sohbetlerini dışarı taşımak",
+        "Güvenlik ve hijyen ihmalî"
+      ],
+      "modern_karsilik": "Ağırlama, İkram ve Meclis Güvenliği Sorumlusu",
+      "key_ref": "Bab 34 — İdişçibaşılık",
+      "key_quote": "İçecek emanet edilen kişi ölçülü, uyanık ve ketum olmalıdır."
+    },
+    {
+      "id": "mak-11",
+      "order": 11,
+      "title": "Döşekçi / Saray İnzibatı",
+      "karahanlica": "Töşekçi",
+      "wing": "hazine-ve-saray",
+      "wing_label": "Hazine, Maliye ve Saray Hizmetleri Kanadı",
+      "bab": 37,
+      "bab_label": "Bab 37 — Beylere Hizmetin Usul ve Adabı",
+      "related_pillar": "Kün Togdı",
+      "role_summary": "Hükümdarın dinlenme güvenliğini, gece nöbeti düzenini ve mahrem saray hizmetlerinin edep içinde yürütülmesini sağlar.",
+      "liyakat_sartlari": [
+        "Gece nöbeti ve teyakkuzda yüksek disiplin",
+        "Güvenilirlik ve sarsılmaz sadakat",
+        "Mahremiyet ve sır saklama bilinci",
+        "Saray hizmetinde saygı, temizlik ve düzen"
+      ],
+      "kirmizi_cizgiler": [
+        "Nöbet başında gaflet ve uyku",
+        "Mahrem alan bilgilerini ifşa etmek",
+        "Saygı sınırlarını ve protokolü çiğnemek"
+      ],
+      "modern_karsilik": "İç Hizmetler ve Yakın Koruma / Tesis Güvenliği Sorumlusu",
+      "key_ref": "Bab 37 — Saray Hizmet Adabı",
+      "key_quote": "Hükümdara hizmet eden kişi gece gündüz teyakkuzda, temiz, edepli ve sır tutucu olmalıdır."
+    },
+    {
+      "id": "mak-12",
+      "order": 12,
+      "title": "Hizmet Erbabı",
+      "karahanlica": "Tapugçı",
+      "wing": "egemenlik-ve-icra",
+      "wing_label": "Egemenlik ve İcra Kanadı",
+      "bab": 35,
+      "bab_label": "Bab 35 — Hizmetkârların Beyler Üzerindeki Hakları",
+      "related_pillar": "Ay Toldı",
+      "role_summary": "Saray ve kamu yönetiminin günlük işleyişini sadakat, çalışkanlık ve gönül rızasıyla yürüten geniş kamu görevlileri sınıfıdır.",
+      "liyakat_sartlari": [
+        "Göreve sadakat ve gönül rızasıyla çalışma",
+        "Edep, sabır ve halka karşı nezaket",
+        "Çalışkanlık ve zamanında iş teslimi",
+        "Emek hakkının karşılığında dürüst hizmet üretme"
+      ],
+      "kirmizi_cizgiler": [
+        "İhmal ve işi savsaklama",
+        "Yalan ve sahte mazeret üretme",
+        "Kıskançlık, dedikodu ve ekip içi fitne"
+      ],
+      "modern_karsilik": "Kamu Görevlisi / Uzman ve İcra Kadroları",
+      "key_ref": "Bab 35 — Tapugçı Hakları",
+      "key_quote": "Hizmet edenin emeğini gözeten bey, sadık ve bereketli bir kadro kurar."
+    }
+  ],
+  "red_lines": [
+    {
+      "id": "rl-bor",
+      "term": "İçki",
+      "karahanlica": "Bor",
+      "risk": "Akıl (ukuş) perdelenir, karar alma berraklığı ve sır saklama disiplini çöker.",
+      "modern_parallel": "Karar alma yetisini bozan bağımlılıklar ve profesyonel öz denetim kaybı."
+    },
+    {
+      "id": "rl-rusvet",
+      "term": "Rüşvet",
+      "karahanlica": "Yarmak / Rüşvet",
+      "risk": "Adalet terazisi eğrilir, liyakat yerine çıkar ilişkisi geçer ve halk devlete güvenini yitirir.",
+      "modern_parallel": "Çıkar çatışması, kayırmacılık ve kurumsal yolsuzluk."
+    },
+    {
+      "id": "rl-kibir",
+      "term": "Kibir",
+      "karahanlica": "Küvezlik",
+      "risk": "Duman gibi gözü kör eder; yönetici eleştiriye kapanır ve ikbal (kut) hızla uzaklaşır.",
+      "modern_parallel": "Kör nokta üreten yönetici hubrisi ve geri bildirim kapatma."
+    },
+    {
+      "id": "rl-acele",
+      "term": "Acelecilik",
+      "karahanlica": "İveklik",
+      "risk": "Ölçülüp biçilmeden verilen kararlar telafisi güç hukuki, mali ve askerî hatalar doğurur.",
+      "modern_parallel": "Veri ve risk analizi yapılmadan alınan tepkisel kararlar."
+    },
+    {
+      "id": "rl-yalan",
+      "term": "Yalan",
+      "karahanlica": "Yalgan",
+      "risk": "Devlet sözünün ağırlığını ve toplumsal güven sözleşmesini kökünden yıkar.",
+      "modern_parallel": "Şeffaflık ihlali, yanlış raporlama ve itibar çöküşü."
+    }
+  ],
+  "social_contract": {
+    "bab": 38,
+    "title": "Karşılıklı Toplumsal Sözleşme (3+3 Haklar)",
+    "intro": "Bab 38'de hükümdar ile halk arasındaki ilişki tek yönlü bir itaat değil, karşılıklı üçer temel hak ve ödeve dayalı bir sözleşme olarak kurulur.",
+    "halkin_haklari": [
+      {
+        "title": "Sağlam Para Politikası (Arıg Gümüş)",
+        "karahanlica": "Biri arıg tutgıl gümüş neng küne",
+        "detail": "Gümüş paranın ayarının temiz tutulması; tağşiş ve enflasyon yoluyla halkın emeğinin aşındırılmaması."
+      },
+      {
+        "title": "Eşit ve Adil Kanun (Tüz Törü)",
+        "karahanlica": "İkinç tüz törü kıl küç etme hîç",
+        "detail": "Zulüm (küç) yapılmadan herkes için aynı kanunun uygulanması ve güçlünün zayıfı ezmesinin önlenmesi."
+      },
+      {
+        "title": "Yol ve Asayiş Güvenliği (Emn Yol)",
+        "karahanlica": "Üçünç yolnı emn tut yagı keske geç",
+        "detail": "Eşkıyalığın ortadan kaldırılması, kervan ve ticaret yolları ile şehir içi yaşamın güvenli kılınması."
+      }
+    ],
+    "beyin_haklari": [
+      {
+        "title": "Hukuka ve Emirlere Saygı",
+        "karahanlica": "Törüge boyun sunmak",
+        "detail": "Halkın adil kanunlara, yargı kararlarına ve meşru kamu düzenine riayet etmesi."
+      },
+      {
+        "title": "Vergi ve Hazine Hakkı",
+        "karahanlica": "Hazine hakkını ötemek",
+        "detail": "Ordu, adalet ve kamu güvenliği gibi ortak hizmetlerin finansmanı için meşru vergilerin vaktinde ödenmesi."
+      },
+      {
+        "title": "Siyasi Sadakat ve İç Birlik",
+        "karahanlica": "Dostka dost yagıka yagı",
+        "detail": "Devletin dostuna dost, düşmanına düşman olarak dış tehditlere karşı iç bütünlüğün korunması."
+      }
+    ]
+  }
+}

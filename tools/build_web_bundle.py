@@ -19,6 +19,7 @@ DATA_FILES = (
 
 OPTIONAL_DATA_FILES = (
     ("munazaralar", "munazaralar.json"),
+    ("makamlar", "makamlar.json"),
 )
 
 

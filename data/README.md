@@ -13,6 +13,7 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 | `bablar.json` | **88** | 5 dramatik perde altında 85 babın tamamı + 3 ek manzume (`Ek-1`, `Ek-2`, `Ek-3`). |
 | `karakterler.json` | **4 + 5 + 3** | 4 ana alegorik sütun, 5 halkalı Adalet Dairesi ve 3 ikincil tarihî/edebî figür. |
 | `munazaralar.json` | **5 sahne** | 5 büyük dramatik felsefi münazara sahnesi (toplam 20 karşılıklı konuşma turu, paralel çeviri ve sentez). |
+| `makamlar.json` | **12 makam** | 4 yönetişim kanadı, Bab 25–37 arası 12 liyakat makamı, 5 ortak kırmızı çizgi ve Bab 38 3+3 toplumsal sözleşme. |
 
 ### Kategori ve Alan Dağılımları
 
@@ -79,6 +80,14 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 
 - **`items`:** 5 dramatik felsefi münazara sahnesi (`id`, `scene_no`, `title`, `subtitle`, `bab_range`, `act_id`, `participants`, `participant_ids`, `concepts`, `setting`, `turns[]`, `synthesis`).
 - **`turns[]`:** Her konuşma turu için `turn_no`, `speaker`, `speaker_id`, `role`, `ref`, `karahanlica`, `turkce`, `english`.
+
+### 6. `makamlar.json`
+Üst yapı: `{ "meta": { "title", "edition_basis", "count", "version" }, "wings": [...], "items": [...], "red_lines": [...], "social_contract": {...} }`
+
+- **`wings`:** 4 yönetişim kanadı (`egemenlik-ve-icra`, `kilic-ve-guvenlik`, `kalem-ve-diplomasi`, `hazine-ve-saray`).
+- **`items`:** 12 devlet makamı (`id`, `order`, `title`, `karahanlica`, `wing`, `wing_label`, `bab`, `bab_label`, `related_pillar`, `role_summary`, `liyakat_sartlari[]`, `kirmizi_cizgiler[]`, `modern_karsilik`, `key_ref`, `key_quote`).
+- **`red_lines`:** 5 ortak kırmızı çizgi (`Bor`, `Rüşvet`, `Küvezlik`, `İveklik`, `Yalgan`).
+- **`social_contract`:** Bab 38 karşılıklı 3+3 haklar sözleşmesi (`halkin_haklari[]`, `beyin_haklari[]`).
 
 ---
 

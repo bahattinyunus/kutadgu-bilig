@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Kutadgu Bilig Kavram Sözlüğü",
-    "count": 90,
-    "version": "1.0.0"
+    "count": 125,
+    "version": "2.0"
   },
   "items": [
     {
@@ -1445,6 +1445,565 @@
       "pair": "Ölüm (Yükseliş / Göç)",
       "etymology": "Eski Türkçe şatu 'merdiven' sözcüğünden",
       "context": "Odgurmış'ın rüyasında gördüğü elli basamaklı merdiven, yaşanmış elli yıllık ömrü ve hakikate yükselişi simgeler."
+    },
+    {
+      "id": "kav-091",
+      "term": "Başçı",
+      "variants": [
+        "Baş",
+        "İlbaşı"
+      ],
+      "turkce": "Önder, yönetici, komutan",
+      "english": "Leader, chief, commander",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "Tapugçı (Hizmetkâr)",
+      "etymology": "Eski Türkçe baş 'üst, ilk' + -çı yapım eki",
+      "context": "Toplumun veya bir kurumun yönünü belirleyen sorumlu kişidir; baş doğruysa gövde de doğru yürür."
+    },
+    {
+      "id": "kav-092",
+      "term": "Tamga",
+      "variants": [
+        "Damga",
+        "Mühür"
+      ],
+      "turkce": "Resmî mühür, devlet nişanı",
+      "english": "Official seal, state emblem",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "Yarlıg (Ferman)",
+      "etymology": "Eski Türkçe tamga 'iz, nişan, mühür'",
+      "context": "Fermanlara ve hazine belgelerine resmî geçerlilik kazandıran kurumsal güven işaretidir."
+    },
+    {
+      "id": "kav-093",
+      "term": "Tamgaçı",
+      "variants": [
+        "Mühürdar"
+      ],
+      "turkce": "Mühürdar, evrak ve gümrük görevlisi",
+      "english": "Keeper of the seal, customs official",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Ögdülmiş",
+      "pair": "Bitigçi (Kâtip)",
+      "etymology": "Tamga + -çı meslek eki",
+      "context": "Devlet yazışmalarını ve ticari vergi kayıtlarını doğrulayan güvenilir memur."
+    },
+    {
+      "id": "kav-094",
+      "term": "Yagı",
+      "variants": [
+        "Yavı",
+        "Düşman"
+      ],
+      "turkce": "Düşman, hasım, tehdit",
+      "english": "Enemy, adversary, threat",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "Dost / Adaş (Müttefik)",
+      "etymology": "Eski Türkçe yagı 'düşman, savaş hali'",
+      "context": "Sınır güvenliğinde ve diplomaside küçümsenmemesi gereken her türlü dış veya iç tehdit."
+    },
+    {
+      "id": "kav-095",
+      "term": "Çerig",
+      "variants": [
+        "Çeri",
+        "Asker"
+      ],
+      "turkce": "Askerî birlik, düzenli kıta",
+      "english": "Troops, armed contingent",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "El (Barış/Ülke)",
+      "etymology": "Eski Türkçe çerig 'saf, savaş düzeni'",
+      "context": "Sayıca çokluğundan ziyade disiplini ve liyakatiyle devlet bekasını koruyan güç."
+    },
+    {
+      "id": "kav-096",
+      "term": "Kıngır",
+      "variants": [
+        "Egri",
+        "Eğri"
+      ],
+      "turkce": "Eğri, adaletsiz, çarpık",
+      "english": "Crooked, unjust, biased",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "Köni (Doğru/Adil)",
+      "etymology": "Eski Türkçe kıngır 'yamuk, yanlı'",
+      "context": "Yargı ve yönetimde tarafgirlik ve keyfîliği ifade eden olumsuz nitelik."
+    },
+    {
+      "id": "kav-097",
+      "term": "Yasak",
+      "variants": [
+        "Yasa",
+        "Nizam"
+      ],
+      "turkce": "Kural, düzenleme, kanuni yasak",
+      "english": "Regulation, decree, ordinance",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "Törü (Temel Hukuk)",
+      "etymology": "Eski Türkçe yasa- 'düzenlemek' kökünden",
+      "context": "Köni törüyü günlük idarede somutlaştıran disiplin ve uygulama kuralları."
+    },
+    {
+      "id": "kav-098",
+      "term": "Ügüt",
+      "variants": [
+        "Öğüt",
+        "Pend"
+      ],
+      "turkce": "Öğüt, nasihat, hikmetli tavsiye",
+      "english": "Counsel, advice, admonition",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Ögdülmiş",
+      "pair": "Küvezlik (Ögüt Dinlememe)",
+      "etymology": "Eski Türkçe ög- 'düşünmek, anlamak' kökünden",
+      "context": "Kutadgu Bilig'in bütünü bir yöneticinin ve insanın hayatını onaran sistemli bir ügüt kitabıdır."
+    },
+    {
+      "id": "kav-099",
+      "term": "Sınamak",
+      "variants": [
+        "Sınag",
+        "Tecrübe"
+      ],
+      "turkce": "Denemek, sınamak, tecrübe etmek",
+      "english": "To test, verify, gain experience",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Ögdülmiş",
+      "pair": "Gaflet (Kör İnanç)",
+      "etymology": "Eski Türkçe sına- 'deneyerek ölçmek'",
+      "context": "İnsanlar, dostluklar ve fikirler ancak sınanarak gerçek değerini gösterir."
+    },
+    {
+      "id": "kav-100",
+      "term": "Körüm",
+      "variants": [
+        "Basiret",
+        "Öngörü"
+      ],
+      "turkce": "Uzağı görme, basiret, sezgi",
+      "english": "Foresight, insight, discernment",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Ögdülmiş",
+      "pair": "İveklik (Acelecilik)",
+      "etymology": "Eski Türkçe kör- 'görmek' kökünden",
+      "context": "Karar almadan önce sonucun ikinci ve üçüncü halkasını görebilme melekesi."
+    },
+    {
+      "id": "kav-101",
+      "term": "Tanuk",
+      "variants": [
+        "Şahit",
+        "Tanık"
+      ],
+      "turkce": "Tanık, delil, şahit",
+      "english": "Witness, evidence, testimony",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Kün Togdı",
+      "pair": "Yalgan (Asılsız İddia)",
+      "etymology": "Eski Türkçe tanu- 'görmek, bilmek' kökünden",
+      "context": "Adil yargılamanın ve doğru bilgi doğrulamasının vazgeçilmez dayanağı."
+    },
+    {
+      "id": "kav-102",
+      "term": "Çın",
+      "variants": [
+        "Çın Söz",
+        "Hakikat"
+      ],
+      "turkce": "Gerçek, doğru, sahici",
+      "english": "True, genuine, authentic",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Kün Togdı",
+      "pair": "Yalgan (Yalan)",
+      "etymology": "Eski Türkçe çın 'doğru, gerçek'",
+      "context": "Beyit 352'de müellif 'bu sözüm çın bütün' diyerek eserinin hakikat iddiasını mühürler."
+    },
+    {
+      "id": "kav-103",
+      "term": "San",
+      "variants": [
+        "Sayı",
+        "Hesap"
+      ],
+      "turkce": "Sayı, hesap, ölçüm",
+      "english": "Number, accounting, measurement",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Ögdülmiş",
+      "pair": "İsraf (Hesapsızlık)",
+      "etymology": "Eski Türkçe sa- 'saymak, hesaplamak'",
+      "context": "Hazinedar (agıcı) ve müneccimler için niceliksel aklın ve bütçe disiplininin temelidir."
+    },
+    {
+      "id": "kav-104",
+      "term": "Sakış",
+      "variants": [
+        "Hesap",
+        "Muhasebe"
+      ],
+      "turkce": "Düşünme, hesaplaşma, muhasebe",
+      "english": "Reflection, reckoning, audit",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Odgurmış",
+      "pair": "Gaflet (Düşünmeden Yaşama)",
+      "etymology": "Eski Türkçe sa- kökünden türeme",
+      "context": "Hem mali denetimi hem de insanın kendi ömrünü sorgulamasını ifade eder."
+    },
+    {
+      "id": "kav-105",
+      "term": "Yalgan",
+      "variants": [
+        "Yalan",
+        "Eğri Söz"
+      ],
+      "turkce": "Yalan, aldatmaca",
+      "english": "Falsehood, lie, deception",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Kün Togdı",
+      "pair": "Çın (Doğruluk)",
+      "etymology": "Eski Türkçe yalgan 'sahte, uydurma'",
+      "context": "5 ortak kırmızı çizgiden biridir; devlet ve birey itibarını içeriden çökertir."
+    },
+    {
+      "id": "kav-106",
+      "term": "İveklik",
+      "variants": [
+        "İvmek",
+        "Acelecilik"
+      ],
+      "turkce": "Acelecilik, fevrilik, sabırsızlık",
+      "english": "Hastiness, impulsiveness",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Ögdülmiş",
+      "pair": "Serinmek (Sabır/Temkin)",
+      "etymology": "Eski Türkçe ive- 'acele etmek' kökünden",
+      "context": "Yöneticide en sık hata doğuran beş zaaf arasında sayılır; pişmanlığın (ökünç) kapısıdır."
+    },
+    {
+      "id": "kav-107",
+      "term": "Bor",
+      "variants": [
+        "Süçi",
+        "İçki"
+      ],
+      "turkce": "Şarap, sarhoş edici içki",
+      "english": "Wine, intoxicant",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Odgurmış",
+      "pair": "Ukuş (Aklın Berraklığı)",
+      "etymology": "Eski Türkçe bor 'şarap, mayalı içecek'",
+      "context": "Devlet adamlarının kırmızı çizgilerindendir; aklı örttüğü ve sırrı ifşa ettiği için yasaklanır."
+    },
+    {
+      "id": "kav-108",
+      "term": "Rüşvet",
+      "variants": [
+        "Bölük",
+        "Eğri Kazanç"
+      ],
+      "turkce": "Rüşvet, haksız menfaat",
+      "english": "Bribery, illicit gain",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Kün Togdı",
+      "pair": "Arıg (Temiz Emanet)",
+      "etymology": "Arapça rişve 'bağ, haksız armağan'",
+      "context": "Özellikle kapıcıbaşı, hazinedar ve yargıç için sistemi yıkan temel ahlaki zaaftır."
+    },
+    {
+      "id": "kav-109",
+      "term": "Sukluk",
+      "variants": [
+        "Suk",
+        "Tamahkârlık"
+      ],
+      "turkce": "Açgözlülük, hırs, doymazlık",
+      "english": "Greed, avarice, insatiability",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Odgurmış",
+      "pair": "Kanaat (Yeterlilik)",
+      "etymology": "Eski Türkçe suk 'açgözlü, düşkün'",
+      "context": "İnsanı ne kadar mal edinirse edinsin yoksul bırakan psikolojik doyumsuzluk hali."
+    },
+    {
+      "id": "kav-110",
+      "term": "Kıskançlık",
+      "variants": [
+        "Künüç",
+        "Kıskanç"
+      ],
+      "turkce": "Çekememezlik, haset",
+      "english": "Envy, jealousy",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Odgurmış",
+      "pair": "Bagırsaklık (İyilikseverlik)",
+      "etymology": "Eski Türkçe kıs- kökünden türeme",
+      "context": "Saray çevresinde ve takımlarda liyakati kemiren, dedikodu doğuran yıkıcı duygu."
+    },
+    {
+      "id": "kav-111",
+      "term": "Edep",
+      "variants": [
+        "Kılınç Tüz",
+        "Nezaket"
+      ],
+      "turkce": "Ölçülü davranış, ahlaki terbiye",
+      "english": "Propriety, moral discipline, etiquette",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Ögdülmiş",
+      "pair": "Küvezlik (Ölçüsüzlük)",
+      "etymology": "Arapça edeb 'incelik, terbiye, kural'",
+      "context": "Sözde, bakışta, sofrada ve mecliste bilginin davranışa dönüşmüş zarif biçimi."
+    },
+    {
+      "id": "kav-112",
+      "term": "Bitigçi Başı",
+      "variants": [
+        "Ilımga",
+        "Başkâtip"
+      ],
+      "turkce": "Devlet başkâtibi, yazışma amiri",
+      "english": "Chief scribe, chancellor of letters",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Ögdülmiş",
+      "pair": "Sübaşı (Kılıç Gücü)",
+      "etymology": "Bitigçi + baş 'yazı işlerinin başı'",
+      "context": "Kalem kanadının belkemiği; fermanların ve diplomatik mektupların doğruluğundan sorumludur."
+    },
+    {
+      "id": "kav-113",
+      "term": "Yulduzçı",
+      "variants": [
+        "Müneccim",
+        "Gökbilimci"
+      ],
+      "turkce": "Astronom, takvim ve yıldız uzmanı",
+      "english": "Astronomer, calendrist",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Yusuf Has Hacib",
+      "pair": "Otaçı (Beden Hekimi)",
+      "etymology": "Eski Türkçe yulduz 'yıldız' + -çı",
+      "context": "Bab 62'de anlatılan zümre; takvim ve hesap ilmi yararlıdır ama kaderi yalnız yıldıza bağlamak yanlıştır."
+    },
+    {
+      "id": "kav-114",
+      "term": "Şair",
+      "variants": [
+        "Söz Çerisi",
+        "Ozan"
+      ],
+      "turkce": "Şair, edebiyat ve söz ustası",
+      "english": "Poet, master of words",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Yusuf Has Hacib",
+      "pair": "Kılıç (Fiziki Güç)",
+      "etymology": "Arapça şâ'ir 'sezgili söz söyleyici'",
+      "context": "Bab 63'e göre dili kılıçtan keskindir; kamuoyunu ve tarihsel şöhreti şekillendirir."
+    },
+    {
+      "id": "kav-115",
+      "term": "Tüş Yorugçı",
+      "variants": [
+        "Muabbir",
+        "Tabirci"
+      ],
+      "turkce": "Rüya yorumcusu",
+      "english": "Dream interpreter",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Ögdülmiş",
+      "pair": "Otaçı (Tabip)",
+      "etymology": "Tüş 'rüya' + yor- 'yorumlamak'",
+      "context": "Bab 61'de ele alınan zümre; sembolik yorumu hikmet ve teselliyle yapması beklenir."
+    },
+    {
+      "id": "kav-116",
+      "term": "Konuk",
+      "variants": [
+        "Misafir",
+        "Yolcu"
+      ],
+      "turkce": "Misafir, konuk",
+      "english": "Guest, traveler",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Ögdülmiş",
+      "pair": "İdi (Ev Sahibi)",
+      "etymology": "Eski Türkçe kon- 'konaklamak' kökünden",
+      "context": "Ağırlandığında toplumsal saygınlık ve iletişim ağını genişleten toplumsal figür."
+    },
+    {
+      "id": "kav-117",
+      "term": "Aşçı",
+      "variants": [
+        "Töşekçi",
+        "Sofracı"
+      ],
+      "turkce": "Saray mutfağı ve sofra görevlisi",
+      "english": "Royal steward, master of the kitchen",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Ögdülmiş",
+      "pair": "İdişçibaşı (İçecek Amiri)",
+      "etymology": "Eski Türkçe aş 'yemek' + -çı",
+      "context": "Bab 33'te hükümdarın can güvenliği ve zehirlenme riski nedeniyle en güvenilir kişi olarak tanımlanır."
+    },
+    {
+      "id": "kav-118",
+      "term": "İkiş",
+      "variants": [
+        "Zenaat",
+        "Meslek"
+      ],
+      "turkce": "El emeği, sanat, mesleki maharet",
+      "english": "Craft, trade, skilled labor",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Ögdülmiş",
+      "pair": "Boşluk (İşsizlik)",
+      "etymology": "Eski Türkçe iş 'eylem, üretim' kökünden türeme",
+      "context": "Eserde üretken her meslek toplumsal düzenin vazgeçilmez bir halkası sayılır."
+    },
+    {
+      "id": "kav-119",
+      "term": "Sekentir",
+      "variants": [
+        "Zuhal",
+        "Satürn"
+      ],
+      "turkce": "Satürn gezegeni",
+      "english": "Saturn (7th celestial sphere)",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Odgurmış",
+      "pair": "Yalçık (En Hızlı/Alt Ay)",
+      "etymology": "Eski Türkçe sek- 'ağır ilerlemek' ile bağlantılı gök adı",
+      "context": "Bab 5'te yedinci gök katında ağır devinimini sürdüren zaman ve imtihan gezegenidir."
+    },
+    {
+      "id": "kav-120",
+      "term": "Ongay",
+      "variants": [
+        "Müşteri",
+        "Jüpiter"
+      ],
+      "turkce": "Jüpiter gezegeni",
+      "english": "Jupiter (6th celestial sphere)",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Ay Toldı",
+      "pair": "Kürüd (Sert Mars)",
+      "etymology": "Eski Türkçe ong 'doğru, uygun, uğurlu' kökünden",
+      "context": "Klasik kozmolojide bereket, uğur ve adil devlet ikbalinin yıldızı olarak anılır."
+    },
+    {
+      "id": "kav-121",
+      "term": "Kürüd",
+      "variants": [
+        "Merih",
+        "Mars"
+      ],
+      "turkce": "Mars gezegeni",
+      "english": "Mars (5th celestial sphere)",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Kün Togdı",
+      "pair": "Sevit (Barışçı Venüs)",
+      "etymology": "Karahanlı Türkçesi gezegen adı",
+      "context": "Savaş gücü, keskin irade ve öfke ateşini simgeleyen beşinci felek gezegenidir."
+    },
+    {
+      "id": "kav-122",
+      "term": "Yaşık",
+      "variants": [
+        "Şems",
+        "Kün"
+      ],
+      "turkce": "Güneş (kozmik ad)",
+      "english": "The Sun (cosmological name)",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Kün Togdı",
+      "pair": "Yalçık (Ay)",
+      "etymology": "Eski Türkçe yaşu- 'parlamak, ışımak'",
+      "context": "Yedi gezegenin merkezinde yer alır; eşit aydınlatma özelliğiyle adil hükümdarın göksel karşılığıdır."
+    },
+    {
+      "id": "kav-123",
+      "term": "Sevit",
+      "variants": [
+        "Zühre",
+        "Venüs"
+      ],
+      "turkce": "Venüs gezegeni",
+      "english": "Venus (3rd celestial sphere)",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Ay Toldı",
+      "pair": "Kürüd (Sert Mars)",
+      "etymology": "Eski Türkçe sev- kökünden",
+      "context": "Uyum, zarafet ve sevgiyle anılan üçüncü felek gezegenidir."
+    },
+    {
+      "id": "kav-124",
+      "term": "Yalçık",
+      "variants": [
+        "Kamer",
+        "Ay"
+      ],
+      "turkce": "Ay (kozmik ad)",
+      "english": "The Moon (cosmological name)",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Ay Toldı",
+      "pair": "Yaşık (Güneş)",
+      "etymology": "Eski Türkçe yalçı- 'parlamak'",
+      "context": "İlk felekte doğup büyüyüp küçülen Ay; kutun değişken tabiatının en ünlü metaforudur."
+    },
+    {
+      "id": "kav-125",
+      "term": "Ükek",
+      "variants": [
+        "Burç",
+        "Kök Kalası"
+      ],
+      "turkce": "Göksel burç, kale burcu",
+      "english": "Zodiac house, celestial tower",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Yusuf Has Hacib",
+      "pair": "Yeti Kök (Yedi Gezegen)",
+      "etymology": "Eski Türkçe ükek 'kale kulesi, burç'",
+      "context": "Bab 5'teki on iki burcun (Kozı'dan Balık'a) gökyüzündeki konak yerlerini ifade eder."
     }
   ]
 }

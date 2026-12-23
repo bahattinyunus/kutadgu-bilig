@@ -8,19 +8,24 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 
 | Dosya | Kayıt / Öğe Sayısı | Kapsam Özeti |
 | :--- | :---: | :--- |
-| `beyitler.json` | **126** | 9 tematik kategoride 14'er kayıt (117 beyit + 9 dörtlük); 6 farklı konuşmacı sesi. |
-| `kavramlar.json` | **90** | 5 ana alanda 18'er Karahanlıca terim, etimoloji, eşlenik/karşıt kavram ve bağlam. |
+| `beyitler.json` | **180** | 9 tematik kategoride 20'şer kayıt (162 beyit + 18 dörtlük); 6 farklı konuşmacı sesi. |
+| `kavramlar.json` | **125** | 5 ana alanda 25'er Karahanlıca terim, etimoloji, eşlenik/karşıt kavram ve bağlam. |
 | `bablar.json` | **88** | 5 dramatik perde altında 85 babın tamamı + 3 ek manzume (`Ek-1`, `Ek-2`, `Ek-3`). |
 | `karakterler.json` | **4 + 5 + 3** | 4 ana alegorik sütun, 5 halkalı Adalet Dairesi ve 3 ikincil tarihî/edebî figür. |
-| `munazaralar.json` | **5 sahne** | 5 büyük dramatik felsefi münazara sahnesi (toplam 20 karşılıklı konuşma turu, paralel çeviri ve sentez). |
+| `munazaralar.json` | **8 sahne** | 8 büyük dramatik felsefi münazara sahnesi (toplam 32 karşılıklı konuşma turu, paralel çeviri ve sentez). |
 | `makamlar.json` | **12 makam** | 4 yönetişim kanadı, Bab 25–37 arası 12 liyakat makamı, 5 ortak kırmızı çizgi ve Bab 38 3+3 toplumsal sözleşme. |
+| `kozmoloji_ve_toplum.json` | **34** | Bab 5'teki 7 gezegen (*Yeti Kök*), 12 burç (*Ükek*), 4 unsur (*Tört Töz*) ve Bab 57–67 arası 11 toplumsal zümre. |
+| `literatur.json` | **200** | Crossref (130), Open Library (55) ve Internet Archive (15) açık API'lerinden tekilleştirilmiş küresel akademik yayın veritabanı (1870–2026). |
+| `dunya_arsivi.json` | **3 + 16 + 22** | 3 ana yazma nüsha, 16 temel neşir/çeviri, 22 maddelik tarihî kronoloji, 21 Wikidata dili (`Q1753178`) ve 8 ansiklopedik TR/EN özet. |
 
 ### Kategori ve Alan Dağılımları
 
-- **`beyitler.json` Kategorileri (her birinde 14 kayıt):** `akil-ve-bilgi`, `devlet-ve-adalet`, `dil-ve-iletisim`, `erdem-ve-hayat`, `toplum-aile-ve-egitim`, `kut-talih-ve-zaman`, `savas-diplomasi-ve-liyakat`, `dostluk-vefa-ve-insan-iliskileri`, `ruya-tabiri-ve-agitlar`.
-- **`beyitler.json` Konuşmacı Dağılımı:** Ögdülmiş (49), Yusuf Has Hacib (44), Ay Toldı (14), Kün Togdı (9), Odgurmış (8), Küsemiş (2).
-- **`kavramlar.json` Alanları (her birinde 18 kayıt):** `devlet-ve-hukuk`, `akil-ve-bilgi`, `ahlak-ve-erdem`, `toplum-ve-meslekler`, `kozmoloji-ve-doga`.
+- **`beyitler.json` Kategorileri (her birinde 20 kayıt):** `akil-ve-bilgi`, `devlet-ve-adalet`, `dil-ve-iletisim`, `erdem-ve-hayat`, `toplum-aile-ve-egitim`, `kut-talih-ve-zaman`, `savas-diplomasi-ve-liyakat`, `dostluk-vefa-ve-insan-iliskileri`, `ruya-tabiri-ve-agitlar`.
+- **`beyitler.json` Konuşmacı Dağılımı:** Ögdülmiş (76), Yusuf Has Hacib (61), Ay Toldı (18), Odgurmış (12), Kün Togdı (11), Küsemiş (2).
+- **`kavramlar.json` Alanları (her birinde 25 kayıt):** `devlet-ve-hukuk`, `akil-ve-bilgi`, `ahlak-ve-erdem`, `toplum-ve-meslekler`, `kozmoloji-ve-doga`.
 - **`bablar.json` Perdeleri:** `giris` (11 bab), `kut-donemi` (10 bab), `devlet-teskilati` (17 bab), `uzlet-munazarasi` (29 bab), `akibet-ve-kapanis` (18 bab + 3 ek = 21 kayıt).
+
+> **Açık API Veri Yenileme:** `literatur.json` ve `dunya_arsivi.json` dosyaları, sıfır harici bağımlılıklı [`../tools/fetch_external_data.py`](../tools/fetch_external_data.py) betiğiyle yeniden çekilebilir: `python tools/fetch_external_data.py`.
 
 ---
 
@@ -88,6 +93,24 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 - **`items`:** 12 devlet makamı (`id`, `order`, `title`, `karahanlica`, `wing`, `wing_label`, `bab`, `bab_label`, `related_pillar`, `role_summary`, `liyakat_sartlari[]`, `kirmizi_cizgiler[]`, `modern_karsilik`, `key_ref`, `key_quote`).
 - **`red_lines`:** 5 ortak kırmızı çizgi (`Bor`, `Rüşvet`, `Küvezlik`, `İveklik`, `Yalgan`).
 - **`social_contract`:** Bab 38 karşılıklı 3+3 haklar sözleşmesi (`halkin_haklari[]`, `beyin_haklari[]`).
+
+### 7. `kozmoloji_ve_toplum.json`
+Üst yapı: `{ "meta": {...}, "planets": [...], "zodiac": [...], "elements": [...], "social_classes": [...] }`
+
+- **`planets` (7):** Bab 5 *Yeti Kök* gezegenleri (`Sekentir`, `Ongay`, `Kürüd`, `Yaşık`, `Sevit`, `Arzu`, `Yalçık`).
+- **`zodiac` (12):** Bab 5 *On İki Ükek* burçları (`Kozı` .. `Balık`).
+- **`elements` (4):** *Tört Töz* dört unsur (`Toprak`, `Suv`, `Ot`, `Yel`).
+- **`social_classes` (11):** Bab 57–67 arasında tanımlanan toplumsal zümreler ve yönetim ilkeleri.
+
+### 8. `literatur.json`
+Üst yapı: `{ "meta": { "title", "count", "version", "fetched_at", "sources", "by_source", "by_type", "year_min", "year_max", "total_citations" }, "items": [...] }`
+
+- Crossref, Open Library ve Internet Archive API'lerinden alan filtresi ve DOI/başlık tekilleştirmesiyle çekilen **200 tekil akademik yayın**.
+
+### 9. `dunya_arsivi.json`
+Üst yapı: `{ "meta": {...}, "manuscripts": [...], "editions": [...], "timeline": [...], "entities": [...], "multilingual_titles": [...], "authority_ids": {...} }`
+
+- 3 yazma nüsha, 16 tarihî neşir/çeviri, 22 kronoloji maddesi, 8 TR/EN ansiklopedik özet, 21 Wikidata dünya dili ve otorite kimlikleri (`Q1753178`).
 
 ---
 

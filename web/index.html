@@ -78,6 +78,14 @@
             <span class="tab-num">VIII</span>
             <span class="tab-title">Devlet Teşkilatı</span>
           </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-kozmoloji" aria-selected="false" aria-controls="panel-kozmoloji" data-tab="kozmoloji">
+            <span class="tab-num">IX</span>
+            <span class="tab-title">Kozmoloji &amp; Toplum</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-literatur" aria-selected="false" aria-controls="panel-literatur" data-tab="literatur">
+            <span class="tab-num">X</span>
+            <span class="tab-title">Literatür &amp; Nüshalar</span>
+          </button>
         </div>
       </div>
     </nav>
@@ -400,6 +408,92 @@
 
       <div id="social-contract-stage" class="social-contract-stage"></div>
     </section>
+
+    <!-- MODÜL IX: KOZMOLOJİ & TOPLUMSAL ZÜMRELER -->
+    <section id="panel-kozmoloji" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-kozmoloji" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Kozmoloji &amp; Toplumsal Zümreler Atlası</h2>
+          <p>Bab 5'teki <em>Yeti Kök</em> (7 gezegen), <em>On İki Ükek</em> (12 burç) ve <em>Tört Töz</em> (4 unsur) ile Bab 57–67 arasında tanımlanan 11 üretken ve manevi toplumsal zümreyi inceleyin.</p>
+        </div>
+      </div>
+
+      <div class="toolbar card">
+        <div class="act-pills" id="kozmo-sections" role="group" aria-label="Kozmoloji ve toplum bölümleri">
+          <button type="button" class="pill-btn is-active" data-kozmo-sec="all">Tümü</button>
+          <button type="button" class="pill-btn" data-kozmo-sec="planets">Yedi Gezegen (Yeti Kök)</button>
+          <button type="button" class="pill-btn" data-kozmo-sec="zodiac">On İki Burç (Ükek)</button>
+          <button type="button" class="pill-btn" data-kozmo-sec="elements">Dört Unsur (Tört Töz)</button>
+          <button type="button" class="pill-btn" data-kozmo-sec="classes">Toplumsal Zümreler (Bab 57–67)</button>
+        </div>
+        <div class="toolbar-row">
+          <div class="field field-grow">
+            <label for="kozmo-search">Ara (Gezegen, burç, unsur, zümre, Karahanlıca ad, modern karşılık)</label>
+            <input type="search" id="kozmo-search" class="input" placeholder="Örn: Sekentir, Yaşık, Ülgü, Tarıgçı, Satıgçı, Otaçı…" autocomplete="off" />
+          </div>
+          <div class="toolbar-meta">
+            <span id="kozmo-count-info" class="count-info">0 kayıt</span>
+            <button type="button" id="kozmo-reset-btn" class="btn btn-ghost btn-sm">Temizle</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="kozmo-grid" class="kozmo-grid"></div>
+    </section>
+
+    <!-- MODÜL X: KÜRESEL LİTERATÜR, NÜSHALAR & ÇOK DİLLİ ARŞİV -->
+    <section id="panel-literatur" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-literatur" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Küresel Literatür, Nüshalar &amp; Çok Dilli Arşiv</h2>
+          <p>Crossref, Open Library, Internet Archive, Wikidata (<code>Q1753178</code>) ve Wikipedia açık API'lerinden derlenen akademik yayınlar, 3 ana yazma nüsha, 16 temel neşir ve 22 maddelik tarihî kronoloji.</p>
+        </div>
+      </div>
+
+      <div id="lit-kpi-bar" class="lit-kpi-grid"></div>
+
+      <div class="toolbar card">
+        <div class="act-pills" id="lit-views" role="group" aria-label="Literatür ve arşiv görünümleri">
+          <button type="button" class="pill-btn is-active" data-lit-view="literature">Akademik Literatür</button>
+          <button type="button" class="pill-btn" data-lit-view="manuscripts">3 Nüsha &amp; 16 Neşir</button>
+          <button type="button" class="pill-btn" data-lit-view="timeline">Tarihî Kronoloji</button>
+          <button type="button" class="pill-btn" data-lit-view="world">Dünya Dilleri &amp; Wikidata</button>
+        </div>
+
+        <div id="lit-filter-row" class="toolbar-row">
+          <div class="field field-grow">
+            <label for="lit-search">Yayın Ara (Başlık, yazar, dergi, yayınevi, DOI, yıl)</label>
+            <input type="search" id="lit-search" class="input" placeholder="Örn: Arat, Dankoff, metafor, siyaset, 2023, doi…" autocomplete="off" />
+          </div>
+          <div class="field">
+            <label for="lit-source">Kaynak</label>
+            <select id="lit-source" class="select">
+              <option value="all">Tüm Kaynaklar</option>
+              <option value="crossref">Crossref (DOI)</option>
+              <option value="openlibrary">Open Library</option>
+              <option value="archive">Internet Archive</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="lit-sort">Sıralama</label>
+            <select id="lit-sort" class="select">
+              <option value="citations">En Çok Atıf / İndirme</option>
+              <option value="year-desc">En Yeni Yıl</option>
+              <option value="year-asc">En Eski Yıl</option>
+            </select>
+          </div>
+          <div class="toolbar-meta">
+            <button type="button" id="lit-export-btn" class="btn btn-outline btn-sm">Kaynakça İndir (.md)</button>
+            <span id="lit-count-info" class="count-info">0 yayın</span>
+          </div>
+        </div>
+      </div>
+
+      <div id="lit-stage"></div>
+      <div id="lit-pagination" class="pagination-bar hidden">
+        <button type="button" id="lit-load-more" class="btn btn-outline">Daha Fazla Yayın Göster</button>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -411,7 +505,7 @@
         <em>"Bilgi büyük bir deniz gibidir; içine dalanlar inci ve mercan çıkarır."</em>
       </p>
       <p class="footer-shortcuts">
-        Kısayollar: <kbd>Ctrl+K</kbd> Hızlı Ara • <kbd>/</kbd> Modül Ara • <kbd>1</kbd>–<kbd>8</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Kapat
+        Kısayollar: <kbd>Ctrl+K</kbd> Hızlı Ara • <kbd>/</kbd> Modül Ara • <kbd>1</kbd>–<kbd>9</kbd>/<kbd>0</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Kapat
       </p>
     </div>
   </footer>
@@ -424,7 +518,7 @@
         <span id="cmd-palette-title" class="spotlight-kicker">Külliyatta Hızlı Arama</span>
         <button type="button" class="btn btn-ghost btn-sm" id="cmd-palette-close" aria-label="Kapat">Esc</button>
       </div>
-      <input type="search" id="cmd-palette-input" class="input cmd-input" placeholder="Beyit, kavram, bab, münazara veya devlet makamı arayın…" autocomplete="off" />
+      <input type="search" id="cmd-palette-input" class="input cmd-input" placeholder="Beyit, kavram, bab, münazara, makam, kozmoloji veya literatür arayın…" autocomplete="off" />
       <div id="cmd-palette-results" class="cmd-results" role="listbox" aria-label="Arama sonuçları"></div>
       <div class="cmd-foot muted-small">
         <span><kbd>↑</kbd> <kbd>↓</kbd> Gezin</span>

@@ -85,4 +85,6 @@ Lisansüstü araştırmacılar, filologlar, tarihçiler ve siyaset bilimciler i�
 
 ---
 
+* **16. Monografi (Yeni):** Nüsha şeceresi, uluslararası çeviri tarihi ve 200 yayınlık küresel literatür analizi için [16 — Yazma Nüshalar, Küresel Literatür ve Dijital Beşerî Bilimler](../docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md) bölümünü okuyun ve etkileşimli portalda **IX. Kozmoloji & Toplum** ile **X. Literatür & Nüshalar** sekmelerini inceleyin.
+
 **Ana Sayfa:** [README.md](../README.md) | **Kaynakça:** [Akademik Referanslar](../kaynakca/akademik-referanslar.md)

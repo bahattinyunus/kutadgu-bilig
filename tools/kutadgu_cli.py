@@ -314,6 +314,36 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
         makam_raw = load_json(makam_path)
         makam_count = len(_extract_list(makam_raw, ("items", "makamlar", "offices")))
 
+    literatur_path = data_dir / "literatur.json"
+    literatur_count = 0
+    if literatur_path.is_file():
+        literatur_raw = load_json(literatur_path)
+        literatur_count = len(_extract_list(literatur_raw, ("items",)))
+
+    dunya_path = data_dir / "dunya_arsivi.json"
+    nusha_count = 0
+    kronoloji_count = 0
+    dil_count = 0
+    if dunya_path.is_file():
+        dunya_raw = load_json(dunya_path)
+        if isinstance(dunya_raw, dict):
+            nusha_count = len(dunya_raw.get("manuscripts", []) or [])
+            kronoloji_count = len(dunya_raw.get("timeline", []) or [])
+            dil_count = len(dunya_raw.get("multilingual_titles", []) or [])
+
+    kozmo_path = data_dir / "kozmoloji_ve_toplum.json"
+    kozmoloji_count = 0
+    toplum_sinifi_count = 0
+    if kozmo_path.is_file():
+        kozmo_raw = load_json(kozmo_path)
+        if isinstance(kozmo_raw, dict):
+            kozmoloji_count = (
+                len(kozmo_raw.get("planets", []) or [])
+                + len(kozmo_raw.get("zodiac", []) or [])
+                + len(kozmo_raw.get("elements", []) or [])
+            )
+            toplum_sinifi_count = len(kozmo_raw.get("social_classes", []) or [])
+
     return {
         "total_couplet_entries": len(beyitler_list),
         "beyit_count": beyit_count,
@@ -324,6 +354,12 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
         "karakter_count": len(karakterler_list),
         "munazara_count": munazara_count,
         "makam_count": makam_count,
+        "literatur_count": literatur_count,
+        "nusha_count": nusha_count,
+        "kronoloji_count": kronoloji_count,
+        "dil_count": dil_count,
+        "kozmoloji_count": kozmoloji_count,
+        "toplum_sinifi_count": toplum_sinifi_count,
     }
 
 
@@ -968,6 +1004,85 @@ def format_aruz(result: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def find_literature(
+    data: dict[str, Any] | list[dict[str, Any]],
+    query: str = "",
+    source: str | None = None,
+    limit: int | None = None,
+) -> list[dict[str, Any]]:
+    """Küresel akademik literatür veri setinde arama ve kaynak filtrelemesi yapar."""
+    items = _extract_list(data, ("items",))
+    clean_q = query.strip()
+    matches: list[dict[str, Any]] = []
+    for item in items:
+        if source and source != "all" and not _equals_ci(str(item.get("source", "")), source):
+            continue
+        if clean_q:
+            hay = " ".join(
+                [
+                    _as_text(item.get("title")),
+                    " ".join(str(a) for a in item.get("authors", []) or []),
+                    _as_text(item.get("venue")),
+                    _as_text(item.get("publisher")),
+                    _as_text(item.get("doi")),
+                    _as_text(item.get("year")),
+                    _as_text(item.get("type")),
+                ]
+            )
+            if not _contains_ci(hay, clean_q):
+                continue
+        matches.append(item)
+        if limit is not None and limit > 0 and len(matches) >= limit:
+            break
+    return matches
+
+
+def format_literature_item(item: dict[str, Any]) -> str:
+    authors = ", ".join(str(a) for a in item.get("authors", []) or []) or "Belirtilmemiş"
+    year = item.get("year") or "t.y."
+    extra = []
+    if item.get("citations"):
+        extra.append(f"Atıf: {item['citations']}")
+    if item.get("downloads"):
+        extra.append(f"İndirme: {item['downloads']}")
+    extra_str = f" [{', '.join(extra)}]" if extra else ""
+    return (
+        f"[{item.get('id', '')} | {item.get('source', '')}] ({year}) {item.get('title', '')}{extra_str}\n"
+        f"  Yazar: {authors} | Yayın: {item.get('venue') or item.get('publisher') or '-'}\n"
+        f"  Bağlantı: {item.get('url') or '-'}"
+    )
+
+
+def find_cosmology(
+    data: dict[str, Any],
+    section: str = "all",
+    query: str = "",
+) -> list[dict[str, Any]]:
+    """Kozmoloji ve toplumsal zümreler veri setinde bölüm ve metin araması yapar."""
+    mapping = {
+        "planets": ("planets", "Gezegen"),
+        "zodiac": ("zodiac", "Burç"),
+        "elements": ("elements", "Unsur"),
+        "classes": ("social_classes", "Toplumsal Zümre"),
+    }
+    keys = list(mapping.keys()) if section == "all" else [section]
+    clean_q = query.strip()
+    out: list[dict[str, Any]] = []
+    for key in keys:
+        arr_key, label = mapping.get(key, (key, key))
+        for item in data.get(arr_key, []) or []:
+            if not isinstance(item, dict):
+                continue
+            if clean_q:
+                hay = " ".join(str(v) for v in item.values() if v is not None)
+                if not _contains_ci(hay, clean_q):
+                    continue
+            row = dict(item)
+            row["_section"] = label
+            out.append(row)
+    return out
+
+
 def format_stats(stats: dict[str, Any]) -> str:
     """İstatistik sözlüğünü okunabilir rapor metnine dönüştürür."""
     lines = [
@@ -983,6 +1098,12 @@ def format_stats(stats: dict[str, Any]) -> str:
         lines.append(f"Münazara Sayısı    : {stats['munazara_count']}")
     if stats.get("makam_count"):
         lines.append(f"Devlet Makamı      : {stats['makam_count']}")
+    if stats.get("kozmoloji_count"):
+        lines.append(f"Kozmoloji Öğesi    : {stats['kozmoloji_count']} (+{stats.get('toplum_sinifi_count', 0)} zümre)")
+    if stats.get("literatur_count"):
+        lines.append(f"Akademik Yayın     : {stats['literatur_count']}")
+    if stats.get("nusha_count"):
+        lines.append(f"Nüsha / Kronoloji  : {stats['nusha_count']} nüsha / {stats.get('kronoloji_count', 0)} tarih / {stats.get('dil_count', 0)} dil")
     lines.append("Kategori Dağılımı  :")
     for slug, count in stats["categories"].items():
         lines.append(f"  - {slug}: {count}")
@@ -1055,10 +1176,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_quiz.add_argument("--seed", type=int, default=None, help="Deterministik rastgelelik tohumu.")
     p_quiz.add_argument("--json", action="store_true", help="Soruları JSON olarak yazdır.")
 
-    p_export = subparsers.add_parser("export", help="Beyit, kavram, bab veya makamları Markdown, CSV veya JSON olarak dışa aktarır.")
+    p_export = subparsers.add_parser("export", help="Beyit, kavram, bab, makam, literatür veya kozmolojiyi Markdown, CSV veya JSON olarak dışa aktarır.")
     p_export.add_argument(
         "--dataset",
-        choices=("beyitler", "kavramlar", "bablar", "makamlar"),
+        choices=("beyitler", "kavramlar", "bablar", "makamlar", "literatur", "kozmoloji"),
         default="beyitler",
         help="Dışa aktarılacak veri seti.",
     )
@@ -1075,6 +1196,23 @@ def build_parser() -> argparse.ArgumentParser:
 
     p_stats = subparsers.add_parser("stats", help="Depodaki veri istatistiklerini gösterir.")
     p_stats.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
+
+    p_lit = subparsers.add_parser("literature", help="Küresel akademik literatür veritabanında arama yapar.")
+    p_lit.add_argument("query", nargs="?", default="", help="Başlık, yazar, dergi, DOI veya yıl.")
+    p_lit.add_argument("--source", choices=("all", "crossref", "openlibrary", "archive"), default="all", help="Kaynak filtresi.")
+    p_lit.add_argument("--limit", type=int, default=15, help="En fazla gösterilecek kayıt sayısı.")
+    p_lit.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
+
+    p_ms = subparsers.add_parser("manuscripts", help="3 yazma nüsha, 16 neşir, kronoloji ve dünya dillerini listeler.")
+    p_ms.add_argument("--timeline", action="store_true", help="22 maddelik tarihî kronolojiyi göster.")
+    p_ms.add_argument("--editions", action="store_true", help="16 temel neşir ve çeviriyi göster.")
+    p_ms.add_argument("--languages", action="store_true", help="Wikidata çok dilli başlıkları göster.")
+    p_ms.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
+
+    p_koz = subparsers.add_parser("cosmology", help="Yedi gezegen, on iki burç, dört unsur ve 11 toplumsal zümreyi listeler.")
+    p_koz.add_argument("--section", choices=("all", "planets", "zodiac", "elements", "classes"), default="all", help="Alt bölüm.")
+    p_koz.add_argument("--query", default="", help="İsteğe bağlı arama kelimesi.")
+    p_koz.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
 
     subparsers.add_parser("list-categories", help="Tüm beyit kategorilerini ve sayılarını listeler.")
 
@@ -1273,6 +1411,12 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
             elif args.dataset == "makamlar":
                 raw = load_json(data_dir / "makamlar.json")
                 items = find_offices(raw, query=args.query)
+            elif args.dataset == "literatur":
+                raw = load_json(data_dir / "literatur.json")
+                items = find_literature(raw, query=args.query, limit=args.limit)
+            elif args.dataset == "kozmoloji":
+                raw = load_json(data_dir / "kozmoloji_ve_toplum.json")
+                items = find_cosmology(raw, section="all", query=args.query)
             else:
                 raw = load_json(data_dir / "beyitler.json")
                 items = search_couplets(raw, args.query, limit=args.limit)
@@ -1288,6 +1432,76 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
                 print(f"Dışa aktarım tamamlandı: {out_path} ({len(items)} kayıt)")
             else:
                 print(rendered)
+            return 0
+
+        if args.command == "literature":
+            data = load_json(data_dir / "literatur.json")
+            results = find_literature(data, query=args.query, source=args.source, limit=args.limit)
+            if args.json:
+                print(json.dumps(results, ensure_ascii=False, indent=2))
+                return 0
+            if not results:
+                print("Eşleşen akademik yayın bulunamadı.")
+                return 0
+            print(f"Toplam {len(results)} yayın gösteriliyor:")
+            for idx, item in enumerate(results, start=1):
+                print(f"\n({idx}) {format_literature_item(item)}")
+            return 0
+
+        if args.command == "manuscripts":
+            data = load_json(data_dir / "dunya_arsivi.json")
+            if args.timeline:
+                rows = data.get("timeline", [])
+                if args.json:
+                    print(json.dumps(rows, ensure_ascii=False, indent=2))
+                else:
+                    print("=== Kutadgu Bilig Tarihî Kronolojisi ===")
+                    for t in rows:
+                        print(f"  - [{t.get('label')}] {t.get('title')} ({t.get('category')}): {t.get('detail')}")
+                return 0
+            if args.editions:
+                rows = data.get("editions", [])
+                if args.json:
+                    print(json.dumps(rows, ensure_ascii=False, indent=2))
+                else:
+                    print("=== Temel Neşirler ve Uluslararası Çeviriler ===")
+                    for e in rows:
+                        print(f"  - ({e.get('year')}) {e.get('editor_translator')} — {e.get('title')} [{e.get('language')}]")
+                return 0
+            if args.languages:
+                rows = data.get("multilingual_titles", [])
+                if args.json:
+                    print(json.dumps(rows, ensure_ascii=False, indent=2))
+                else:
+                    print(f"=== Wikidata Çok Dilli Başlıklar ({len(rows)} dil) ===")
+                    for m in rows:
+                        print(f"  - [{m.get('lang')}] {m.get('label')} {m.get('wikipedia_url') or ''}".rstrip())
+                return 0
+            rows = data.get("manuscripts", [])
+            if args.json:
+                print(json.dumps(rows, ensure_ascii=False, indent=2))
+            else:
+                print("=== Kutadgu Bilig'in Üç Ana Yazma Nüshası ===")
+                for ms in rows:
+                    print(f"\n* {ms.get('name')} ({ms.get('script')}, {ms.get('date')})")
+                    print(f"  Yer: {ms.get('repository')} — {ms.get('city_country')}")
+                    print(f"  Keşif: {ms.get('discoverer')} ({ms.get('discovery_year')}) | TDK Tıpkıbasım: {ms.get('facsimile_year')}")
+                    print(f"  Hacim: {ms.get('approx_couplets')}")
+            return 0
+
+        if args.command == "cosmology":
+            data = load_json(data_dir / "kozmoloji_ve_toplum.json")
+            rows = find_cosmology(data, section=args.section, query=args.query)
+            if args.json:
+                print(json.dumps(rows, ensure_ascii=False, indent=2))
+                return 0
+            if not rows:
+                print("Eşleşen kozmoloji veya toplumsal zümre kaydı bulunamadı.")
+                return 0
+            print(f"=== Kozmoloji & Toplumsal Zümreler ({len(rows)} kayıt) ===")
+            for r in rows:
+                extra = r.get("symbolism") or r.get("note") or r.get("social_metaphor") or r.get("role") or ""
+                print(f"  - [{r.get('_section')}] {r.get('name_tr')} ({r.get('karahanlica')}) — {extra}")
             return 0
 
         if args.command == "stats":

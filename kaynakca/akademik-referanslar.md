@@ -115,6 +115,10 @@ Akademik çalışmalarda beyitlere atıf yapılırken **Reşit Rahmeti Arat**'ı
   * Siyaset felsefesi karşılaştırması: [06 — Karşılaştırmalı Siyaset Felsefesi](../docs/06-karsilastirmali-siyaset-felsefesi.md)
   * Orijinal Karahanlıca metin seçkisi: [Karahanlı Türkçesi Seçme Beyitler](../beyitler/karahanli-turkcesi/secme-beyitler.md)
   * Yapılandırılmış çalışma programları: [Okuma Planları ve Seminer Rehberi](../rehberler/okuma-planlari.md)
+  * Nüsha şeceresi, küresel literatür ve dijital beşerî bilimler: [16 — Yazma Nüshalar, Küresel Literatür ve Dijital Beşerî Bilimler](../docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md)
+
+### Canlı Açık Veri Literatür Veritabanı (`data/literatur.json` & `data/dunya_arsivi.json`)
+Bu depodaki [`tools/fetch_external_data.py`](../tools/fetch_external_data.py) betiği, Crossref, Open Library, Internet Archive, Wikidata (`Q1753178`) ve Wikipedia REST API'lerinden **200 tekil akademik yayın**, **16 tarihî neşir**, **22 maddelik kronoloji** ve **21 dünya dilinde** başlık verisini doğrudan [`data/literatur.json`](../data/literatur.json) ve [`data/dunya_arsivi.json`](../data/dunya_arsivi.json) dosyalarına aktarır.
 
 ---
 

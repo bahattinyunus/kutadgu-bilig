@@ -1,0 +1,608 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Dünya Arşivi: Nüshalar, Neşirler, Kronoloji ve Çok Dilli Varlıklar",
+    "count": 3,
+    "manuscript_count": 3,
+    "edition_count": 16,
+    "timeline_count": 22,
+    "entity_count": 8,
+    "language_count": 21,
+    "authority_id_count": 3,
+    "fetched_at": "2026-12-23",
+    "sources": [
+      "Wikidata EntityData API (Q1753178)",
+      "Wikipedia REST API (TR/EN)"
+    ],
+    "version": "1.0"
+  },
+  "manuscripts": [
+    {
+      "id": "nusha-viyana",
+      "name": "Viyana (Herat) Nüshası",
+      "alt_name": "Uygur Harfli Herat Yazması",
+      "script": "Uygur Alfabesi",
+      "date": "1439 (H. 843)",
+      "place": "Herat",
+      "repository": "Avusturya Millî Kütüphanesi (Österreichische Nationalbibliothek)",
+      "city_country": "Viyana, Avusturya",
+      "discoverer": "Joseph von Hammer-Purgstall",
+      "discovery_year": 1796,
+      "facsimile_year": 1942,
+      "approx_couplets": "~5.400 beyit (eksik kısımlar mevcut)",
+      "features": [
+        "Uygur harfleriyle istinsah edilmiş bilinen tek nüshadır.",
+        "Metnin sonuna eklenen notta istinsah tarihi ve Herat kaydı yer alır.",
+        "Avrupa Türkolojisinin (Vámbéry, Radloff) Kutadgu Bilig'i ilk tanıdığı yazmadır."
+      ],
+      "philological_value": "Uygur yazı geleneğinin 15. yüzyıldaki devamlılığını ve eski Türkçe ses özelliklerini göstermesi bakımından eşsizdir.",
+      "limitations": "İstinsah sırasında yapılan hatalar ve atlanmış beyitler nedeniyle tek başına güvenilir tenkitli metin oluşturmaz; Fergana ve Kahire nüshalarıyla tamamlanır."
+    },
+    {
+      "id": "nusha-kahire",
+      "name": "Mısır (Kahire) Nüshası",
+      "alt_name": "Memlük Sahası Arap Harfli Yazması",
+      "script": "Arap Alfabesi",
+      "date": "14. yüzyıl ortaları",
+      "place": "Mısır (Memlük Devleti)",
+      "repository": "Mısır Millî Kütüphanesi (Dârü'l-Kütüb)",
+      "city_country": "Kahire, Mısır",
+      "discoverer": "Bernhard Moritz",
+      "discovery_year": 1896,
+      "facsimile_year": 1943,
+      "approx_couplets": "~5.700 beyit",
+      "features": [
+        "Arap harfleriyle ve okunaklı nesih hattıyla yazılmıştır.",
+        "Memlük sahası Türk kültür çevresinde istinsah edilmiştir.",
+        "Viyana nüshasındaki çok sayıda eksik bölümü ve kelime okunuşunu tamamlar."
+      ],
+      "philological_value": "Karahanlıca ünlü-ünsüz ayrımlarının ve Arapça/Farsça kökenli terimlerin yazımını denetlemek için temel karşılaştırma tanığıdır.",
+      "limitations": "Bazı kısımlarda sayfa eksikleri ve müstensih tasarrufları vardır; yer yer Oğuzca/Kıpçakça imla izleri taşır."
+    },
+    {
+      "id": "nusha-fergana",
+      "name": "Fergana (Namangan) Nüshası",
+      "alt_name": "Taşkent Yazması",
+      "script": "Arap Alfabesi",
+      "date": "13. yüzyıl sonu – 14. yüzyıl başı",
+      "place": "Fergana / Mâverâünnehir",
+      "repository": "Özbekistan Bilimler Akademisi Ebu Reyhan Biruni Şarkiyat Enstitüsü",
+      "city_country": "Taşkent, Özbekistan",
+      "discoverer": "Zeki Velidi Togan",
+      "discovery_year": 1913,
+      "facsimile_year": 1943,
+      "approx_couplets": "~6.095 beyit (en hacimli ve en eski nüsha)",
+      "features": [
+        "Bilinen en eski ve en kapsamlı Kutadgu Bilig yazmasıdır.",
+        "1913'te Namangan'da Muhammed Hoca İşan'ın özel kütüphanesinde keşfedilmiştir.",
+        "Reşit Rahmeti Arat'ın eleştirel neşrinde (1947) ana iskeleti kurmada belirleyici rol oynamıştır."
+      ],
+      "philological_value": "Metnin özgün Karahanlıca söz varlığına ve vezin yapısına en yakın kabul edilen başat nüshadır.",
+      "limitations": "Başı ve sonu noksan olup toplam 6.645 beyitlik birleşik metin üç nüshanın tenkitli karşılaştırmasıyla kurulur."
+    }
+  ],
+  "editions": [
+    {
+      "id": "ed-01",
+      "year": 1870,
+      "editor_translator": "Hermann Vámbéry",
+      "title": "Uigurische Sprachmonumente und das Kudatku Bilik",
+      "language": "Almanca / Uygurca",
+      "city_publisher": "Innsbruck",
+      "significance": "Eseri Batı Türkolojisine tanıtan ilk öncü neşir ve sözlük çalışması."
+    },
+    {
+      "id": "ed-02",
+      "year": 1891,
+      "editor_translator": "Wilhelm Radloff",
+      "title": "Das Kudatku Bilik des Jusuf Chass-Hadschib aus Bälasagun (I–II, 1891–1910)",
+      "language": "Almanca / Karahanlıca",
+      "city_publisher": "St. Petersburg, İmparatorluk İlimler Akademisi",
+      "significance": "Viyana nüshasının tam metin transkripsiyonu ve Almanca çevirisi."
+    },
+    {
+      "id": "ed-03",
+      "year": 1925,
+      "editor_translator": "Abdurauf Fıtrat",
+      "title": "Kutadgu Bilig İnceleme ve Seçki Neşirleri (1925–1928)",
+      "language": "Özbekçe",
+      "city_publisher": "Taşkent / Semerkant",
+      "significance": "Fergana nüshası sonrası eseri Türkistan sahasında tanıtan ilk modern filolojik çalışma."
+    },
+    {
+      "id": "ed-04",
+      "year": 1942,
+      "editor_translator": "Türk Dil Kurumu",
+      "title": "Kutadgu Bilig Tıpkıbasım I: Viyana Nüshası",
+      "language": "Karahanlıca (Uygur harfli)",
+      "city_publisher": "İstanbul, TDK",
+      "significance": "Herat/Viyana nüshasının akademik faksimile yayını."
+    },
+    {
+      "id": "ed-05",
+      "year": 1943,
+      "editor_translator": "Türk Dil Kurumu",
+      "title": "Kutadgu Bilig Tıpkıbasım II: Fergana & III: Mısır (Kahire) Nüshaları",
+      "language": "Karahanlıca (Arap harfli)",
+      "city_publisher": "İstanbul, TDK",
+      "significance": "Üçlü nüsha karşılaştırmasını tüm dünyaya açan tıpkıbasım dizisi."
+    },
+    {
+      "id": "ed-06",
+      "year": 1947,
+      "editor_translator": "Reşit Rahmeti Arat",
+      "title": "Kutadgu Bilig I: Metin",
+      "language": "Karahanlı Türkçesi (tenkitli)",
+      "city_publisher": "Ankara, TDK",
+      "significance": "6.645 beyit ve 173 dörtlükle uluslararası standart referans neşri."
+    },
+    {
+      "id": "ed-07",
+      "year": 1959,
+      "editor_translator": "Reşit Rahmeti Arat",
+      "title": "Kutadgu Bilig II: Çeviri",
+      "language": "Türkiye Türkçesi",
+      "city_publisher": "Ankara, TTK",
+      "significance": "En yetkin ve kelimeye sadık akademik Türkiye Türkçesi aktarımı."
+    },
+    {
+      "id": "ed-08",
+      "year": 1971,
+      "editor_translator": "Kayum Kerimov (Qayum Karimov)",
+      "title": "Qutadg'u Bilig (Transkripsiya va hozirgi o'zbek tiliga tavsif)",
+      "language": "Özbekçe / Karahanlıca",
+      "city_publisher": "Taşkent, Fan Nashriyoti",
+      "significance": "Paralel transkripsiyon ve çağdaş Özbek Türkçesi aktarımı."
+    },
+    {
+      "id": "ed-09",
+      "year": 1979,
+      "editor_translator": "R. R. Arat (Haz. K. Eraslan, O. F. Sertkaya, N. Yüce)",
+      "title": "Kutadgu Bilig III: İndeks",
+      "language": "Karahanlıca / Türkçe",
+      "city_publisher": "İstanbul, TKAE",
+      "significance": "Eserin eksiksiz sözlük ve gramatikal dizini."
+    },
+    {
+      "id": "ed-10",
+      "year": 1983,
+      "editor_translator": "Robert Dankoff",
+      "title": "Wisdom of Royal Glory (Kutadgu Bilig): A Turko-Islamic Mirror for Princes",
+      "language": "İngilizce",
+      "city_publisher": "Chicago, University of Chicago Press",
+      "significance": "Uluslararası siyaset teorisi ve Türkolojide temel İngilizce tam çeviri."
+    },
+    {
+      "id": "ed-11",
+      "year": 1983,
+      "editor_translator": "S. N. İvanov",
+      "title": "Blagodatnoye Znaniye (Благодатное знание)",
+      "language": "Rusça",
+      "city_publisher": "Moskova, Nauka",
+      "significance": "A. N. Kononov'un incelemesiyle manzum Rusça tam çeviri."
+    },
+    {
+      "id": "ed-12",
+      "year": 1984,
+      "editor_translator": "Hemit Tömür, Tursun Ayup, Abdurehim Ötkür vd.",
+      "title": "Kutadgu Bilig (Modern Uygurca Açıklamalı Neşir)",
+      "language": "Uygurca",
+      "city_publisher": "Pekin / Urumçi, Milletler Neşriyatı",
+      "significance": "Doğu Türkistan sahasında çok ciltli çağdaş Uygurca aktarım."
+    },
+    {
+      "id": "ed-13",
+      "year": 1986,
+      "editor_translator": "Askar Egeubay",
+      "title": "Qutty Bilik",
+      "language": "Kazakça",
+      "city_publisher": "Almatı",
+      "significance": "Kazak Türkçesine yapılmış tam manzum çeviri."
+    },
+    {
+      "id": "ed-14",
+      "year": 2000,
+      "editor_translator": "Yaşar Çağbayır",
+      "title": "Kutadgu Bilig (Metin – Aktarım – Notlar)",
+      "language": "Türkiye Türkçesi",
+      "city_publisher": "Ankara / İstanbul, Ötüken & TDV",
+      "significance": "Geniş okuyucu ve araştırmacılar için notlandırılmış aktarım."
+    },
+    {
+      "id": "ed-15",
+      "year": 2019,
+      "editor_translator": "Mustafa S. Kaçalin",
+      "title": "Kutadgu Bilig (Metin ve Güncel Aktarım)",
+      "language": "Karahanlıca / Türkiye Türkçesi",
+      "city_publisher": "Ankara / İstanbul, TDK",
+      "significance": "950. yıl vesilesiyle nüsha farkları gözetilerek hazırlanan güncel neşir."
+    },
+    {
+      "id": "ed-16",
+      "year": 2019,
+      "editor_translator": "Ayşegül Çakan",
+      "title": "Kutadgu Bilig",
+      "language": "Türkiye Türkçesi",
+      "city_publisher": "İstanbul, Türkiye İş Bankası Kültür Yayınları",
+      "significance": "Hasan Âli Yücel Klasikler Dizisi'nde modern notlu aktarım."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 840,
+      "label": "840",
+      "title": "Karahanlı Devleti'nin Kuruluşu",
+      "category": "tarih",
+      "detail": "Orta Asya'da ilk büyük Müslüman Türk hanedanının siyasal tarih sahnesine çıkışı."
+    },
+    {
+      "year": 932,
+      "label": "932–940",
+      "title": "Satuk Buğra Han ve İslamiyet'in Kabulü",
+      "category": "tarih",
+      "detail": "Devletin resmî kimliğinin Türk-İslam sentezi doğrultusunda şekillenmesi."
+    },
+    {
+      "year": 1018,
+      "label": "~1017–1019",
+      "title": "Yusuf Has Hacib'in Balasagun'da Doğumu",
+      "category": "hayat",
+      "detail": "Eserin son bölümündeki yaş kaydından hareketle 11. yüzyıl başı kabul edilir."
+    },
+    {
+      "year": 1042,
+      "label": "1042",
+      "title": "Doğu ve Batı Karahanlı Bölünmesi",
+      "category": "tarih",
+      "detail": "Balasagun-Kaşgar ekseninde Doğu Karahanlı kültür çevresinin öne çıkması."
+    },
+    {
+      "year": 1068,
+      "label": "1068",
+      "title": "Kutadgu Bilig'in Balasagun'da Başlatılması",
+      "category": "eser",
+      "detail": "Yusuf Has Hacib yaklaşık 50 yaşında eseri kaleme almaya başlar (18 aylık süreç)."
+    },
+    {
+      "year": 1069,
+      "label": "1069–1070 (H. 462)",
+      "title": "Kutadgu Bilig'in Kaşgar'da Tamamlanışı ve Sunumu",
+      "category": "eser",
+      "detail": "Tabgaç Buğra Han'a sunulur; müellife Uluğ Has Hacib (Baş Mabeyinci) unvanı verilir."
+    },
+    {
+      "year": 1072,
+      "label": "1072–1074",
+      "title": "Dîvânu Lugâti't-Türk'ün Yazılışı",
+      "category": "tarih",
+      "detail": "Kaşgarlı Mahmud'un aynı Karahanlı dil havzasında anıtsal sözlüğünü tamamlaması."
+    },
+    {
+      "year": 1212,
+      "label": "1212",
+      "title": "Karahanlı Hâkimiyetinin Sona Ermesi",
+      "category": "tarih",
+      "detail": "Hanedanın sona ermesine karşın Kutadgu Bilig nüshaları Orta Asya ve Mısır'da yaşamayı sürdürür."
+    },
+    {
+      "year": 1300,
+      "label": "13. yy sonu – 14. yy başı",
+      "title": "Fergana (Namangan) Nüshasının İstinsahı",
+      "category": "nusha",
+      "detail": "Arap harfli en eski ve en kapsamlı nüshanın Mâverâünnehir'de çoğaltılması."
+    },
+    {
+      "year": 1350,
+      "label": "14. yy ortaları",
+      "title": "Mısır (Kahire) Nüshasının İstinsahı",
+      "category": "nusha",
+      "detail": "Memlük sahasında Arap harfli ikinci büyük yazmanın hazırlanması."
+    },
+    {
+      "year": 1439,
+      "label": "1439",
+      "title": "Viyana (Herat) Nüshasının İstinsahı",
+      "category": "nusha",
+      "detail": "Timurlu kültür merkezi Herat'ta Uygur harfleriyle tek bilinen nüshanın yazımı."
+    },
+    {
+      "year": 1796,
+      "label": "1796",
+      "title": "Viyana Nüshasının Avrupa'ya Ulaşması",
+      "category": "kesif",
+      "detail": "Joseph von Hammer tarafından İstanbul'da temin edilip Viyana'ya götürülmesi."
+    },
+    {
+      "year": 1870,
+      "label": "1870",
+      "title": "Vámbéry'nin İlk Batı Neşri",
+      "category": "yayin",
+      "detail": "Hermann Vámbéry eserin seçme bölümlerini Almanca çeviriyle bilim dünyasına tanıtır."
+    },
+    {
+      "year": 1891,
+      "label": "1891–1910",
+      "title": "Radloff'un Transkripsiyon ve Almanca Çevirisi",
+      "category": "yayin",
+      "detail": "St. Petersburg Bilimler Akademisi tarafından yayımlanan anıtsal iki ciltlik çalışma."
+    },
+    {
+      "year": 1896,
+      "label": "1896",
+      "title": "Kahire Nüshasının Keşfi",
+      "category": "kesif",
+      "detail": "Bernhard Moritz'in Mısır Millî Kütüphanesi'nde Arap harfli nüshayı bulması."
+    },
+    {
+      "year": 1913,
+      "label": "1913",
+      "title": "Fergana Nüshasının Zeki Velidi Togan Tarafından Keşfi",
+      "category": "kesif",
+      "detail": "Namangan'da bulunan yazma, metin tamirinde çığır açar."
+    },
+    {
+      "year": 1942,
+      "label": "1942–1943",
+      "title": "TDK Üç Nüsha Tıpkıbasımları",
+      "category": "yayin",
+      "detail": "Viyana (1942), Fergana (1943) ve Mısır (1943) yazmalarının faksimile yayını."
+    },
+    {
+      "year": 1947,
+      "label": "1947",
+      "title": "Reşit Rahmeti Arat — Kutadgu Bilig I: Metin",
+      "category": "yayin",
+      "detail": "Üç nüshanın karşılaştırmalı tenkitli metni (6.645 beyit, 173 dörtlük) yayımlanır."
+    },
+    {
+      "year": 1959,
+      "label": "1959",
+      "title": "Reşit Rahmeti Arat — Kutadgu Bilig II: Çeviri",
+      "category": "yayin",
+      "detail": "Türkiye Türkçesine en güvenilir akademik aktarım yayımlanır."
+    },
+    {
+      "year": 1979,
+      "label": "1979",
+      "title": "Kutadgu Bilig III: İndeks",
+      "category": "yayin",
+      "detail": "Sözcük ve kavram dizininin Kemal Eraslan, Osman F. Sertkaya ve Nuri Yüce tarafından yayını."
+    },
+    {
+      "year": 1983,
+      "label": "1983",
+      "title": "Dankoff (İngilizce) ve İvanov (Rusça) Tam Çevirileri",
+      "category": "yayin",
+      "detail": "Eserin uluslararası siyaset felsefesi ve dünya edebiyatı kanonuna tam katılımı."
+    },
+    {
+      "year": 2019,
+      "label": "2019",
+      "title": "UNESCO 950. Yıl Anması",
+      "category": "tarih",
+      "detail": "Kutadgu Bilig'in yazılışının 950. yıldönümünün uluslararası düzeyde kutlanması."
+    }
+  ],
+  "entities": [
+    {
+      "id": "kutadgu-bilig",
+      "qid": "Q1753178",
+      "name_tr": "Kutadgu Bilig",
+      "name_en": "Kutadgu Bilig",
+      "summary_tr": "Kutadgu Bilig, 11. yüzyıl Karahanlı Türklerinden Yusuf Has Hacib'in Doğu Karahanlı hükümdarı ve Kaşgar Prensi Tabgaç Uluğ Buğra Kara Han'a atfen yazdığı ve takdim ettiği Orta Türkçe eserdir. Eser, Karahanlıca olarak da isimlendirilen Hakaniye lehçesi ile yazılmıştır.",
+      "summary_en": "The Kutadgu Bilig or Qutadğu Bilig is an 11th-century work written by Yusuf Khass Hajib for the prince of Kashgar. The text reflects the author's and his society's beliefs, feelings and practices with regard to quite a few topics and depicts interesting facets of various aspects of life in the Kara-Khanid Khanate.",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/Kutadgu_Bilig",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/Kutadgu_Bilig",
+      "sitelink_count": 21
+    },
+    {
+      "id": "yusuf-has-hacib",
+      "qid": "",
+      "name_tr": "Yusuf Has Hacib",
+      "name_en": "Yūsuf Balasaguni",
+      "summary_tr": "Yusuf Has Hacib veya diğer adıyla Balasagunlu Yusuf, Türk tarihi ve kültürü açısından son derece önemli olan Kutadgu Bilig siyasetnamesini yazmıştır.",
+      "summary_en": "Yusuf Khass Hajib was an 11th-century Central Asian Turkic poet, statesman, vizier, Maturidi theologian and philosopher from the city of Balasaghun, the capital of the Kara-Khanid Khanate in modern-day Kyrgyzstan. He wrote the Kutadgu Bilig and most of what is known about him, comes from his own writings in this work. He is mostly referred to as Yūsuf Balasaguni in English, derived from his city of origin.",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/Yusuf_Has_Hacib",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/Y%C5%ABsuf_Balasaguni",
+      "sitelink_count": 0
+    },
+    {
+      "id": "karahanlilar",
+      "qid": "",
+      "name_tr": "Karahanlılar",
+      "name_en": "Kara-Khanid Khanate",
+      "summary_tr": "Karahanlı Devleti ya da kısaca Karahanlılar, 840-1212 yılları arasında Orta Asya ve Mâverâünnehir bölgelerini yönetmiş Karluk Türklerine ait bir hanedanlıktır. Orta Asya'da kurulmuş ilk İslam Hanedanıdır. Hanedanın “Karahanlılar” olarak anılmaları, üyelerinin hanedan sona erene dek bölge Türkleri arasında en yüksek hükümdarlık makamı olarak kabul edilen “Kara Kağan” unvanını kullanmaları sebebindendir.",
+      "summary_en": "The Kara-Khanid Khanate, also known as the Karakhanids, Qarakhanids, Ilek Khanids or the Afrasiabids, was a Karluk Turkic khanate that ruled Central Asia from the 9th to the early 13th century. The dynastic names of Karakhanids and Ilek Khanids refer to royal titles with Kara Khagan being the most important Turkic title up until the end of the dynasty.",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/Karahanl%C4%B1lar",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/Kara-Khanid_Khanate",
+      "sitelink_count": 0
+    },
+    {
+      "id": "balasagun",
+      "qid": "",
+      "name_tr": "Balasagun",
+      "name_en": "Balasagun",
+      "summary_tr": "Balasagun, Eski Çağ'da Soğdiana, günümüzde Kırgızistan'da, Çu Nehri vadisinde Bişkek ile Issık Gölü arasında tarihî bir şehirdir.",
+      "summary_en": "Balasagun was an ancient city in modern-day Kyrgyzstan, located in the Chüy Valley between Bishkek and the Issyk-Kul lake. Located along the Silk Road, the ruins of the city were inscribed in 2014 on the UNESCO World Heritage List as part of the Silk Roads: the Routes Network of Chang'an-Tianshan Corridor World Heritage Site.",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/Balasagun",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/Balasagun",
+      "sitelink_count": 0
+    },
+    {
+      "id": "kasgar",
+      "qid": "",
+      "name_tr": "Kaşgar",
+      "name_en": "Kashgar",
+      "summary_tr": "Kaşgar, Çin'de Sincan Uygur Özerk Bölgesi'nin batısında yer alan tarihi bir vaha şehridir.",
+      "summary_en": "Kashgar, also known as Kashi, is a city in the Tarim Basin region of southern Xinjiang, China. It is one of the westernmost cities of China, located near its border with Kyrgyzstan and Tajikistan. One of the oldest continuously inhabited cities in the world, Kashgar has been a strategically important oasis on the Silk Road for thousands of years, linking China with Central Asia, West Asia, and Europe. It has a...",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/Ka%C5%9Fgar",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/Kashgar",
+      "sitelink_count": 0
+    },
+    {
+      "id": "resit-rahmeti-arat",
+      "qid": "",
+      "name_tr": "Reşit Rahmeti Arat",
+      "name_en": "Reşit Rahmeti Arat",
+      "summary_tr": "Reşit Rahmeti Arat, (tam adı, Abdürreşid Rahmeti Arat,, ordinaryüs profesör unvanına sahip Türk dilbilimci ve bilim insanı.",
+      "summary_en": "Reşit Rahmeti Arat was a Turkish philologist, professor, writer and publisher of Tatar descent. He is considered to be the founder of philology in Turkey and a specialist of Old Uyghur language.",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/Re%C5%9Fit_Rahmeti_Arat",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/Re%C5%9Fit_Rahmeti_Arat",
+      "sitelink_count": 0
+    },
+    {
+      "id": "divanu-lugatit-turk",
+      "qid": "",
+      "name_tr": "Dîvânu Lugâti't-Türk",
+      "name_en": "Dīwān Lughāt al-Turk",
+      "summary_tr": "Kitâbu Dîvânu Lugâti't-Türk, Orta Türkçe döneminde Kâşgarlı Mahmud tarafından Bağdat'ta 1072-1074 yılları arasında, Araplara Türkçeyi öğretmek ve Türkçenin Arapça kadar zengin bir dil olduğunu göstermek maksadıyla yazılan Türkçe-Arapça bir sözlüktür.",
+      "summary_en": "The Dīwān Lughāt al-Turk is the first comprehensive dictionary of Turkic languages, compiled between 1072 and 1074 by the Kara-Khanid scholar Mahmud al-Kashgari, who extensively documented the Turkic languages of his time.",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/D%C3%AEv%C3%A2nu_Lug%C3%A2ti't-T%C3%BCrk",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/D%C4%ABw%C4%81n_Lugh%C4%81t_al-Turk",
+      "sitelink_count": 0
+    },
+    {
+      "id": "kasgarli-mahmud",
+      "qid": "",
+      "name_tr": "Kâşgarlı Mahmud",
+      "name_en": "Mahmud al-Kashgari",
+      "summary_tr": "Mahmûd bin Hüseyîn bin Muhammed el-Kâşgarî veya bilinen adıyla Kâşgarlı Mahmud (1008-1102), Türk dilleriyle ilgili çalışmalarıyla tanınmış 11. yüzyıl leksikografı. Kâşgar'ın 45 km güneybatısındaki Opal kasabasında dünyaya geldi. Bazı kaynaklara göre ise Isık Göl yakınındaki Bars Kul'da doğmuştur.",
+      "summary_en": "Mahmud ibn Husayn ibn Muhammad al-Kashgari was an 11th-century Kara-Khanid scholar and lexicographer of the Turkic languages from Kashgar.",
+      "wikipedia_tr": "https://tr.wikipedia.org/wiki/K%C3%A2%C5%9Fgarl%C4%B1_Mahmud",
+      "wikipedia_en": "https://en.wikipedia.org/wiki/Mahmud_al-Kashgari",
+      "sitelink_count": 0
+    }
+  ],
+  "multilingual_titles": [
+    {
+      "lang": "ar",
+      "label": "حكمة السعادة",
+      "description": "عمل مكتوب",
+      "wikipedia_url": "https://ar.wikipedia.org/wiki/%D8%AD%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9_%28%D9%83%D8%AA%D8%A7%D8%A8%29"
+    },
+    {
+      "lang": "azb",
+      "label": "قوتادغو بیلیک",
+      "description": "",
+      "wikipedia_url": "https://azb.wikipedia.org/wiki/%D9%82%D9%88%D8%AA%D8%A7%D8%AF%D8%BA%D9%88_%D8%A8%DB%8C%D9%84%DB%8C%DA%A9"
+    },
+    {
+      "lang": "az",
+      "label": "Qutadqu-bilik",
+      "description": "",
+      "wikipedia_url": "https://az.wikipedia.org/wiki/Qutadqu-bilik"
+    },
+    {
+      "lang": "ca",
+      "label": "Kutadgu Bilig",
+      "description": "",
+      "wikipedia_url": "https://ca.wikipedia.org/wiki/Kutadgu_Bilig"
+    },
+    {
+      "lang": "cv",
+      "label": "Хăтлă пĕлӳ",
+      "description": "",
+      "wikipedia_url": "https://cv.wikipedia.org/wiki/%D0%A5%C4%83%D1%82%D0%BB%C4%83_%D0%BF%C4%95%D0%BB%D3%B3"
+    },
+    {
+      "lang": "en",
+      "label": "Kutadgu Bilig",
+      "description": "11th century work written by Yūsuf Balasaguni",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kutadgu_Bilig"
+    },
+    {
+      "lang": "fa",
+      "label": "قوتادغو بیلیگ",
+      "description": "",
+      "wikipedia_url": "https://fa.wikipedia.org/wiki/%D9%82%D9%88%D8%AA%D8%A7%D8%AF%D8%BA%D9%88_%D8%A8%DB%8C%D9%84%DB%8C%DA%AF"
+    },
+    {
+      "lang": "fr",
+      "label": "Kutadgu Bilig",
+      "description": "",
+      "wikipedia_url": "https://fr.wikipedia.org/wiki/Kutadgu_Bilig"
+    },
+    {
+      "lang": "it",
+      "label": "Kutadgu Bilig",
+      "description": "",
+      "wikipedia_url": "https://it.wikipedia.org/wiki/Kutadgu_Bilig"
+    },
+    {
+      "lang": "ja",
+      "label": "クタドゥグ・ビリグ",
+      "description": "",
+      "wikipedia_url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%BF%E3%83%89%E3%82%A5%E3%82%B0%E3%83%BB%E3%83%93%E3%83%AA%E3%82%B0"
+    },
+    {
+      "lang": "kk",
+      "label": "Құтадғу білік",
+      "description": "",
+      "wikipedia_url": "https://kk.wikipedia.org/wiki/%D2%9A%D2%B1%D1%82%D0%B0%D0%B4%D2%93%D1%83_%D0%B1%D1%96%D0%BB%D1%96%D0%BA"
+    },
+    {
+      "lang": "ky",
+      "label": "Кутадгу билиг",
+      "description": "",
+      "wikipedia_url": "https://ky.wikipedia.org/wiki/%D0%9A%D1%83%D1%82%D0%B0%D0%B4%D0%B3%D1%83_%D0%B1%D0%B8%D0%BB%D0%B8%D0%B3"
+    },
+    {
+      "lang": "ro",
+      "label": "Kutadgu Bilig",
+      "description": "",
+      "wikipedia_url": "https://ro.wikipedia.org/wiki/Kutadgu_Bilig"
+    },
+    {
+      "lang": "ru",
+      "label": "Кутадгу Билиг",
+      "description": "",
+      "wikipedia_url": "https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D1%82%D0%B0%D0%B4%D0%B3%D1%83_%D0%B1%D0%B8%D0%BB%D0%B8%D0%B3"
+    },
+    {
+      "lang": "sh",
+      "label": "Kutadgu Bilig",
+      "description": "",
+      "wikipedia_url": "https://sh.wikipedia.org/wiki/Kutadgu_Bilig"
+    },
+    {
+      "lang": "sv",
+      "label": "Qutadghu bilig",
+      "description": "",
+      "wikipedia_url": "https://sv.wikipedia.org/wiki/Qutadghu_bilig"
+    },
+    {
+      "lang": "tr",
+      "label": "Kutadgu Bilig",
+      "description": "Yusuf Has Hacib'in Tabgaç Uluğ Buğra Kara Han'a takdim ettiği Orta Türkçe eser",
+      "wikipedia_url": "https://tr.wikipedia.org/wiki/Kutadgu_Bilig"
+    },
+    {
+      "lang": "tt",
+      "label": "Котадгу белег",
+      "description": "Йосыф Баласагуни тарафыннан 1070 елда язылган әсәр, борынгы әдәби төрки телдә иҗат ителеп безнең заманга килеп җиткән язма ядкәрләрнең иң зурысы һәм күренеклесе",
+      "wikipedia_url": "https://tt.wikipedia.org/wiki/%D0%9A%D0%BE%D1%82%D0%B0%D0%B4%D0%B3%D1%83_%D0%B1%D0%B5%D0%BB%D0%B5%D0%B3"
+    },
+    {
+      "lang": "ug",
+      "label": "قۇتادغۇبىلىك",
+      "description": "",
+      "wikipedia_url": "https://ug.wikipedia.org/wiki/%D9%82%DB%87%D8%AA%D8%A7%D8%AF%D8%BA%DB%87%D8%A8%D9%89%D9%84%D9%89%D9%83"
+    },
+    {
+      "lang": "uz",
+      "label": "Qutadgʻu bilig",
+      "description": "",
+      "wikipedia_url": "https://uz.wikipedia.org/wiki/Qutadg%CA%BBu_bilig"
+    },
+    {
+      "lang": "zh",
+      "label": "福乐智慧",
+      "description": "",
+      "wikipedia_url": "https://zh.wikipedia.org/wiki/%E7%A6%8F%E4%B9%90%E6%99%BA%E6%85%A7"
+    }
+  ],
+  "authority_ids": {
+    "VIAF": "35170283816862402541",
+    "TDV_IA": "kutadgu-bilig",
+    "NDL": "033206331"
+  }
+}

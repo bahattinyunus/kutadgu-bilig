@@ -9,7 +9,7 @@
   const THEME_STORAGE_KEY = 'kutadgu-bilig-theme';
   const FAV_STORAGE_KEY = 'kutadgu-bilig-favorites-v1';
   const QUIZ_STATS_STORAGE_KEY = 'kutadgu-bilig-quiz-stats-v1';
-  const VALID_TABS = ['beyitler', 'kavramlar', 'bablar', 'simulasyon', 'munazaralar', 'analitik', 'quiz', 'teskilat'];
+  const VALID_TABS = ['beyitler', 'kavramlar', 'bablar', 'simulasyon', 'munazaralar', 'analitik', 'quiz', 'teskilat', 'kozmoloji', 'literatur'];
 
   const RANKS = [
     { min: 0, max: 2, title: 'Yolcu', note: 'Kutadgu Bilig kapısından içeri ilk adımını attın. Kavram sözlüğü ve beyitlerle yolunu aydınlatabilirsin.' },
@@ -50,7 +50,10 @@
       bablar: { acts: [], items: [] },
       karakterler: { pillars: [], adalet_dairesi: [], secondary_characters: [] },
       munazaralar: [],
-      makamlar: { wings: [], items: [], red_lines: [], social_contract: null }
+      makamlar: { wings: [], items: [], red_lines: [], social_contract: null },
+      kozmoloji: { planets: [], zodiac: [], elements: [], social_classes: [] },
+      literatur: { meta: {}, items: [] },
+      dunya_arsivi: { meta: {}, manuscripts: [], editions: [], timeline: [], entities: [], multilingual_titles: [], authority_ids: {} }
     },
     activeTab: 'beyitler',
     favorites: {
@@ -119,6 +122,21 @@
       query: '',
       compareA: '',
       compareB: ''
+    },
+
+    // Modül 9: Kozmoloji & Toplum
+    kozmoloji: {
+      section: 'all',
+      query: ''
+    },
+
+    // Modül 10: Küresel Literatür & Nüshalar
+    literatur: {
+      view: 'literature',
+      query: '',
+      source: 'all',
+      sort: 'citations',
+      visibleCount: 24
     },
 
     // Global Komut Paleti
@@ -324,6 +342,31 @@
       ? raw.makamlar.social_contract
       : null;
 
+    const kozmoRaw = raw?.kozmoloji_ve_toplum || raw?.kozmoloji || {};
+    const kozmoloji = {
+      planets: Array.isArray(kozmoRaw?.planets) ? kozmoRaw.planets : [],
+      zodiac: Array.isArray(kozmoRaw?.zodiac) ? kozmoRaw.zodiac : [],
+      elements: Array.isArray(kozmoRaw?.elements) ? kozmoRaw.elements : [],
+      social_classes: Array.isArray(kozmoRaw?.social_classes) ? kozmoRaw.social_classes : []
+    };
+
+    const litRaw = raw?.literatur || {};
+    const literatur = {
+      meta: litRaw?.meta && typeof litRaw.meta === 'object' ? litRaw.meta : {},
+      items: Array.isArray(litRaw?.items) ? litRaw.items : (Array.isArray(litRaw) ? litRaw : [])
+    };
+
+    const daRaw = raw?.dunya_arsivi || {};
+    const dunya_arsivi = {
+      meta: daRaw?.meta && typeof daRaw.meta === 'object' ? daRaw.meta : {},
+      manuscripts: Array.isArray(daRaw?.manuscripts) ? daRaw.manuscripts : [],
+      editions: Array.isArray(daRaw?.editions) ? daRaw.editions : [],
+      timeline: Array.isArray(daRaw?.timeline) ? daRaw.timeline : [],
+      entities: Array.isArray(daRaw?.entities) ? daRaw.entities : [],
+      multilingual_titles: Array.isArray(daRaw?.multilingual_titles) ? daRaw.multilingual_titles : [],
+      authority_ids: daRaw?.authority_ids && typeof daRaw.authority_ids === 'object' ? daRaw.authority_ids : {}
+    };
+
     return {
       beyitler: beyitItems,
       kavramlar: kavramItems,
@@ -339,7 +382,10 @@
         items: makamItems,
         red_lines: makamRedLines,
         social_contract: socialContract
-      }
+      },
+      kozmoloji,
+      literatur,
+      dunya_arsivi
     };
   }
 
@@ -451,15 +497,18 @@
     }
 
     try {
-      const [beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar] = await Promise.all([
+      const [beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar, kozmoloji_ve_toplum, literatur, dunya_arsivi] = await Promise.all([
         fetchJsonStrict('../data/beyitler.json'),
         fetchJsonStrict('../data/kavramlar.json'),
         fetchJsonStrict('../data/bablar.json'),
         fetchJsonStrict('../data/karakterler.json'),
         fetchJsonStrict('../data/munazaralar.json').catch(() => ({ items: [] })),
-        fetchJsonStrict('../data/makamlar.json').catch(() => ({ wings: [], items: [], red_lines: [], social_contract: null }))
+        fetchJsonStrict('../data/makamlar.json').catch(() => ({ wings: [], items: [], red_lines: [], social_contract: null })),
+        fetchJsonStrict('../data/kozmoloji_ve_toplum.json').catch(() => ({ planets: [], zodiac: [], elements: [], social_classes: [] })),
+        fetchJsonStrict('../data/literatur.json').catch(() => ({ meta: {}, items: [] })),
+        fetchJsonStrict('../data/dunya_arsivi.json').catch(() => ({ meta: {}, manuscripts: [], editions: [], timeline: [], entities: [], multilingual_titles: [], authority_ids: {} }))
       ]);
-      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar });
+      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar, kozmoloji_ve_toplum, literatur, dunya_arsivi });
       onDataReady();
     } catch (err) {
       console.error('Veri yükleme hatası:', err);
@@ -485,19 +534,22 @@
     initMunazaraModule();
     initAnalyticsModule();
     initTeskilatModule();
+    initKozmolojiModule();
+    initLiteraturModule();
     buildQuiz();
   }
 
   function renderHeaderStats() {
     const statsEl = document.getElementById('corpus-stats');
     if (!statsEl) return;
-    const { beyitler, kavramlar, bablar, munazaralar, makamlar } = state.data;
+    const { beyitler, kavramlar, bablar, munazaralar, makamlar, literatur } = state.data;
     statsEl.innerHTML = `
       <span class="stat-pill">${beyitler.length} Beyit</span>
       <span class="stat-pill">${kavramlar.length} Kavram</span>
       <span class="stat-pill">${bablar.items.length} Bab</span>
       ${munazaralar.length ? `<span class="stat-pill">${munazaralar.length} Münazara</span>` : ''}
       ${makamlar.items.length ? `<span class="stat-pill">${makamlar.items.length} Makam</span>` : ''}
+      ${literatur.items.length ? `<span class="stat-pill">${literatur.items.length} Yayın</span>` : ''}
     `;
   }
 
@@ -2822,6 +2874,455 @@
   }
 
   // =========================================================================
+  // Modül IX: Kozmoloji & Toplumsal Zümreler Atlası
+  // =========================================================================
+  function renderKozmolojiGrid() {
+    const grid = document.getElementById('kozmo-grid');
+    const countEl = document.getElementById('kozmo-count-info');
+    if (!grid) return;
+
+    const { planets, zodiac, elements, social_classes } = state.data.kozmoloji;
+    const sec = state.kozmoloji.section;
+    const q = norm(state.kozmoloji.query.trim());
+
+    const cards = [];
+    const pushIfMatch = (kindLabel, searchText, html) => {
+      if (!q || norm(searchText).includes(q)) {
+        cards.push(html);
+      }
+    };
+
+    if (sec === 'all' || sec === 'planets') {
+      planets.forEach((p) => {
+        pushIfMatch('Gezegen', `${p.name_tr} ${p.karahanlica} ${p.layer} ${p.symbolism} ${p.classical_role}`, `
+          <article class="kozmo-card">
+            <div class="kozmo-head">
+              <h3 class="kozmo-title"><span class="kozmo-color-dot" style="background:${escapeHtml(p.color || '#d4af37')};"></span>${escapeHtml(p.name_tr)}</h3>
+              <span class="badge">Gezegen • Bab ${escapeHtml(p.bab)}</span>
+            </div>
+            <div class="kozmo-karahanli">${escapeHtml(p.karahanlica)} • ${escapeHtml(p.layer)}</div>
+            <p style="margin:0;font-size:0.9rem;"><strong>Sembolizm:</strong> ${escapeHtml(p.symbolism)}</p>
+            <p class="muted-small" style="margin:0;">${escapeHtml(p.classical_role)}</p>
+          </article>
+        `);
+      });
+    }
+
+    if (sec === 'all' || sec === 'zodiac') {
+      zodiac.forEach((z) => {
+        pushIfMatch('Burç', `${z.name_tr} ${z.karahanlica} ${z.season} ${z.element} ${z.note}`, `
+          <article class="kozmo-card">
+            <div class="kozmo-head">
+              <h3 class="kozmo-title">${escapeHtml(z.order)}. ${escapeHtml(z.name_tr)}</h3>
+              <span class="badge">${escapeHtml(z.season)}</span>
+            </div>
+            <div class="kozmo-karahanli">${escapeHtml(z.karahanlica)} • ${escapeHtml(z.element)}</div>
+            <p class="muted-small" style="margin:0;">${escapeHtml(z.note)}</p>
+          </article>
+        `);
+      });
+    }
+
+    if (sec === 'all' || sec === 'elements') {
+      elements.forEach((el) => {
+        pushIfMatch('Unsur', `${el.name_tr} ${el.karahanlica} ${el.quality} ${el.temperament} ${el.social_metaphor}`, `
+          <article class="kozmo-card">
+            <div class="kozmo-head">
+              <h3 class="kozmo-title">${escapeHtml(el.name_tr)}</h3>
+              <span class="badge">Tört Töz</span>
+            </div>
+            <div class="kozmo-karahanli">${escapeHtml(el.karahanlica)} • ${escapeHtml(el.quality)}</div>
+            <p style="margin:0;font-size:0.9rem;"><strong>Mizaç:</strong> ${escapeHtml(el.temperament)}</p>
+            <p class="muted-small" style="margin:0;">${escapeHtml(el.social_metaphor)}</p>
+          </article>
+        `);
+      });
+    }
+
+    if (sec === 'all' || sec === 'classes') {
+      social_classes.forEach((sc) => {
+        pushIfMatch('Zümre', `${sc.name_tr} ${sc.karahanlica} ${sc.role} ${sc.governance_advice} ${sc.modern_parallel} Bab ${sc.bab}`, `
+          <article class="kozmo-card">
+            <div class="kozmo-head">
+              <h3 class="kozmo-title">${escapeHtml(sc.name_tr)}</h3>
+              <span class="badge">Bab ${escapeHtml(sc.bab)}</span>
+            </div>
+            <div class="kozmo-karahanli">${escapeHtml(sc.karahanlica)}</div>
+            <p style="margin:0;font-size:0.9rem;">${escapeHtml(sc.role)}</p>
+            <p class="muted-small" style="margin:0;"><strong>Yönetim İlkesi:</strong> ${escapeHtml(sc.governance_advice)}</p>
+            <p class="muted-small" style="margin:0;font-style:italic;">Modern: ${escapeHtml(sc.modern_parallel)}</p>
+            <div style="margin-top:auto;">
+              <button type="button" class="btn btn-outline btn-sm kozmo-jump-bab" data-bab-no="${escapeHtml(sc.bab)}">Bab ${escapeHtml(sc.bab)}'i Atlas'ta Aç →</button>
+            </div>
+          </article>
+        `);
+      });
+    }
+
+    if (countEl) countEl.textContent = `${cards.length} kayıt`;
+    grid.innerHTML = cards.length
+      ? cards.join('')
+      : '<div class="empty-state">Arama ölçütünüze uygun kozmoloji veya toplumsal zümre kaydı bulunamadı.</div>';
+  }
+
+  function initKozmolojiModule() {
+    renderKozmolojiGrid();
+
+    const secWrap = document.getElementById('kozmo-sections');
+    const searchEl = document.getElementById('kozmo-search');
+    const resetBtn = document.getElementById('kozmo-reset-btn');
+    const gridEl = document.getElementById('kozmo-grid');
+
+    if (secWrap && !secWrap.dataset.bound) {
+      secWrap.dataset.bound = '1';
+      secWrap.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-kozmo-sec]');
+        if (!btn) return;
+        state.kozmoloji.section = btn.dataset.kozmoSec;
+        secWrap.querySelectorAll('[data-kozmo-sec]').forEach((b) => {
+          b.classList.toggle('is-active', b.dataset.kozmoSec === state.kozmoloji.section);
+        });
+        renderKozmolojiGrid();
+      });
+    }
+
+    if (searchEl && !searchEl.dataset.bound) {
+      searchEl.dataset.bound = '1';
+      searchEl.addEventListener('input', (e) => {
+        state.kozmoloji.query = e.target.value;
+        renderKozmolojiGrid();
+      });
+    }
+
+    if (resetBtn && !resetBtn.dataset.bound) {
+      resetBtn.dataset.bound = '1';
+      resetBtn.addEventListener('click', () => {
+        state.kozmoloji.section = 'all';
+        state.kozmoloji.query = '';
+        if (searchEl) searchEl.value = '';
+        if (secWrap) {
+          secWrap.querySelectorAll('[data-kozmo-sec]').forEach((b) => {
+            b.classList.toggle('is-active', b.dataset.kozmoSec === 'all');
+          });
+        }
+        renderKozmolojiGrid();
+      });
+    }
+
+    if (gridEl && !gridEl.dataset.bound) {
+      gridEl.dataset.bound = '1';
+      gridEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('.kozmo-jump-bab');
+        if (!btn) return;
+        const babNo = btn.dataset.babNo;
+        state.babFilters = { query: String(babNo), actId: 'all' };
+        const babSearch = document.getElementById('bab-search');
+        if (babSearch) babSearch.value = String(babNo);
+        renderBabActs();
+        renderBabGrid();
+        switchTab('bablar');
+      });
+    }
+  }
+
+  // =========================================================================
+  // Modül X: Küresel Literatür, Nüshalar & Çok Dilli Arşiv
+  // =========================================================================
+  function getFilteredLiterature() {
+    const items = state.data.literatur.items || [];
+    const q = norm(state.literatur.query.trim());
+    const src = state.literatur.source;
+    const sortMode = state.literatur.sort;
+
+    const filtered = items.filter((item) => {
+      if (src !== 'all' && item.source !== src) return false;
+      if (!q) return true;
+      const hay = norm(`${item.title} ${(item.authors || []).join(' ')} ${item.venue || ''} ${item.publisher || ''} ${item.doi || ''} ${item.year || ''} ${item.type || ''}`);
+      return hay.includes(q);
+    });
+
+    filtered.sort((a, b) => {
+      if (sortMode === 'year-desc') {
+        return (Number(b.year) || 0) - (Number(a.year) || 0);
+      }
+      if (sortMode === 'year-asc') {
+        return (Number(a.year) || 9999) - (Number(b.year) || 9999);
+      }
+      const citDiff = (Number(b.citations) || 0) - (Number(a.citations) || 0);
+      if (citDiff !== 0) return citDiff;
+      const dlDiff = (Number(b.downloads) || 0) - (Number(a.downloads) || 0);
+      if (dlDiff !== 0) return dlDiff;
+      return (Number(b.year) || 0) - (Number(a.year) || 0);
+    });
+    return filtered;
+  }
+
+  function renderLitKpis() {
+    const bar = document.getElementById('lit-kpi-bar');
+    if (!bar) return;
+    const lm = state.data.literatur.meta || {};
+    const dm = state.data.dunya_arsivi.meta || {};
+    const kpis = [
+      { val: lm.count || state.data.literatur.items.length || 0, label: 'Tekil Akademik Yayın' },
+      { val: lm.total_citations || 0, label: 'Toplam Crossref Atıfı' },
+      { val: dm.manuscript_count || state.data.dunya_arsivi.manuscripts.length || 0, label: 'Ana Yazma Nüsha' },
+      { val: dm.edition_count || state.data.dunya_arsivi.editions.length || 0, label: 'Tarihî Neşir & Çeviri' },
+      { val: dm.language_count || state.data.dunya_arsivi.multilingual_titles.length || 0, label: 'Wikidata Dünya Dili' }
+    ];
+    bar.innerHTML = kpis.map((k) => `
+      <div class="lit-kpi-card">
+        <span class="lit-kpi-val">${escapeHtml(k.val)}</span>
+        <span class="lit-kpi-label">${escapeHtml(k.label)}</span>
+      </div>
+    `).join('');
+  }
+
+  function renderLiteraturModule() {
+    const stage = document.getElementById('lit-stage');
+    const filterRow = document.getElementById('lit-filter-row');
+    const pagEl = document.getElementById('lit-pagination');
+    const countEl = document.getElementById('lit-count-info');
+    if (!stage) return;
+
+    const view = state.literatur.view;
+    if (filterRow) filterRow.classList.toggle('hidden', view !== 'literature');
+
+    document.querySelectorAll('[data-lit-view]').forEach((b) => {
+      b.classList.toggle('is-active', b.dataset.litView === view);
+    });
+
+    if (view === 'literature') {
+      const filtered = getFilteredLiterature();
+      if (countEl) countEl.textContent = `${filtered.length} yayın`;
+      const slice = filtered.slice(0, state.literatur.visibleCount);
+      if (!slice.length) {
+        stage.innerHTML = '<div class="empty-state">Arama ölçütünüze uygun yayın bulunamadı.</div>';
+        if (pagEl) pagEl.classList.add('hidden');
+        return;
+      }
+
+      const sourceLabel = { crossref: 'Crossref', openlibrary: 'Open Library', archive: 'Internet Archive' };
+      stage.innerHTML = `<div class="lit-list">${slice.map((item) => `
+        <article class="lit-card">
+          <div class="lit-card-head">
+            <h3 class="lit-title">${escapeHtml(item.title)}</h3>
+            <span class="badge">${escapeHtml(sourceLabel[item.source] || item.source)}</span>
+          </div>
+          <div class="lit-meta-row">
+            <span><strong>Yıl:</strong> ${escapeHtml(item.year || 'Belirtilmemiş')}</span>
+            <span><strong>Yazar:</strong> ${escapeHtml((item.authors || []).join(', ') || 'Anonim / Belirtilmemiş')}</span>
+            ${item.venue ? `<span><strong>Yayın Yeri:</strong> ${escapeHtml(item.venue)}</span>` : ''}
+            ${item.publisher && item.publisher !== item.venue ? `<span><strong>Yayınevi:</strong> ${escapeHtml(item.publisher)}</span>` : ''}
+            ${item.citations ? `<span><strong>Atıf:</strong> ${escapeHtml(item.citations)}</span>` : ''}
+            ${item.downloads ? `<span><strong>İndirme:</strong> ${escapeHtml(item.downloads)}</span>` : ''}
+          </div>
+          ${item.url ? `
+            <div>
+              <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                ${item.doi ? `DOI: ${escapeHtml(item.doi)} ↗` : 'Kaynağı Aç ↗'}
+              </a>
+            </div>
+          ` : ''}
+        </article>
+      `).join('')}</div>`;
+      if (pagEl) pagEl.classList.toggle('hidden', filtered.length <= slice.length);
+      return;
+    }
+
+    if (pagEl) pagEl.classList.add('hidden');
+    const da = state.data.dunya_arsivi;
+
+    if (view === 'manuscripts') {
+      const msHtml = (da.manuscripts || []).map((m) => `
+        <article class="kozmo-card">
+          <div class="kozmo-head">
+            <h3 class="kozmo-title">${escapeHtml(m.name)}</h3>
+            <span class="badge">${escapeHtml(m.script)}</span>
+          </div>
+          <div class="kozmo-karahanli">${escapeHtml(m.date)} • ${escapeHtml(m.city_country)}</div>
+          <p class="muted-small" style="margin:0;"><strong>Kurum:</strong> ${escapeHtml(m.repository)}</p>
+          <p class="muted-small" style="margin:0;"><strong>Keşif / Tıpkıbasım:</strong> ${escapeHtml(m.discoverer)} (${escapeHtml(m.discovery_year)}) • TDK ${escapeHtml(m.facsimile_year)}</p>
+          <p style="margin:0;font-size:0.9rem;">${escapeHtml(m.philological_value)}</p>
+          <ul class="makam-list">${toArray(m.features).map((f) => `<li>${escapeHtml(f)}</li>`).join('')}</ul>
+        </article>
+      `).join('');
+
+      const edRows = (da.editions || []).map((e) => `
+        <tr>
+          <td><strong>${escapeHtml(e.year)}</strong></td>
+          <td>${escapeHtml(e.editor_translator)}</td>
+          <td><em>${escapeHtml(e.title)}</em></td>
+          <td>${escapeHtml(e.language)}</td>
+          <td>${escapeHtml(e.significance)}</td>
+        </tr>
+      `).join('');
+
+      stage.innerHTML = `
+        <div class="manuscript-grid">${msHtml}</div>
+        <article class="card edition-table-wrap">
+          <h3 style="margin:0 0 0.65rem;font-family:var(--font-serif);color:var(--text-accent);">Temel Neşirler ve Uluslararası Çeviriler (${(da.editions || []).length})</h3>
+          <table class="edition-table">
+            <thead>
+              <tr><th>Yıl</th><th>Hazırlayan / Çeviren</th><th>Eser</th><th>Dil</th><th>Önemi</th></tr>
+            </thead>
+            <tbody>${edRows}</tbody>
+          </table>
+        </article>
+      `;
+      return;
+    }
+
+    if (view === 'timeline') {
+      stage.innerHTML = `<div class="timeline-list">${(da.timeline || []).map((t) => `
+        <div class="timeline-item">
+          <div class="timeline-year">${escapeHtml(t.label)}</div>
+          <div>
+            <strong>${escapeHtml(t.title)}</strong>
+            <span class="badge" style="margin-left:0.4rem;">${escapeHtml(t.category)}</span>
+            <p class="muted-small" style="margin:0.25rem 0 0;">${escapeHtml(t.detail)}</p>
+          </div>
+        </div>
+      `).join('')}</div>`;
+      return;
+    }
+
+    // view === 'world'
+    const authEntries = Object.entries(da.authority_ids || {});
+    const authHtml = authEntries.length
+      ? authEntries.map(([k, v]) => `<span class="stat-pill"><strong>${escapeHtml(k)}:</strong> ${escapeHtml(v)}</span>`).join(' ')
+      : '<span class="muted-small">Otorite kimliği bulunamadı.</span>';
+
+    const langsHtml = (da.multilingual_titles || []).map((l) => {
+      const inner = `
+        <span class="lang-chip-code">${escapeHtml(l.lang)}</span>
+        <strong>${escapeHtml(l.label)}</strong>
+        ${l.description ? `<span class="muted-small">${escapeHtml(l.description)}</span>` : ''}
+      `;
+      return l.wikipedia_url
+        ? `<a class="lang-chip" href="${escapeHtml(l.wikipedia_url)}" target="_blank" rel="noopener noreferrer">${inner}</a>`
+        : `<div class="lang-chip">${inner}</div>`;
+    }).join('');
+
+    const entitiesHtml = (da.entities || []).map((en) => `
+      <article class="kozmo-card">
+        <div class="kozmo-head">
+          <h3 class="kozmo-title">${escapeHtml(en.name_tr)}</h3>
+          ${en.qid ? `<span class="badge">${escapeHtml(en.qid)}</span>` : ''}
+        </div>
+        ${en.summary_tr ? `<p style="margin:0;font-size:0.88rem;">${escapeHtml(en.summary_tr)}</p>` : ''}
+        ${en.summary_en ? `<p class="muted-small" style="margin:0;font-style:italic;">${escapeHtml(en.summary_en)}</p>` : ''}
+        <div style="display:flex;gap:0.45rem;flex-wrap:wrap;margin-top:auto;">
+          ${en.wikipedia_tr ? `<a class="btn btn-outline btn-sm" href="${escapeHtml(en.wikipedia_tr)}" target="_blank" rel="noopener noreferrer">Wikipedia TR ↗</a>` : ''}
+          ${en.wikipedia_en ? `<a class="btn btn-outline btn-sm" href="${escapeHtml(en.wikipedia_en)}" target="_blank" rel="noopener noreferrer">Wikipedia EN ↗</a>` : ''}
+        </div>
+      </article>
+    `).join('');
+
+    stage.innerHTML = `
+      <article class="card" style="margin-top:1rem;">
+        <h3 style="margin:0 0 0.5rem;font-family:var(--font-serif);color:var(--text-accent);">Wikidata Otorite Kimlikleri (Q1753178)</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">${authHtml}</div>
+      </article>
+      <article class="card" style="margin-top:1rem;">
+        <h3 style="margin:0 0 0.35rem;font-family:var(--font-serif);color:var(--text-accent);">Dünya Dillerinde Kutadgu Bilig (${(da.multilingual_titles || []).length} Dil)</h3>
+        <div class="lang-chip-grid">${langsHtml}</div>
+      </article>
+      <h3 style="margin:1.25rem 0 0.4rem;font-family:var(--font-serif);color:var(--text-accent);">İlgili Tarihî &amp; Kültürel Varlık Özetleri</h3>
+      <div class="kozmo-grid">${entitiesHtml}</div>
+    `;
+  }
+
+  function exportFilteredLiteratureMarkdown() {
+    const items = getFilteredLiterature();
+    if (!items.length) {
+      showToast('Dışa aktarılacak yayın bulunamadı.');
+      return;
+    }
+    const lines = [
+      '# Kutadgu Bilig — Küresel Akademik Kaynakça',
+      '',
+      `Toplam ${items.length} yayın:`,
+      '',
+      ...items.map((item, idx) => {
+        const authors = (item.authors || []).join(', ') || 'Belirtilmemiş';
+        const yr = item.year || 't.y.';
+        const urlPart = item.url ? ` — [Bağlantı](${item.url})` : '';
+        return `${idx + 1}. **${authors}** (${yr}). *${item.title}*. ${item.venue || item.publisher || item.source}${urlPart}`;
+      })
+    ];
+    const blob = new Blob([lines.join('\n')], { type: 'text/markdown;charset=utf-8' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'kutadgu-bilig-literatur.md';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(a.href);
+    showToast(`${items.length} yayın .md olarak indirildi.`);
+  }
+
+  function initLiteraturModule() {
+    renderLitKpis();
+    renderLiteraturModule();
+
+    const viewsEl = document.getElementById('lit-views');
+    const searchEl = document.getElementById('lit-search');
+    const sourceEl = document.getElementById('lit-source');
+    const sortEl = document.getElementById('lit-sort');
+    const loadMoreBtn = document.getElementById('lit-load-more');
+    const exportBtn = document.getElementById('lit-export-btn');
+
+    if (viewsEl && !viewsEl.dataset.bound) {
+      viewsEl.dataset.bound = '1';
+      viewsEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-lit-view]');
+        if (!btn) return;
+        state.literatur.view = btn.dataset.litView;
+        renderLiteraturModule();
+      });
+    }
+
+    if (searchEl && !searchEl.dataset.bound) {
+      searchEl.dataset.bound = '1';
+      searchEl.addEventListener('input', (e) => {
+        state.literatur.query = e.target.value;
+        state.literatur.visibleCount = 24;
+        renderLiteraturModule();
+      });
+    }
+
+    if (sourceEl && !sourceEl.dataset.bound) {
+      sourceEl.dataset.bound = '1';
+      sourceEl.addEventListener('change', (e) => {
+        state.literatur.source = e.target.value;
+        state.literatur.visibleCount = 24;
+        renderLiteraturModule();
+      });
+    }
+
+    if (sortEl && !sortEl.dataset.bound) {
+      sortEl.dataset.bound = '1';
+      sortEl.addEventListener('change', (e) => {
+        state.literatur.sort = e.target.value;
+        renderLiteraturModule();
+      });
+    }
+
+    if (loadMoreBtn && !loadMoreBtn.dataset.bound) {
+      loadMoreBtn.dataset.bound = '1';
+      loadMoreBtn.addEventListener('click', () => {
+        state.literatur.visibleCount += 24;
+        renderLiteraturModule();
+      });
+    }
+
+    if (exportBtn && !exportBtn.dataset.bound) {
+      exportBtn.dataset.bound = '1';
+      exportBtn.addEventListener('click', exportFilteredLiteratureMarkdown);
+    }
+  }
+
+  // =========================================================================
   // Global Komut Paleti (Ctrl+K)
   // =========================================================================
   function searchCommandPalette(query) {
@@ -2897,6 +3398,44 @@
       if (results.length >= 24) return;
       if (norm(`${d.title} ${d.subtitle} ${(d.participants || []).join(' ')}`).includes(q)) {
         results.push({ type: 'Münazara', title: `Sahne ${d.scene_no}: ${d.title}`, sub: d.bab_range, action: () => jumpToMunazara(d.id) });
+      }
+    });
+
+    (state.data.kozmoloji.planets || []).concat(state.data.kozmoloji.social_classes || []).forEach((item) => {
+      if (results.length >= 24) return;
+      if (norm(`${item.name_tr} ${item.karahanlica} ${item.symbolism || ''} ${item.role || ''}`).includes(q)) {
+        results.push({
+          type: 'Kozmoloji',
+          title: `${item.name_tr} (${item.karahanlica})`,
+          sub: item.symbolism || item.role || '',
+          action: () => {
+            state.kozmoloji.section = 'all';
+            state.kozmoloji.query = item.karahanlica || item.name_tr;
+            const ks = document.getElementById('kozmo-search');
+            if (ks) ks.value = state.kozmoloji.query;
+            renderKozmolojiGrid();
+            switchTab('kozmoloji');
+          }
+        });
+      }
+    });
+
+    (state.data.literatur.items || []).forEach((pub) => {
+      if (results.length >= 24) return;
+      if (norm(`${pub.title} ${(pub.authors || []).join(' ')} ${pub.venue || ''} ${pub.year || ''}`).includes(q)) {
+        results.push({
+          type: 'Yayın',
+          title: pub.title,
+          sub: `${(pub.authors || []).slice(0, 2).join(', ')} (${pub.year || 't.y.'})`,
+          action: () => {
+            state.literatur.view = 'literature';
+            state.literatur.query = pub.title.slice(0, 32);
+            const ls = document.getElementById('lit-search');
+            if (ls) ls.value = state.literatur.query;
+            renderLiteraturModule();
+            switchTab('literatur');
+          }
+        });
       }
     });
 
@@ -3060,7 +3599,9 @@
           kavramlar: 'kavram-search',
           bablar: 'bab-search',
           analitik: 'aruz-input',
-          teskilat: 'makam-search'
+          teskilat: 'makam-search',
+          kozmoloji: 'kozmo-search',
+          literatur: 'lit-search'
         };
         const targetId = searchMap[state.activeTab];
         const el = targetId ? document.getElementById(targetId) : null;
@@ -3077,8 +3618,13 @@
         return;
       }
 
+      if (e.key === '0' && VALID_TABS.length >= 10) {
+        switchTab(VALID_TABS[9]);
+        return;
+      }
+
       const num = Number(e.key);
-      if (num >= 1 && num <= VALID_TABS.length) {
+      if (num >= 1 && num <= Math.min(9, VALID_TABS.length)) {
         switchTab(VALID_TABS[num - 1]);
       }
     });

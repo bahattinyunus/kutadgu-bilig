@@ -2,8 +2,8 @@
   "meta": {
     "title": "Kutadgu Bilig Büyük Diyalog ve Münazara Sahneleri",
     "edition_basis": "Reşit Rahmeti Arat",
-    "count": 5,
-    "version": "1.0.0"
+    "count": 8,
+    "version": "2.0"
   },
   "items": [
     {
@@ -13,9 +13,20 @@
       "subtitle": "Top Metaforu, Üç Ayaklı Taht ve Kut'un Doğası",
       "bab_range": "Bab 15–18",
       "act_id": "kut-donemi",
-      "participants": ["Kün Togdı", "Ay Toldı"],
-      "participant_ids": ["kun-togdi", "ay-toldi"],
-      "concepts": ["Törü", "Kut", "Köni", "Ukuş"],
+      "participants": [
+        "Kün Togdı",
+        "Ay Toldı"
+      ],
+      "participant_ids": [
+        "kun-togdi",
+        "ay-toldi"
+      ],
+      "concepts": [
+        "Törü",
+        "Kut",
+        "Köni",
+        "Ukuş"
+      ],
       "setting": "Hükümdar Kün Togdı, sarayına kabul ettiği Ay Toldı'yı sınamak ister. Ay Toldı altına yuvarlak bir top koyup oturur, yüzünü çevirir ve gözlerini yumar; bu sembolik jest üzerine iktidar ve talih arasındaki ilk büyük sorgulama başlar.",
       "turns": [
         {
@@ -68,9 +79,23 @@
       "subtitle": "Şahsi Talihin Vefatı ve Kurumsal Aklın Devri",
       "bab_range": "Bab 19–21",
       "act_id": "kut-donemi",
-      "participants": ["Ay Toldı", "Ögdülmiş", "Kün Togdı"],
-      "participant_ids": ["ay-toldi", "ogdulmis", "kun-togdi"],
-      "concepts": ["Kut", "Bilig", "Ukuş", "Törü", "Bitig"],
+      "participants": [
+        "Ay Toldı",
+        "Ögdülmiş",
+        "Kün Togdı"
+      ],
+      "participant_ids": [
+        "ay-toldi",
+        "ogdulmis",
+        "kun-togdi"
+      ],
+      "concepts": [
+        "Kut",
+        "Bilig",
+        "Ukuş",
+        "Törü",
+        "Bitig"
+      ],
       "setting": "Zirveye ulaşan Ay Toldı, temsil ettiği dolunay gibi ansızın ağır bir hastalığa yakalanır. Ölüm döşeğinde önce küçük oğlu Ögdülmiş'e bireysel ahlak vasiyeti verir, ardından Kün Togdı'ya siyasi etik mektubu (bitig) yazar.",
       "turns": [
         {
@@ -123,9 +148,21 @@
       "subtitle": "Adalet Dairesi, Kılıç–Kalem Dengesi ve Halk Hakları",
       "bab_range": "Bab 22–38",
       "act_id": "devlet-teskilati",
-      "participants": ["Kün Togdı", "Ögdülmiş"],
-      "participant_ids": ["kun-togdi", "ogdulmis"],
-      "concepts": ["Törü", "Budun", "Tavar", "Sü", "Buyruk"],
+      "participants": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "participant_ids": [
+        "kun-togdi",
+        "ogdulmis"
+      ],
+      "concepts": [
+        "Törü",
+        "Budun",
+        "Tavar",
+        "Sü",
+        "Buyruk"
+      ],
       "setting": "Vezirliğe yükselen Ögdülmiş, hükümdar Kün Togdı'nın soruları üzerine ideal devletin ekonomi politiğini, bürokrasi mimarisini, kılıç–kalem iş bölümünü ve hükümdar ile halk arasındaki karşılıklı hakları sistemli biçimde ortaya koyar.",
       "turns": [
         {
@@ -178,9 +215,21 @@
       "subtitle": "Toplumsal Hizmet Tezi ile Münzevi Vicdan Antitezinin Sentezi",
       "bab_range": "Bab 39–50 & 63–67",
       "act_id": "uzlet-munazarasi",
-      "participants": ["Ögdülmiş", "Odgurmış"],
-      "participant_ids": ["ogdulmis", "odgurmis"],
-      "concepts": ["Akıbet", "Kanaat", "Törü", "Tapug", "Budun"],
+      "participants": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "participant_ids": [
+        "ogdulmis",
+        "odgurmis"
+      ],
+      "concepts": [
+        "Akıbet",
+        "Kanaat",
+        "Törü",
+        "Tapug",
+        "Budun"
+      ],
       "setting": "Hükümdar Kün Togdı, dağda inzivada yaşayan zahit Odgurmış'ı saraya davet etmek için akrabası Ögdülmiş'i elçi gönderir. Türk düşünce tarihinin en derin felsefi diyalektiği olan kamu hizmeti ile uzlet münazarası başlar.",
       "turns": [
         {
@@ -233,9 +282,20 @@
       "subtitle": "Türk Edebiyatının İlk Edebî Rüya Tabiri ve Akıbetin Mühürlenişi",
       "bab_range": "Bab 68–76",
       "act_id": "akibet-ve-kapanis",
-      "participants": ["Odgurmış", "Ögdülmiş"],
-      "participant_ids": ["odgurmis", "ogdulmis"],
-      "concepts": ["Tüş", "Akıbet", "Bilig", "Ajun"],
+      "participants": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "participant_ids": [
+        "odgurmis",
+        "ogdulmis"
+      ],
+      "concepts": [
+        "Tüş",
+        "Akıbet",
+        "Bilig",
+        "Ajun"
+      ],
       "setting": "Dağdaki uzletinde ağır hastalanan Odgurmış, Ögdülmiş'i çağırarak elli basamaklı merdiven rüyasını anlatır. Ögdülmiş önce rüya tabirinin bilimsel ilkelerini sıralayıp iyimser bir yorum yapar; Odgurmış ise hakikati sükûnetle açar.",
       "turns": [
         {
@@ -280,6 +340,209 @@
         }
       ],
       "synthesis": "Elli basamaklı merdiven (elli yıllık ömür), tükenen su (tamamlanan rızık) ve göğe yükseliş, Odgurmış'ın baştan beri savunduğu akıbet hakikatini mühürler. Ölümü korkuyla değil dingin bir bilinçle karşılayan Odgurmış'ın mirası, geride kalan Kün Togdı ve Ögdülmiş'in adaletli yönetimine ahlaki pusula olur."
+    },
+    {
+      "id": "mun-06",
+      "scene_no": 6,
+      "title": "Kılıç mı Kalem mi? — Devlet Teşkilatı ve Liyakat Ölçütü",
+      "subtitle": "Yönetişim Kanatları, Askerî Güç ve Mali/Hukuki Akıl",
+      "bab_range": "Bab 25–32",
+      "act_id": "devlet-teskilati",
+      "participants": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "participant_ids": [
+        "kun-togdi",
+        "ogdulmis"
+      ],
+      "concepts": [
+        "Kılıç",
+        "Kalem",
+        "Sübaşı",
+        "Agıcı",
+        "Bitigçi"
+      ],
+      "setting": "Hükümdar Kün Togdı, devletin temellerini sağlamlaştırmak için ordu, bürokrasi, elçilik ve hazine makamlarına atanacak kişilerin hangi ölçütlerle seçilmesi gerektiğini Ögdülmiş'e sorar.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (İlig)",
+          "ref": "Bab 26–27 — İki Gücün Dengesi",
+          "karahanlica": "Ay Ögdülmiş aygıl bu el tutguka\nKılıçmı kerek ya kalem bitguka",
+          "turkce": "Ey Ögdülmiş, söyle bana: Bir ülkeyi ayakta tutmak için kılıç mı gereklidir yoksa yazan kalem mi?",
+          "english": "Tell me, Ögdülmiş: to govern a realm, is the sword required or the writing pen?"
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl Temsilcisi)",
+          "ref": "Beyit 2425 — Bab 27",
+          "karahanlica": "Kılıç el alır hem yagını basar\nKalem el itür hem hazine yığar",
+          "turkce": "Kılıç memleketi alır ve düşmanı bastırır; kalem ise memleketi düzene koyar ve hazineyi doldurur.",
+          "english": "The sword conquers lands and subdues foes; the pen orders the realm and fills the treasury."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (İlig)",
+          "ref": "Bab 32 — Hazine ve Güven",
+          "karahanlica": "Agıcı ne türlüg kişi bolguluk\nKapugda turan er neçük turguluk",
+          "turkce": "Peki hazineyi kime emanet etmeli ve saray kapısında nöbet tutan nasıl bir insan olmalıdır?",
+          "english": "To whom then should we entrust the treasury, and what character should guard the palace gate?"
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl Temsilcisi)",
+          "ref": "Bab 29 & 32 — Kayıt ve Dürüstlük",
+          "karahanlica": "Agıcı bütün san bitigke bilir\nRüşvetten kaçan er kapugda kalır",
+          "turkce": "Hazinedar sağlam hesap bilip her kuruşu yazmalıdır; kapıda nöbet tutan da rüşvetten uzak duran uyanık bir kişi olmalıdır.",
+          "english": "The treasurer must master sound accounting and record every sum; the gatekeeper must stay vigilant and refuse every bribe."
+        }
+      ],
+      "synthesis": "Devlet tek bir organla yürütülemez: Kılıç dış güvenliği sağlar, kalem ise hukuku, arşivi ve maliyeyi kurumsallaştırır. En güçlü ordunun bile ardında şeffaf muhasebe (agıcı) ve rüşvetsiz kapı disiplini (kapug başları) olmalıdır."
+    },
+    {
+      "id": "mun-07",
+      "scene_no": 7,
+      "title": "Halka Hizmet mi, İnziva mı? — İkinci Büyük Hesaplaşma",
+      "subtitle": "Toplumsal Sorumluluk, Vicdan Özerkliği ve Altın Orta",
+      "bab_range": "Bab 45–50",
+      "act_id": "uzlet-munazarasi",
+      "participants": [
+        "Ögdülmiş",
+        "Odgurmış"
+      ],
+      "participant_ids": [
+        "ogdulmis",
+        "odgurmis"
+      ],
+      "concepts": [
+        "Hizmet",
+        "Uzlet",
+        "Akıbet",
+        "Budun",
+        "Kanaat"
+      ],
+      "setting": "Ögdülmiş, hükümdarın ikinci mektubuyla dağdaki mağaraya yeniden gider. Bu kez tartışma yalnız dünyanın faniliği üzerine değil, aydın ve vicdanlı insanın toplumu terk edip edemeyeceği üzerine yoğunlaşır.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Aktif Kamu Hizmeti)",
+          "ref": "Bab 49 — Toplumsal Fayda Tezi",
+          "karahanlica": "Kişi halk içinde bolup iş kılur\nÇıgayka yararsa bu hayrı kalur",
+          "turkce": "İnsan halkın içinde bulunup hizmet ettiğinde faydalı olur; yoksulun yükünü hafifletirse asıl hayrı kalıcı olur.",
+          "english": "A person brings true benefit by serving within society; relieving the poor leaves enduring merit."
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Akıbet ve Vicdan)",
+          "ref": "Bab 49 — İktidarın İçsel Tehlikesi",
+          "karahanlica": "Sarayka kirerse köngül bozulur\nTamah birle kibir içimde tolur",
+          "turkce": "Saraya giren kişinin gönlü kolayca kirlenir; tamah ve kibir fark edilmeden içine dolar.",
+          "english": "The heart entering the palace is easily clouded; greed and pride quietly fill it."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Aktif Kamu Hizmeti)",
+          "ref": "Bab 50 — Denge ve Şehir Daveti",
+          "karahanlica": "Kalı barça edgü kaçarsa tağa\nKim aytur köni söz bu begler çağa",
+          "turkce": "Eğer bütün iyi ve vicdanlı insanlar dağa kaçarsa, beylerin meclisinde doğru sözü kim söyleyecek?",
+          "english": "If all the good and conscientious flee to the mountains, who will speak truth in the court of rulers?"
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Akıbet ve Vicdan)",
+          "ref": "Bab 50 — Bağımsız Ziyaret Kararı",
+          "karahanlica": "Barur men körür men ilig sözini\nBütünlük bile tutarım özini",
+          "turkce": "Öyleyse gidip hükümdarın sözünü dinleyeceğim; fakat makam kabul etmeden, doğruluğumu koruyarak konuşacağım.",
+          "english": "Then I shall go and hear the sovereign's word; yet I will take no office and speak with unbroken integrity."
+        }
+      ],
+      "synthesis": "Kutadgu Bilig'in en olgun siyasi cevabı bu sahnede billurlaşır: Erdemli insanın iktidardan tümüyle kaçması adaletsizliğe alan açar; ancak iktidar içinde eriyip bağımsızlığını yitirmesi de vicdanı susturur. Çözüm, makam hırsı olmadan doğruyu söyleyen bağımsız denetimdir."
+    },
+    {
+      "id": "mun-08",
+      "scene_no": 8,
+      "title": "Saray Buluşması: Adil Hükümdarın Vicdanla Yüzleşmesi",
+      "subtitle": "İktidarın Geçiciliği, Halkın Hakkı ve Gönül Hesabı",
+      "bab_range": "Bab 51–53",
+      "act_id": "uzlet-munazarasi",
+      "participants": [
+        "Kün Togdı",
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "participant_ids": [
+        "kun-togdi",
+        "odgurmis",
+        "ogdulmis"
+      ],
+      "concepts": [
+        "Törü",
+        "Akıbet",
+        "Adl",
+        "Budun",
+        "Ölüm"
+      ],
+      "setting": "Odgurmış şehre iner ve nihayet Hükümdar Kün Togdı ile yüz yüze gelir. Bu buluşmada güç ile vicdan, taht ile fânilik doğrudan konuşur; Odgurmış dalkavukluk yerine çıplak hakikati söyler.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (İlig)",
+          "ref": "Bab 51 — İktidarın Kabulü ve Arayış",
+          "karahanlica": "Hoş keldin Odgurmış könglüm açıldı\nÜgüt ber manga bu el işin kıldı",
+          "turkce": "Hoş geldin Odgurmış, gönlüm ferahladı; bana öğüt ver, memleket yükü omuzlarımda ağırdır.",
+          "english": "Welcome, Odgurmiş, my heart rejoices; counsel me, for the burden of rule weighs heavily upon me."
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Vicdanın Sesi)",
+          "ref": "Bab 52 — Tahtın Hesabı",
+          "karahanlica": "Bu beglik uzun bolmas ömür keçer\nTüzüşlüg işingdin hisaplar açar",
+          "turkce": "Bu beylik kalıcı değildir, ömür geçer; yaptığın her adil veya haksız işten mutlaka hesap sorulur.",
+          "english": "This sovereignty does not last and life passes; you will be called to account for every just or unjust act."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Vicdanın Sesi)",
+          "ref": "Bab 52 — Yoksulu ve Adaleti Gözet",
+          "karahanlica": "Çıgaylar dua kılsa ilke yarur\nZalımıng küçi birle beglik karır",
+          "turkce": "Yoksulların duası ülkeyi aydınlatır; zalimin gücüyle kurulan iktidar ise hızla çöker.",
+          "english": "The prayers of the poor brighten the realm; power built on oppression rapidly decays."
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Köprü Akıl)",
+          "ref": "Bab 53 — Hakikatin Kalıcılığı",
+          "karahanlica": "Sözüngni işittük köngülke tüzdi\nKöni yol körütti bu kara tüzdi",
+          "turkce": "Sözünü dinledik, gönlümüzde yer etti; karanlık içinde bize yeniden dosdoğru yolu gösterdi.",
+          "english": "We heard your counsel and took it to heart; it showed us once more the straight path in darkness."
+        }
+      ],
+      "synthesis": "Siyaset aklı (Ögdülmiş), hukuk (Kün Togdı) ve vicdan (Odgurmış) tarihte ilk kez aynı mecliste buluşur. Gerçek meşruiyet, hükümdarın kendisini eleştirebilen bağımsız bir vicdanı bizzat saraya davet edecek cesareti gösterebilmesidir."
     }
   ]
 }

@@ -4,7 +4,7 @@ Yusuf Has Hacib'in 1069 tarihli eseri **Kutadgu Bilig** için hazırlanmış, s�
 
 ## Özellikler ve Modüller
 
-- **Tema & Kısayol Desteği:** Üst çubuktan **Gece (Lapis Lazuli & Varak Altın)** ve **Gündüz (Sıcak Parşömen & Mürekkep)** görünümleri arasında anlık geçiş yapılabilir; seçim, sınav rekorları ve yer imleri tarayıcıda saklanır. Global **`Ctrl+K` Komut Paleti**, klavye kısayolları (`/`, `1`–`8`, `T`, `Esc`) ve URL hash derin bağlantıları (`#beyitler`, `#munazaralar`, `#analitik`, `#teskilat` vb.) desteklenir.
+- **Tema & Kısayol Desteği:** Üst çubuktan **Gece (Lapis Lazuli & Varak Altın)** ve **Gündüz (Sıcak Parşömen & Mürekkep)** görünümleri arasında anlık geçiş yapılabilir; seçim, sınav rekorları ve yer imleri tarayıcıda saklanır. Global **`Ctrl+K` Komut Paleti**, klavye kısayolları (`/`, `1`–`9`/`0`, `T`, `Esc`) ve URL hash derin bağlantıları (`#beyitler`, `#munazaralar`, `#analitik`, `#teskilat`, `#kozmoloji`, `#literatur` vb.) desteklenir.
 - **I. Beyit Kütüphanesi:**
   - Tarihe bağlı deterministik **Günün Beyti** ve rastgele hikmet beyiti öne çıkarma kartı (*Günün Beyti* + *Yeni Hikmet Getir* + *Panoya Kopyala*).
   - Karahanlıca, Türkçe, İngilizce, yorum, etiket ve beyit numarası üzerinde anlık arama; tıklanabilir `#etiket` filtreleri ve tek tıkla **Aruzda Çöz** bağlantısı.
@@ -16,13 +16,17 @@ Yusuf Has Hacib'in 1069 tarihli eseri **Kutadgu Bilig** için hazırlanmış, s�
 - **IV. Dört Sütun & Adalet Dairesi Simülatörü:**
   - Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış sütunları üzerinde **çoklu sütun stres testi** ve **canlı Devlet Sağlığı Göstergesi (`%0–%100`)** ile 5 halkalı Adalet Dairesi (Beyit 2057–2058) zincirleme çöküş ve onarım simülasyonu.
 - **V. Büyük Münazaralar (Diyalog Tiyatrosu):**
-  - 5 büyük felsefi münazara sahnesini karakter renk kodlu karşılıklı diyalog görünümünde, paralel dil geçişleriyle, tıklanabilir kavram etiketleriyle ve felsefi sentez kutusuyla inceleme.
+  - 8 büyük felsefi münazara sahnesini (32 tur) karakter renk kodlu karşılıklı diyalog görünümünde, paralel dil geçişleriyle, tıklanabilir kavram etiketleriyle ve felsefi sentez kutusuyla inceleme.
 - **VI. Külliyat Analitik, Mütekarib Aruz Laboratuvarı & Konkordans:**
   - İki dizelik (çok satırlı) Karahanlıca heceleyici, *fe'ûlün fe'ûlün fe'ûlün fe'ûl* (`• – – | • – – | • – – | • –`) uyum ölçeri, **imale/zihaf tanısı**, **Karahanlıca Konkordans (en sık geçen 16 tıklanabilir sözcük)** ve tıklanabilir çubuk grafikler.
 - **VII. Bilgelik Sınavı (Quiz):**
   - Kavram, karakter, Adalet Dairesi, beyit, **devlet makamları ve münazaralardan** dinamik üretilen 10 soruluk sınav, `localStorage` tabanlı **kişisel rekor şeridi**, anlık açıklama ve final rütbesi (*Yolcu → Bitigçi → Yalavaç → Uluğ Hacib → Bilge Vezir*).
 - **VIII. Karahanlı Devlet Teşkilatı & Toplumsal Sözleşme:**
   - 4 yönetişim kanadı filtresiyle 12 devlet makamı, Bab Atlası bağlantısı, **yan yana Makam Karşılaştırıcı**, Bab 38 **3+3 Toplumsal Sözleşme** ve **5 Ortak Kırmızı Çizgi**.
+- **IX. Kozmoloji & Toplumsal Zümreler Atlası:**
+  - Bab 5'teki **7 gezegen (*Yeti Kök*)**, **12 burç (*Ükek*)**, **4 unsur (*Tört Töz*)** ve Bab 57–67 arasında tanımlanan **11 toplumsal zümre** için etkileşimli filtreleme ve Bab Atlası bağlantıları.
+- **X. Küresel Literatür, Nüshalar & Çok Dilli Arşiv:**
+  - Crossref, Open Library ve Internet Archive'dan çekilen **200 tekil akademik yayın**, **3 ana yazma nüsha**, **16 tarihî neşir**, **22 maddelik tarihî kronoloji**, **21 Wikidata dünya dili (`Q1753178`)**, TR/EN ansiklopedik özetler ve filtrelenmiş kaynakça **Markdown (`.md`) dışa aktarımı**.
 
 ## Çalıştırma Yöntemleri
 
@@ -49,7 +53,7 @@ http://localhost:8000/web/
 
 ## Dosya Yapısı
 
-- `web/index.html` — Tek sayfa uygulama iskeleti, 8 modül ve global komut paleti yapısı
+- `web/index.html` — Tek sayfa uygulama iskeleti, 10 modül ve global komut paleti yapısı
 - `web/styles.css` — Lapis/altın ve parşömen/mürekkep temalı duyarlı ve baskıya hazır (`@media print`) tasarım
-- `web/app.js` — Veri yükleme sözleşmesi (`window.KUTADGU_DATA` + paralel `fetch` yedeği) ve 8 etkileşimli modül mantığı
+- `web/app.js` — Veri yükleme sözleşmesi (`window.KUTADGU_DATA` + paralel `fetch` yedeği) ve 10 etkileşimli modül mantığı
 - `web/data-bundle.js` — `tools/build_web_bundle.py` tarafından üretilen birleşik veri paketi

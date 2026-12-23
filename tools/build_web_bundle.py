@@ -20,6 +20,9 @@ DATA_FILES = (
 OPTIONAL_DATA_FILES = (
     ("munazaralar", "munazaralar.json"),
     ("makamlar", "makamlar.json"),
+    ("literatur", "literatur.json"),
+    ("dunya_arsivi", "dunya_arsivi.json"),
+    ("kozmoloji_ve_toplum", "kozmoloji_ve_toplum.json"),
 )
 
 

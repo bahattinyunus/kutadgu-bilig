@@ -5,9 +5,9 @@
 <p align="center">
   <a href="docs/01-tarihsel-arka-plan.md"><img src="https://img.shields.io/badge/Tarih-1069--1070%20(H.%20462)-d4af37?style=for-the-badge&labelColor=0f172a" alt="1069-1070" /></a>
   <a href="docs/08-seksen-bes-bab-atlasi.md"><img src="https://img.shields.io/badge/Klasik%20Metin-6.645%20Beyit%20%C2%B7%20173%20D%C3%B6rtl%C3%BCk%20%C2%B7%2085%20Bab-1e3a8a?style=for-the-badge&labelColor=0f172a" alt="6645 Beyit" /></a>
-  <a href="docs/01-tarihsel-arka-plan.md"><img src="https://img.shields.io/badge/Akademik%20Monografi-15%20Kapsaml%C4%B1%20B%C3%B6l%C3%BCm-0f766e?style=for-the-badge&labelColor=0f172a" alt="15 Monografi" /></a>
-  <a href="data/README.md"><img src="https://img.shields.io/badge/Veri%20K%C3%BClliyat%C4%B1-126%20Beyit%20%C2%B7%2090%20Kavram%20%C2%B7%2088%20Bab%20%C2%B7%2012%20Makam-7c2d12?style=for-the-badge&labelColor=0f172a" alt="Veri Seti" /></a>
-  <a href="web/README.md"><img src="https://img.shields.io/badge/Portal%20%26%20CLI-8%20Mod%C3%BCl%20Web%20%2B%20Python%203.12-4338ca?style=for-the-badge&labelColor=0f172a" alt="Web ve CLI" /></a>
+  <a href="docs/01-tarihsel-arka-plan.md"><img src="https://img.shields.io/badge/Akademik%20Monografi-16%20Kapsaml%C4%B1%20B%C3%B6l%C3%BCm-0f766e?style=for-the-badge&labelColor=0f172a" alt="16 Monografi" /></a>
+  <a href="data/README.md"><img src="https://img.shields.io/badge/Veri%20K%C3%BClliyat%C4%B1-180%20Beyit%20%C2%B7%20125%20Kavram%20%C2%B7%20200%20Yay%C4%B1n-7c2d12?style=for-the-badge&labelColor=0f172a" alt="Veri Seti" /></a>
+  <a href="web/README.md"><img src="https://img.shields.io/badge/Portal%20%26%20CLI-10%20Mod%C3%BCl%20Web%20%2B%20Python%203.12-4338ca?style=for-the-badge&labelColor=0f172a" alt="Web ve CLI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT%20%26%20CC%20BY--SA%204.0-334155?style=for-the-badge&labelColor=0f172a" alt="Lisans" /></a>
 </p>
 
@@ -37,11 +37,11 @@
 
 Bu depo, eseri yalnızca tarihsel bir edebiyat metni olarak değil; aynı anda **beş birbirini besleyen katman** hâlinde sunar:
 
-1. **15 Derin Akademik Monografi ([`docs/`](docs/01-tarihsel-arka-plan.md)):** Tarihsel bağlam ve nüsha kodikolojisinden 85 bab atlasına, siyaset felsefesinden savaş ve diplomasi doktrinine, dilbilim ve aruz takti laboratuvarından astronomi/tıp kozmolojisine, iç liderlik psikolojisi, eğitim/pedagoji felsefesi ve ekonomi/maliye/toplumsal sözleşmeye uzanan kapsamlı incelemeler.
-2. **Karahanlı Türkçesi & Günümüz Türkçesi Külliyatı ([`beyitler/`](beyitler/karahanli-turkcesi/secme-beyitler.md)):** Ord. Prof. Dr. **Reşit Rahmeti Arat** eleştirel neşri esas alınarak derlenmiş **70 seçme Karahanlıca beyit**, **20 seçkin dörtlük (173 dörtlük geleneği)**, **5 büyük dramatik münazara sahnesi** ve **9 tematik antoloji dosyasında toplam 245 günümüz Türkçesi beyit aktarımı**.
-3. **Yapılandırılmış Dijital Beşerî Bilimler Veri Katmanı ([`data/`](data/README.md)):** Karahanlıca + Türkçe + İngilizce + yorumlu **126 beyit/dörtlük kaydı** (`beyitler.json`), **90 felsefi/idari kavram** (`kavramlar.json`), **5 perde ve 88 bölüm kaydından oluşan tam bab atlası** (`bablar.json`), **4 sütun + 5 halkalı Adalet Dairesi modeli** (`karakterler.json`), **5 dramatik felsefi münazara sahnesi** (`munazaralar.json`) ve **4 yönetişim kanadı, 12 devlet makamı, 5 kırmızı çizgi ve 3+3 toplumsal sözleşme** (`makamlar.json`).
-4. **Sıfır Bağımlılıklı Etkileşimli Web Portalı ([`web/`](web/README.md)):** Lapis lazuli/altın gece modu ve sıcak parşömen gündüz modu ile çalışan; **Beyit Kütüphanesi (Günün Beyti, Favoriler, `.md`/`.csv` Dışa Aktarım, Aruz Bağlantısı), Kavram Sözlüğü, 85 Bab Atlası, Dört Sütun & Adalet Dairesi Çoklu Stres Simülatörü, Büyük Münazaralar Diyalog Tiyatrosu, Külliyat Analitik, İki Dizelik Aruz Lab & Konkordans, Kişisel Rekorlu Bilgelik Sınavı, Devlet Teşkilatı & Makam Karşılaştırıcı ve `Ctrl+K` Global Komut Paleti** modüllerini içeren 8 modüllü tek sayfa web uygulaması (`file://` üzerinden sunucusuz çalışır).
-5. **Python CLI, Otomatik Depo Doğrulayıcı ve Test Paketi ([`tools/`](tools/kutadgu_cli.py) & [`tests/`](tests/test_kutadgu.py)):** Terminalden beyit arama, kavram/bab sorgulama, istatistik dökümü, web veri paketi derleme ve tüm JSON/SVG/Markdown bağlantılarını doğrulayan CI destekli araç seti.
+1. **16 Derin Akademik Monografi ([`docs/`](docs/01-tarihsel-arka-plan.md)):** Tarihsel bağlam ve nüsha kodikolojisinden 85 bab atlasına, siyaset felsefesinden savaş ve diplomasi doktrinine, dilbilim ve aruz takti laboratuvarından astronomi/tıp kozmolojisine, iç liderlik psikolojisi, eğitim/pedagoji felsefesi, ekonomi/maliye/toplumsal sözleşme ve küresel literatür & dijital beşerî bilimlere uzanan kapsamlı incelemeler.
+2. **Karahanlı Türkçesi & Günümüz Türkçesi Külliyatı ([`beyitler/`](beyitler/karahanli-turkcesi/secme-beyitler.md)):** Ord. Prof. Dr. **Reşit Rahmeti Arat** eleştirel neşri esas alınarak derlenmiş **70 seçme Karahanlıca beyit**, **20 seçkin dörtlük (173 dörtlük geleneği)**, **8 büyük dramatik münazara sahnesi** ve **9 tematik antoloji dosyasında toplam 245 günümüz Türkçesi beyit aktarımı**.
+3. **Yapılandırılmış Dijital Beşerî Bilimler Veri Katmanı ([`data/`](data/README.md)):** Karahanlıca + Türkçe + İngilizce + yorumlu **180 beyit/dörtlük kaydı** (`beyitler.json`), **125 felsefi/idari kavram** (`kavramlar.json`), **5 perde ve 88 bölüm kaydından oluşan tam bab atlası** (`bablar.json`), **4 sütun + 5 halkalı Adalet Dairesi modeli** (`karakterler.json`), **8 dramatik felsefi münazara sahnesi (32 tur)** (`munazaralar.json`), **12 devlet makamı ve 3+3 toplumsal sözleşme** (`makamlar.json`), **7 gezegen + 12 burç + 4 unsur + 11 toplumsal zümre** (`kozmoloji_ve_toplum.json`), **200 tekil akademik yayın** (`literatur.json`) ve **3 nüsha + 16 neşir + 22 kronoloji + 21 Wikidata dili** (`dunya_arsivi.json`).
+4. **Sıfır Bağımlılıklı Etkileşimli Web Portalı ([`web/`](web/README.md)):** Lapis lazuli/altın gece modu ve sıcak parşömen gündüz modu ile çalışan; **Beyit Kütüphanesi, Kavram Sözlüğü, 85 Bab Atlası, Dört Sütun & Adalet Dairesi Simülatörü, Büyük Münazaralar, Külliyat Analitik & Aruz Lab, Bilgelik Sınavı, Devlet Teşkilatı, Kozmoloji & Toplum Atlası, Küresel Literatür & Nüsha Arşivi** ve **`Ctrl+K` Global Komut Paleti** modüllerini içeren **10 modüllü** tek sayfa web uygulaması (`file://` üzerinden sunucusuz çalışır).
+5. **Python CLI, Açık API Veri Hattı, Doğrulayıcı ve Test Paketi ([`tools/`](tools/kutadgu_cli.py) & [`tests/`](tests/test_kutadgu.py)):** Terminalden beyit/kavram/bab/münazara/makam/kozmoloji/literatür sorgulama, Crossref/OpenLibrary/Archive/Wikidata veri çekme, web paketi derleme ve CI destekli otomatik bütünlük doğrulama.
 
 ---
 
@@ -950,12 +950,17 @@ python -m unittest discover -s tests -v
 
 | Dosya | Kayıt Sayısı | İçerik |
 | :--- | :---: | :--- |
-| [`data/beyitler.json`](data/beyitler.json) | **126** | 9 kategoride 14'er kayıt (117 beyit + 9 dörtlük); Karahanlıca, Türkçe, İngilizce, yorum, etiketler |
-| [`data/kavramlar.json`](data/kavramlar.json) | **90** | 5 alanda 18'er Karahanlıca kavram; varyantlar, etimoloji, karakter bağı ve kavram çiftleri |
+| [`data/beyitler.json`](data/beyitler.json) | **180** | 9 kategoride 20'şer kayıt (162 beyit + 18 dörtlük); Karahanlıca, Türkçe, İngilizce, yorum, etiketler |
+| [`data/kavramlar.json`](data/kavramlar.json) | **125** | 5 alanda 25'er Karahanlıca kavram; varyantlar, etimoloji, karakter bağı ve kavram çiftleri |
 | [`data/bablar.json`](data/bablar.json) | **88** | 5 anlatı perdesi (`acts`) + 85 babın tamamı + `Ek-1`, `Ek-2`, `Ek-3` |
 | [`data/karakterler.json`](data/karakterler.json) | **4 + 5 + 3** | 4 ana sütun, 5 halkalı Adalet Dairesi (*if_broken* senaryolarıyla) ve 3 ikincil figür |
-| [`data/munazaralar.json`](data/munazaralar.json) | **5 sahne (20 tur)** | 5 büyük dramatik felsefi münazara sahnesi (Karahanlıca, Türkçe, İngilizce ve sentez) |
+| [`data/munazaralar.json`](data/munazaralar.json) | **8 sahne (32 tur)** | 8 büyük dramatik felsefi münazara sahnesi (Karahanlıca, Türkçe, İngilizce ve sentez) |
 | [`data/makamlar.json`](data/makamlar.json) | **12 makam** | 4 yönetişim kanadı, 12 liyakat makamı, 5 ortak kırmızı çizgi ve Bab 38 3+3 toplumsal sözleşme |
+| [`data/kozmoloji_ve_toplum.json`](data/kozmoloji_ve_toplum.json) | **34** | 7 gezegen (*Yeti Kök*), 12 burç (*Ükek*), 4 unsur (*Tört Töz*) ve Bab 57–67 arası 11 toplumsal zümre |
+| [`data/literatur.json`](data/literatur.json) | **200** | Crossref, Open Library ve Internet Archive API'lerinden tekilleştirilmiş küresel akademik literatür (1870–2026) |
+| [`data/dunya_arsivi.json`](data/dunya_arsivi.json) | **3 + 16 + 22** | 3 nüsha, 16 neşir/çeviri, 22 kronoloji maddesi, 21 Wikidata dili (`Q1753178`) ve 8 ansiklopedik özet |
+
+![Kutadgu Bilig Nüsha Şeceresi, Küresel Literatür ve Kozmolojik Düzen](assets/nushalar-ve-kozmoloji.svg)
 
 ---
 
@@ -969,7 +974,7 @@ Farklı hedefler için hazırlanmış **7 Günlük Yönetici Okuma Planı**, **3
   * [`README.md`](README.md) — Külliyatın ana giriş kapısı ve kapsamlı beyit/analiz sentezi
   * [`rehberler/okuma-planlari.md`](rehberler/okuma-planlari.md) — 7 günlük, 30 günlük ve akademik okuma rotaları
   * [`kaynakca/akademik-referanslar.md`](kaynakca/akademik-referanslar.md) — Neşirler, tıpkıbasımlar, uluslararası çeviriler ve makaleler
-* **Akademik Monografiler (`docs/` — 15 Bölüm)**
+* **Akademik Monografiler (`docs/` — 16 Bölüm)**
   * [`docs/01-tarihsel-arka-plan.md`](docs/01-tarihsel-arka-plan.md) — Karahanlı dönemi, Yusuf Has Hacib ve 3 nüsha kodikolojisi
   * [`docs/02-dort-alegorik-karakter.md`](docs/02-dort-alegorik-karakter.md) — 4 sütun, ikincil figürler, 6 diyalektik eksen ve sistem okuması
   * [`docs/03-siyasetname-ve-devlet-akli.md`](docs/03-siyasetname-ve-devlet-akli.md) — Adalet Dairesi, ekonomi politik, toplumsal sözleşme ve 12 devlet makamı
@@ -985,6 +990,7 @@ Farklı hedefler için hazırlanmış **7 Günlük Yönetici Okuma Planı**, **3
   * [`docs/13-modern-yonetisim-ve-liderlik-rehberi.md`](docs/13-modern-yonetisim-ve-liderlik-rehberi.md) — 6 modern kurumsal yönetişim sütunu ve öz-değerlendirme matrisleri
   * [`docs/14-egitim-pedagoji-ve-ogrenme-felsefesi.md`](docs/14-egitim-pedagoji-ve-ogrenme-felsefesi.md) — Çocuk terbiyesi, mentorluk pedagojisi, epistemik tevazu ve hayat boyu öğrenme
   * [`docs/15-ekonomi-maliye-ve-toplumsal-sozlesme.md`](docs/15-ekonomi-maliye-ve-toplumsal-sozlesme.md) — Adalet Dairesi ekonomisi, *arıg gümüş* sağlam para, *agıcı* maliyesi ve 3+3 toplumsal sözleşme
+  * [`docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md`](docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md) — 3 yazma nüsha, uluslararası neşir tarihi, 200 yayınlık açık API literatürü ve dijital beşerî bilimler mimarisi
 * **Karahanlıca Orijinal Metinler (`beyitler/karahanli-turkcesi/`)**
   * [`beyitler/karahanli-turkcesi/secme-beyitler.md`](beyitler/karahanli-turkcesi/secme-beyitler.md) — 10 temada 70 orijinal Karahanlıca beyit + aktarım + şerh
   * [`beyitler/karahanli-turkcesi/dortlukler-seckisi.md`](beyitler/karahanli-turkcesi/dortlukler-seckisi.md) — 173 dörtlük geleneği ve 20 seçkin dörtlük
@@ -994,10 +1000,10 @@ Farklı hedefler için hazırlanmış **7 Günlük Yönetici Okuma Planı**, **3
   * [`erdem-ve-hayat.md`](beyitler/gunumuz-turkcesi/erdem-ve-hayat.md) (27 beyit) · [`toplum-aile-ve-egitim.md`](beyitler/gunumuz-turkcesi/toplum-aile-ve-egitim.md) (27 beyit) · [`ruya-tabiri-ve-agitlar.md`](beyitler/gunumuz-turkcesi/ruya-tabiri-ve-agitlar.md) (27 beyit)
   * [`kut-talih-ve-zaman.md`](beyitler/gunumuz-turkcesi/kut-talih-ve-zaman.md) (27 beyit) · [`savas-diplomasi-ve-liyakat.md`](beyitler/gunumuz-turkcesi/savas-diplomasi-ve-liyakat.md) (28 beyit) · [`dostluk-vefa-ve-insan-iliskileri.md`](beyitler/gunumuz-turkcesi/dostluk-vefa-ve-insan-iliskileri.md) (27 beyit)
 * **Veri, Web, Araçlar, Testler, Görseller ve Altyapı**
-  * [`data/`](data/README.md) (`beyitler.json`, `kavramlar.json`, `bablar.json`, `karakterler.json`, `munazaralar.json`, `makamlar.json`)
+  * [`data/`](data/README.md) (`beyitler.json`, `kavramlar.json`, `bablar.json`, `karakterler.json`, `munazaralar.json`, `makamlar.json`, `kozmoloji_ve_toplum.json`, `literatur.json`, `dunya_arsivi.json`)
   * [`web/`](web/README.md) (`index.html`, `styles.css`, `app.js`, `data-bundle.js`)
-  * [`tools/`](tools/kutadgu_cli.py) (`kutadgu_cli.py`, `validate_repo.py`, `build_web_bundle.py`) & [`tests/test_kutadgu.py`](tests/test_kutadgu.py) & [`.github/workflows/validate.yml`](.github/workflows/validate.yml)
-  * [`assets/`](assets/banner.svg) (`banner.svg`, `dort-sutun.svg`, `adalet-dairesi.svg`, `bes-perde-haritasi.svg`, `devlet-teskilati.svg`)
+  * [`tools/`](tools/kutadgu_cli.py) (`fetch_external_data.py`, `kutadgu_cli.py`, `validate_repo.py`, `build_web_bundle.py`) & [`tests/test_kutadgu.py`](tests/test_kutadgu.py) & [`.github/workflows/validate.yml`](.github/workflows/validate.yml)
+  * [`assets/`](assets/banner.svg) (`banner.svg`, `dort-sutun.svg`, `adalet-dairesi.svg`, `bes-perde-haritasi.svg`, `devlet-teskilati.svg`, `nushalar-ve-kozmoloji.svg`)
   * [`CONTRIBUTING.md`](CONTRIBUTING.md) · [`CITATION.cff`](CITATION.cff) · [`LICENSE`](LICENSE)
 
 ---

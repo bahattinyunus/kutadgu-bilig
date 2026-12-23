@@ -169,6 +169,28 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                 ("liyakat_sartlari", ("liyakat_sartlari",)),
             ],
         },
+        {
+            "filename": "literatur.json",
+            "optional": True,
+            "array_keys": ("items",),
+            "id_keys": ("id",),
+            "require_meta_count": True,
+            "item_rules": [
+                ("baslik", ("title",)),
+                ("kaynak", ("source",)),
+            ],
+        },
+        {
+            "filename": "dunya_arsivi.json",
+            "optional": True,
+            "array_keys": ("manuscripts",),
+            "id_keys": ("id",),
+            "require_meta_count": True,
+            "item_rules": [
+                ("ad", ("name",)),
+                ("alfabe", ("script",)),
+            ],
+        },
     ]
 
     for spec in specs:
@@ -262,6 +284,45 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                 errors.append("[JSON] makamlar.json içinde 'red_lines' alanı liste olmalıdır.")
             if "social_contract" in payload and not isinstance(payload["social_contract"], dict):
                 errors.append("[JSON] makamlar.json içinde 'social_contract' alanı nesne (dict) olmalıdır.")
+
+        if filename == "dunya_arsivi.json":
+            for list_key in ("editions", "timeline", "entities", "multilingual_titles"):
+                if list_key not in payload or not isinstance(payload[list_key], list):
+                    errors.append(f"[JSON] dunya_arsivi.json içinde '{list_key}' alanı liste olmalıdır.")
+
+    # Opsiyonel bileşik şema: kozmoloji_ve_toplum.json
+    kozmo_path = data_dir / "kozmoloji_ve_toplum.json"
+    if kozmo_path.is_file():
+        try:
+            kozmo = json.loads(kozmo_path.read_text(encoding="utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            errors.append(f"[JSON] kozmoloji_ve_toplum.json okunamadı: {exc}")
+        else:
+            if not isinstance(kozmo, dict):
+                errors.append("[JSON] kozmoloji_ve_toplum.json kök nesnesi dict olmalıdır.")
+            else:
+                total = 0
+                seen_ids: set[str] = set()
+                for sec_key in ("planets", "zodiac", "elements", "social_classes"):
+                    arr = kozmo.get(sec_key)
+                    if not isinstance(arr, list) or not arr:
+                        errors.append(f"[JSON] kozmoloji_ve_toplum.json içinde '{sec_key}' boş olmayan liste olmalıdır.")
+                        continue
+                    total += len(arr)
+                    for idx, item in enumerate(arr):
+                        if not isinstance(item, dict) or not item.get("id") or not item.get("name_tr"):
+                            errors.append(f"[JSON] kozmoloji_ve_toplum.json {sec_key}[{idx}] için 'id' ve 'name_tr' zorunludur.")
+                            continue
+                        nid = str(item["id"]).strip()
+                        if nid in seen_ids:
+                            errors.append(f"[JSON] kozmoloji_ve_toplum.json içinde tekrarlanan id: '{nid}'.")
+                        seen_ids.add(nid)
+                counts["kozmoloji_ve_toplum.json"] = total
+                meta = kozmo.get("meta")
+                if not isinstance(meta, dict) or meta.get("count") != total:
+                    errors.append(
+                        f"[JSON] kozmoloji_ve_toplum.json tutarsızlığı: meta.count={meta.get('count') if isinstance(meta, dict) else None}, gerçek toplam={total}."
+                    )
 
     return errors, counts
 
@@ -396,6 +457,18 @@ def validate_cross_references(root_dir: Path) -> list[str]:
                     f"[REF] makamlar.json ({item.get('id')!r}) geçersiz bab referansı: {bab_val}"
                 )
 
+    kozmo_data = _load("kozmoloji_ve_toplum.json")
+    if valid_babs and kozmo_data:
+        for sec_key in ("planets", "zodiac", "elements", "social_classes"):
+            for item in kozmo_data.get(sec_key, []) or []:
+                if not isinstance(item, dict):
+                    continue
+                bab_val = item.get("bab")
+                if isinstance(bab_val, int) and not isinstance(bab_val, bool) and bab_val not in valid_babs:
+                    errors.append(
+                        f"[REF] kozmoloji_ve_toplum.json {sec_key} ({item.get('id')!r}) geçersiz bab referansı: {bab_val}"
+                    )
+
     if karakterler_data and munazaralar_data:
         _, pillar_items = _find_items_array(karakterler_data, ("pillars", "karakterler", "items", "characters"))
         valid_pillar_ids = {
@@ -464,6 +537,9 @@ def validate_web_files(root_dir: Path) -> tuple[list[str], int]:
                 optional_bundle_specs = (
                     ("munazaralar", "munazaralar.json", ("items", "munazaralar", "debates")),
                     ("makamlar", "makamlar.json", ("items", "makamlar", "offices")),
+                    ("literatur", "literatur.json", ("items",)),
+                    ("dunya_arsivi", "dunya_arsivi.json", ("manuscripts",)),
+                    ("kozmoloji_ve_toplum", "kozmoloji_ve_toplum.json", ("social_classes",)),
                 )
                 for key, fname, arr_keys in optional_bundle_specs:
                     if (root_dir / "data" / fname).is_file() and key not in bundle_json:

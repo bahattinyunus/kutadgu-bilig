@@ -16,6 +16,7 @@ if str(TOOLS_DIR) not in sys.path:
     sys.path.insert(0, str(TOOLS_DIR))
 
 import build_web_bundle  # noqa: E402
+import fetch_external_data  # noqa: E402
 import kutadgu_cli  # noqa: E402
 import validate_repo  # noqa: E402
 
@@ -574,6 +575,52 @@ class TestValidateRepo(unittest.TestCase):
             self.assertIn("geçersiz bab referansı: 999", joined)
 
 
+class TestFetchExternalData(unittest.TestCase):
+    def test_relevance_filter_and_deduplication(self) -> None:
+        self.assertTrue(fetch_external_data.is_relevant_work("Kutadgu Bilig Dizini Üzerine"))
+        self.assertTrue(fetch_external_data.is_relevant_work("Wisdom of Royal Glory", authors=["Yusuf Khass Hajib"]))
+        self.assertFalse(fetch_external_data.is_relevant_work("Antedon mediterranea sea lily taxonomy"))
+
+        raw = [
+            {
+                "source": "openlibrary",
+                "title": "Kutadgu Bilig: Metin ve Çeviri",
+                "authors": ["Reşit Rahmeti Arat"],
+                "year": 1947,
+                "type": "book",
+                "venue": "",
+                "publisher": "TDK",
+                "doi": "",
+                "url": "https://openlibrary.org/works/OL1W",
+                "citations": 0,
+                "downloads": 0,
+                "language": "tur",
+                "identifiers": ["OL:OL1W"],
+            },
+            {
+                "source": "crossref",
+                "title": "Kutadgu Bilig: Metin ve Çeviri",
+                "authors": ["Reşit Rahmeti Arat"],
+                "year": 1947,
+                "type": "book",
+                "venue": "TDK Yayınları",
+                "publisher": "TDK",
+                "doi": "10.1234/kb-1947",
+                "url": "https://doi.org/10.1234/kb-1947",
+                "citations": 15,
+                "downloads": 0,
+                "language": "tr",
+                "identifiers": ["DOI:10.1234/kb-1947"],
+            },
+        ]
+        deduped = fetch_external_data.deduplicate_literature(raw)
+        self.assertEqual(len(deduped), 1)
+        self.assertEqual(deduped[0]["id"], "lit-001")
+        self.assertEqual(deduped[0]["source"], "crossref")
+        self.assertEqual(deduped[0]["citations"], 15)
+        self.assertIn("OL:OL1W", deduped[0]["identifiers"])
+
+
 class TestRealRepositoryIntegration(unittest.TestCase):
     def test_full_repo_when_data_and_web_exist(self) -> None:
         required = [
@@ -582,7 +629,12 @@ class TestRealRepositoryIntegration(unittest.TestCase):
             REPO_ROOT / "data" / "bablar.json",
             REPO_ROOT / "data" / "karakterler.json",
             REPO_ROOT / "data" / "makamlar.json",
+            REPO_ROOT / "data" / "literatur.json",
+            REPO_ROOT / "data" / "dunya_arsivi.json",
+            REPO_ROOT / "data" / "kozmoloji_ve_toplum.json",
             REPO_ROOT / "docs" / "15-ekonomi-maliye-ve-toplumsal-sozlesme.md",
+            REPO_ROOT / "docs" / "16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md",
+            REPO_ROOT / "assets" / "nushalar-ve-kozmoloji.svg",
             REPO_ROOT / "web" / "index.html",
             REPO_ROOT / "web" / "styles.css",
             REPO_ROOT / "web" / "app.js",
@@ -593,15 +645,36 @@ class TestRealRepositoryIntegration(unittest.TestCase):
 
         report = validate_repo.validate_all(REPO_ROOT)
         self.assertTrue(report["ok"], msg=f"Depo doğrulama hataları: {report['errors']}")
-        self.assertGreaterEqual(report["summary"]["svg_files"], 5)
+        self.assertGreaterEqual(report["summary"]["svg_files"], 7)
 
         stats = kutadgu_cli.get_stats(REPO_ROOT)
-        self.assertGreater(stats["total_couplet_entries"], 0)
-        self.assertGreater(stats["kavram_count"], 0)
+        self.assertGreaterEqual(stats["total_couplet_entries"], 180)
+        self.assertGreaterEqual(stats["kavram_count"], 125)
         self.assertGreater(stats["bab_count"], 0)
         self.assertGreater(stats["karakter_count"], 0)
-        self.assertEqual(stats["munazara_count"], 5)
+        self.assertGreaterEqual(stats["munazara_count"], 8)
         self.assertEqual(stats["makam_count"], 12)
+        self.assertGreaterEqual(stats["literatur_count"], 100)
+        self.assertEqual(stats["nusha_count"], 3)
+        self.assertEqual(stats["toplum_sinifi_count"], 11)
+
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            rc_lit = kutadgu_cli.main(["literature", "Kutadgu", "--limit", "3"], root_dir=REPO_ROOT)
+        self.assertEqual(rc_lit, 0)
+        self.assertIn("Kutadgu", buf.getvalue())
+
+        buf_ms = io.StringIO()
+        with contextlib.redirect_stdout(buf_ms):
+            rc_ms = kutadgu_cli.main(["manuscripts", "--languages"], root_dir=REPO_ROOT)
+        self.assertEqual(rc_ms, 0)
+        self.assertIn("Qutadg", buf_ms.getvalue())
+
+        buf_koz = io.StringIO()
+        with contextlib.redirect_stdout(buf_koz):
+            rc_koz = kutadgu_cli.main(["cosmology", "--section", "planets"], root_dir=REPO_ROOT)
+        self.assertEqual(rc_koz, 0)
+        self.assertIn("Sekentir", buf_koz.getvalue())
 
 
 if __name__ == "__main__":

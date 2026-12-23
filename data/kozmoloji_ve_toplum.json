@@ -1,0 +1,255 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Kozmoloji, Yedi Gezegen, On İki Burç ve Toplumsal Zümreler Veri Seti",
+    "edition_basis": "Reşit Rahmeti Arat (TDK/TTK)",
+    "count": 34,
+    "planet_count": 7,
+    "zodiac_count": 12,
+    "element_count": 4,
+    "social_class_count": 11,
+    "version": "1.0"
+  },
+  "planets": [
+    {
+      "id": "gez-01",
+      "order": 1,
+      "name_tr": "Satürn (Zuhal)",
+      "karahanlica": "Sekentir",
+      "layer": "7. Felek (En Üst)",
+      "bab": 5,
+      "symbolism": "Ağır hareket, sabır, derin tefekkür, imtihan ve kalıcı nizam.",
+      "classical_role": "En dış felekte yer alan ve bir burçta iki yıl sekiz ay kalan gezegen; zamanın ağırlığını ve akıbet bilincini hatırlatır.",
+      "color": "#64748b"
+    },
+    {
+      "id": "gez-02",
+      "order": 2,
+      "name_tr": "Jüpiter (Müşteri)",
+      "karahanlica": "Ongay",
+      "layer": "6. Felek",
+      "bab": 5,
+      "symbolism": "Bolluk, adalet, hikmet, uğur ve devlet ikbali.",
+      "classical_role": "Kutadgu Bilig kozmolojisinde uğurlu (sa'd) yıldızların büyüğü olarak anılır; bereketli dönüşümün sembolüdür.",
+      "color": "#d4af37"
+    },
+    {
+      "id": "gez-03",
+      "order": 3,
+      "name_tr": "Mars (Merih)",
+      "karahanlica": "Kürüd",
+      "layer": "5. Felek",
+      "bab": 5,
+      "symbolism": "Cesaret, savaş gücü, öfke, ateş ve sınır koruma.",
+      "classical_role": "Öfke ile cesaret arasındaki ince çizgiyi temsil eder; bakışını diktiği yerde sertlik ve mücadele artar.",
+      "color": "#ef4444"
+    },
+    {
+      "id": "gez-04",
+      "order": 4,
+      "name_tr": "Güneş (Şems)",
+      "karahanlica": "Yaşık",
+      "layer": "4. Felek (Merkez)",
+      "bab": 5,
+      "symbolism": "Doğruluk, eşitlik, aydınlık, egemenlik ve Kün Togdı.",
+      "classical_role": "Yedi gezegenin ortasında yer alarak bütün dünyayı ayrım gözetmeksizin aydınlatır; hükümdarın adalet ilkesinin göksel karşılığıdır.",
+      "color": "#f59e0b"
+    },
+    {
+      "id": "gez-05",
+      "order": 5,
+      "name_tr": "Venüs (Zühre)",
+      "karahanlica": "Sevit",
+      "layer": "3. Felek",
+      "bab": 5,
+      "symbolism": "Uyum, zarafet, sevgi, güzellik ve estetik ölçü.",
+      "classical_role": "Tatlı bakışıyla gönüllere huzur ve neşe veren küçük uğurlu yıldız olarak tasvir edilir.",
+      "color": "#10b981"
+    },
+    {
+      "id": "gez-06",
+      "order": 6,
+      "name_tr": "Merkür (Utarid)",
+      "karahanlica": "Arzu",
+      "layer": "2. Felek",
+      "bab": 5,
+      "symbolism": "Kalem, hitabet, hesap, diplomasi ve bilgi dolaşımı.",
+      "classical_role": "Hızlı dönüşüyle zekâyı, yazıyı (bitig), ticaret hesabını ve elçilik dilini simgeleyen gezegendir.",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "gez-07",
+      "order": 7,
+      "name_tr": "Ay (Kamer)",
+      "karahanlica": "Yalçık",
+      "layer": "1. Felek (En Alt)",
+      "bab": 5,
+      "symbolism": "Değişkenlik, ikbalin doğup batması, zaman ve Ay Toldı.",
+      "classical_role": "Doğar, büyür, dolunay olur ve küçülür; kutun ve dünya servetinin geçici doğasını anlatan temel alegoridir.",
+      "color": "#a78bfa"
+    }
+  ],
+  "zodiac": [
+    {"id": "burc-01", "order": 1, "name_tr": "Koç", "karahanlica": "Kozı", "season": "İlkbahar", "element": "Ateş (Ot)", "bab": 5, "note": "Baharın başlangıcı; Yusuf Has Hacib'in Bab 4'teki diriliş tasviriyle doğrudan bağlanır."},
+    {"id": "burc-02", "order": 2, "name_tr": "Boğa", "karahanlica": "Ud", "season": "İlkbahar", "element": "Toprak (Toprak)", "bab": 5, "note": "Sabır, üretkenlik ve tarımsal bereket burcu."},
+    {"id": "burc-03", "order": 3, "name_tr": "İkizler", "karahanlica": "Erentir", "season": "İlkbahar", "element": "Hava (Yel)", "bab": 5, "note": "Çift doğa, söz ve haberleşme hareketliliği."},
+    {"id": "burc-04", "order": 4, "name_tr": "Yengeç", "karahanlica": "Kuçık", "season": "Yaz", "element": "Su (Suv)", "bab": 5, "note": "Yaz dönümü ve su unsurunun besleyici dengesi."},
+    {"id": "burc-05", "order": 5, "name_tr": "Aslan", "karahanlica": "Arslan", "season": "Yaz", "element": "Ateş (Ot)", "bab": 5, "note": "Güneşin ve hükümdarlık heybetinin klasik sembolü."},
+    {"id": "burc-06", "order": 6, "name_tr": "Başak", "karahanlica": "Bugday Başı", "season": "Yaz", "element": "Toprak (Toprak)", "bab": 5, "note": "Hasat, ölçü, dikkat ve düzen vurgusu."},
+    {"id": "burc-07", "order": 7, "name_tr": "Terazi", "karahanlica": "Ülgü", "season": "Sonbahar", "element": "Hava (Yel)", "bab": 5, "note": "Köni törü ve eşit tartı metaforuyla doğrudan akrabadır."},
+    {"id": "burc-08", "order": 8, "name_tr": "Akrep", "karahanlica": "Çadan", "season": "Sonbahar", "element": "Su (Suv)", "bab": 5, "note": "Gizli tehlike, sınama ve dikkatli ihtiyat."},
+    {"id": "burc-09", "order": 9, "name_tr": "Yay", "karahanlica": "Ya", "season": "Sonbahar", "element": "Ateş (Ot)", "bab": 5, "note": "Hedef, hareket ve uzak ufuklara yöneliş."},
+    {"id": "burc-10", "order": 10, "name_tr": "Oğlak", "karahanlica": "Oglak", "season": "Kış", "element": "Toprak (Toprak)", "bab": 5, "note": "Kış dönümü, dayanıklılık ve uzun vadeli azim."},
+    {"id": "burc-11", "order": 11, "name_tr": "Kova", "karahanlica": "Könek", "season": "Kış", "element": "Hava (Yel)", "bab": 5, "note": "Akışkan bilgi, toplum düzeni ve yenilenme."},
+    {"id": "burc-12", "order": 12, "name_tr": "Balık", "karahanlica": "Balık", "season": "Kış", "element": "Su (Suv)", "bab": 5, "note": "Kışın kapanışı ve bahar döngüsüne geçiş eşiği."}
+  ],
+  "elements": [
+    {
+      "id": "unsur-01",
+      "name_tr": "Toprak",
+      "karahanlica": "Toprak / Yer",
+      "quality": "Soğuk ve Kuru",
+      "temperament": "Sevdâ (Kara Safra)",
+      "bab": 5,
+      "social_metaphor": "Sabır, sebat, alçak gönüllülük ve köklü nizam; her canlıyı taşır ve besler."
+    },
+    {
+      "id": "unsur-02",
+      "name_tr": "Su",
+      "karahanlica": "Suv",
+      "quality": "Soğuk ve Nemli",
+      "temperament": "Balgam",
+      "bab": 5,
+      "social_metaphor": "Adalet ve bereket; Kün Togdı'nın köni törüsü su gibi akarsa toplum yeşerir."
+    },
+    {
+      "id": "unsur-03",
+      "name_tr": "Ateş",
+      "karahanlica": "Ot",
+      "quality": "Sıcak ve Kuru",
+      "temperament": "Safrâ (Sarı Safra)",
+      "bab": 5,
+      "social_metaphor": "Enerji, cesaret ve aydınlatıcı sıcaklık; kontrolsüz bırakılırsa devleti ve ruhu yakar."
+    },
+    {
+      "id": "unsur-04",
+      "name_tr": "Hava",
+      "karahanlica": "Yel",
+      "quality": "Sıcak ve Nemli",
+      "temperament": "Dem (Kan)",
+      "bab": 5,
+      "social_metaphor": "Hayat nefesi, söz ve değişim; dünyanın ve ömrün rüzgâr gibi akıp geçiciliğini hatırlatır."
+    }
+  ],
+  "social_classes": [
+    {
+      "id": "zumre-01",
+      "order": 1,
+      "name_tr": "Peygamber Soyundan Gelenler (Alevîler)",
+      "karahanlica": "Alevîler",
+      "bab": 57,
+      "role": "Manevi saygınlık ve tarihî emanetin taşıyıcıları.",
+      "governance_advice": "Hürmet göster, gönüllerini hoş tut ve haklarını gözet; fakat devlet işlerinde adaletten asla sapma.",
+      "modern_parallel": "Toplumsal manevi kanaat önderleri ve tarihî miras temsilcileri."
+    },
+    {
+      "id": "zumre-02",
+      "order": 2,
+      "name_tr": "Âlimler ve Bilgeler",
+      "karahanlica": "Bilgeler / Âlimler",
+      "bab": 58,
+      "role": "İlim, hukuk ve hakikati öğreten, halka yol gösteren temel direk.",
+      "governance_advice": "Onlara değer ver, sözlerine kulak as ve geçimlerini güvence altına al; âlimler olmasa halk yolunu kaybeder.",
+      "modern_parallel": "Akademisyenler, araştırmacılar, yargı ve politika düşünürleri."
+    },
+    {
+      "id": "zumre-03",
+      "order": 3,
+      "name_tr": "Tabipler (Hekimler)",
+      "karahanlica": "Otaçılar",
+      "bab": 59,
+      "role": "Beden ve toplum sağlığını koruyan uzmanlar.",
+      "governance_advice": "Onları yakınında tut ve onlara iyi davran; sağlığı olmayan insan için ne mal ne iktidar değer taşır.",
+      "modern_parallel": "Hekimler, halk sağlığı uzmanları ve sağlık sistemi çalışanları."
+    },
+    {
+      "id": "zumre-04",
+      "order": 4,
+      "name_tr": "Efsuncular (Ruhî Tedavi Ustaları)",
+      "karahanlica": "Muazzimler",
+      "bab": 60,
+      "role": "Dönemin ruhsal telkin ve psikolojik teselli pratisyenleri.",
+      "governance_advice": "İhtiyaç duyan halk için onları bütünüyle dışlama, ama bilimsel tababetin (otaçı) önüne de geçirme.",
+      "modern_parallel": "Psikolojik danışmanlar ve geleneksel destek pratikleri (ölçülü sınır içinde)."
+    },
+    {
+      "id": "zumre-05",
+      "order": 5,
+      "name_tr": "Rüya Tabircileri",
+      "karahanlica": "Tüş Yorugçılar",
+      "bab": 61,
+      "role": "Sembolik yorum ve öngörü kültürünün temsilcileri.",
+      "governance_advice": "Hayra yoran ve gönlü ferahlatan hikmetli yorumcuları gözet; korku ve vesvese yayanlardan sakın.",
+      "modern_parallel": "Sembolik yorum, senaryo ve bilinçdışı analiz uzmanları."
+    },
+    {
+      "id": "zumre-06",
+      "order": 6,
+      "name_tr": "Müneccimler (Gökbilimciler)",
+      "karahanlica": "Yulduzçılar",
+      "bab": 62,
+      "role": "Takvim, zaman hesabı, mevsim ve gök olayları gözlemcileri.",
+      "governance_advice": "Hesap ve takvim ilmine saygı göster; ancak bütün kararları kaderciliğe değil akıl ve tedbire dayandır.",
+      "modern_parallel": "Astronomlar, takvim/veri analistleri ve tahminleme uzmanları."
+    },
+    {
+      "id": "zumre-07",
+      "order": 7,
+      "name_tr": "Şairler ve Söz Ustaları",
+      "karahanlica": "Şairler / Söz Çerileri",
+      "bab": 63,
+      "role": "Dil estetiğini, tarihî hafızayı ve kamuoyu itibarını taşıyanlar.",
+      "governance_advice": "Dilleri kılıçtan keskindir; emeğini ödüllendir ve adaletle yönet ki övgüleri hakikate dayansın.",
+      "modern_parallel": "Yazarlar, gazeteciler, iletişimciler ve kültür üreticileri."
+    },
+    {
+      "id": "zumre-08",
+      "order": 8,
+      "name_tr": "Çiftçiler ve Toprak Emekçileri",
+      "karahanlica": "Tarıgçılar",
+      "bab": 64,
+      "role": "Gıda güvenliği ve tarımsal üretimin omurgası.",
+      "governance_advice": "Ellerini ve sofralarını koru; onlarla güler yüzle geçin ve ağır yük/haksız vergi altında ezme.",
+      "modern_parallel": "Tarım sektörü, çiftçiler ve gıda tedarik zinciri üreticileri."
+    },
+    {
+      "id": "zumre-09",
+      "order": 9,
+      "name_tr": "Tüccarlar ve Kervancılar",
+      "karahanlica": "Satıgçılar",
+      "bab": 65,
+      "role": "İpek Yolu ticaretini, mal değişimini ve kültür dolaşımını sağlar.",
+      "governance_advice": "Yolları güvenli ve gümüş parayı temiz tut; dünyayı dolaşan tüccar sayesinde devletin adı ve refahı yayılır.",
+      "modern_parallel": "Girişimciler, ihracatçılar, lojistik ve ticaret ağları."
+    },
+    {
+      "id": "zumre-10",
+      "order": 10,
+      "name_tr": "Hayvan Yetiştiricileri",
+      "karahanlica": "İgdişçiler",
+      "bab": 66,
+      "role": "Binek, ordu atları, gıda, yün ve giyim hammaddesi sağlayıcıları.",
+      "governance_advice": "Onlara adaletle davran; binek ve erzak sürekliliği hem ordu hem şehir ekonomisi için vazgeçilmezdir.",
+      "modern_parallel": "Hayvancılık, kırsal ekonomi ve temel hammadde üreticileri."
+    },
+    {
+      "id": "zumre-11",
+      "order": 11,
+      "name_tr": "Zanaatkârlar ve Yoksullar",
+      "karahanlica": "Uzlar & Çıgaylar",
+      "bab": 67,
+      "role": "Üretim ustaları (uz) ile toplumsal merhamet sınavı (çıgay).",
+      "governance_advice": "Zanaatkârın ücretini geciktirmeden öde; yoksulları aş, giysi ve şefkatle gözeterek toplumsal birliği koru.",
+      "modern_parallel": "Mühendisler, zanaat/sanayi emekçileri ve sosyal koruma politikaları."
+    }
+  ]
+}

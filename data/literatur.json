@@ -1,0 +1,4261 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Küresel Akademik Literatür ve Baskı Veritabanı",
+    "count": 200,
+    "version": "1.0",
+    "fetched_at": "2026-12-23",
+    "sources": [
+      "Crossref API",
+      "Open Library API",
+      "Internet Archive API"
+    ],
+    "raw_relevant_before_dedup": 263,
+    "by_source": {
+      "crossref": 130,
+      "openlibrary": 55,
+      "archive": 15
+    },
+    "by_type": {
+      "journal-article": 118,
+      "book": 56,
+      "texts": 12,
+      "book-chapter": 6,
+      "proceedings-article": 5,
+      "data": 2,
+      "image": 1
+    },
+    "year_min": 1870,
+    "year_max": 2026,
+    "total_citations": 158
+  },
+  "items": [
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig Dizini Üzerine",
+      "authors": [
+        "Semih Tezcan"
+      ],
+      "year": 1981,
+      "type": "journal-article",
+      "venue": "Belleten",
+      "publisher": "Turk Tarih Kurumu",
+      "doi": "10.37879/belleten.1981.23",
+      "url": "https://doi.org/10.37879/belleten.1981.23",
+      "citations": 19,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.37879/belleten.1981.23",
+        "ISSN:0041-4255"
+      ],
+      "id": "lit-001"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig'de Tespit Edilen Bazı Duygu Fiilleri",
+      "authors": [
+        "Serpil SOYDAN",
+        "Aslı ÖZKAN"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "Söylem Filoloji Dergisi",
+      "publisher": "SOYLEM Filoloji Dergisi",
+      "doi": "10.29110/soylemdergi.860502",
+      "url": "https://doi.org/10.29110/soylemdergi.860502",
+      "citations": 8,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29110/soylemdergi.860502",
+        "ISSN:2548-0502"
+      ],
+      "id": "lit-002"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG II KUTADGU BİLİG'İN METİN TÜRÜ VE TARİHSEL DİYALEKTOLOJİ İÇİN DEĞERİ",
+      "authors": [
+        "Sema Barutçu Özönder"
+      ],
+      "year": 2018,
+      "type": "journal-article",
+      "venue": "Çukurova Üniversitesi Türkoloji Araştırmaları Dergisi",
+      "publisher": "Cukurova Universitesi Turkoloji Arast脹rmalar脹 Dergisi",
+      "doi": "10.32321/cutad.490986",
+      "url": "https://doi.org/10.32321/cutad.490986",
+      "citations": 8,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.32321/cutad.490986",
+        "ISSN:2587-1900"
+      ],
+      "id": "lit-003"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Devlet, Toplum ve Yönetim Anlayışı",
+      "authors": [
+        "Abdullah YILMAZ",
+        "Hakan Gökhan GÜNDOĞDU",
+        "Talat KAYALAR"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Dumlupınar Üniversitesi Sosyal Bilimler Dergisi",
+      "publisher": "Dumlupinar University Journal of Social Sciences",
+      "doi": "10.51290/dpusbe.1337992",
+      "url": "https://doi.org/10.51290/dpusbe.1337992",
+      "citations": 7,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.51290/dpusbe.1337992",
+        "ISSN:1302-1842"
+      ],
+      "id": "lit-004"
+    },
+    {
+      "source": "crossref",
+      "title": "Kültürel Dil Bilim Bağlamında Kutadgu Bilig Metaforları",
+      "authors": [
+        "Özge EKER",
+        "Abdullah KÖK"
+      ],
+      "year": 2019,
+      "type": "journal-article",
+      "venue": "Mediterranean Journal of Humanities",
+      "publisher": "Mediterranean Journal of Humanities",
+      "doi": "10.13114/mjh.2019.487",
+      "url": "https://doi.org/10.13114/mjh.2019.487",
+      "citations": 7,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.13114/mjh.2019.487",
+        "ISSN:2146-4812"
+      ],
+      "id": "lit-005"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BILIG IN THE CONTEXT OF VALUES EDUCATION",
+      "authors": [
+        "Tuğba ŞİMŞEK"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "Kesit Akademi",
+      "publisher": "ASOS Yayinevi",
+      "doi": "10.29228/kesit.50965",
+      "url": "https://doi.org/10.29228/kesit.50965",
+      "citations": 6,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29228/kesit.50965",
+        "ISSN:2149-9225"
+      ],
+      "id": "lit-006"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig I Zaman-Mekân-Konuşur: XI. yüzyılda Balasagun'dan Kâşgar'a, Balasagunlu'dan Kâşgarlı'ya",
+      "authors": [
+        "Sema Barutçu Özönder"
+      ],
+      "year": 2017,
+      "type": "journal-article",
+      "venue": "Çukurova Üniversitesi Türkoloji Araştırmaları Dergisi",
+      "publisher": "Cukurova Universitesi Turkoloji Arastırmaları Dergisi",
+      "doi": "10.32321/cutad.358071",
+      "url": "https://doi.org/10.32321/cutad.358071",
+      "citations": 6,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.32321/cutad.358071",
+        "ISSN:2587-1900"
+      ],
+      "id": "lit-007"
+    },
+    {
+      "source": "crossref",
+      "title": "Fârâbî, Hikmet ve Kutadgu Bilig",
+      "authors": [
+        "Mübahat TÜRKER-KÜYEL"
+      ],
+      "year": 1991,
+      "type": "journal-article",
+      "venue": "Erdem",
+      "publisher": "Erdem",
+      "doi": "10.32704/erdem.1991.20.375",
+      "url": "https://doi.org/10.32704/erdem.1991.20.375",
+      "citations": 5,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.32704/erdem.1991.20.375",
+        "ISSN:1010-867X"
+      ],
+      "id": "lit-008"
+    },
+    {
+      "source": "crossref",
+      "title": "Yaşname Geleneği İçinde Kutadgu Bilig ve Kutadgu Bilig’de Yaş Konusu",
+      "authors": [
+        "Mehmet Vefa NALBANT"
+      ],
+      "year": 2017,
+      "type": "journal-article",
+      "venue": "Modern Türklük Araştırmaları Dergisi /Journal of Modern Turkish Studies",
+      "publisher": "Ankara University",
+      "doi": "10.1501/mtad.13.2016.4.56",
+      "url": "https://doi.org/10.1501/mtad.13.2016.4.56",
+      "citations": 4,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.1501/mtad.13.2016.4.56",
+        "ISSN:1304-8015"
+      ],
+      "id": "lit-009"
+    },
+    {
+      "source": "crossref",
+      "title": "Türk Kamu Yönetiminde Etik İlke ve Değerlerin Kutadgu Bilig Üzerinden Okunması",
+      "authors": [
+        "Sefa USTA",
+        "Ali YILDIRIM"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "Uluslararası Yönetim Akademisi Dergisi",
+      "publisher": "Uluslararasi Yonetim Akademisi Dergisi",
+      "doi": "10.33712/mana.1397745",
+      "url": "https://doi.org/10.33712/mana.1397745",
+      "citations": 3,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.33712/mana.1397745",
+        "ISSN:2636-8048"
+      ],
+      "id": "lit-010"
+    },
+    {
+      "source": "crossref",
+      "title": "Yusuf Has Hâcib'in \"Kutadgu Bilig\" Adlı Eserinin Değerler Açısından İncelenmesi",
+      "authors": [
+        "Murat Şahin",
+        "Ekrem Gözoğlu"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "Bayterek Uluslararası Akademik Araştırmalar Dergisi",
+      "publisher": "BAYTEREK Journal of International Academic Research",
+      "doi": "10.48174/buaad.1443383",
+      "url": "https://doi.org/10.48174/buaad.1443383",
+      "citations": 3,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.48174/buaad.1443383",
+        "ISSN:2651-320X"
+      ],
+      "id": "lit-011"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG KAHRAMANLARI ÜZERİNE YENİDEN DÜŞÜNMEK",
+      "authors": [
+        "Muhammet Emin YILDIZLI"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Karadeniz Araştırmaları",
+      "publisher": "Karadeniz Arastirmalari Dergisi",
+      "doi": "10.56694/karadearas.1267675",
+      "url": "https://doi.org/10.56694/karadearas.1267675",
+      "citations": 3,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.56694/karadearas.1267675",
+        "ISSN:2536-5126"
+      ],
+      "id": "lit-012"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’teki Kün-Togdı ve Odgurmış Tipleri Bağlamında Din-Siyaset İlişkisi",
+      "authors": [
+        "Himmet KONUR"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Ege Universitesi Turk Dunyasi Incelemeleri Dergisi",
+      "publisher": "Turk Dunyasi Incelemeleri Dergisi",
+      "doi": "10.32449/egetdid.1174738",
+      "url": "https://doi.org/10.32449/egetdid.1174738",
+      "citations": 3,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.32449/egetdid.1174738",
+        "ISSN:1301-2045"
+      ],
+      "id": "lit-013"
+    },
+    {
+      "source": "crossref",
+      "title": "Etik Yönetim Perspektifinden Kutadgu Bilig Değerlendirmesi",
+      "authors": [
+        "Yaşar UZUN"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Journal of Analytic Divinity",
+      "publisher": "Ozcan Gungor",
+      "doi": "10.46595/jad.778396",
+      "url": "https://doi.org/10.46595/jad.778396",
+      "citations": 3,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.46595/jad.778396",
+        "ISSN:2602-3792"
+      ],
+      "id": "lit-014"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de “iyi olan yukarıda, kötü olan aşağıda metaforu” üzerine",
+      "authors": [
+        "Melike Sultan ÖZEVREN"
+      ],
+      "year": 2019,
+      "type": "journal-article",
+      "venue": "RumeliDE Dil ve Edebiyat Araştırmaları Dergisi",
+      "publisher": "RumeliDE Dil ve Edebiyat Arastirmalari Dergisi",
+      "doi": "10.29000/rumelide.606070",
+      "url": "https://doi.org/10.29000/rumelide.606070",
+      "citations": 3,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29000/rumelide.606070",
+        "ISSN:2148-7782"
+      ],
+      "id": "lit-015"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG DE YER ALAN KALIP SÖZLER ÜZERİNE BİR DEĞERLENDİRME",
+      "authors": [
+        "Necmi AKYALÇIN",
+        "Damla AYDOĞAN"
+      ],
+      "year": 2019,
+      "type": "journal-article",
+      "venue": "HOMEROS",
+      "publisher": "Rating Academy",
+      "doi": "10.33390/homeros.2.014",
+      "url": "https://doi.org/10.33390/homeros.2.014",
+      "citations": 3,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.33390/homeros.2.014",
+        "ISSN:2667-4688"
+      ],
+      "id": "lit-016"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG DE GEÇEN BAZI HESAP TERİMLERİ",
+      "authors": [
+        "Şermin KALAFAT"
+      ],
+      "year": 2018,
+      "type": "journal-article",
+      "venue": "Journal of International Social Research",
+      "publisher": "The Journal of International Social Research",
+      "doi": "10.17719/jisr.2018.2623",
+      "url": "https://doi.org/10.17719/jisr.2018.2623",
+      "citations": 3,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.17719/jisr.2018.2623",
+        "ISSN:1307-9581"
+      ],
+      "id": "lit-017"
+    },
+    {
+      "source": "crossref",
+      "title": "The Problem of Good in Kutadgu Bilig",
+      "authors": [
+        "İsmail Taş"
+      ],
+      "year": 2013,
+      "type": "journal-article",
+      "venue": "Bilig, Journal of Social Sciences in Turkish World",
+      "publisher": "Bilig, Journal of Social Sciences of Turkish World",
+      "doi": "10.12995/bilig.2013.6711",
+      "url": "https://doi.org/10.12995/bilig.2013.6711",
+      "citations": 3,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.12995/bilig.2013.6711",
+        "ISSN:1301-0549"
+      ],
+      "id": "lit-018"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’ de Sosyo - Pedagojik ve Siyasal Söylem",
+      "authors": [
+        "Hüseyin AKYÜZ"
+      ],
+      "year": 2002,
+      "type": "book",
+      "venue": "",
+      "publisher": "Pegem Akademi Yayıncılık",
+      "doi": "10.14527/9786052412152",
+      "url": "https://doi.org/10.14527/9786052412152",
+      "citations": 3,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.14527/9786052412152",
+        "ISBN:9786052412152"
+      ],
+      "id": "lit-019"
+    },
+    {
+      "source": "crossref",
+      "title": "Türkiye Yüzyılı Maarif Modelindeki Yetkin ve Erdemli İnsan Niteliklerinin Kutadgu Bilig Eseriyle Karşılaştırılması",
+      "authors": [
+        "Beyhan Bayrak"
+      ],
+      "year": 2025,
+      "type": "book-chapter",
+      "venue": "Eğitim Bilimlerinde Akademik Araştırmalar",
+      "publisher": "Özgür Yayınları",
+      "doi": "10.58830/ozgur.pub1082.c4282",
+      "url": "https://doi.org/10.58830/ozgur.pub1082.c4282",
+      "citations": 2,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.58830/ozgur.pub1082.c4282",
+        "ISBN:9786258554632"
+      ],
+      "id": "lit-020"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve bilgi okuryazarlığı",
+      "authors": [
+        "Mehtap Özden",
+        "Göknur Günay"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "RumeliDE Dil ve Edebiyat Araştırmaları Dergisi",
+      "publisher": "RumeliDE Dil ve Edebiyat Arastirmalari Dergisi",
+      "doi": "10.29000/rumelide.1455120",
+      "url": "https://doi.org/10.29000/rumelide.1455120",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29000/rumelide.1455120",
+        "ISSN:2148-7782"
+      ],
+      "id": "lit-021"
+    },
+    {
+      "source": "crossref",
+      "title": "Kelile ve Dimne’den Kutadgu Bilig’e Siyasetnamelerde Etik Değerler",
+      "authors": [
+        "Şirvan KALSIN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "publisher": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "doi": "10.51531/korkutataturkiyat.1255954",
+      "url": "https://doi.org/10.51531/korkutataturkiyat.1255954",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.51531/korkutataturkiyat.1255954",
+        "ISSN:2687-5675"
+      ],
+      "id": "lit-022"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Alıntı Sözcükler ve Bu Sözcüklerin Türkçeleştirilme Yolları",
+      "authors": [
+        "Aybüke Betül DOĞAN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "publisher": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "doi": "10.51531/korkutataturkiyat.1359408",
+      "url": "https://doi.org/10.51531/korkutataturkiyat.1359408",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.51531/korkutataturkiyat.1359408",
+        "ISSN:2687-5675"
+      ],
+      "id": "lit-023"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Doğru Beslenmenin Önemi ve İnsan Sağlığına Etkileri",
+      "authors": [
+        "Sümeyra ALAN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Avrasya Uluslararası Araştırmalar Dergisi",
+      "publisher": "Avrasya Uluslararas脹 Arast脹rmalar Dergisi",
+      "doi": "10.33692/avrasyad.1175910",
+      "url": "https://doi.org/10.33692/avrasyad.1175910",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.33692/avrasyad.1175910",
+        "ISSN:2147-2610"
+      ],
+      "id": "lit-024"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Odgurmış’a Söylenen Ağıt",
+      "authors": [
+        "Ceyda ADIYAMAN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "publisher": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "doi": "10.51531/korkutataturkiyat.1330046",
+      "url": "https://doi.org/10.51531/korkutataturkiyat.1330046",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.51531/korkutataturkiyat.1330046",
+        "ISSN:2687-5675"
+      ],
+      "id": "lit-025"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve Atabetü’l-Hakayık’ta Cömertlik - Cimrilik Kavramları Üzerine Bir Değerlendirme",
+      "authors": [
+        "Nalan ŞENATA"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Söylem Filoloji Dergisi",
+      "publisher": "SOYLEM Filoloji Dergisi",
+      "doi": "10.29110/soylemdergi.1080632",
+      "url": "https://doi.org/10.29110/soylemdergi.1080632",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29110/soylemdergi.1080632",
+        "ISSN:2548-0502"
+      ],
+      "id": "lit-026"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de hatırat unsurları",
+      "authors": [
+        "Ceyda ADIYAMAN"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "RumeliDE Dil ve Edebiyat Araştırmaları Dergisi",
+      "publisher": "RumeliDE Dil ve Edebiyat Arastirmalari Dergisi",
+      "doi": "10.29000/rumelide.1073862",
+      "url": "https://doi.org/10.29000/rumelide.1073862",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29000/rumelide.1073862",
+        "ISSN:2148-7782"
+      ],
+      "id": "lit-027"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG’DE PEYGAMBERLİK",
+      "authors": [
+        "Nail KARAGÖZ",
+        "Ayturgan AVAZBEK KIZI"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Çukurova Üniversitesi İlahiyat Fakültesi Dergisi (ÇÜİFD)",
+      "publisher": "Cukurova Universitesi Ilahiyat Fakultesi Dergisi",
+      "doi": "10.30627/cuilah.1175683",
+      "url": "https://doi.org/10.30627/cuilah.1175683",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.30627/cuilah.1175683",
+        "ISSN:2564-6427"
+      ],
+      "id": "lit-028"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig'de Bilgi ile İlgili Kavramsal Metaforlar",
+      "authors": [
+        "Resul ÖZAVŞAR"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "Söylem Filoloji Dergisi",
+      "publisher": "SOYLEM Filoloji Dergisi",
+      "doi": "10.29110/soylemdergi.944160",
+      "url": "https://doi.org/10.29110/soylemdergi.944160",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29110/soylemdergi.944160",
+        "ISSN:2548-0502"
+      ],
+      "id": "lit-029"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG ESERİNDE YENİDEN DOĞUŞ ARKETİPİ",
+      "authors": [
+        "Ebru Şenocak",
+        "Fevziye Alsaç"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "Fırat Üniversitesi Sosyal Bilimler Dergisi",
+      "publisher": "Firat Universitesi",
+      "doi": "10.18069/firatsbed.812598",
+      "url": "https://doi.org/10.18069/firatsbed.812598",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.18069/firatsbed.812598",
+        "ISSN:1300-9702"
+      ],
+      "id": "lit-030"
+    },
+    {
+      "source": "crossref",
+      "title": "“BİTİSE KALIR SÖZ”: SÖZ VE YAZI İLİŞKİSİ AÇISINDAN KUTADGU BİLİG",
+      "authors": [
+        "Gülten KÜÇÜKBASMACI"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "Motif Akademi Halk Bilimi Dergisi",
+      "publisher": "Motif Akademi",
+      "doi": "10.12981/mahder.827741",
+      "url": "https://doi.org/10.12981/mahder.827741",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.12981/mahder.827741",
+        "ISSN:1308-4445"
+      ],
+      "id": "lit-031"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG DE FEN BİLİMLERİ",
+      "authors": [
+        "Ümit HUNUTLU"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Osmanli Mirasi Arastirmalari Dergisi",
+      "publisher": "Osmanli Mirasi Arastirmalari Dergisi",
+      "doi": "10.17822/omad.2020.160",
+      "url": "https://doi.org/10.17822/omad.2020.160",
+      "citations": 2,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.17822/omad.2020.160",
+        "ISSN:2148-5704"
+      ],
+      "id": "lit-032"
+    },
+    {
+      "source": "crossref",
+      "title": "Motives of Turkic Folklore in “Kutadgu Bilig”",
+      "authors": [
+        "Tashkent State University of Oriental Studies.",
+        "Boqijon To'xliyev"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Golden scripts",
+      "publisher": "Alisher Navo'i Tashkent State University of Uzbek Language and Literature",
+      "doi": "10.52773/tsuull.gold.2020.3/nwgb3719",
+      "url": "https://doi.org/10.52773/tsuull.gold.2020.3/nwgb3719",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.52773/tsuull.gold.2020.3/nwgb3719",
+        "ISSN:2181-9238"
+      ],
+      "id": "lit-033"
+    },
+    {
+      "source": "crossref",
+      "title": "“Kutadgu Bilig” ve “Prens” Eserleri Bağlamında Yusuf Has Hacib İle Machiavelli’nin Siyasetname Anlayışının İncelenmesi",
+      "authors": [
+        "Ömer Faruk KARAMAN"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "MANAS Sosyal Araştırmalar Dergisi",
+      "publisher": "MANAS Sosyal Arastirmalar Dergisi",
+      "doi": "10.33206/mjss.729953",
+      "url": "https://doi.org/10.33206/mjss.729953",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.33206/mjss.729953",
+        "ISSN:1694-7215"
+      ],
+      "id": "lit-034"
+    },
+    {
+      "source": "crossref",
+      "title": "DOĞU VE BATI KÜLTÜRLERİNDE SİYASETNAME GELENEĞİ: YUSUF HAS HACİB'İN KUTADGU BİLİG VE MACHİAVELLİ'NİN II PRİNCİPE ÖRNEĞİ",
+      "authors": [
+        "Mehmet ÜNAL"
+      ],
+      "year": 2018,
+      "type": "journal-article",
+      "venue": "Journal Of History School",
+      "publisher": "ASOS Yayinevi",
+      "doi": "10.14225/joh1229",
+      "url": "https://doi.org/10.14225/joh1229",
+      "citations": 2,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.14225/joh1229",
+        "ISSN:1308-5298"
+      ],
+      "id": "lit-035"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG DE KADIN",
+      "authors": [
+        "Zekiye Gizem DEBRELİ"
+      ],
+      "year": 2016,
+      "type": "journal-article",
+      "venue": "Studies of the Ottomon Domain",
+      "publisher": "ASOS Yayinevi",
+      "doi": "10.19039/sotod.20161122523",
+      "url": "https://doi.org/10.19039/sotod.20161122523",
+      "citations": 2,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.19039/sotod.20161122523",
+        "ISSN:2147-5210"
+      ],
+      "id": "lit-036"
+    },
+    {
+      "source": "crossref",
+      "title": "Der Dichter des in uigurisch–türkischem Dialect geschriebenen Kudatku bilik (1069—70 p. Chr.) ein Schüler des Avicenna.",
+      "authors": [
+        "Otto Alberts"
+      ],
+      "year": 1901,
+      "type": "journal-article",
+      "venue": "Archiv für Geschichte der Philosophie",
+      "publisher": "Walter de Gruyter GmbH",
+      "doi": "10.1515/agph.1901.14.3.319",
+      "url": "https://doi.org/10.1515/agph.1901.14.3.319",
+      "citations": 2,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.1515/agph.1901.14.3.319",
+        "ISSN:0003-9101"
+      ],
+      "id": "lit-037"
+    },
+    {
+      "source": "crossref",
+      "title": "Türk Edebiyatında Patronajın İlk İzleri: Kutadgu Bilig",
+      "authors": [
+        "Kubilay Fener"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Selçuk Üniversitesi Edebiyat Fakültesi Dergisi",
+      "publisher": "Selcuk Universitesi Edebiyat Fakultesi Dergisi",
+      "doi": "10.21497/sefad.1829909",
+      "url": "https://doi.org/10.21497/sefad.1829909",
+      "citations": 1,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.21497/sefad.1829909",
+        "ISSN:2458-908X"
+      ],
+      "id": "lit-038"
+    },
+    {
+      "source": "crossref",
+      "title": "Dede Korkut Ve Kutadgu Bilig Eserleri Üzerinden Yemeğin Farklı Toplumsal Örgütlenme Biçimlerinde Anlamı",
+      "authors": [
+        "Makbule UYSAL"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "Milli Folklor",
+      "publisher": "Milli Folklor",
+      "doi": "10.58242/millifolklor.1236579",
+      "url": "https://doi.org/10.58242/millifolklor.1236579",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.58242/millifolklor.1236579",
+        "ISSN:1300-3984"
+      ],
+      "id": "lit-039"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Acelecilik ve Sabır Kavramları",
+      "authors": [
+        "Sümeyra ALAN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Akademik Dil ve Edebiyat Dergisi",
+      "publisher": "Akademik Dil ve Edebiyat Dergisi",
+      "doi": "10.34083/akaded.1384471",
+      "url": "https://doi.org/10.34083/akaded.1384471",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.34083/akaded.1384471",
+        "ISSN:2618-6349"
+      ],
+      "id": "lit-040"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Bir Geçiş Ritüeli Olarak Ölüm Alkışları",
+      "authors": [
+        "Özge EKER KAVALÇALAN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Akademik Dil ve Edebiyat Dergisi",
+      "publisher": "Akademik Dil ve Edebiyat Dergisi",
+      "doi": "10.34083/akaded.1376829",
+      "url": "https://doi.org/10.34083/akaded.1376829",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.34083/akaded.1376829",
+        "ISSN:2618-6349"
+      ],
+      "id": "lit-041"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG VE NİZAMÜLMÜLK SİYASETNAMESİ’NDE DAİRE-İ ADLİYE DÜŞÜNCESİ",
+      "authors": [
+        "Hüseyin ŞEYHANLIOĞLU"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Adıyaman Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
+      "publisher": "Adiyaman University",
+      "doi": "10.14520/adyusbd.1339058",
+      "url": "https://doi.org/10.14520/adyusbd.1339058",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.14520/adyusbd.1339058",
+        "ISSN:1308-9196"
+      ],
+      "id": "lit-042"
+    },
+    {
+      "source": "crossref",
+      "title": "Lexemas Representing relationship in “Kutadgu bilig”",
+      "authors": [
+        "Mushtariy Xolmuradova",
+        "Tashkent State University of Uzbek Language and Literature named after Alisher Navoi."
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Golden Scripts",
+      "publisher": "Alisher Navo'i Tashkent State University of Uzbek Language and Literature",
+      "doi": "10.52773/tsuull.gold.2023.3/oewb3669",
+      "url": "https://doi.org/10.52773/tsuull.gold.2023.3/oewb3669",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.52773/tsuull.gold.2023.3/oewb3669",
+        "ISSN:2181-9238"
+      ],
+      "id": "lit-043"
+    },
+    {
+      "source": "crossref",
+      "title": "YUSUF HAS HACİB VE EDİP AHMET YÜKNEKİ’NİN AHLAK ANLAYIŞLARINDA RASYONALİST TEMELLER",
+      "authors": [
+        "Erdoğan Serdar ÇALIK"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "International Journal Of Turkish Literature Culture Education",
+      "publisher": "Uluslararası Türkçe Edebiyat Kültür Eğitim (TEKE) Dergisi",
+      "doi": "10.7884/teke.1334089",
+      "url": "https://doi.org/10.7884/teke.1334089",
+      "citations": 1,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.7884/teke.1334089",
+        "ISSN:2147-0146"
+      ],
+      "id": "lit-044"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve Tarih",
+      "authors": [
+        "Ergin Ayan"
+      ],
+      "year": 2022,
+      "type": "proceedings-article",
+      "venue": "Uluslararası Prof. Dr. Halil İnalcık Tarih ve Tarihçilik Sempozyumu Bildiriler I. Cilt",
+      "publisher": "Türk Tarih Kurumu Yayınları",
+      "doi": "10.37879/9789751749987.2022.21",
+      "url": "https://doi.org/10.37879/9789751749987.2022.21",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.37879/9789751749987.2022.21"
+      ],
+      "id": "lit-045"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG’DEKİ ÖNERMELER ÜZERİNE KLASİK MANTIK AÇISINDAN BİR İNCELEME",
+      "authors": [
+        "Fikret OSMAN"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Bingöl Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
+      "publisher": "Bingol Universitesi",
+      "doi": "10.29029/busbed.886779",
+      "url": "https://doi.org/10.29029/busbed.886779",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29029/busbed.886779",
+        "ISSN:1309-6672"
+      ],
+      "id": "lit-046"
+    },
+    {
+      "source": "crossref",
+      "title": "TÜRK KÜLTÜRÜNDE DÜŞMAN İMGESİ BAĞLAMINDA KUTADGU BİLİG ÜZERİNE BİR İNCELEME",
+      "authors": [
+        "Fatih BALCI"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Motif Akademi Halk Bilimi Dergisi",
+      "publisher": "Motif Akademi",
+      "doi": "10.12981/mahder.753308",
+      "url": "https://doi.org/10.12981/mahder.753308",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.12981/mahder.753308",
+        "ISSN:1308-4445"
+      ],
+      "id": "lit-047"
+    },
+    {
+      "source": "crossref",
+      "title": "Çorum İli, Dodurga İlçesi Ağzında Geçen Bazı Kelimeler ve Bu Kelimelerin Dîvān-ü Lügāti’t Türk, Kutadgu Bilig ve Azerbaycan Türkçesindeki Varlığı Üzerine",
+      "authors": [
+        "Sevinç AHUNDOVA",
+        "Mustafa TÖREMİŞ"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Anemon Muş Alparslan Üniversitesi Sosyal Bilimler Dergisi",
+      "publisher": "Anemon Mus Alparslan Universitesi Sosyal Bilimler Dergisi",
+      "doi": "10.18506/anemon.803187",
+      "url": "https://doi.org/10.18506/anemon.803187",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.18506/anemon.803187",
+        "ISSN:2149-4622"
+      ],
+      "id": "lit-048"
+    },
+    {
+      "source": "crossref",
+      "title": "'Kutadgu Bilig' ve Düşünsel-Yazınsal Aydınlanma",
+      "authors": [
+        "Onur Bilge Kula"
+      ],
+      "year": 2019,
+      "type": "journal-article",
+      "venue": "Uluslararasi Kibris Universitesi Fen-Edebiyat Fakultesi",
+      "publisher": "Cyprus International University",
+      "doi": "10.22559/folklor.1080",
+      "url": "https://doi.org/10.22559/folklor.1080",
+      "citations": 1,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.22559/folklor.1080",
+        "ISSN:1300-7491"
+      ],
+      "id": "lit-049"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG ESERİNDEKİ GÖRGÜ KURALLARININ KIRGIZ ATASÖZLERİNDE GÖRÜNÜMÜ",
+      "authors": [
+        "Çolpon SIDIKOVA"
+      ],
+      "year": 2019,
+      "type": "journal-article",
+      "venue": "Çukurova Üniversitesi Türkoloji Araştırmaları Dergisi",
+      "publisher": "Cukurova Universitesi Turkoloji Arast脹rmalar脹 Dergisi",
+      "doi": "10.32321/cutad.620724",
+      "url": "https://doi.org/10.32321/cutad.620724",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.32321/cutad.620724",
+        "ISSN:2587-1900"
+      ],
+      "id": "lit-050"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG NEŞRİNDEKİ BİRKAÇ KELİME HAKKINDA (Ayıŋla- ve Tak)",
+      "authors": [
+        "Erdem UÇAR"
+      ],
+      "year": 2018,
+      "type": "journal-article",
+      "venue": "Uluslararası Türk Lehçe Araştırmaları Dergisi (TÜRKLAD)",
+      "publisher": "Uluslararasi Turk Lehce Arastirmalari Dergisi",
+      "doi": "10.30563/turklad.417634",
+      "url": "https://doi.org/10.30563/turklad.417634",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.30563/turklad.417634",
+        "ISSN:2587-1293"
+      ],
+      "id": "lit-051"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve Mârifetnâme de Kadın Algısı",
+      "authors": [
+        "Fatma ALBAYRAK"
+      ],
+      "year": 2015,
+      "type": "journal-article",
+      "venue": "Journal of International Social Research",
+      "publisher": "The Journal of International Social Research",
+      "doi": "10.17719/jisr.20153710581",
+      "url": "https://doi.org/10.17719/jisr.20153710581",
+      "citations": 1,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.17719/jisr.20153710581",
+        "ISSN:1307-9581"
+      ],
+      "id": "lit-052"
+    },
+    {
+      "source": "crossref",
+      "title": "On the Postposition of sanı in Kutadgu Bilg",
+      "authors": [
+        "Vahit Türk",
+        "Uluhan Özalan"
+      ],
+      "year": 2014,
+      "type": "journal-article",
+      "venue": "bilig, Journal of Social Sciences of the turkish World",
+      "publisher": "Bilig, Journal of Social Sciences of Turkish World",
+      "doi": "10.12995/bilig.2014.7112",
+      "url": "https://doi.org/10.12995/bilig.2014.7112",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.12995/bilig.2014.7112",
+        "ISSN:1301-0549"
+      ],
+      "id": "lit-053"
+    },
+    {
+      "source": "crossref",
+      "title": "Kültürel Din Psikolojisi Açısından Geçiş Dönemi Rüyaları: Kutadgu Bilig Örneği",
+      "authors": [
+        "Özer Çetin"
+      ],
+      "year": 2013,
+      "type": "journal-article",
+      "venue": "Sosyal Bilimler Dergisi",
+      "publisher": "Usak University Journal of Social Sciences",
+      "doi": "10.12780/uusbd213",
+      "url": "https://doi.org/10.12780/uusbd213",
+      "citations": 1,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.12780/uusbd213",
+        "ISSN:1308-738X"
+      ],
+      "id": "lit-054"
+    },
+    {
+      "source": "crossref",
+      "title": "On Kutadgu Bilig",
+      "authors": [
+        "Zeki KAYMAZ"
+      ],
+      "year": 2009,
+      "type": "journal-article",
+      "venue": "Journal of Turkish Studies",
+      "publisher": "International Balkan University",
+      "doi": "10.7827/turkishstudies.735",
+      "url": "https://doi.org/10.7827/turkishstudies.735",
+      "citations": 1,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.7827/turkishstudies.735",
+        "ISSN:1308-2140"
+      ],
+      "id": "lit-055"
+    },
+    {
+      "source": "crossref",
+      "title": "<i>Wisdom of Royal Glory (Kutadgu Bilig): A Turko-Islamic Mirror for Princes</i>. Yusuf Khass Hajib , Robert Dankoff",
+      "authors": [
+        "Talât Tekin"
+      ],
+      "year": 1989,
+      "type": "journal-article",
+      "venue": "Journal of Near Eastern Studies",
+      "publisher": "University of Chicago Press",
+      "doi": "10.1086/373364",
+      "url": "https://doi.org/10.1086/373364",
+      "citations": 1,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.1086/373364",
+        "ISSN:0022-2968"
+      ],
+      "id": "lit-056"
+    },
+    {
+      "source": "crossref",
+      "title": "The Religious Terminology of Qutadghu-bilig (The Blissful Sapience: A Turkish versified allegory dated in h. 462/1070)",
+      "authors": [
+        "E. Esin"
+      ],
+      "year": 1981,
+      "type": "book-chapter",
+      "venue": "Sprache und Erkenntnis im Mittelalter, 2. Halbbd",
+      "publisher": "DE GRUYTER",
+      "doi": "10.1515/9783110837711.831",
+      "url": "https://doi.org/10.1515/9783110837711.831",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.1515/9783110837711.831",
+        "ISBN:9783110081626"
+      ],
+      "id": "lit-057"
+    },
+    {
+      "source": "crossref",
+      "title": "YUSUF KHASS HAJIB AND THE KUTADGU BILIG",
+      "authors": [
+        "ROBERT DEVEREUX"
+      ],
+      "year": 1961,
+      "type": "journal-article",
+      "venue": "The Muslim World",
+      "publisher": "Wiley",
+      "doi": "10.1111/j.1478-1913.1961.tb02277.x",
+      "url": "https://doi.org/10.1111/j.1478-1913.1961.tb02277.x",
+      "citations": 1,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.1111/j.1478-1913.1961.tb02277.x",
+        "ISSN:0027-4909"
+      ],
+      "id": "lit-058"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig. I. Metin",
+      "authors": [
+        "C. Brockelmann",
+        "Resid Rahmeti Arat"
+      ],
+      "year": 1949,
+      "type": "journal-article",
+      "venue": "Oriens",
+      "publisher": "JSTOR",
+      "doi": "10.2307/1579413",
+      "url": "https://doi.org/10.2307/1579413",
+      "citations": 1,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.2307/1579413",
+        "ISSN:0078-6527"
+      ],
+      "id": "lit-059"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Yusuf Has Hacib Kutadgu Bilig",
+      "authors": [
+        "Yusuf Has Hacib"
+      ],
+      "year": 2004,
+      "type": "book",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26277535W",
+      "citations": 0,
+      "downloads": 5339,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26277535W",
+        "IA:yusuf-has-hacib-kutadgu-bilig"
+      ],
+      "id": "lit-060"
+    },
+    {
+      "source": "archive",
+      "title": "Uigurische Sprachmonumente und das Kudatku Bilik. Uigurischer Text mit Transscription und Übersetzung nebst einem uigurisch-deutschen Wörterbuche und lithografirten Facsimile aus dem Originaltexte des Kudatku Bilik",
+      "authors": [
+        "Vámbéry, Ármin, 1832-1913",
+        "Yusuf, khass hajib, 11th century"
+      ],
+      "year": 1870,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/uigurischesprach00vmuoft",
+      "citations": 0,
+      "downloads": 5135,
+      "language": "ger",
+      "identifiers": [
+        "IA:uigurischesprach00vmuoft"
+      ],
+      "id": "lit-061"
+    },
+    {
+      "source": "archive",
+      "title": "YUSUF HAS HACİ P KUTADGU Bİ Lİ G",
+      "authors": [],
+      "year": 2016,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/YUSUFHASHACIPKUTADGUBILIG",
+      "citations": 0,
+      "downloads": 3494,
+      "language": "tur",
+      "identifiers": [
+        "IA:YUSUFHASHACIPKUTADGUBILIG"
+      ],
+      "id": "lit-062"
+    },
+    {
+      "source": "archive",
+      "title": "Uigurische Sprachmonumente und das Kudatku Bilik: Uigurischer Text mit Transscription und U ...",
+      "authors": [
+        "Ármin Vámbéry, Yūsuf , khāṣṣ-hājib Yūsuf"
+      ],
+      "year": 1870,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/uigurischesprac00ysgoog",
+      "citations": 0,
+      "downloads": 2639,
+      "language": "german",
+      "identifiers": [
+        "IA:uigurischesprac00ysgoog"
+      ],
+      "id": "lit-063"
+    },
+    {
+      "source": "archive",
+      "title": "Uigurische Sprachmonumente und das Kudatku Bilik: Uigurischer Text mit ...",
+      "authors": [
+        "Yūsuf, Ármin Vámbéry , Khass Hadjib Yusuf"
+      ],
+      "year": 1870,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/uigurischesprac00yusugoog",
+      "citations": 0,
+      "downloads": 2388,
+      "language": "german",
+      "identifiers": [
+        "IA:uigurischesprac00yusugoog"
+      ],
+      "id": "lit-064"
+    },
+    {
+      "source": "archive",
+      "title": "Uigurische Sprachmonumente und das Kudatku Bilik Uigur. Text mit Transscription u. Übers. Nebst e. Uigur.dt. Wörterbuche u. Lithograf. Facs. Aus d. Originaltexte d. Kudatku Bilik",
+      "authors": [
+        "Ármin Vámbéry"
+      ],
+      "year": 1870,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/bub_gb_bOZCAAAAcAAJ",
+      "citations": 0,
+      "downloads": 1991,
+      "language": "german",
+      "identifiers": [
+        "IA:bub_gb_bOZCAAAAcAAJ"
+      ],
+      "id": "lit-065"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig",
+      "authors": [
+        "Yusuf Has Hacip"
+      ],
+      "year": 2008,
+      "type": "book",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26202104W",
+      "citations": 0,
+      "downloads": 1669,
+      "edition_count": 3,
+      "language": "tur, chg",
+      "identifiers": [
+        "OL:OL26202104W",
+        "OL:OL3732661W",
+        "OL:OL42507873W",
+        "OL:OL18403862W",
+        "OL:OL26401323W",
+        "OL:OL26262716W"
+      ],
+      "id": "lit-066"
+    },
+    {
+      "source": "archive",
+      "title": "Kutadgu Bilig I Metin Reşid Rahmeti Arat",
+      "authors": [
+        "eski e-kitap"
+      ],
+      "year": null,
+      "type": "data",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/KutadguBiligIMetinResidRahmetiArat",
+      "citations": 0,
+      "downloads": 1472,
+      "language": "tur",
+      "identifiers": [
+        "IA:KutadguBiligIMetinResidRahmetiArat"
+      ],
+      "id": "lit-067"
+    },
+    {
+      "source": "archive",
+      "title": "Kutadgu Bilig Fergana Nüshası",
+      "authors": [],
+      "year": null,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/kutadgu-bilig-fergana-nushasi",
+      "citations": 0,
+      "downloads": 458,
+      "language": "tur",
+      "identifiers": [
+        "IA:kutadgu-bilig-fergana-nushasi"
+      ],
+      "id": "lit-068"
+    },
+    {
+      "source": "archive",
+      "title": "Kutadgu Bilig De Yet Ve Hadisler[# 377850] 403144",
+      "authors": [],
+      "year": null,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/KutadguBiligDeYetVeHadisler377850403144",
+      "citations": 0,
+      "downloads": 202,
+      "language": "english",
+      "identifiers": [
+        "IA:KutadguBiligDeYetVeHadisler377850403144"
+      ],
+      "id": "lit-069"
+    },
+    {
+      "source": "archive",
+      "title": "Yusuf Has Hacib Kutadgu Bilig 2. Kısım ( Tercüme)",
+      "authors": [],
+      "year": null,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/yusuf-has-hacib-kutadgu-bilig-2.-kisim-tercume",
+      "citations": 0,
+      "downloads": 198,
+      "language": "",
+      "identifiers": [
+        "IA:yusuf-has-hacib-kutadgu-bilig-2.-kisim-tercume"
+      ],
+      "id": "lit-070"
+    },
+    {
+      "source": "archive",
+      "title": "2024.12.24 c IMG taihl Dilimizin Zenginlikleri - Kutadgu Bilig Panosu",
+      "authors": [
+        "Tasabad05-Selbendli"
+      ],
+      "year": 2024,
+      "type": "image",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/2024.12.24-c-img-taihl-dilimizin-zenginlikleri-kutadgu-bilig-panosu",
+      "citations": 0,
+      "downloads": 149,
+      "language": "turkish",
+      "identifiers": [
+        "IA:2024.12.24-c-img-taihl-dilimizin-zenginlikleri-kutadgu-bilig-panosu"
+      ],
+      "id": "lit-071"
+    },
+    {
+      "source": "archive",
+      "title": "Wisdom of Royal Glory (Kutadgu Bilig): A Turko-Islamic Mirror for Princes",
+      "authors": [
+        "Yūsuf Khāṣṣ Ḥājib"
+      ],
+      "year": 1983,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/wisdom-of-royal-glory-kutadgu-bilig-a-turko-islamic-mirror-for-princes",
+      "citations": 0,
+      "downloads": 147,
+      "language": "",
+      "identifiers": [
+        "IA:wisdom-of-royal-glory-kutadgu-bilig-a-turko-islamic-mirror-for-princes"
+      ],
+      "id": "lit-072"
+    },
+    {
+      "source": "crossref",
+      "title": "Teaching pupils the features of rhythm in “Kutadgu Bilig”",
+      "authors": [
+        "Abdurahmonova Barno Muhammadjonovna"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "International Journal on Integrated Education",
+      "publisher": "Research Parks Publishing",
+      "doi": "10.31149/ijie.v3i7.512",
+      "url": "https://doi.org/10.31149/ijie.v3i7.512",
+      "citations": 0,
+      "downloads": 115,
+      "language": "eng",
+      "identifiers": [
+        "DOI:10.31149/ijie.v3i7.512",
+        "ISSN:2620-3502",
+        "IA:httpsjournals.researchparks.orgindex.phpijiearticleview512"
+      ],
+      "id": "lit-073"
+    },
+    {
+      "source": "archive",
+      "title": "Kutadgu Bilig'e Göre Türk Savaş Sanatı - Erkan Göksu",
+      "authors": [],
+      "year": null,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/turk-savas-sanati",
+      "citations": 0,
+      "downloads": 70,
+      "language": "tur",
+      "identifiers": [
+        "IA:turk-savas-sanati"
+      ],
+      "id": "lit-074"
+    },
+    {
+      "source": "archive",
+      "title": "Yusuf Has Hacib Kutadgu Bilig 0000",
+      "authors": [],
+      "year": null,
+      "type": "data",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/yusuf-has-hacib-kutadgu-bilig-0000",
+      "citations": 0,
+      "downloads": 37,
+      "language": "",
+      "identifiers": [
+        "IA:yusuf-has-hacib-kutadgu-bilig-0000"
+      ],
+      "id": "lit-075"
+    },
+    {
+      "source": "archive",
+      "title": "Ersin Teres - Kutadgu Bilig'ten Seçmeler",
+      "authors": [],
+      "year": null,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/ersin-teres-kutadgu-biligten-secmeler",
+      "citations": 0,
+      "downloads": 35,
+      "language": "",
+      "identifiers": [
+        "IA:ersin-teres-kutadgu-biligten-secmeler"
+      ],
+      "id": "lit-076"
+    },
+    {
+      "source": "archive",
+      "title": "\" \" / A STUDY OF PHRASES IN \"KUTADGU BILIG\"",
+      "authors": [
+        "Abdullayeva Vazira Quronovna"
+      ],
+      "year": 2026,
+      "type": "texts",
+      "venue": "Internet Archive",
+      "publisher": "Internet Archive",
+      "doi": "",
+      "url": "https://archive.org/details/article-31-A_STUDY_OF_PHRASES_IN-KUTADGU_BILIG",
+      "citations": 0,
+      "downloads": 21,
+      "language": "rus",
+      "identifiers": [
+        "IA:article-31-A_STUDY_OF_PHRASES_IN-KUTADGU_BILIG"
+      ],
+      "id": "lit-077"
+    },
+    {
+      "source": "crossref",
+      "title": "ANALYSIS OF PHYTONYMIC COMPONENT ANALOGIES IN THE WORK “KUTADGU BILIG",
+      "authors": [
+        "Dilobar Odilova"
+      ],
+      "year": 2026,
+      "type": "proceedings-article",
+      "venue": "THE IMPACT OF ZAHIR AD-DIN MUHAMMAD BABUR'S LEGACY ON THE ADVANCEMENT OF EASTERN STATEHOOD AND CULTURE",
+      "publisher": "TSUULL",
+      "doi": "10.52773/tsuull.conf.2026./jffb1073",
+      "url": "https://doi.org/10.52773/tsuull.conf.2026./jffb1073",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.52773/tsuull.conf.2026./jffb1073"
+      ],
+      "id": "lit-078"
+    },
+    {
+      "source": "crossref",
+      "title": "CİCERO VE YUSUF HAS HACİB’İN DEVLET ANLAYIŞLARINA KARŞILAŞTIRMALI BİR BAKIŞ",
+      "authors": [
+        "Kubilay Fener"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Hacettepe Üniversitesi Türkiyat Araştırmaları Dergisi (HÜTAD)",
+      "publisher": "Hacettepe University",
+      "doi": "10.20427/turkiyat.1620210",
+      "url": "https://doi.org/10.20427/turkiyat.1620210",
+      "citations": 0,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.20427/turkiyat.1620210",
+        "ISSN:1305-5992"
+      ],
+      "id": "lit-079"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig de Sessizlik: Ontolojik Bir Yapı, İktidarsal Bir Araç ve Anlamın Sessiz Kurulumu",
+      "authors": [
+        "Sümeyra ALAN"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Türk Dili Araştırmaları Yıllığı- Belleten",
+      "publisher": "Turk Dili Arastırmalari Yillıgi - Belleten",
+      "doi": "10.32925/tday.2026.142",
+      "url": "https://doi.org/10.32925/tday.2026.142",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.32925/tday.2026.142",
+        "ISSN:0564-5050"
+      ],
+      "id": "lit-080"
+    },
+    {
+      "source": "crossref",
+      "title": "PREGLED ANALITIČKIH FORMI GLAGOLA U DJELU KUTADGU BİLİG",
+      "authors": [
+        "Edina Solak",
+        "Mirza Bašić"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "SPOZNAJA",
+      "publisher": "Filozofski fakultet Univerziteta u Zenici",
+      "doi": "10.65368/spoznaja202601080",
+      "url": "https://doi.org/10.65368/spoznaja202601080",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.65368/spoznaja202601080",
+        "ISSN:3029-3766"
+      ],
+      "id": "lit-081"
+    },
+    {
+      "source": "crossref",
+      "title": "Qutadghu bilig as a political-philosophical treatise",
+      "authors": [
+        "Akobir Meliboyev"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Central Asian Journal of Academic Research",
+      "publisher": "&quot;Innovative Academy RSC&quot; LLC",
+      "doi": "10.70413/cajar-v04-i03-s48511",
+      "url": "https://doi.org/10.70413/cajar-v04-i03-s48511",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.70413/cajar-v04-i03-s48511",
+        "ISSN:3030-3397"
+      ],
+      "id": "lit-082"
+    },
+    {
+      "source": "crossref",
+      "title": "Türk Düşüncesinin Epistemolojik Kökleri: Yusuf Has Hâcib ve İmam Mâtürîdî Üzerine Bir İnceleme",
+      "authors": [
+        "Mehmet Akıncı",
+        "Gökçe Nur Şafak"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Dumlupınar Üniversitesi Sosyal Bilimler Dergisi",
+      "publisher": "Dumlupinar University Journal of Social Sciences",
+      "doi": "10.51290/dpusbe.1941867",
+      "url": "https://doi.org/10.51290/dpusbe.1941867",
+      "citations": 0,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.51290/dpusbe.1941867",
+        "ISSN:1302-1842"
+      ],
+      "id": "lit-083"
+    },
+    {
+      "source": "crossref",
+      "title": "Yusuf Has Hacib’in Ahlak Felsefesi",
+      "authors": [
+        "Habip Türker"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Beytulhikme An International Journal of Philosophy",
+      "publisher": "ASOS Yayinevi",
+      "doi": "10.29228/beytulhikme.89013",
+      "url": "https://doi.org/10.29228/beytulhikme.89013",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29228/beytulhikme.89013",
+        "ISSN:1303-8303"
+      ],
+      "id": "lit-084"
+    },
+    {
+      "source": "crossref",
+      "title": "YUSUF XOS HOJIBNING «QUTADG‘U BILIG» VA VLADIMIR MONOMAXNING «NASIHATNOMA» ASARLARIDA ADOLAT VA INSON QADR-QIMMATI KONSEPTLARI",
+      "authors": [
+        "Dilorom Eshkuvatova"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar",
+      "publisher": "Publish Science LLC",
+      "doi": "10.67227/mrvc6v98",
+      "url": "https://doi.org/10.67227/mrvc6v98",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.67227/mrvc6v98",
+        "ISSN:3060-5059"
+      ],
+      "id": "lit-085"
+    },
+    {
+      "source": "crossref",
+      "title": "YUSUF XOS HOJIBNING “QUTADG‘U BILIG” ASARIDA ADOLAT, DAVLAT VA INSON KAMOLOTI KONSEPSIYASI",
+      "authors": [
+        "Davron Xo‘jayev"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "Ijtimoiy-gumanitar sohada ilmiy-innovatsion tadqiqotlar",
+      "publisher": "Publish Science LLC",
+      "doi": "10.67227/jkb04850",
+      "url": "https://doi.org/10.67227/jkb04850",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.67227/jkb04850",
+        "ISSN:3060-5059"
+      ],
+      "id": "lit-086"
+    },
+    {
+      "source": "crossref",
+      "title": "«QUTADG‘U BILIG» DIDAKTIK ASARINI 5E MODELI ASOSIDA O‘QITISHNING METODIK IMKONIYATLARI",
+      "authors": [
+        "Zarnigor Abdiraupova"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "YANGI DAVR ILM-FANI: INSON UCHUN INNOVATSION G‘OYA VA YECHIMLAR",
+      "publisher": "LLC Scienceproblems Team",
+      "doi": "10.47390/ydif-y2026v2i14/n14",
+      "url": "https://doi.org/10.47390/ydif-y2026v2i14/n14",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.47390/ydif-y2026v2i14/n14",
+        "ISSN:3093-8791"
+      ],
+      "id": "lit-087"
+    },
+    {
+      "source": "crossref",
+      "title": "“QUTADGʻU BILIG” VA “HIBATUL-HAQOYIQ” ASARLARI MISOLIDA “BILIG” KONSEPSIYASI",
+      "authors": [
+        "Laylo Jasurbek qizi Olimova"
+      ],
+      "year": 2026,
+      "type": "journal-article",
+      "venue": "KOMPARATIVISTIKA",
+      "publisher": "Uzbekistan State World Languages University",
+      "doi": "10.64964/comp.2026.0348",
+      "url": "https://doi.org/10.64964/comp.2026.0348",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.64964/comp.2026.0348",
+        "ISSN:3060-4559"
+      ],
+      "id": "lit-088"
+    },
+    {
+      "source": "crossref",
+      "title": "A CATEGORIZED AND STATISTICAL EXAMINATION OF RELIGIOUS TERMINOLOGY IN KUTADGU BILIG.",
+      "authors": [
+        "Namangan State University PhD student",
+        "Gulnoza Ismailova"
+      ],
+      "year": 2025,
+      "type": "proceedings-article",
+      "venue": "SPIRITUAL INTEGRATION OF TURKISH PEOPLES: LANGUAGE, LITERATURE, CULTURE",
+      "publisher": "TSUULL",
+      "doi": "10.52773/tsuull.conf.2025/ydxc4569",
+      "url": "https://doi.org/10.52773/tsuull.conf.2025/ydxc4569",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.52773/tsuull.conf.2025/ydxc4569"
+      ],
+      "id": "lit-089"
+    },
+    {
+      "source": "crossref",
+      "title": "Atebetü’l-hakāyık’ta Dil Erdemini Kutadgu Bilig ve Dîvânü lugāti’t-Türk Işığında Anlamak",
+      "authors": [
+        "Hatice Coşkun"
+      ],
+      "year": 2025,
+      "type": "journal-article",
+      "venue": "Mevzu – Sosyal Bilimler Dergisi",
+      "publisher": "Mevzu Sosyal Bilimler Dergisi",
+      "doi": "10.56720/mevzu.1580766",
+      "url": "https://doi.org/10.56720/mevzu.1580766",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.56720/mevzu.1580766",
+        "ISSN:2667-8772"
+      ],
+      "id": "lit-090"
+    },
+    {
+      "source": "crossref",
+      "title": "Examination of Kutadgu Bilig in Terms of Values",
+      "authors": [
+        "Emel Uçar",
+        "Emine Karasu Avcı"
+      ],
+      "year": 2025,
+      "type": "journal-article",
+      "venue": "Değerler Eğitimi Dergisi",
+      "publisher": "Degerler Egitimi Dergisi",
+      "doi": "10.34234/ded.1644877",
+      "url": "https://doi.org/10.34234/ded.1644877",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.34234/ded.1644877",
+        "ISSN:1303-880X"
+      ],
+      "id": "lit-091"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ile Antik Yunan Klasiklerinin İlişkisi: Platon ve Devlet",
+      "authors": [
+        "Muhammed Mustafa Bakır"
+      ],
+      "year": 2025,
+      "type": "journal-article",
+      "venue": "Türkiyat Mecmuası / Journal of Turkology",
+      "publisher": "Istanbul University",
+      "doi": "10.26650/iuturkiyat.1564935",
+      "url": "https://doi.org/10.26650/iuturkiyat.1564935",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.26650/iuturkiyat.1564935",
+        "ISSN:2651-3188"
+      ],
+      "id": "lit-092"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG VE DÎVÂN-I HAKÎKÎ’NİN NASİHAT YÖNÜNDEN KARŞILAŞTIRILMASI",
+      "authors": [
+        "Timuçin Aykanat"
+      ],
+      "year": 2025,
+      "type": "journal-article",
+      "venue": "Littera Turca Journal of Turkish Language and Literature",
+      "publisher": "Littera Turca Journal of Turkish Language and Literature",
+      "doi": "10.20322/littera.1622707",
+      "url": "https://doi.org/10.20322/littera.1622707",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.20322/littera.1622707",
+        "ISSN:2149-892X"
+      ],
+      "id": "lit-093"
+    },
+    {
+      "source": "crossref",
+      "title": "On the Arabic Vocabulary Used in Kutadgu Bilig",
+      "authors": [
+        "Halilibrahim ERTÜRK",
+        "Serdar ÖZDEMİR"
+      ],
+      "year": 2025,
+      "type": "journal-article",
+      "venue": "Turkish Studies - Language and Literature",
+      "publisher": "İntaç Eğitim Danışmanlık Organizasyon Araştırma İnşaat Sanayi ve Ticaret Limited Şirketi",
+      "doi": "10.7827/turkishstudies.88363",
+      "url": "https://doi.org/10.7827/turkishstudies.88363",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.7827/turkishstudies.88363",
+        "ISSN:2667-5641"
+      ],
+      "id": "lit-094"
+    },
+    {
+      "source": "crossref",
+      "title": "On The Concept Of Evil İn Kutadgu Bilig",
+      "authors": [
+        "Asu ERSOY"
+      ],
+      "year": 2025,
+      "type": "journal-article",
+      "venue": "Turkish Studies - Language and Literature",
+      "publisher": "İntaç Eğitim Danışmanlık Organizasyon Araştırma İnşaat Sanayi ve Ticaret Limited Şirketi",
+      "doi": "10.7827/turkishstudies.88703",
+      "url": "https://doi.org/10.7827/turkishstudies.88703",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.7827/turkishstudies.88703",
+        "ISSN:2667-5641"
+      ],
+      "id": "lit-095"
+    },
+    {
+      "source": "crossref",
+      "title": "THE PLACE OF KUTADGU BILIG IN TURKISH-ISLAMIC",
+      "authors": [
+        "THOUGHT AND ITS PHILOSOPHICAL VALUE",
+        "Hasan Hüseyin BİRCAN"
+      ],
+      "year": 2025,
+      "type": "journal-article",
+      "venue": "Alfraganus University Conference Proceedings",
+      "publisher": "Alfraganus University",
+      "doi": "10.63294/afucon/vol5iss1/343",
+      "url": "https://doi.org/10.63294/afucon/vol5iss1/343",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.63294/afucon/vol5iss1/343"
+      ],
+      "id": "lit-096"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig Rehberliğinde Türk Yönetim Tarihinde Duygular ve Duyguların Yönetimi",
+      "authors": [
+        "Emine Şener"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "İnsan ve Toplum Bilimleri Araştırmaları Dergisi",
+      "publisher": "Journal of the Human and Social Sciences Researchers",
+      "doi": "10.15869/itobiad.1519626",
+      "url": "https://doi.org/10.15869/itobiad.1519626",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.15869/itobiad.1519626",
+        "ISSN:2147-1185"
+      ],
+      "id": "lit-097"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve Divanu Lugati’t-Türk’te Geçen Astronomik Unsurlardaki İsim Karışıklığı ve Çözüm Teklifi",
+      "authors": [
+        "Hasan Ali Güneş"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "Dil Araştırmaları",
+      "publisher": "Avrasya Yazarlar Birligi",
+      "doi": "10.54316/dilarastirmalari.1463617",
+      "url": "https://doi.org/10.54316/dilarastirmalari.1463617",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.54316/dilarastirmalari.1463617",
+        "ISSN:1307-7821"
+      ],
+      "id": "lit-098"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve İndeksi Üzerine Düzeltme Teklifleri",
+      "authors": [
+        "Sadettin Özçelik"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "Turk Dunyasi Dergisi",
+      "publisher": "Turk Dunyasi Dergisi",
+      "doi": "10.24155/tdk.2024.235",
+      "url": "https://doi.org/10.24155/tdk.2024.235",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.24155/tdk.2024.235",
+        "ISSN:1301-0077"
+      ],
+      "id": "lit-099"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG’İN EĞİTSEL DEĞERİNE YÖNELİK ÇALIŞMALAR ÜZERİNE BİR İNCELEME",
+      "authors": [
+        "Kürşad Çağrı BOZKIRLI",
+        "Lütfi AVCİ",
+        "Bahattin ŞİMŞEK"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "International Journal Of Turkish Literature Culture Education",
+      "publisher": "Uluslararası Türkçe Edebiyat Kültür Eğitim (TEKE) Dergisi",
+      "doi": "10.7884/teke.1419470",
+      "url": "https://doi.org/10.7884/teke.1419470",
+      "citations": 0,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.7884/teke.1419470",
+        "ISSN:2147-0146"
+      ],
+      "id": "lit-100"
+    },
+    {
+      "source": "crossref",
+      "title": "Search for Aesthetics and Meaning in Yusuf Has Hacib’s Kutadgu Bilig",
+      "authors": [
+        "Mardin Artuklu University, Faculty of Letters, Translation and Interpreting Department, Mardin, Türkiye",
+        "Kalelioglu Murat"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "EPISTÉMÈ",
+      "publisher": "Center for Applied Cultural Sciences",
+      "doi": "10.38119/cacs.2024.31.2",
+      "url": "https://doi.org/10.38119/cacs.2024.31.2",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.38119/cacs.2024.31.2",
+        "ISSN:1976-9660"
+      ],
+      "id": "lit-101"
+    },
+    {
+      "source": "crossref",
+      "title": "The national idea in the works of turkic writers (Yusuf Balasaguni, Abai Qunanbaiuly, Aleksey Kulakovsky)",
+      "authors": [
+        "V. G. Semenova",
+        "N. S. Mainagasheva"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "Vestnik of North-Eastern Federal University",
+      "publisher": "North-Eastern Federal University",
+      "doi": "10.25587/2222-5404-2023-20-4-117-127",
+      "url": "https://doi.org/10.25587/2222-5404-2023-20-4-117-127",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.25587/2222-5404-2023-20-4-117-127",
+        "ISSN:2587-5620"
+      ],
+      "id": "lit-102"
+    },
+    {
+      "source": "crossref",
+      "title": "TÜRK SİYASAL DÜŞÜNCESİNİN TEMEL KAVRAMLARI: YUSUF HAS HACİB’İN DÜNYA KAVRAMINI İCADI",
+      "authors": [
+        "Fatih Kocaoğlu"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "SDE Akademi Dergisi",
+      "publisher": "Stratejik Dusunce Enstitusu",
+      "doi": "10.58375/sde.1488504",
+      "url": "https://doi.org/10.58375/sde.1488504",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.58375/sde.1488504",
+        "ISSN:2757-7767"
+      ],
+      "id": "lit-103"
+    },
+    {
+      "source": "crossref",
+      "title": "WORDS WITH TİME MEANING IN KUTADGU BILIG",
+      "authors": [
+        "Büşra ÇELEN"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "The Journal of Social Sciences",
+      "publisher": "ASOS Yayinevi",
+      "doi": "10.29228/sobider.74729",
+      "url": "https://doi.org/10.29228/sobider.74729",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29228/sobider.74729",
+        "ISSN:2149-0821"
+      ],
+      "id": "lit-104"
+    },
+    {
+      "source": "crossref",
+      "title": "“QUTADG‘U BILIG” DOSTONIDAGI RAMZIY OBRAZLAR",
+      "authors": [
+        "Matyoqubova Zilola Halilullayevnaayevna"
+      ],
+      "year": 2024,
+      "type": "journal-article",
+      "venue": "Alfraganus University Conference Proceedings",
+      "publisher": "Alfraganus University",
+      "doi": "10.63294/afucon/vol12iss1/666",
+      "url": "https://doi.org/10.63294/afucon/vol12iss1/666",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.63294/afucon/vol12iss1/666"
+      ],
+      "id": "lit-105"
+    },
+    {
+      "source": "crossref",
+      "title": "EDİM BİLİMİ BAKIŞ AÇISIYLA KUTADGU BİLİG",
+      "authors": [
+        "Hanife YAMAN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Gazi Türkiyat",
+      "publisher": "Ankara Hacı Bayram Veli Üniversitesi - Türkiyat Uygulama ve Araştırma Merkezi",
+      "doi": "10.34189/gtd.32.015",
+      "url": "https://doi.org/10.34189/gtd.32.015",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.34189/gtd.32.015",
+        "ISSN:1307-914X"
+      ],
+      "id": "lit-106"
+    },
+    {
+      "source": "crossref",
+      "title": "GREEK INFLUENCE ON \"KUTADGU BILIG\" BY YUSUF KHOS KHAJIB",
+      "authors": [
+        "Uzbekistan State World Languages University Tashkent, Uzbekistan",
+        "Shoira Mahamadovna Isaeva"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "The American Journal of Social Science and Education Innovations",
+      "publisher": "The USA Journals",
+      "doi": "10.37547/tajssei/volume05issue11-11",
+      "url": "https://doi.org/10.37547/tajssei/volume05issue11-11",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.37547/tajssei/volume05issue11-11",
+        "ISSN:2689-100X"
+      ],
+      "id": "lit-107"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig de Geçen adaş- Fiili Üzerine",
+      "authors": [
+        "Hanife Gezer"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Kün Edebiyat ve Kültür Arastirmalari Dergisi",
+      "publisher": "Cappadocia University",
+      "doi": "10.54281/kundergisi.27",
+      "url": "https://doi.org/10.54281/kundergisi.27",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.54281/kundergisi.27",
+        "ISSN:2791-8831"
+      ],
+      "id": "lit-108"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig V: Kutadgu Bilig Nüshaları, İlk ve Sonraki Sahipleri",
+      "authors": [
+        "F. Sema Barutcu ÖZÖNDER"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Modern Türklük Araştırmaları Dergisi/Journal of Modern Turkish Studies",
+      "publisher": "Ankara University",
+      "doi": "10.1501/mtad.19.2022.4.21",
+      "url": "https://doi.org/10.1501/mtad.19.2022.4.21",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.1501/mtad.19.2022.4.21",
+        "ISSN:1304-8015"
+      ],
+      "id": "lit-109"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve İndeksi Üzerine Türkiye’de Yapılmış Düzeltme Teklifleri (1981-2019)",
+      "authors": [
+        "Hamdiye DEMETLER"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Interdisciplinary Language Studies",
+      "publisher": "Uluslararasi Disiplinler Arasi Dil Arastirmalari Dergisi",
+      "doi": "10.48147/dada.1328806",
+      "url": "https://doi.org/10.48147/dada.1328806",
+      "citations": 0,
+      "downloads": 0,
+      "language": "tr",
+      "identifiers": [
+        "DOI:10.48147/dada.1328806",
+        "ISSN:2757-6108"
+      ],
+      "id": "lit-110"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig'te Rüya Çeşitleri ve Yorumu",
+      "authors": [
+        "Zehra KURTULGAN"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Avrasya Uluslararası Araştırmalar Dergisi",
+      "publisher": "Avrasya Uluslararas脹 Arast脹rmalar Dergisi",
+      "doi": "10.33692/avrasyad.1063037",
+      "url": "https://doi.org/10.33692/avrasyad.1063037",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.33692/avrasyad.1063037",
+        "ISSN:2147-2610"
+      ],
+      "id": "lit-111"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’deki Bağlaçların Tespiti ve Tasnifi",
+      "authors": [
+        "Rebiyanmu MAIMAITI"
+      ],
+      "year": 2023,
+      "type": "journal-article",
+      "venue": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "publisher": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "doi": "10.51531/korkutataturkiyat.1357415",
+      "url": "https://doi.org/10.51531/korkutataturkiyat.1357415",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.51531/korkutataturkiyat.1357415",
+        "ISSN:2687-5675"
+      ],
+      "id": "lit-112"
+    },
+    {
+      "source": "crossref",
+      "title": "ELEMENTS OF SUFISM IN THE WORK OF ZHUSUP BALASAGYN \"KUTADGU BILIG\"",
+      "authors": [
+        "Oskonbai Kozubaev"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Вестник Международного Университета Кыргызстана",
+      "publisher": "International University of Kyrgyzstan",
+      "doi": "10.53473/16946324_2022_4_299",
+      "url": "https://doi.org/10.53473/16946324_2022_4_299",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.53473/16946324_2022_4_299",
+        "ISSN:1694-6324"
+      ],
+      "id": "lit-113"
+    },
+    {
+      "source": "crossref",
+      "title": "Exploring the Core Word “Hair” in <i>Qutadğu Bilig</i> by Yusuf Khass Hajib",
+      "authors": [
+        "Sufeinuer Saifuding",
+        "Yidayati Yanitake",
+        "Aibibula Tuersun"
+      ],
+      "year": 2022,
+      "type": "proceedings-article",
+      "venue": "Advances in Social Science, Education and Humanities Research",
+      "publisher": "Atlantis Press",
+      "doi": "10.2991/assehr.k.220306.037",
+      "url": "https://doi.org/10.2991/assehr.k.220306.037",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.2991/assehr.k.220306.037",
+        "ISSN:2352-5398"
+      ],
+      "id": "lit-114"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig IV: Kutadgu Bilig Sonraki Ellerin Sansürüne Uğradı mı?",
+      "authors": [
+        "F. Sema Barutcu ÖZÖNDER"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Modern Türklük Araştırmaları Dergisi/Journal of Modern Turkish Studies",
+      "publisher": "Ankara University",
+      "doi": "10.1501/mtad.19.2022.3.14",
+      "url": "https://doi.org/10.1501/mtad.19.2022.3.14",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.1501/mtad.19.2022.3.14",
+        "ISSN:1304-8015"
+      ],
+      "id": "lit-115"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Tanıklanan Tek Heceli Fiillerin Yeni Uygur Türkçesindeki Görümü",
+      "authors": [
+        "Muhsin UYGUN"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "publisher": "Korkut Ata Türkiyat Araştırmaları Dergisi",
+      "doi": "10.51531/korkutataturkiyat.1196722",
+      "url": "https://doi.org/10.51531/korkutataturkiyat.1196722",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.51531/korkutataturkiyat.1196722",
+        "ISSN:2687-5675"
+      ],
+      "id": "lit-116"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG DE BARIŞ, SAVAŞ VE DÜŞMAN ALGISI",
+      "authors": [
+        "Şeyma Sarı"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Turk Kulturu lncelemeleri Dergisi",
+      "publisher": "Turk Kulturu lncelemeleri Dergisi",
+      "doi": "10.24058/tki.2022.445",
+      "url": "https://doi.org/10.24058/tki.2022.445",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.24058/tki.2022.445",
+        "ISSN:1302-4787"
+      ],
+      "id": "lit-117"
+    },
+    {
+      "source": "crossref",
+      "title": "Study on the “Bird” as a Core Word in Yusuf Khass Hajib’s <i>Qutadğu Bilig</i>",
+      "authors": [
+        "Aibibula Tuersun",
+        "Sufeinuer Saifuding",
+        "Riziwanguli Kahaer"
+      ],
+      "year": 2022,
+      "type": "proceedings-article",
+      "venue": "Advances in Social Science, Education and Humanities Research",
+      "publisher": "Atlantis Press",
+      "doi": "10.2991/assehr.k.220306.013",
+      "url": "https://doi.org/10.2991/assehr.k.220306.013",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.2991/assehr.k.220306.013",
+        "ISSN:2352-5398"
+      ],
+      "id": "lit-118"
+    },
+    {
+      "source": "crossref",
+      "title": "Türk Yönetim Anlayışında Din’in Liderlik Tarzları Üzerindeki Yansımaları: Kutadgu Bilig ve Kanun-i Şehinşahî Eserlerinin Karşılaştırılması",
+      "authors": [
+        "Samed ARI"
+      ],
+      "year": 2022,
+      "type": "journal-article",
+      "venue": "Uluslararası Yönetim Akademisi Dergisi",
+      "publisher": "Uluslararasi Yonetim Akademisi Dergisi",
+      "doi": "10.33712/mana.1157044",
+      "url": "https://doi.org/10.33712/mana.1157044",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.33712/mana.1157044",
+        "ISSN:2636-8048"
+      ],
+      "id": "lit-119"
+    },
+    {
+      "source": "crossref",
+      "title": "Interpretation of opinions on social and political terms in qutadghu BILIG",
+      "authors": [
+        "Ostonov Utkir Yangiboevich"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "ACADEMICIA: An International Multidisciplinary Research Journal",
+      "publisher": "Diva Enterprises Private Limited",
+      "doi": "10.5958/2249-7137.2021.02317.x",
+      "url": "https://doi.org/10.5958/2249-7137.2021.02317.x",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.5958/2249-7137.2021.02317.x",
+        "ISSN:2249-7137"
+      ],
+      "id": "lit-120"
+    },
+    {
+      "source": "crossref",
+      "title": "Interpretation of terms used to divide words into certain groups in the study of vocabulary as a system in the work of qutadghu bilig",
+      "authors": [
+        "Ostonov Utkir Yangiboevich",
+        "Imomov Navruz Pattakulovich"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "ACADEMICIA: An International Multidisciplinary Research Journal",
+      "publisher": "Diva Enterprises Private Limited",
+      "doi": "10.5958/2249-7137.2021.02318.1",
+      "url": "https://doi.org/10.5958/2249-7137.2021.02318.1",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.5958/2249-7137.2021.02318.1",
+        "ISSN:2249-7137"
+      ],
+      "id": "lit-121"
+    },
+    {
+      "source": "crossref",
+      "title": "ISSUES OF EXISTENCE AND EPISTEMOLOGY IN YUSUF KHOS HAJIB’S WORK KUTADGU BILIG",
+      "authors": [
+        "Oybek Abdusalomov"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "EPRA International Journal of Multidisciplinary Research (IJMR)",
+      "publisher": "EPRA JOURNALS",
+      "doi": "10.36713/epra8681",
+      "url": "https://doi.org/10.36713/epra8681",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.36713/epra8681",
+        "ISSN:2455-3662"
+      ],
+      "id": "lit-122"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kognitivnolingvistička analiza somatskih frazema u djelu Kutadgu Bilig",
+      "authors": [
+        "Edina Solak"
+      ],
+      "year": 2021,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32066359W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "bos",
+      "identifiers": [
+        "OL:OL32066359W"
+      ],
+      "id": "lit-123"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig ve Atebetü'l-Hakâyık'ta Arapça ve Farsça Kelimelerin Telaffuzu",
+      "authors": [
+        "DİLEK HERKMEN"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "Karadeniz Arastirmalari Merkezi",
+      "publisher": "Karadeniz Arastirmalari Merkezi",
+      "doi": "10.12787/karam1731",
+      "url": "https://doi.org/10.12787/karam1731",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.12787/karam1731",
+        "ISSN:1304-6918"
+      ],
+      "id": "lit-124"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG, NEHCÜ'L-FERÂDİS VE KISASÜ",
+      "authors": [
+        "Selim Önler"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "International Language, Literature and Folklore Researchers Journal",
+      "publisher": "International Language, Literature and Folklore Researches Journal",
+      "doi": "10.12992/turuk1062",
+      "url": "https://doi.org/10.12992/turuk1062",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.12992/turuk1062",
+        "ISSN:2147-8872"
+      ],
+      "id": "lit-125"
+    },
+    {
+      "source": "crossref",
+      "title": "Talmeh (sign) in the EPIC \"Kutadgu bilig\"",
+      "authors": [
+        "Barno Abdurahmonova"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "ACADEMICIA: An International Multidisciplinary Research Journal",
+      "publisher": "Diva Enterprises Private Limited",
+      "doi": "10.5958/2249-7137.2021.01911.x",
+      "url": "https://doi.org/10.5958/2249-7137.2021.01911.x",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.5958/2249-7137.2021.01911.x",
+        "ISSN:2249-7137"
+      ],
+      "id": "lit-126"
+    },
+    {
+      "source": "crossref",
+      "title": "The cultural aspect of the text of the work \"Kutadgu Bilig\"",
+      "authors": [
+        "Isaeva Shoira Maxamadovna"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "ACADEMICIA: An International Multidisciplinary Research Journal",
+      "publisher": "Diva Enterprises Private Limited",
+      "doi": "10.5958/2249-7137.2021.01824.3",
+      "url": "https://doi.org/10.5958/2249-7137.2021.01824.3",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.5958/2249-7137.2021.01824.3",
+        "ISSN:2249-7137"
+      ],
+      "id": "lit-127"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Türklerin entelektüel mirası Kutadgu Bilig. Devlet",
+      "authors": [
+        "Abdullah Kök"
+      ],
+      "year": 2021,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32135585W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL32135585W"
+      ],
+      "id": "lit-128"
+    },
+    {
+      "source": "crossref",
+      "title": "YUSUF HAS HACİB'İN KAMU MALİYESİ DİSİPLİNİNE DAİR GÖRÜŞLERİNİN MALİ SOSYOLOJİ AÇISINDAN İNCELENMESİ",
+      "authors": [
+        "Mutlu YORULDU"
+      ],
+      "year": 2021,
+      "type": "journal-article",
+      "venue": "Adıyaman Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
+      "publisher": "Adiyaman University",
+      "doi": "10.14520/adyusbd.874800",
+      "url": "https://doi.org/10.14520/adyusbd.874800",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.14520/adyusbd.874800",
+        "ISSN:1308-9196"
+      ],
+      "id": "lit-129"
+    },
+    {
+      "source": "crossref",
+      "title": "About the first great monument of Turkish-Islamic literature «Kutadgu bilig»",
+      "authors": [
+        "Nizami Gəncəvi adına Milli Azərbaycan Ədəbiyyatı Muzeyi",
+        "Goyarchin Abid Mustafayeva"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "SCIENTIFIC WORK",
+      "publisher": "Azerbaijan Science Center",
+      "doi": "10.36719/2663-4619/56/47-50",
+      "url": "https://doi.org/10.36719/2663-4619/56/47-50",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.36719/2663-4619/56/47-50",
+        "ISSN:2663-4619"
+      ],
+      "id": "lit-130"
+    },
+    {
+      "source": "crossref",
+      "title": "Bioetik Bakımından Kutadgu Bilig",
+      "authors": [
+        "Nuraniye Hidayet EKREM"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Modern Türklük Araştırmaları Dergisi/Journal of Modern Turkish Studies",
+      "publisher": "Ankara University",
+      "doi": "10.1501/mtad.17.2020.2.17",
+      "url": "https://doi.org/10.1501/mtad.17.2020.2.17",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.1501/mtad.17.2020.2.17",
+        "ISSN:1304-8015"
+      ],
+      "id": "lit-131"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Dogu Toplum ve Devlet Düsüncesi Bakimindan Kutadgu-Bilig",
+      "authors": [
+        "Mahmut Aslan"
+      ],
+      "year": 2020,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26161133W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26161133W"
+      ],
+      "id": "lit-132"
+    },
+    {
+      "source": "crossref",
+      "title": "Education of Thinking as a Path to Virtue and Happiness in Qutadghu Bilig",
+      "authors": [
+        "Vefa Taşdelen"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Journal of History Culture and Art Research",
+      "publisher": "Karabuk University (Han Yazilim Journals)",
+      "doi": "10.7596/taksad.v9i2.2014",
+      "url": "https://doi.org/10.7596/taksad.v9i2.2014",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.7596/taksad.v9i2.2014",
+        "ISSN:2147-0626"
+      ],
+      "id": "lit-133"
+    },
+    {
+      "source": "crossref",
+      "title": "Expressions of Love in Kutadgu Bilig",
+      "authors": [
+        "Melek ÇUBUKCU"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Çukurova Araştırmaları Dergisi",
+      "publisher": "ASOS Yayinevi",
+      "doi": "10.29228/cukar.47602",
+      "url": "https://doi.org/10.29228/cukar.47602",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.29228/cukar.47602",
+        "ISSN:2458-7559"
+      ],
+      "id": "lit-134"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig'in söz varlığının düz ve ters dizim sözlüğü",
+      "authors": [
+        "Ebubekir Eraslan"
+      ],
+      "year": 2020,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32082686W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL32082686W"
+      ],
+      "id": "lit-135"
+    },
+    {
+      "source": "crossref",
+      "title": "Kutadgu Bilig’de Geçen ve Komul Ağzı’nda Korunmuş Olan Bazı Fiiller Üzerine",
+      "authors": [
+        "Mihrigül HELİL"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "International Journal of Old Uyghur Studies",
+      "publisher": "International Journal of Old Uyghur Studies",
+      "doi": "10.46614/ijous.750025",
+      "url": "https://doi.org/10.46614/ijous.750025",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.46614/ijous.750025",
+        "ISSN:2687-4954"
+      ],
+      "id": "lit-136"
+    },
+    {
+      "source": "crossref",
+      "title": "KUTADGU BİLİG'DE KANAL METAFOR İPEK GÖNDER- DİKEN İŞLE-",
+      "authors": [
+        "Özge EKER"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Uluslararası Türk Lehçe Araştırmaları Dergisi (TÜRKLAD)",
+      "publisher": "Uluslararasi Turk Lehce Arastirmalari Dergisi",
+      "doi": "10.30563/turklad.740058",
+      "url": "https://doi.org/10.30563/turklad.740058",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.30563/turklad.740058",
+        "ISSN:2587-1293"
+      ],
+      "id": "lit-137"
+    },
+    {
+      "source": "crossref",
+      "title": "Religios and Philosophical Aspect of Kutadgu Bilig (Wisdom of Royal Glory) Poem by Yusuf Balasaguni",
+      "authors": [
+        "Osh State University",
+        "Kalberdiev Abdilaziz Rakhmanberdievich"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Islamovedenie",
+      "publisher": "Dagestan State University",
+      "doi": "10.21779/2077-8155-2020-11-2-102-108",
+      "url": "https://doi.org/10.21779/2077-8155-2020-11-2-102-108",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.21779/2077-8155-2020-11-2-102-108",
+        "ISSN:2077-8155"
+      ],
+      "id": "lit-138"
+    },
+    {
+      "source": "crossref",
+      "title": "SIMILES IN THE TRANSLATIONS OF KUTADGU BILIG",
+      "authors": [
+        "Tashkent State Institute of Oriental Studies of the Republic of Uzbekistan",
+        "Jasurbek Ibragimov",
+        "Dono Solijonova",
+        "Chust School number 19 of the Republic of Uzbekistan"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "INTERNATIONAL JOURNAL OF WORD ART",
+      "publisher": "Tadqiqot",
+      "doi": "10.26739/2181-9297-2020-2-31",
+      "url": "https://doi.org/10.26739/2181-9297-2020-2-31",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.26739/2181-9297-2020-2-31",
+        "ISSN:2181-9297"
+      ],
+      "id": "lit-139"
+    },
+    {
+      "source": "crossref",
+      "title": "The functions of the phraseology used in the work of yusuf khas hajib \"kutadgu bilig\"",
+      "authors": [
+        "Ametova Aydin Komiljanovna"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "ACADEMICIA: An International Multidisciplinary Research Journal",
+      "publisher": "Diva Enterprises Private Limited",
+      "doi": "10.5958/2249-7137.2020.00211.6",
+      "url": "https://doi.org/10.5958/2249-7137.2020.00211.6",
+      "citations": 0,
+      "downloads": 0,
+      "language": "en",
+      "identifiers": [
+        "DOI:10.5958/2249-7137.2020.00211.6",
+        "ISSN:2249-7137"
+      ],
+      "id": "lit-140"
+    },
+    {
+      "source": "crossref",
+      "title": "THE PROBLEM OF DEISM AND THE ESSENCE OF HUMAN IN THE POEM “KUTADGU BILIG” (GRANT KNOWLEDGE) OF YUSUF BALASAGUNI",
+      "authors": [
+        "К.А. Исаков",
+        "С.С. Бойтоева",
+        "В.А. Турдуев"
+      ],
+      "year": 2020,
+      "type": "journal-article",
+      "venue": "Вопросы гуманитарных наук",
+      "publisher": "Publishing House &quot;Sputnik +&quot;, Ltd",
+      "doi": "10.25633/vgn.2020.03.03",
+      "url": "https://doi.org/10.25633/vgn.2020.03.03",
+      "citations": 0,
+      "downloads": 0,
+      "language": "ru",
+      "identifiers": [
+        "DOI:10.25633/vgn.2020.03.03",
+        "ISSN:1684-2618"
+      ],
+      "id": "lit-141"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kayip Inci Kozalak; Kutadgu Bilig der ki",
+      "authors": [
+        "Osman Azman"
+      ],
+      "year": 2019,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26361924W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26361924W"
+      ],
+      "id": "lit-142"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig üzerine felsefi araştırmalar",
+      "authors": [
+        "Ayhan Bıçak"
+      ],
+      "year": 2019,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32277145W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL32277145W"
+      ],
+      "id": "lit-143"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig'e Göre Türk Hükümdarlık Sanatı",
+      "authors": [
+        "Erkan Göksu"
+      ],
+      "year": 2019,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26261799W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26261799W"
+      ],
+      "id": "lit-144"
+    },
+    {
+      "source": "crossref",
+      "title": "Orta Asya'nın Kadim Medeniyet Kandili: Kutadgu Bilig",
+      "authors": [
+        "Şefaettin SEVERCAN"
+      ],
+      "year": 2019,
+      "type": "journal-article",
+      "venue": "Bilimname",
+      "publisher": "Erciyes Universitesi",
+      "doi": "10.28949/bilimname.619391",
+      "url": "https://doi.org/10.28949/bilimname.619391",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.28949/bilimname.619391",
+        "ISSN:1304-1878"
+      ],
+      "id": "lit-145"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Çocuklar İçin Kutadgu Bilig",
+      "authors": [
+        "Erkan Göksü"
+      ],
+      "year": 2019,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26292084W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26292084W"
+      ],
+      "id": "lit-146"
+    },
+    {
+      "source": "crossref",
+      "title": "Über zwei Phrasen im Kutadgu Bilig",
+      "authors": [
+        "Mirsultan Osmanov"
+      ],
+      "year": 2019,
+      "type": "book-chapter",
+      "venue": "Unter dem Bodhi-Baum",
+      "publisher": "V&R unipress",
+      "doi": "10.14220/9783737009324.247",
+      "url": "https://doi.org/10.14220/9783737009324.247",
+      "citations": 0,
+      "downloads": 0,
+      "language": "de",
+      "identifiers": [
+        "DOI:10.14220/9783737009324.247",
+        "ISBN:9783847109327"
+      ],
+      "id": "lit-147"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig'de Söz Yapimi",
+      "authors": [
+        "Ibrahim Tas"
+      ],
+      "year": 2018,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26358838W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL26358838W"
+      ],
+      "id": "lit-148"
+    },
+    {
+      "source": "crossref",
+      "title": "The Names of Drugs In “Kutadgu Bilig”",
+      "authors": [
+        "Kholmuradova Mushtariy"
+      ],
+      "year": 2018,
+      "type": "journal-article",
+      "venue": "Drug Designing &amp; Intellectual Properties International Journal",
+      "publisher": "Lupine Publishers LLC",
+      "doi": "10.32474/ddipij.2018.02.000133",
+      "url": "https://doi.org/10.32474/ddipij.2018.02.000133",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.32474/ddipij.2018.02.000133",
+        "ISSN:2637-4706"
+      ],
+      "id": "lit-149"
+    },
+    {
+      "source": "crossref",
+      "title": "Thematic groups of lexical units in “Kutadgu Bilig”",
+      "authors": [
+        "Kholmuradova Mushtariy"
+      ],
+      "year": 2018,
+      "type": "journal-article",
+      "venue": "Open Access Journal of Science",
+      "publisher": "MedCrave Group, LLC",
+      "doi": "10.15406/oajs.2018.02.00060",
+      "url": "https://doi.org/10.15406/oajs.2018.02.00060",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.15406/oajs.2018.02.00060",
+        "ISSN:2575-9086"
+      ],
+      "id": "lit-150"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Türk Savaş Sanatı / Kutadgu Bilig'e Göre",
+      "authors": [
+        "Erkan Göksu"
+      ],
+      "year": 2018,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26360870W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26360870W"
+      ],
+      "id": "lit-151"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig reseach history",
+      "authors": [
+        "Gulnisa Jamal"
+      ],
+      "year": 2016,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32666597W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "eng",
+      "identifiers": [
+        "OL:OL32666597W"
+      ],
+      "id": "lit-152"
+    },
+    {
+      "source": "crossref",
+      "title": "SUFISTIC VIEWS OF YUSUF BALASAGUNI IN THE WORK “KUTADGU BILIG”",
+      "authors": [
+        "International Kazakh-Turkish University named after H. A. Yasavi, Turkestan, Kazakhstan.",
+        "G. A. Shadinova"
+      ],
+      "year": 2016,
+      "type": "book-chapter",
+      "venue": "The Chicago Journals in Liberal Arts",
+      "publisher": "Global Partnership on Development of Scientific Cooperation LLC",
+      "doi": "10.17809/04080316-09",
+      "url": "https://doi.org/10.17809/04080316-09",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.17809/04080316-09",
+        "ISBN:9780997418415"
+      ],
+      "id": "lit-153"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Yûsuf Has Hâcib'in Doğumunun 1000. Yılında Kutadgu Bilig Türk Dünya Görüşünün Şâheseri Uluslararası Sempozyumu bildiriler",
+      "authors": [
+        "Turkey) Yûsuf Has Hâcib'in Doğumunun 1000. Yılında Kutadgu Bilig Türk Dünya Görüşünün Şâheseri Uluslararası Sempozyumu (2016 Istanbul"
+      ],
+      "year": 2016,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32630976W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL32630976W"
+      ],
+      "id": "lit-154"
+    },
+    {
+      "source": "crossref",
+      "title": "Dünya ve Batı Edebiyatı Karşısında Kutadgu-Bilig Kutadgu-Bilig against the World and Western Literature",
+      "authors": [
+        "Mahmut ARSLAN"
+      ],
+      "year": 2015,
+      "type": "journal-article",
+      "venue": "Aydın İnsan ve Toplum Dergisi",
+      "publisher": "Istanbul Aydin University",
+      "doi": "10.17932/iau.ait.2015.012/ait_v07i2006",
+      "url": "https://doi.org/10.17932/iau.ait.2015.012/ait_v07i2006",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.17932/iau.ait.2015.012/ait_v07i2006",
+        "ISSN:2149-7206"
+      ],
+      "id": "lit-155"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Fransizca Secme Hikayeler Kutadgu Bilig",
+      "authors": [
+        "Zeynep Üstün"
+      ],
+      "year": 2015,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26406074W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26406074W"
+      ],
+      "id": "lit-156"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Ispanyolca Secme Hikayeler Kutadgu Bilig",
+      "authors": [
+        "Zeynep Kücük"
+      ],
+      "year": 2015,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26283283W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26283283W"
+      ],
+      "id": "lit-157"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Qutadghu bilig",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib"
+      ],
+      "year": 2015,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32642403W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "uzb",
+      "identifiers": [
+        "OL:OL32642403W",
+        "OL:OL38847797W",
+        "OL:OL31430743W",
+        "OL:OL32019314W"
+      ],
+      "id": "lit-158"
+    },
+    {
+      "source": "openlibrary",
+      "title": "İslâmî dönem Türk edebiyatının ilk eseri Kutadgu Bilig",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib",
+        "Emek Üşenmez",
+        "Erdem Uçar",
+        "Dār al-Kutub al-Miṣrīyah"
+      ],
+      "year": 2014,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL43334811W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL43334811W",
+        "OL:OL32838139W"
+      ],
+      "id": "lit-159"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Tozlu Raflardan Gunumuze Kutadgu Bilig Siyaset ve Yonetim",
+      "authors": [
+        "Mehmet Akinci, Alper Özmen, Bilge Kagan Sakaci, Özgür Önder"
+      ],
+      "year": 2014,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26208816W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL26208816W"
+      ],
+      "id": "lit-160"
+    },
+    {
+      "source": "crossref",
+      "title": "Uygur Özerk Bölgesi’nde Kutadgu Bilig Araştırmaları- I",
+      "authors": [
+        "Yusufcan YASİN"
+      ],
+      "year": 2014,
+      "type": "journal-article",
+      "venue": "Selçuk Üniversitesi Türkiyat Araştırmaları Dergisi",
+      "publisher": "Selcuk University",
+      "doi": "10.21563/sutad.187114",
+      "url": "https://doi.org/10.21563/sutad.187114",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.21563/sutad.187114",
+        "ISSN:1300-5766"
+      ],
+      "id": "lit-161"
+    },
+    {
+      "source": "openlibrary",
+      "title": "\"Manas\" ėposu menen Zhusup Balasagyndyn \"Kutadgu bilig\" dastanyndagy idei︠a︡lyk-kȯrkȯmdu̇k parallelder",
+      "authors": [
+        "Kalii︠a︡ Kulalieva"
+      ],
+      "year": 2013,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL23292977W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "kir",
+      "identifiers": [
+        "OL:OL23292977W"
+      ],
+      "id": "lit-162"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig'de ahlâk ve siyaset",
+      "authors": [
+        "Aygün Akyol"
+      ],
+      "year": 2013,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL32864410W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL32864410W"
+      ],
+      "id": "lit-163"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgubilig Türkcenin felsefe-bilim sözlüğü",
+      "authors": [
+        "Teoman Duralı"
+      ],
+      "year": 2013,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL23105624W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL23105624W"
+      ],
+      "id": "lit-164"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Bir Baska Acidan Kutadgu Bilig",
+      "authors": [
+        "Mehmet Kara"
+      ],
+      "year": 2012,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26208324W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26208324W"
+      ],
+      "id": "lit-165"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig'den Secmeler",
+      "authors": [
+        "Yusuf Has Hacib"
+      ],
+      "year": 2012,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL24330020W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL24330020W",
+        "OL:OL26281013W",
+        "OL:OL26229075W"
+      ],
+      "id": "lit-166"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig'de Kut ve Tore",
+      "authors": [
+        "Sait Baþer"
+      ],
+      "year": 2011,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26366716W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL26366716W",
+        "OL:OL12464519W"
+      ],
+      "id": "lit-167"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Türk düşünce tarihi açısından Kutadgu bilig",
+      "authors": [
+        "Fatih M. Şeker"
+      ],
+      "year": 2011,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL23225553W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL23225553W"
+      ],
+      "id": "lit-168"
+    },
+    {
+      "source": "crossref",
+      "title": "CHAPTER V: THE WISE RULER: Kutadgu Bilig",
+      "authors": [],
+      "year": 2010,
+      "type": "book-chapter",
+      "venue": "The Idea of State in pre-Islamic Turkish Thought",
+      "publisher": "Gorgias Press",
+      "doi": "10.31826/9781463225858-007",
+      "url": "https://doi.org/10.31826/9781463225858-007",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.31826/9781463225858-007",
+        "ISBN:9781463225858"
+      ],
+      "id": "lit-169"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgubilig",
+      "authors": [
+        "Yusuf Has Hacib"
+      ],
+      "year": 2009,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL24330929W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 4,
+      "language": "",
+      "identifiers": [
+        "OL:OL24330929W"
+      ],
+      "id": "lit-170"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Ausgewaehlte Abschnitte Aus Kutadgu Bilig",
+      "authors": [
+        "Collective"
+      ],
+      "year": 2008,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26405852W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "ger",
+      "identifiers": [
+        "OL:OL26405852W"
+      ],
+      "id": "lit-171"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Qutadg'u bilig",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib"
+      ],
+      "year": 2007,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL33200359W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "uzb",
+      "identifiers": [
+        "OL:OL33200359W"
+      ],
+      "id": "lit-172"
+    },
+    {
+      "source": "openlibrary",
+      "title": "100 Temel Eser - Kutadgu Bilig'den Secmeler",
+      "authors": [
+        "Yusuf Has Hacip"
+      ],
+      "year": 2005,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26272579W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 2,
+      "language": "",
+      "identifiers": [
+        "OL:OL26272579W"
+      ],
+      "id": "lit-173"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig -Secmeler",
+      "authors": [
+        "Yusuf Has Hacib"
+      ],
+      "year": 2005,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL24330945W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 2,
+      "language": "",
+      "identifiers": [
+        "OL:OL24330945W"
+      ],
+      "id": "lit-174"
+    },
+    {
+      "source": "openlibrary",
+      "title": "I͡Usuf Khos Ḣozhibning \"Qutadghu bilig\" i va aĭrim zhanrlar takomili",
+      "authors": [
+        "Boqizhon Tŭkhliev"
+      ],
+      "year": 2004,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL39003509W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "uzb",
+      "identifiers": [
+        "OL:OL39003509W",
+        "OL:OL16766812W"
+      ],
+      "id": "lit-175"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Voprosy poėtiki \"Kutadgu bilig\" I︠U︡sufa Khas Khadzhiba",
+      "authors": [
+        "Boqizhon Tŭkhliev"
+      ],
+      "year": 2004,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL33134730W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "rus",
+      "identifiers": [
+        "OL:OL33134730W"
+      ],
+      "id": "lit-176"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Dogumunun 990. Yilinda Yusuf Has Hacib ve Eserleri Kutadgu Bilig Bildirileri",
+      "authors": [
+        "Musa Duman"
+      ],
+      "year": 2000,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26358856W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL26358856W"
+      ],
+      "id": "lit-177"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Hukuk ve devlet yönetimi açısından Kutadgu Bilig",
+      "authors": [
+        "Süleyman Kazmaz"
+      ],
+      "year": 2000,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL10759369W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL10759369W"
+      ],
+      "id": "lit-178"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig - 1. Metin",
+      "authors": [
+        "Yusuf Has Hacib"
+      ],
+      "year": 2000,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26358751W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL26358751W"
+      ],
+      "id": "lit-179"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig - 3 Vols.",
+      "authors": [
+        "Yusuf Has Hacib"
+      ],
+      "year": 2000,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL26273144W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL26273144W"
+      ],
+      "id": "lit-180"
+    },
+    {
+      "source": "openlibrary",
+      "title": "\"Qutadghu bilik\"tiki rubaiilar",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib",
+        "Abdurusul Ömar",
+        "Ismail Tömür"
+      ],
+      "year": 1999,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL45030445W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "uig",
+      "identifiers": [
+        "OL:OL45030445W"
+      ],
+      "id": "lit-181"
+    },
+    {
+      "source": "openlibrary",
+      "title": "\"Qutadghu bilik\" vă unin︠g︡ leksika-stilistikilik alaḣidilikliri",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib"
+      ],
+      "year": 1996,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL23293403W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "kaz",
+      "identifiers": [
+        "OL:OL23293403W"
+      ],
+      "id": "lit-182"
+    },
+    {
+      "source": "openlibrary",
+      "title": "900. yıldönümü dolayısıyle Kutadgu bilig incelemesi",
+      "authors": [
+        "A. Dilâçar"
+      ],
+      "year": 1995,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL10356833W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur, uig",
+      "identifiers": [
+        "OL:OL10356833W",
+        "OL:OL6482687W"
+      ],
+      "id": "lit-183"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig'de kut ve töre'den sevgi toplumuna",
+      "authors": [
+        "Sait Başer"
+      ],
+      "year": 1995,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL2332867W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL2332867W"
+      ],
+      "id": "lit-184"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Bir başka açıdan Kutadgu Bilig",
+      "authors": [
+        "Mehmet Kara"
+      ],
+      "year": 1990,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL1020364W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 3,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL1020364W"
+      ],
+      "id": "lit-185"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Blagodatnoe znanie",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib"
+      ],
+      "year": 1990,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL16459953W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 2,
+      "language": "mul, rus",
+      "identifiers": [
+        "OL:OL16459953W"
+      ],
+      "id": "lit-186"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu bilig II",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib",
+        "Reşit Rahmeti Arat"
+      ],
+      "year": 1988,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL45358348W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL45358348W"
+      ],
+      "id": "lit-187"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu-bilig'deki toplum ve devlet anlayışı",
+      "authors": [
+        "Mahmut Arslan"
+      ],
+      "year": 1987,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL5089985W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 2,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL5089985W"
+      ],
+      "id": "lit-188"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Qutadghu bilik",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib"
+      ],
+      "year": 1986,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL45080428W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 2,
+      "language": "uig, chi",
+      "identifiers": [
+        "OL:OL45080428W",
+        "OL:OL45531185W"
+      ],
+      "id": "lit-189"
+    },
+    {
+      "source": "crossref",
+      "title": "Wisdom of Royal Glory (Kutadgu Bilig) by Yūsuf Khāṣṣ Hājib A Turco-Islamic Mirror for Princes",
+      "authors": [
+        "Annemarie Schimmel",
+        "Robert Dankoff",
+        "Yūsuf Khāṣṣ Hājib",
+        "Yusuf Khass Hajib"
+      ],
+      "year": 1985,
+      "type": "journal-article",
+      "venue": "Journal of the American Oriental Society",
+      "publisher": "JSTOR",
+      "doi": "10.2307/601735",
+      "url": "https://doi.org/10.2307/601735",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.2307/601735",
+        "ISSN:0003-0279"
+      ],
+      "id": "lit-190"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig grameri",
+      "authors": [
+        "Ahmet B. Ercilasun"
+      ],
+      "year": 1984,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL10402777W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL10402777W"
+      ],
+      "id": "lit-191"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Wisdom of royal glory",
+      "authors": [
+        "Yūsuf Ḩāṣṣ Ḥācib."
+      ],
+      "year": 1983,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL13325341W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "eng",
+      "identifiers": [
+        "OL:OL13325341W"
+      ],
+      "id": "lit-192"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu bilig ve kültür tarihimizdeki yeri",
+      "authors": [
+        "İbrahim Kafesoğlu"
+      ],
+      "year": 1980,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL3026644W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL3026644W"
+      ],
+      "id": "lit-193"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Dokuz yüzüncü yildönümü dolayisiyla Kutadgu Bilig incelemesi",
+      "authors": [
+        "A. Dilâçar"
+      ],
+      "year": 1972,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL12538499W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL12538499W"
+      ],
+      "id": "lit-194"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig incelemesi, 900. yıldönümü dolayısıyle",
+      "authors": [
+        "A. Dilâçar"
+      ],
+      "year": 1972,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL33112150W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tur",
+      "identifiers": [
+        "OL:OL33112150W"
+      ],
+      "id": "lit-195"
+    },
+    {
+      "source": "openlibrary",
+      "title": "\"Kutadgu bilig\" ėsteliginin tildik ȯzgȯchȯlu̇ktȯru̇",
+      "authors": [
+        "U̇sȯnbek Asanaliev"
+      ],
+      "year": 1965,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL12207892W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "kir",
+      "identifiers": [
+        "OL:OL12207892W",
+        "OL:OL38905138W"
+      ],
+      "id": "lit-196"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu biliğ tıpkıbasım",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib"
+      ],
+      "year": 1942,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL18520503W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "tut, uig",
+      "identifiers": [
+        "OL:OL18520503W"
+      ],
+      "id": "lit-197"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Das Kudatku bilik des Jusuf Chass-Hadschib aus Bälasagun",
+      "authors": [
+        "Yūsuf khāṣṣ-hājib",
+        "V. V. Radlov"
+      ],
+      "year": 1891,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL45844808W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "ger, uig",
+      "identifiers": [
+        "OL:OL45844808W"
+      ],
+      "id": "lit-198"
+    },
+    {
+      "source": "crossref",
+      "title": "Kann das Kudatku-bilik uigurisch heissen?",
+      "authors": [],
+      "year": 1875,
+      "type": "book-chapter",
+      "venue": "Zur Uigurenfrage",
+      "publisher": "De Gruyter",
+      "doi": "10.1515/9783112505380-004",
+      "url": "https://doi.org/10.1515/9783112505380-004",
+      "citations": 0,
+      "downloads": 0,
+      "language": "",
+      "identifiers": [
+        "DOI:10.1515/9783112505380-004",
+        "ISBN:9783112505380"
+      ],
+      "id": "lit-199"
+    },
+    {
+      "source": "openlibrary",
+      "title": "Kutadgu Bilig - Yusuf Has Hacib (ingilizce -Turkce)",
+      "authors": [],
+      "year": null,
+      "type": "book",
+      "venue": "",
+      "publisher": "",
+      "doi": "",
+      "url": "https://openlibrary.org/works/OL44100127W",
+      "citations": 0,
+      "downloads": 0,
+      "edition_count": 1,
+      "language": "",
+      "identifiers": [
+        "OL:OL44100127W"
+      ],
+      "id": "lit-200"
+    }
+  ]
+}

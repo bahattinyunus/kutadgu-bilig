@@ -27,6 +27,10 @@ Yusuf Has Hacib'in 1069 tarihli eseri **Kutadgu Bilig** için hazırlanmış, s�
   - Bab 5'teki **7 gezegen (*Yeti Kök*)**, **12 burç (*Ükek*)**, **4 unsur (*Tört Töz*)** ve Bab 57–67 arasında tanımlanan **11 toplumsal zümre** için etkileşimli filtreleme ve Bab Atlası bağlantıları.
 - **X. Küresel Literatür, Nüshalar & Çok Dilli Arşiv:**
   - Crossref, Open Library ve Internet Archive'dan çekilen **200 tekil akademik yayın**, **3 ana yazma nüsha**, **16 tarihî neşir**, **22 maddelik tarihî kronoloji**, **21 Wikidata dünya dili (`Q1753178`)**, TR/EN ansiklopedik özetler ve filtrelenmiş kaynakça **Markdown (`.md`) dışa aktarımı**.
+- **XI. Görsel Galeri & Hikmet Tabloları:**
+  - 11. yüzyıl Karahanlı el yazması estetiğiyle **Nano Banana** kullanılarak üretilen **4 özgün illüstrasyon**, altın çerçeveli 2×2 galeri, tam ekran **Lightbox** modal (`ArrowLeft`/`ArrowRight`/`Esc`), çok dilli imza beyitleri, panoya kopyalama ve ilgili beyitlere tek tıkla geçiş.
+- **XII. Dîvân Karar Simülatörü:**
+  - 12 tarihî-alegorik Karahanlı yönetişim ve ahlak ikilemi; 4 canlı sütun göstergesi (**Köni Törü**, **Kut**, **Ukuş**, **Akıbet**), anlık etki rozetleri, Yusuf Has Hacib hükmü ve final **Hükümdarlık Karnesi** arketip değerlendirmesi.
 
 ## Çalıştırma Yöntemleri
 
@@ -53,7 +57,7 @@ http://localhost:8000/web/
 
 ## Dosya Yapısı
 
-- `web/index.html` — Tek sayfa uygulama iskeleti, 10 modül ve global komut paleti yapısı
+- `web/index.html` — Tek sayfa uygulama iskeleti, 12 modül ve global komut paleti yapısı
 - `web/styles.css` — Lapis/altın ve parşömen/mürekkep temalı duyarlı ve baskıya hazır (`@media print`) tasarım
-- `web/app.js` — Veri yükleme sözleşmesi (`window.KUTADGU_DATA` + paralel `fetch` yedeği) ve 10 etkileşimli modül mantığı
+- `web/app.js` — Veri yükleme sözleşmesi (`window.KUTADGU_DATA` + paralel `fetch` yedeği) ve 12 etkileşimli modül mantığı
 - `web/data-bundle.js` — `tools/build_web_bundle.py` tarafından üretilen birleşik veri paketi

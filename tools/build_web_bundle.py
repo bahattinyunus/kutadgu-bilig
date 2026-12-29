@@ -23,6 +23,7 @@ OPTIONAL_DATA_FILES = (
     ("literatur", "literatur.json"),
     ("dunya_arsivi", "dunya_arsivi.json"),
     ("kozmoloji_ve_toplum", "kozmoloji_ve_toplum.json"),
+    ("senaryolar", "senaryolar.json"),
 )
 
 

@@ -150,6 +150,59 @@ Dedikodu ve söz taşıma, toplumsal barışı içeriden kemiren bir iletişim z
 
 Dinleme nezaketi ve sırasını bekleme disiplini, iletişim ahlakının görünür göstergeleridir.
 
+
+## 5. Ek Seçki: Yazının Hafızası, Hitabet ve Gıybetten Sakınma (10 Yeni Alıntı)
+
+> *"Ölçülü ve güzel söz insana her zaman lazımdır; kötü söz ise tıpkı bir ağaç gibi başını devirir."*  
+> — *(Yusuf Has Hacib — Bab 7: Sözün Ölçüsü)*
+
+Bir insanın sosyal sermayesi ve güvenliği, ağzından çıkan sözün olgunluğuna bağlıdır.
+
+> *"Söz taşıyan ve dedikodu yayanın lafına sakın kulak verme; o insanlar arasına yakıcı ateş salar."*  
+> — *(Yusuf Has Hacib — Bab 7: Fitneden Sakınma)*
+
+Dedikodu ve gıybet, güven ortamını içeriden yakan sessiz bir yangındır.
+
+> *"Tatlı ve yumuşak söz insanın gönlünü açar; sert ve kırıcı söz işitildiğinde ise yakınlık kaçar."*  
+> — *(Yusuf Has Hacib — Bab 7: Nezaketin Gücü)*
+
+İkna ve anlayış, sesin yüksekliğiyle değil üslubun inceliğiyle doğar.
+
+> *"Birine söz verdiğinde onu sımsıkı tut; sözünü yutup vefasız durumuna düşme."*  
+> — *(Ay Toldı — Bab 16: Sözün Bağlayıcılığı)*
+
+Sözüne sadakat, karakterin en açık ve ölçülebilir nişanesidir.
+
+> *"Yalancılığı alışkanlık edinene kimse inanmaz; bir gün doğru söylese bile sözüne kuşku düşer."*  
+> — *(Ay Toldı — Bab 16: Güven Erozyonu)*
+
+İtibar yıllarla inşa edilir ama tek bir yalan zinciriyle hızla aşınır.
+
+> *"Elçi dilini ustalık ve nezaketle kullanırsa iki ülke arasındaki düğümlü işler barışla çözülür."*  
+> — *(Ögdülmiş — Bab 30: Diplomasi Dili)*
+
+Diplomasi, kılıç çekilmeden önce sözün inceliğiyle barış inşa etme sanatıdır.
+
+> *"Ağızdan çıkan söz uçar gider ama yazı kalıcıdır; insan ölse de yazdığı söz yaşamaya devam eder."*  
+> — *(Ögdülmiş — Bab 31: Yazının Kalıcılığı)*
+
+Resmî kayıtlar ve bilgelik kitapları, insanlığın unutkanlığına karşı kurulan hafızadır.
+
+> *"Şairlerin dili kılıçtan keskindir; övdüğünde yüceltir, yerdiğinde ağır izler bırakır."*  
+> — *(Ögdülmiş — Bab 63: Söz Sanatının Gücü)*
+
+Kültür ve sanat dili, çağın vicdanını ve tarihî yargısını şekillendiren güçlü bir araçtır.
+
+> *"Mecliste sana sorulmadan ulu orta söze atlama; sözünü tartıp oturarak vakarını koru."*  
+> — *(Ögdülmiş — Bab 38: Meclis Disiplini)*
+
+Dinlemeyi bilmek ve sırasını beklemek, toplantı kültürünün temel göstergesidir.
+
+> *"Sözünü gönlünde tartıp süzerek söyle; içindeki sırrı ölçüsüzce dışarı dökme. Az konuşanın hatası az olur; çok konuşan ise başını derde sokar."*  
+> — *(Yusuf Has Hacib — Bab 7 Dörtlük)*
+
+Sükût ile ölçülü söz arasındaki denge, iletişim ahlakının altın kuralıdır.
+
 ---
 
 **İlgili İncelemeler:** [04 — Epistemoloji, Dil ve Ahlak](../../docs/04-epistemoloji-ve-ahlak.md) | [05 — Temel Kavramlar Sözlüğü](../../docs/05-kavram-sozlugu.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  

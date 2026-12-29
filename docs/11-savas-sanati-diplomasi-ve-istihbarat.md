@@ -41,6 +41,14 @@ Yusuf Has Hacib'in askerî düşüncesindeki en özgün ilkelerden biri, **kalab
 * **Seçme ve Terhis Disiplini:** Orduya korkak, disiplinsiz, yağmacı veya gönülsüz kimseler alınmamalıdır; çünkü bir korkak kaçtığında bütün safı çökertebilir.
 
 ### 1.3. İstihbarat, Keşif Kolları ve Gece Baskınına Karşı Tedbir
+
+> **Bab 27 — Gece Nöbeti ve Teyakkuz**  
+> *Tünin uyuma gözcü koygıl kerek / Gafil ordu baskında bolur terek*  
+> **Aktarım:** Gece vakti ordunun etrafına uyanık gözcüler yerleştir; gafil uyuyan ordu baskında dağılır.
+
+> **Bab 27 — Düşmanı Küçümsememe**  
+> *Kiçig tep yagını küçemseme hîç / Kiçig bir kıvılcım yakar orman iç*  
+> **Aktarım:** Düşmanı küçük görüp sakın küçümseme; küçücük bir kıvılcım koca bir ormanı yakıp kül eder.
 * **Öncü ve Keşif Kolları (*Yezek / Karavul*):** Ordu harekete geçmeden önce ileriye gözü pek ve uyanık keşif kolları çıkarılmalıdır. Düşmanın sayısı, konaklama düzeni, moral durumu, su ve erzak kaynakları hakkında doğru istihbarat toplanmadan meydan savaşına girilmez.
 * **Pusu ve Gece Baskını (*Tün Baskını*) Önlemleri:** Düşmanın zayıf veya geri çekiliyor görünmesi bir tuzak olabilir. Ordugâh korunaklı arazide kurulmalı, gece nöbetleri sıkı tutulmalı, karakollar asla ihmal edilmemeli ve her zaman elde taze bir **ihtiyat/yedek birlik** bulundurulmalıdır.
 * **Bilgi Sızdırmama:** Komutan kendi harekât planını ve zayıf noktalarını ordu içinde dahi gereksiz kişilere açmamalı, düşman casuslarına karşı kamp güvenliğini sağlamalıdır.

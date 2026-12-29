@@ -26,6 +26,10 @@ Eserin daha girişinde şair, kurduğu bu dörtlü yapının anahtarını doğru
 
 ## 1. Dört Ana Sütunun Etimolojik, Psikolojik ve Siyasi Portresi
 
+<p align="center">
+  <img src="../assets/images/dort-alegorik-sutun.png" alt="Dört Alegorik Sütun: Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış — Nano Banana İllüstrasyonu" width="94%" />
+</p>
+
 | Karakter | Etimolojik Köken ve Anlamı | Toplumsal Rolü | Temsil Ettiği İlke | Psikolojik Arketip | Kozmik / Doğa Sembolü |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Kün Togdı** | *Kün* (güneş/gün) + *togdı* (doğdu) → **Güneş Doğdu** | Hükümdar (*İlig*) | **Köni Törü** (Doğru Kanun / Adalet) | Duygusal kayırmadan arınmış irade ve tarafsızlık | **Güneş:** Sabit, bütün, ayrım yapmadan herkesi aydınlatan |
@@ -34,6 +38,14 @@ Eserin daha girişinde şair, kurduğu bu dörtlü yapının anahtarını doğru
 | **Odgurmış** | *Odgur-* (uyandırmak) + *-mış* → **Uyanmış / İrşad Olmuş** | Zahit / Münzevi Akraba | **Akıbet ve Kanaat** (Sonuç ve Vicdan) | Gafletten sıyrılmış içsel özerklik ve nefis murakabesi | **Uyanıklık:** Fâni dünyanın sınırlarını gören basiret |
 
 ### 1.1. Kün Togdı: Adalet, Tarafsızlık ve Değişmez Hukuk (*Köni Törü*)
+
+<p align="center">
+  <img src="../assets/images/kun-togdi-uc-ayakli-taht.png" alt="Kün Togdı ve Üç Ayaklı Gümüş Taht — Nano Banana İllüstrasyonu" width="88%" />
+</p>
+
+> **Bab 17 — Kanun Önünde Eşitlik**  
+> *Törüde kiçig hem ulug bir bolur / Beg ile kulında farkı yok bolur*  
+> **Aktarım:** Doğru kanun önünde küçük ile büyük eşittir; bey ile kul arasında hiçbir ayrım yoktur.
 
 * **Etimolojik ve Kozmik Boyut:** *Kün* sözcüğü Eski ve Karahanlı Türkçesinde hem "güneş" hem de "gün" anlamına gelir. Kün Togdı, geceyi sona erdiren ve yeryüzündeki hiçbir nesne arasında fark gözetmeden ışığını yayan doğmuş güneştir.
 * **Psikolojik Portre:** Hükümdar, öfke (*öfke/buşı*) ve kişisel sempatiden arınmış, kaşları çatık fakat gönlü şefkatli bir iradeyi temsil eder. Güç sarhoşluğuna kapılmaz; aksine kendi otoritesini bizzat **törü** ile sınırlar.

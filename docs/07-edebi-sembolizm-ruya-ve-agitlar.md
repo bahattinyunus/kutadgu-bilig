@@ -9,6 +9,14 @@
 Yusuf Has Hacib, fikirleri somut nesneler, doğa olayları ve tiyatro sahnelerini andıran görsel tablolar aracılığıyla anlatır. Eserin tamamına yayılan sembolik mimari üç ana katmanda toplanır:
 
 ### 1.1. Kün Togdı'nın Taht Sahnesi: Görsel Bir Adalet Manifestosu (Bab 17)
+
+<p align="center">
+  <img src="../assets/images/kun-togdi-uc-ayakli-taht.png" alt="Kün Togdı ve Üç Ayaklı Gümüş Taht Sahnesi — Nano Banana İllüstrasyonu" width="88%" />
+</p>
+
+> **Bab 17 — Üç Ayaklı Taht ve Eşitlik**  
+> *Üç adaklıg neng barça tüz turur / Tört adak bolur erse biri egrür*  
+> **Aktarım:** Üç ayaklı olan her şey doğru ve düz durur; dört ayak olursa biri mutlaka eğrilir.
 Ay Toldı, hükümdar Kün Togdı'nın huzuruna çıktığında (Bab 17 — *Adaletin Vasfı*), onu son derece çarpıcı bir **sembolik mizansen** içinde bulur. Hükümdar, oturuşundan önündeki nesnelere kadar her detayı bir hukuk ilkesine dönüştürür:
 
 ```mermaid

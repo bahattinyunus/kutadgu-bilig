@@ -2,14 +2,21 @@
 
 **Kutadgu Bilig**'i klasik nasihatname ve ahlak kitaplarından ayıran en özgün edebî ve felsefi başarısı, düşüncelerini tek sesli bir vaaz olarak değil; **dört alegorik karakter arasındaki canlı dramatik diyaloglar ve diyalektik münazaralar** üzerinden kurmasıdır. Eser boyunca iktidar, talih, akıl ve vicdan birbirini sorgular, sınar ve dengeler.
 
-Aşağıda eserin düşünsel omurgasını oluşturan **5 büyük diyalog ve münazara sahnesi**, Karahanlı Türkçesi (*Arat neşri esaslı*) karşılıklı konuşma pasajları, günümüz Türkçesi aktarımları ve felsefi çözümlemeleriyle sunulmuştur.
+Aşağıda eserin düşünsel omurgasını oluşturan **8 büyük diyalog ve münazara sahnesi**, Karahanlı Türkçesi (*Arat neşri esaslı*) karşılıklı konuşma pasajları, günümüz Türkçesi aktarımları ve felsefi çözümlemeleriyle sunulmuştur.
+
+<p align="center">
+  <img src="../../assets/images/dort-alegorik-sutun.png" alt="Kutadgu Bilig Dört Alegorik Sütun: Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış" width="94%" />
+</p>
 
 ```mermaid
 flowchart LR
     S1["1. Sahne<br/>Kün Togdı ↔ Ay Toldı<br/>Top & Üç Ayaklı Taht"] --> S2["2. Sahne<br/>Ay Toldı'nın Vasiyeti<br/>Ögdülmiş & Kün Togdı"]
-    S2 --> S3["3. Sahne<br/>Kün Togdı ↔ Ögdülmiş<br/>Devlet Aklı & Halk Hakları"]
-    S3 --> S4["4. Sahne<br/>Ögdülmiş ↔ Odgurmış<br/>Dünya Hizmeti vs. Uzlet"]
-    S4 --> S5["5. Sahne<br/>Odgurmış'ın Rüyası & Vedası<br/>Ögdülmiş'e Son Ders"]
+    S2 --> S3["3. Sahne<br/>Kün Togdı ↔ Ögdülmiş<br/>Adalet Dairesi & Haklar"]
+    S3 --> S6["6. Sahne<br/>Kılıç mı Kalem mi?<br/>Liyakat & Maliye"]
+    S6 --> S4["4. Sahne<br/>Ögdülmiş ↔ Odgurmış<br/>Dünya Hizmeti vs. Uzlet"]
+    S4 --> S7["7. Sahne<br/>İkinci Hesaplaşma<br/>Vicdan Özerkliği"]
+    S7 --> S8["8. Sahne<br/>Saray Buluşması<br/>Kün Togdı ↔ Odgurmış"]
+    S8 --> S5["5. Sahne<br/>Rüya Tabiri & Veda<br/>Elli Basamaklı Şatu"]
 ```
 
 ---
@@ -17,6 +24,10 @@ flowchart LR
 ## Sahne 1: Kün Togdı ile Ay Toldı'nın İlk Karşılaşması *(Top Metaforu ve Kut'un Doğası — Bab 15–18)*
 
 Hükümdar **Kün Togdı** (*Köni Törü* — Adalet), sarayına kabul ettiği **Ay Toldı**'yı (*Kut* — Talih ve İkbal) sınamak ister. Ay Toldı, huzura girdiğinde oturmak için altına yuvarlak bir **top** koyar, ardından yüzünü hükümdardan çevirir ve gözlerini yumar. Bu garip davranış üzerine aralarında dramatik bir sorgulama başlar.
+
+<p align="center">
+  <img src="../../assets/images/kun-togdi-uc-ayakli-taht.png" alt="Kün Togdı ve Üç Ayaklı Gümüş Taht Sahnesi" width="86%" />
+</p>
 
 ### Karşılıklı Konuşma Pasajları
 
@@ -210,6 +221,100 @@ Devletin akılla güçlendiğini gören Kün Togdı, daha kâmil bir yönetim i�
 * **Rüya Tabirinin Epistemolojisi:** Ögdülmiş'in tabir öncesi koyduğu ilkeler (ehliyet, gizlilik, gece–gündüz ayrımı), rüya yorumunu batıl inançtan çıkarıp aklî ve ilmi bir disipline bağlar.
 * **Sembollerin Bütünleşmesi:** Elli basamaklı merdiven (*elli yıllık ömür*), tükenen su (*tamamlanan rızık ve hayat*) ve göğe yükseliş (*ruhun ölümsüzlüğü*), Odgurmış'ın başından beri savunduğu *akıbet* hakikatini dramatik biçimde mühürler.
 * **Sükûnetle Ölümü Karşılamak:** Ögdülmiş duygusal bağı nedeniyle gerçeği yumuşatmaya çalışsa da, Odgurmış sembolü bizzat okuyarak ölümü korkuyla değil dingin bir kabullenişle karşılar. Bu sahneden sonra Odgurmış vefat eder; geride kalan Kün Togdı ile Ögdülmiş ise onun ahlaki mirasını pusula edinerek adaletle hüküm sürmeye devam ederler.
+
+
+---
+
+## Sahne 6: Kılıç mı Kalem mi? — Devlet Teşkilatı ve Liyakat Ölçütü *(Bab 25–32)*
+
+Hükümdar **Kün Togdı**, devletin kurumsal temellerini sağlamlaştırmak için ordu, bürokrasi, elçilik ve hazine makamlarına atanacak kişilerin hangi ölçütlerle seçilmesi gerektiğini veziri **Ögdülmiş**'e sorar.
+
+### Karşılıklı Konuşma Pasajları
+
+> **Kün Togdı (Hükümdar):** *(Bab 26–27 — İki Gücün Dengesi)*  
+> *Ay Ögdülmiş aygıl bu el tutguka*  
+> *Kılıçmı kerek ya kalem bitguka*  
+> **Aktarım:** Ey Ögdülmiş, söyle bana: Bir ülkeyi ayakta tutmak için kılıç mı gereklidir yoksa yazan kalem mi?
+
+> **Ögdülmiş (Vezir):** *(Beyit 2425 — Bab 27)*  
+> *Kılıç el alır hem yagını basar*  
+> *Kalem el itür hem hazine yığar*  
+> **Aktarım:** Kılıç memleketi alır ve düşmanı bastırır; kalem ise memleketi düzene koyar ve hazineyi doldurur.
+
+> **Kün Togdı (Hükümdar):** *(Bab 32 — Hazine ve Güven)*  
+> *Agıcı ne türlüg kişi bolguluk*  
+> *Kapugda turan er neçük turguluk*  
+> **Aktarım:** Peki hazineyi kime emanet etmeli ve saray kapısında nöbet tutan nasıl bir insan olmalıdır?
+
+> **Ögdülmiş (Vezir):** *(Bab 29 & 32 — Kayıt ve Dürüstlük)*  
+> *Agıcı bütün san bitigke bilir*  
+> *Rüşvetten kaçan er kapugda kalır*  
+> **Aktarım:** Hazinedar sağlam hesap bilip her kuruşu yazmalıdır; kapıda nöbet tutan da rüşvetten uzak duran uyanık bir kişi olmalıdır.
+
+### Felsefi Çözümleme
+* Devlet tek bir organla yürütülemez: **Kılıç** dış güvenliği sağlar, **kalem** ise hukuku, arşivi ve maliyeyi kurumsallaştırır. En güçlü ordunun bile ardında şeffaf muhasebe (*agıcı*) ve rüşvetsiz kapı disiplini (*kapug başları*) olmalıdır.
+
+---
+
+## Sahne 7: Halka Hizmet mi, İnziva mı? — İkinci Büyük Hesaplaşma *(Bab 45–50)*
+
+Ögdülmiş, hükümdarın ikinci mektubuyla dağdaki mağaraya yeniden gider. Bu kez tartışma yalnız dünyanın faniliği üzerine değil, aydın ve vicdanlı insanın toplumu terk edip edemeyeceği üzerine yoğunlaşır.
+
+### Karşılıklı Konuşma Pasajları
+
+> **Ögdülmiş (Vezir):** *(Bab 49 — Toplumsal Fayda Tezi)*  
+> *Kişi halk içinde bolup iş kılur*  
+> *Çıgayka yararsa bu hayrı kalur*  
+> **Aktarım:** İnsan halkın içinde bulunup hizmet ettiğinde faydalı olur; yoksulun yükünü hafifletirse asıl hayrı kalıcı olur.
+
+> **Odgurmış (Zahit):** *(Bab 49 — İktidarın İçsel Tehlikesi)*  
+> *Sarayka kirerse köngül bozulur*  
+> *Tamah birle kibir içimde tolur*  
+> **Aktarım:** Saraya giren kişinin gönlü kolayca kirlenir; tamah ve kibir fark edilmeden içine dolar.
+
+> **Ögdülmiş (Vezir):** *(Bab 50 — Denge ve Şehir Daveti)*  
+> *Kalı barça edgü kaçarsa tağa*  
+> *Kim aytur köni söz bu begler çağa*  
+> **Aktarım:** Eğer bütün iyi ve vicdanlı insanlar dağa kaçarsa, beylerin meclisinde doğru sözü kim söyleyecek?
+
+> **Odgurmış (Zahit):** *(Bab 50 — Bağımsız Ziyaret Kararı)*  
+> *Barur men körür men ilig sözini*  
+> *Bütünlük bile tutarım özini*  
+> **Aktarım:** Öyleyse gidip hükümdarın sözünü dinleyeceğim; fakat makam kabul etmeden, doğruluğumu koruyarak konuşacağım.
+
+### Felsefi Çözümleme
+* Erdemli insanın iktidardan tümüyle kaçması adaletsizliğe alan açar; iktidar içinde eriyip bağımsızlığını yitirmesi ise vicdanı susturur. Çözüm, **makam hırsı olmadan doğruyu söyleyen bağımsız vicdan denetimi**dir.
+
+---
+
+## Sahne 8: Saray Buluşması: Adil Hükümdarın Vicdanla Yüzleşmesi *(Bab 51–53)*
+
+Odgurmış şehre iner ve nihayet Hükümdar **Kün Togdı** ile yüz yüze gelir. Bu buluşmada güç ile vicdan, taht ile fânilik doğrudan konuşur; Odgurmış dalkavukluk yerine çıplak hakikati söyler.
+
+### Karşılıklı Konuşma Pasajları
+
+> **Kün Togdı (Hükümdar):** *(Bab 51 — İktidarın Kabulü ve Arayış)*  
+> *Hoş keldin Odgurmış könglüm açıldı*  
+> *Ügüt ber manga bu el işin kıldı*  
+> **Aktarım:** Hoş geldin Odgurmış, gönlüm ferahladı; bana öğüt ver, memleket yükü omuzlarımda ağırdır.
+
+> **Odgurmış (Zahit):** *(Bab 52 — Tahtın Hesabı)*  
+> *Bu beglik uzun bolmas ömür keçer*  
+> *Tüzüşlüg işingdin hisaplar açar*  
+> **Aktarım:** Bu beylik kalıcı değildir, ömür geçer; yaptığın her adil veya haksız işten mutlaka hesap sorulur.
+
+> **Odgurmış (Zahit):** *(Bab 52 — Yoksulu ve Adaleti Gözet)*  
+> *Çıgaylar dua kılsa ilke yarur*  
+> *Zalımıng küçi birle beglik karır*  
+> **Aktarım:** Yoksulların duası ülkeyi aydınlatır; zalimin gücüyle kurulan iktidar ise hızla çöker.
+
+> **Ögdülmiş (Vezir):** *(Bab 53 — Hakikatin Kalıcılığı)*  
+> *Sözüngni işittük köngülke tüzdi*  
+> *Köni yol körütti bu kara tüzdi*  
+> **Aktarım:** Sözünü dinledik, gönlümüzde yer etti; karanlık içinde bize yeniden dosdoğru yolu gösterdi.
+
+### Felsefi Çözümleme
+* Siyaset aklı (**Ögdülmiş**), hukuk (**Kün Togdı**) ve vicdan (**Odgurmış**) aynı mecliste buluşur. Gerçek meşruiyet, hükümdarın kendisini eleştirebilen bağımsız bir vicdanı bizzat saraya davet edecek cesareti gösterebilmesidir.
 
 ---
 

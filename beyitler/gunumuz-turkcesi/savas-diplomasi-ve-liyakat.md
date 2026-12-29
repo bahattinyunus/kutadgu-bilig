@@ -160,6 +160,59 @@ Maliye yönetimi, matematiksel doğruluk ile yüksek ahlaki dürüstlüğün bir
 
 Devlet merkezinin güvenliği, en alt kademeden en üst makama kadar uzanan ortak bir sadakat ve dikkat zinciridir.
 
+
+## 5. Ek Seçki: Askerî Tedbir, Bürokrasi Ahlakı ve Liyakat Ölçütü (10 Yeni Alıntı)
+
+> *"Gece vakti ordunun etrafına uyanık gözcüler yerleştir; gafil uyuyan ordu baskında dağılır."*  
+> — *(Ögdülmiş — Bab 27: Nöbet ve Erken Uyarı)*
+
+Güvenlikte rehavet, güçlü bir orduyu bile tek bir hazırlıksız anda savunmasız bırakır.
+
+> *"Kılıca sarılmadan önce tedbir ve barış yolunu düşün; kan dökmeden çözülen mesele en büyük zaferdir."*  
+> — *(Ögdülmiş — Bab 27: Barışçıl Strateji)*
+
+Gerçek stratejik akıl, gücü savaşa girmek için değil gereksiz kanı önlemek için kullanır.
+
+> *"Düşmanı küçük görüp sakın küçümseme; küçücük bir kıvılcım koca bir ormanı yakıp kül eder."*  
+> — *(Ögdülmiş — Bab 27: Risk Bilinci)*
+
+Küçük riskleri kibirle hafife almak, devletlerin en sık düştüğü tarihî tuzaktır.
+
+> *"Vezir ketum ve tok gözlü olursa memleket dimdik durur; tamahkâr olursa bütün düzen eriyip gider."*  
+> — *(Ögdülmiş — Bab 26: Vezirin Dürüstlüğü)*
+
+İcra başının kişisel çıkarından arınmışlığı, tüm kurumun ahlaki pusulasıdır.
+
+> *"Baş mabeyinci gönlü doğru ve tarafsız olmalıdır; kapıya gelen yoksulu da zengini de eşit karşılamalıdır."*  
+> — *(Ögdülmiş — Bab 28: Uluğ Hacibin Tarafsızlığı)*
+
+Saray kapısının herkese eşit açılması, halkın devlete duyduğu güvenin temelidir.
+
+> *"Elçi satrançtan, şiirden ve hikmetten anlamalı; çok yönlü kültürüyle muhatabının saygısını kazanmalıdır."*  
+> — *(Ögdülmiş — Bab 30: Kültürel Diplomasi)*
+
+Dış temsil gücü, askeri baskıdan önce entelektüel derinlik ve zarafetle pekişir.
+
+> *"Hazinedar parayı tek tek sayıp kayda geçirmelidir; hesapsız ve kayıtsız hazine yıkım doğurur."*  
+> — *(Ögdülmiş — Bab 32: Mali Kayıt Disiplini)*
+
+Şeffaf defter ve sayım kültürü, kamu kaynağını israftan ve kayıptan korur.
+
+> *"Hükümdarın sofrasına son derece güvenilir ve titiz birini koy; ihmal en büyük felakete kapı açar."*  
+> — *(Ögdülmiş — Bab 33: Güvenlik Halkası)*
+
+Kurumsal güvenlik, en kritik karar noktasından günlük hizmete kadar bütünlük ister.
+
+> *"Devlete sadakatle hizmet edenin hakkını sakın unutma; emeği ödüllendirilen görevli gönülden bağlanır."*  
+> — *(Ögdülmiş — Bab 35: Hizmetkârların Hakkı)*
+
+Adil takdir ve ödüllendirme, bürokraside liyakati ve sadakati diri tutar.
+
+> *"Kılıç memleket alır ve düşmanı bastırır; kalem memleketi düzene koyar ve hazine toplar. Beyliğin gücü bu ikisiyle ayakta durur."*  
+> — *(Ögdülmiş — Bab 27 Dörtlük)*
+
+Kılıç ile kalemin uyumu, hem sınırları hem de iç düzeni koruyan ikiz güçtür.
+
 ---
 
 **İlgili İncelemeler:** [03 — Siyasetname ve Devlet Aklı](../../docs/03-siyasetname-ve-devlet-akli.md) | [05 — Temel Kavramlar Sözlüğü](../../docs/05-kavram-sozlugu.md) | [06 — Karşılaştırmalı Siyaset Felsefesi](../../docs/06-karsilastirmali-siyaset-felsefesi.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  

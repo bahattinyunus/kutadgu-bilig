@@ -1,0 +1,486 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig — Dîvân Karar Simülatörü (Yönetişim ve Ahlak Senaryoları)",
+    "source": "Yusuf Has Hacib, Kutadgu Bilig (1069–1070) — Arat Eleştirel Neşri",
+    "version": "1.0.0",
+    "count": 12,
+    "pillars": ["adalet", "kut", "akil", "vicdan"],
+    "description": "11. yüzyıl Karahanlı saray meclisinde hükümdar ve vezirin karşılaştığı 12 tarihî-alegorik yönetişim ikilemi. Her karar Dört Sütun dengesini (Köni Törü, Kut, Ukuş, Akıbet) doğrudan etkiler."
+  },
+  "archetypes": [
+    {
+      "id": "bilge-hakan",
+      "min_score": 80,
+      "title": "Kutlu ve Bilge Hakan",
+      "subtitle": "Kün Togdı'nın Adaleti, Ögdülmiş'in Aklı ve Odgurmış'ın Vicdanı Dengede",
+      "summary": "Dört sütunu uyum içinde tutarak Adalet Dairesi'ni kesintisiz döndürdünüz. Ne kısa vadeli ikbal için hukuku çiğnediniz ne de vicdanı bürokratik katılığa feda ettiniz."
+    },
+    {
+      "id": "adil-devlet-adami",
+      "min_score": 65,
+      "title": "Adil Devlet Adamı (Uluğ Vezir)",
+      "subtitle": "Kurumsal Nizam ve Liyakat Öncelikli Yönetim",
+      "summary": "Devletin temel direklerini sağlam tuttunuz; birkaç zorlu ikilemde dengeyi zorlasanız da kamu yararını ve kanunu merkeze alarak memleketi ayakta tuttunuz."
+    },
+    {
+      "id": "pragmatik-siyasetci",
+      "min_score": 45,
+      "title": "Pragmatik Siyasetçi",
+      "subtitle": "Güç ve İkbal Odaklı, Kırılgan Denge",
+      "summary": "Kısa vadeli başarılar ve otorite uğruna zaman zaman hukuk veya vicdan sütununu ihmal ettiniz. Ay Toldı'nın uyarısını hatırlayın: akıl ve adaletle korunmayan kut, top gibi yuvarlanıp gider."
+    },
+    {
+      "id": "sarsilan-taht",
+      "min_score": 0,
+      "title": "Sarsılan Taht",
+      "subtitle": "Adalet Dairesi Kopma Noktasında",
+      "summary": "Keyfîlik, öfke veya ihmalkârlık yüzünden dört sütun arasındaki bağ çözüldü. Beyit 2059 hükmünce bu unsurlardan biri dahi eksildiğinde beylik çözülüp erimeye başlar."
+    }
+  ],
+  "items": [
+    {
+      "id": "sen-01",
+      "order": 1,
+      "title": "Üç Ayaklı Gümüş Taht: Hükümdar Oğlunun Yargılanması",
+      "category": "Hukuk ve Tarafsızlık",
+      "bab": 17,
+      "beyit_ref": "Bab 17 (Beyit 800–825)",
+      "karahanlica_quote": "Mening katımda oglum yad bir turur / Köni törü üzre ikisi bir bolur",
+      "turkce_quote": "Benim katımda kendi oğlum ile yabancı yolcu birdir; doğru kanun karşısında ikisi de eşittir.",
+      "context": "Şehzade, İpek Yolu'ndan geçen yabancı bir tüccarın kervanına keyfî biçimde el koymuş ve muhafızları yaralamıştır. Saraydaki nüfuzlu beyler hanedan itibarının zedelenmemesi için davanın gizlice kapatılmasını talep etmektedir.",
+      "choices": [
+        {
+          "id": "sen-01-a",
+          "label": "Şehzadeyi yabancı tüccarla aynı divanda, açık kanunla yargıla ve tazminatı ödet",
+          "pillar_alignment": "kun-togdi",
+          "impacts": { "adalet": 15, "kut": 5, "akil": 10, "vicdan": 12 },
+          "outcome": "Saraydaki bazı beyler homurdansa da kervan yollarına güven geri gelir; halk, hükümdarın kendi oğluna dahi törü uyguladığını görünce devlete bağlanır.",
+          "kutadgu_verdict": "Kün Togdı'nın üç ayaklı gümüş tahtı işte bunun içindir: kanun önünde akraba ile yabancı ayrılmazsa devletin temeli sarsılmaz (Bab 17)."
+        },
+        {
+          "id": "sen-01-b",
+          "label": "Tüccara hazineden sessizce sus payı öde, şehzadeyi kapalı kapılar ardında uyar",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -12, "kut": -5, "akil": 2, "vicdan": -10 },
+          "outcome": "Kısa vadede kriz örtbas edilir; ancak cezasızlık söylentisi hızla yayılır ve diğer beyler de kervanlara karşı pervasızlaşır.",
+          "kutadgu_verdict": "Yusuf Has Hacib'e göre zulmü gizlemek adaleti içten çürütür; sol yandaki acı ot (uragun) zalime verilmedikçe mazlumun hakkı korunmaz."
+        },
+        {
+          "id": "sen-01-c",
+          "label": "Hanedan onurunu gerekçe gösterip tüccarı şehirden sınır dışı et",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -20, "kut": -15, "akil": -12, "vicdan": -15 },
+          "outcome": "Kervanlar rotayı rakip ülkelere çevirir, pazarlar kurur ve vergi gelirleri sert biçimde düşer.",
+          "kutadgu_verdict": "Törü eğrildiğinde halk fakirleşir, hazine boşalır ve Adalet Dairesi ilk halkasından kopar (Beyit 2057–2059)."
+        }
+      ]
+    },
+    {
+      "id": "sen-02",
+      "order": 2,
+      "title": "Sikke Tağşişi ve Hazine Krizi",
+      "category": "Ekonomi Politik ve Maliye",
+      "bab": 38,
+      "beyit_ref": "Bab 38 (Beyit 5574–5578)",
+      "karahanlica_quote": "Budun hakkı üç ol ilig üstüne / Biri arıg tutgıl gümüş neng küne",
+      "turkce_quote": "Halkın hükümdar üzerinde üç hakkı vardır; ilki memlekette gümüşün (paranın) ayarını temiz ve sağlam tutmaktır.",
+      "context": "Sınır boylarındaki seferler hazineyi daraltmıştır. Bazı maliye görevlileri gümüş sikkelerin içine bakır karıştırarak (tağşiş) acil ödeme yapmayı, böylece ordunun maaşını hemen kapatmayı önermektedir.",
+      "choices": [
+        {
+          "id": "sen-02-a",
+          "label": "Tağşişi kesinlikle reddet; saray israfını kıs, adil vergi reformuyla paranın ayarını koru",
+          "pillar_alignment": "kun-togdi",
+          "impacts": { "adalet": 14, "kut": 8, "akil": 14, "vicdan": 10 },
+          "outcome": "Saray harcamaları daralır ama piyasada güven korunur; tüccarlar Karahanlı sikkesini çevre ülkelerde bile geçerli sayar.",
+          "kutadgu_verdict": "Bab 38'de halkın hükümdar üzerindeki ilk hakkı 'arıg gümüş' (sağlam para) olarak tanımlanır. Para bozulursa halkın emeği gizlice gasp edilmiş olur."
+        },
+        {
+          "id": "sen-02-b",
+          "label": "Sadece geçici olarak düşük ayarlı sikke bas, kriz bitince geri toplama sözü ver",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -8, "kut": -6, "akil": -5, "vicdan": -6 },
+          "outcome": "Çarşıda fiyatlar hızla yükselir; esnaf sağlam gümüşü saklamaya başlar, dar gelirli halk ağır geçim sıkıntısına düşer.",
+          "kutadgu_verdict": "Ekonomik güven bir kez sarsıldığında top gibi yuvarlanan kut kolay geri dönmez; geçici hile kalıcı çöküş doğurur."
+        },
+        {
+          "id": "sen-02-c",
+          "label": "Çiftçilerden ve esnaftan olağanüstü ek vergi topla, hazineyi zorla doldur",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -16, "kut": -12, "akil": -10, "vicdan": -14 },
+          "outcome": "Hazine o yıl dolsa da köylüler tarlayı terk eder; ertesi yıl hasat ve gelirler yarıya iner.",
+          "kutadgu_verdict": "Adalet Dairesi yasası açıktır: 'Bu neng alguka bay kerek bu budun' — halk zenginleşmeden hazine kalıcı olarak dolmaz (Beyit 2058)."
+        }
+      ]
+    },
+    {
+      "id": "sen-03",
+      "order": 3,
+      "title": "Vezir Ataması: Liyakat mi, Sadakat mi?",
+      "category": "Bürokrasi ve Liyakat",
+      "bab": 29,
+      "beyit_ref": "Bab 29 (Beyit 2180–2260)",
+      "karahanlica_quote": "Ukuşlug kerek hem biliglig kişi / Kılsa tüz yorıtsa bu beglik işi",
+      "turkce_quote": "Beylik işini doğru yürütebilmek için akıllı ve bilgili bir kişi gereklidir.",
+      "context": "Başvezirlik makamı boşalmıştır. İki aday vardır: İlki, hükümdara kayıtsız şartsız itaat eden ve her sözünü alkışlayan nüfuzlu bir akraba; ikincisi ise sert doğruları söylemekten çekinmeyen, dürüst ve yüksek eğitimli bir âlim-bürokrat.",
+      "choices": [
+        {
+          "id": "sen-03-a",
+          "label": "Doğruyu yüzüne söyleyebilen bilgili ve dürüst bürokratı vezir ata",
+          "pillar_alignment": "ogdulmis",
+          "impacts": { "adalet": 12, "kut": 10, "akil": 16, "vicdan": 10 },
+          "outcome": "Dîvânda hararetli ama verimli istişareler başlar; hatalı kararlar henüz uygulanmadan engellenir ve devlet teşkilatı güçlenir.",
+          "kutadgu_verdict": "Ögdülmiş'e göre vezir hükümdarın eli, gözü ve kulağıdır; dalkavukluk değil akıl, bilgi, hayâ ve doğruluk (köni) aranan temel şarttır (Bab 29)."
+        },
+        {
+          "id": "sen-03-b",
+          "label": "Sadık akrabayı vezir yap, âlimi ise sadece danışman olarak kenarda tut",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -8, "kut": -4, "akil": -10, "vicdan": -6 },
+          "outcome": "İcra yetkisi ehil olmayan elde toplanır; âlimin uyarıları bürokratik duvarlara çarpar ve idare yavaşlar.",
+          "kutadgu_verdict": "Bilgiye yetki verilmezse kurumsal akıl felç olur; liyakatsiz yönetici hem hükümdarı hem halkı uçuruma sürükler."
+        },
+        {
+          "id": "sen-03-c",
+          "label": "Hiç kimseye güvenme, vezirlik makamını kaldırıp tüm işleri tek başına yönet",
+          "pillar_alignment": "kun-togdi",
+          "impacts": { "adalet": -4, "kut": -10, "akil": -14, "vicdan": -2 },
+          "outcome": "Evraklar birikir, eyaletlerden gelen haberler okunamaz; tek kişinin omuzlarına yüklenen devlet mekanizması tıkanır.",
+          "kutadgu_verdict": "Yusuf Has Hacib, hükümdarın tek başına her işe yetişemeyeceğini vurgular: 'El işi çoktur, yardımcı (vezir) olmadan düzen kurulmaz.'"
+        }
+      ]
+    },
+    {
+      "id": "sen-04",
+      "order": 4,
+      "title": "Komşu Devlette Gerilim: Savaş mı, Diplomasi mi?",
+      "category": "Diplomasi ve Savaş Sanatı",
+      "bab": 32,
+      "beyit_ref": "Bab 32–33 (Beyit 2595–2660)",
+      "karahanlica_quote": "Kılıç birle alsa ilig tüz tutar / Kalem birle tutsa uzun yaş yatar",
+      "turkce_quote": "Ülke kılıçla alınsa bile kalemle (hukuk ve diplomasiyle) uzun süre elde tutulur.",
+      "context": "Komşu hanlık sınır boyundaki su kaynakları ve gümrük geçişleri konusunda tahrik edici bir mektup göndermiştir. Genç komutanlar derhal sefer ilan edilmesini isterken, yaşlı kâtipler seçkin bir elçi (yalavaç) gönderilmesini savunmaktadır.",
+      "choices": [
+        {
+          "id": "sen-04-a",
+          "label": "Orduyu teyakkuzda tut ama önce çok dilli, bilge ve sabırlı bir yalavaç gönderip müzakere et",
+          "pillar_alignment": "ogdulmis",
+          "impacts": { "adalet": 10, "kut": 12, "akil": 16, "vicdan": 10 },
+          "outcome": "Caydırıcı hazırlık ile birleşen usta diplomasi sayesinde kan dökülmeden adil bir ticaret ve sınır antlaşması imzalanır.",
+          "kutadgu_verdict": "Bab 32'de elçi (yalavaç) devletin yüzü ve aklıdır; kılıç son çaredir, bilgece yürütülen söz pek çok savaşı başlamadan kazanır."
+        },
+        {
+          "id": "sen-04-b",
+          "label": "Öfkeyle derhal taarruz emri ver ve komşu kaleleri kuşat",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -10, "kut": -8, "akil": -14, "vicdan": -12 },
+          "outcome": "Hazırlıksız sefer büyük can ve mal kaybına yol açar; hazine tükenir ve sınır köyleri harap olur.",
+          "kutadgu_verdict": "Yusuf Has Hacib, öfkeyle kılıca sarılan beyi uyarır: 'Öfke geldiğinde akıl gider; aceleyle alınan karar pişmanlık getirir.'"
+        },
+        {
+          "id": "sen-04-c",
+          "label": "Ordunun hazırlığını tamamen ihmal edip komşu hanlığın tüm taleplerini kabul et",
+          "pillar_alignment": "odgurmis",
+          "impacts": { "adalet": -6, "kut": -15, "akil": -12, "vicdan": 4 },
+          "outcome": "Zayıflık işareti alan komşu hanlık ertesi yıl daha ağır haraç ve toprak talebiyle geri döner.",
+          "kutadgu_verdict": "Adalet Dairesi'nde güçlü ordu (sü) barışın ve güvenliğin teminatıdır; tedbirsiz teslimiyet barış değil yeni zulüm doğurur."
+        }
+      ]
+    },
+    {
+      "id": "sen-05",
+      "order": 5,
+      "title": "Dağdaki Zahidin Çağrısı: Kamu Hizmeti mi, İnziva mı?",
+      "category": "Akıl ve Vicdan Diyalektiği",
+      "bab": 46,
+      "beyit_ref": "Bab 46 (Beyit 3200–3320)",
+      "karahanlica_quote": "Kalı tagda tursang özüng kurtulur / Kalı el içinde kamug kurtulur",
+      "turkce_quote": "Dağda yalnız kalırsan belki sadece kendi nefsini kurtarırsın; ama halk içinde hizmet edersen bütün toplum kurtulur.",
+      "context": "Ülkenin en saygın bilgesi Odgurmış saray görevini reddedip dağda sade bir hayat sürmektedir. Hükümdar, onun bilgeliğine ve vicdanına devlet işlerinde ihtiyaç duymakta, ancak zorla getirtmek de istememektedir.",
+      "choices": [
+        {
+          "id": "sen-05-a",
+          "label": "Zorlama yapma; bağımsız vicdan konumuna saygı duyup düzenli istişare ve mektup köprüsü kur",
+          "pillar_alignment": "odgurmis",
+          "impacts": { "adalet": 10, "kut": 8, "akil": 12, "vicdan": 16 },
+          "outcome": "Zahit, iktidardan bağımsız kalabildiği için hükümdara en açık ve korkusuz ahlaki uyarıları iletir; sarayda vicdan denetimi yerleşir.",
+          "kutadgu_verdict": "Kutadgu Bilig'in büyük sentezi budur: Ögdülmiş devlet içinde aktif hizmetle, Odgurmış ise bağımsız vicdan sesi olarak sistemi tamamlar."
+        },
+        {
+          "id": "sen-05-b",
+          "label": "Muhafız gönderip zahidi zorla saraya getir ve resmî makam ver",
+          "pillar_alignment": "kun-togdi",
+          "impacts": { "adalet": -10, "kut": -6, "akil": -8, "vicdan": -16 },
+          "outcome": "Zorla makam verilen bilge suskunluğa çekilir; halk hükümdarın maneviyata baskı uyguladığını düşünür.",
+          "kutadgu_verdict": "Kün Togdı bile zahidi zorlamaz, aksine ona hürmetle mektup yazar; çünkü baskı altında vicdan özgürce konuşamaz."
+        },
+        {
+          "id": "sen-05-c",
+          "label": "Devlet işlerinden tamamen el çekip tahtı bırakarak sen de dağa çekil",
+          "pillar_alignment": "odgurmis",
+          "impacts": { "adalet": -14, "kut": -18, "akil": -12, "vicdan": 6 },
+          "outcome": "Otorite boşluğu doğar; zalim beyler halkı ezmeye başlar ve memlekette kargaşa çıkar.",
+          "kutadgu_verdict": "Odgurmış'ın kendisi dahi Ögdülmiş'e şu hükmü verir: 'Senin yerin halkın yanıdır; adil kamu hizmeti senin için en büyük ibadettir.'"
+        }
+      ]
+    },
+    {
+      "id": "sen-06",
+      "order": 6,
+      "title": "Öfke Anında Verilen İdam Hükmü",
+      "category": "İç Liderlik ve Nefis Terbiyesi",
+      "bab": 28,
+      "beyit_ref": "Bab 28 (Beyit 2020–2045)",
+      "karahanlica_quote": "Buşı bolma işke katıglan serin / Buşup kılma işni ökünç bolmasın",
+      "turkce_quote": "İşlerde öfkelenme, sabırla ve serinkanlılıkla davran; öfkeyle iş yapma ki sonra pişman olmayasın.",
+      "context": "Önemli bir sınır kalesinin komutanı yanlış bir haberleşme yüzünden ağır bir taktik hata yapmıştır. Meclis önünde hakarete uğradığını hisseden hükümdar, o an kılıcını çekip derhal idam fermanı yazdırmak üzeredir.",
+      "choices": [
+        {
+          "id": "sen-06-a",
+          "label": "Kararı bir gün ertele; öfke dindikten sonra delilleri ve komutanın savunmasını dinleyerek hüküm ver",
+          "pillar_alignment": "ogdulmis",
+          "impacts": { "adalet": 14, "kut": 6, "akil": 15, "vicdan": 14 },
+          "outcome": "Soruşturma sonunda hatanın bozuk haberci zincirinden kaynaklandığı anlaşılır; masum bir komutan kurtulur ve haberleşme sistemi düzeltilir.",
+          "kutadgu_verdict": "Yusuf Has Hacib, hükümdar için en büyük düşmanın dışarıda değil içerideki öfke (buşı) olduğunu söyler; öfkeli hüküm geri dönülmez zulüm doğurur."
+        },
+        {
+          "id": "sen-06-b",
+          "label": "İbret olsun diye komutanı hemen yargısız infaz ettir",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -18, "kut": -10, "akil": -14, "vicdan": -18 },
+          "outcome": "Orduda korku ve güvensizlik yayılır; komutanlar inisiyatif almaktan kaçar ve kötü haberleri saraydan gizlemeye başlar.",
+          "kutadgu_verdict": "Acele ve öfkeyle verilen ceza adalet değil intikamdır; korkuya dayalı itaat ilk krizde çözülür."
+        },
+        {
+          "id": "sen-06-c",
+          "label": "Hiç soruşturma açma, olayı tamamen görmezden gel",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -8, "kut": -6, "akil": -10, "vicdan": -2 },
+          "outcome": "Haberleşme zafiyeti giderilmediği için aynı taktik hata ertesi ay başka bir kalede tekrarlanır.",
+          "kutadgu_verdict": "Sabır ihmal demek değildir; serinkanlı muhakeme hem masumu korur hem kurumsal aksaklığı onarır."
+        }
+      ]
+    },
+    {
+      "id": "sen-07",
+      "order": 7,
+      "title": "Sarayda Dil Disiplini ve İftira Ağı",
+      "category": "Dil ve İletişim Etiği",
+      "bab": 7,
+      "beyit_ref": "Bab 7 (Beyit 162–185)",
+      "karahanlica_quote": "Kişi tilin tutsa başı esen ol / Öküş sözlese başı kesilür ol",
+      "turkce_quote": "İnsan dilini tutarsa başı esenlikte kalır; ölçüsüz çok konuşursa kendi başını tehlikeye atar.",
+      "context": "Saraydaki bazı görevliler, dürüstlüğüyle tanınan hazinedar (agıcı) hakkında dedikodu ve isimsiz ihbar mektupları yaymaktadır. Mektuplarda somut belge yoktur ancak söylenti meclisi zehirlemektedir.",
+      "choices": [
+        {
+          "id": "sen-07-a",
+          "label": "Bağımsız hesap denetimi yap; iftira kanıtlanırsa müfterilere ceza verip mecliste söz etiğini ilan et",
+          "pillar_alignment": "kun-togdi",
+          "impacts": { "adalet": 14, "kut": 8, "akil": 12, "vicdan": 12 },
+          "outcome": "Defterler temiz çıkar; iftiracılar uzaklaştırılır ve sarayda belgeye dayalı şeffaf denetim kültürü yerleşir.",
+          "kutadgu_verdict": "Kutadgu Bilig'de dil hem yükselmenin hem yıkımın kapısıdır; hükümdar koğuculuğa ve belgesiz söze kulak asarsa dürüst memurlar görev yapamaz."
+        },
+        {
+          "id": "sen-07-b",
+          "label": "Söylentiyi önlemek için hazinedarı delil beklemeden görevden al",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -14, "kut": -8, "akil": -10, "vicdan": -12 },
+          "outcome": "Dürüst bürokratlar kırılır; sarayda entrika ve dedikodu en etkili yükselme aracına dönüşür.",
+          "kutadgu_verdict": "Dedikoduya göre hüküm vermek kılıcı masuma çevirmektir; koğucu (çakşı) devletin içindeki en sinsi düşmandır."
+        },
+        {
+          "id": "sen-07-c",
+          "label": "Rakiplerin birbirini dengelemesi için dedikoduları gizlice teşvik et",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -12, "kut": -12, "akil": -8, "vicdan": -16 },
+          "outcome": "Kurumlar arası iş birliği çöker; devlet sırları rakiplerin eline geçer.",
+          "kutadgu_verdict": "Yusuf Has Hacib, devlet sırrının ve güven ortamının ancak temiz dil ve ketumiyetle korunacağını söyler."
+        }
+      ]
+    },
+    {
+      "id": "sen-08",
+      "order": 8,
+      "title": "Kıtlık Yılında Çiftçiler ve Tahıl Ambarları",
+      "category": "Toplumsal Zümreler ve Refah",
+      "bab": 54,
+      "beyit_ref": "Bab 54–56 (Beyit 4415–4475)",
+      "karahanlica_quote": "Tarıgçı bile katıl edgü tut / Olar birle tirilür kamug kut",
+      "turkce_quote": "Çiftçilerle iyi geçin ve onları gözet; bütün canlıların ve devletin geçimi onların emeğiyle ayakta durur.",
+      "context": "Şiddetli kuraklık yüzünden köylerde mahsul yarısına düşmüştür. Devlet ambarlarında iki yıllık yedek tahıl vardır. Bazı tüccarlar kıtlıktan faydalanıp ambarları yüksek fiyattan satın almak istemektedir.",
+      "choices": [
+        {
+          "id": "sen-08-a",
+          "label": "Ambarları halka aç, çiftçilerin vergisini ertele ve tohumluk desteği dağıt; karaborsayı yasakla",
+          "pillar_alignment": "odgurmis",
+          "impacts": { "adalet": 14, "kut": 12, "akil": 12, "vicdan": 16 },
+          "outcome": "Halk açlıktan kurtulur; çiftçiler ertesi bahar yeniden ekim yapar ve ekonomi hızla toparlanır.",
+          "kutadgu_verdict": "Bab 54'te çiftçiler (tarıgçılar) toplumun can damarı sayılır. Kıtlıkta halkı koruyan hazine gerçek anlamda kutlu hazinedir."
+        },
+        {
+          "id": "sen-08-b",
+          "label": "Tahılın yarısını yüksek fiyattan tüccarlara satıp hazineyi büyüt, kalanıyla sadece başkenti besle",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -14, "kut": -8, "akil": -6, "vicdan": -16 },
+          "outcome": "Taşra köyleri boşalır, şehirlere göç ve asayiş sorunları başlar.",
+          "kutadgu_verdict": "Fakir ve aç halk üzerinde yükselen saray uzun süre ayakta kalamaz; kıtlıkta istifçilik zulmün en ağır biçimidir."
+        },
+        {
+          "id": "sen-08-c",
+          "label": "Ambarları savaş ihtimaline karşı tamamen kilitli tut, piyasaya hiç müdahale etme",
+          "pillar_alignment": "kun-togdi",
+          "impacts": { "adalet": -12, "kut": -12, "akil": -10, "vicdan": -14 },
+          "outcome": "Fiyatlar katlanır, salgın ve açlık baş gösterir; halkın devlete olan inancı çöker.",
+          "kutadgu_verdict": "Halkı koruyamayan hazine ne işe yarar? Beyin görevi yoksulu gözetmek ve üretim zincirini canlı tutmaktır."
+        }
+      ]
+    },
+    {
+      "id": "sen-09",
+      "order": 9,
+      "title": "Kervan Güvenliği ve Yol Asayişi",
+      "category": "Ticaret ve Güvenlik",
+      "bab": 38,
+      "beyit_ref": "Bab 38 & Bab 55 (Beyit 4430–4460, 5576)",
+      "karahanlica_quote": "İkinçi arıg tutgıl yolnı yorır / Karakçı yırak tutsa budun bayır",
+      "turkce_quote": "Halkın ikinci hakkı yolların güvenli tutulmasıdır; eşkıya uzaklaştırılırsa halk zenginleşir.",
+      "context": "İpek Yolu üzerindeki dağ geçitlerinde eşkıya baskınları artmıştır. Tüccarlar kervansaraylara muhafız ve yol güvenliği talep etmekte; ancak ordu komutanları askerleri sınır garnizonlarından ayırmakta tereddüt etmektedir.",
+      "choices": [
+        {
+          "id": "sen-09-a",
+          "label": "Geçitlere düzenli devriye ve kervansaray muhafızları yerleştir, istihbaratla eşkıya ağını dağıt",
+          "pillar_alignment": "ogdulmis",
+          "impacts": { "adalet": 12, "kut": 14, "akil": 14, "vicdan": 8 },
+          "outcome": "Ticaret hacmi hızla artar; kervanlar güvenle aktıkça gümrük ve pazar gelirleri katlanır.",
+          "kutadgu_verdict": "Bab 38'de yolların güvenliği hükümdarın halka karşı üç temel borcundan biridir; güvenli yol refahın atardamarıdır."
+        },
+        {
+          "id": "sen-09-b",
+          "label": "Tüccarlara kendi paralı askerlerini tutmalarını söyle, devlet olarak karışma",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -10, "kut": -10, "akil": -8, "vicdan": -6 },
+          "outcome": "Küçük esnaf ve köylüler savunmasız kalır; güçlü tüccarlar yerel silahlı derebeylikler kurar.",
+          "kutadgu_verdict": "Güvenlik kamu görevidir; devletin çekildiği yerde törü değil zorbalık hüküm sürer."
+        },
+        {
+          "id": "sen-09-c",
+          "label": "Eşkıyalarla gizli anlaşma yapıp sadece yabancı kervanlara dokunmalarına göz yum",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -18, "kut": -16, "akil": -14, "vicdan": -18 },
+          "outcome": "Ülkenin uluslararası itibarı yerle bir olur; yabancı tüccarlar ülkeyi tamamen terk eder.",
+          "kutadgu_verdict": "Kutadgu Bilig'de yabancı konuk ve tüccar devletin dünyadaki şöhretini taşır; onlara zulmedilmesi memleketin adını karalar (Bab 55)."
+        }
+      ]
+    },
+    {
+      "id": "sen-10",
+      "order": 10,
+      "title": "Bilim, Hekimler ve Alimlerin Himayesi",
+      "category": "Eğitim ve Epistemoloji",
+      "bab": 51,
+      "beyit_ref": "Bab 51–53 (Beyit 4341–4414)",
+      "karahanlica_quote": "Biliglig kişini agır tut yakıng / Bilig birle açlur iki ajun yaking",
+      "turkce_quote": "Bilgili kişiyi yüce tut ve kendine yakın et; iki dünyanın kapısı bilgiyle açılır.",
+      "context": "Başkentte büyük bir medrese, rasathane ve darüşşifa (hastane) kurulması için bütçe istenmektedir. Ancak bazı saray erkânı bu kaynağı gösterişli yeni bir av köşkü ve ziyafet salonu için harcamayı önermektedir.",
+      "choices": [
+        {
+          "id": "sen-10-a",
+          "label": "Bütçeyi âlimlere, hekimlere ve eğitime ayır; medrese ve darüşşifayı kur",
+          "pillar_alignment": "ogdulmis",
+          "impacts": { "adalet": 10, "kut": 12, "akil": 18, "vicdan": 12 },
+          "outcome": "Nitelikli kâtipler, yargıçlar ve hekimler yetişir; salgınlar kontrol altına alınır ve ülke ilim merkezi hâline gelir.",
+          "kutadgu_verdict": "Yusuf Has Hacib bilgiyi (bilig) karanlıktaki meşale, âlimleri ise halkın yol göstericisi sayar (Bab 51–52). Eğitime yapılan yatırım devletin geleceğidir."
+        },
+        {
+          "id": "sen-10-b",
+          "label": "Av köşkü ve ziyafet salonu yaptır, âlimlere yalnızca sembolik birkaç bağış ver",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -8, "kut": -6, "akil": -16, "vicdan": -10 },
+          "outcome": "Saray gösterişi göz kamaştırsa da yetenekli bilginler başka ülkelere göç eder; kurumsal akıl zayıflar.",
+          "kutadgu_verdict": "İsraf ve gösteriş kutu tüketir; bilginin ihmal edildiği sarayda cehalet ve dalkavukluk büyür."
+        },
+        {
+          "id": "sen-10-c",
+          "label": "Her iki projeyi de iptal et ve altını hazine sandıklarında atıl bırak",
+          "pillar_alignment": "odgurmis",
+          "impacts": { "adalet": -2, "kut": -6, "akil": -10, "vicdan": -4 },
+          "outcome": "Hazine dolu görünür ama toplumun sağlık ve eğitim kapasitesi yerinde sayar.",
+          "kutadgu_verdict": "Kutadgu Bilig'de mal (tavar) amaç değil araçtır; insanı ve ilmi beslemeyen servet ölü taştan farksızdır."
+        }
+      ]
+    },
+    {
+      "id": "sen-11",
+      "order": 11,
+      "title": "Saray Şöleninde Kırmızı Çizgi: İçki ve Gaflet",
+      "category": "Kırmızı Çizgiler ve Özdenetim",
+      "bab": 28,
+      "beyit_ref": "Bab 28 (Beyit 2090–2115)",
+      "karahanlica_quote": "Süçig içme begler fesadka baş ol / Süçig içse beglik işi taş bol",
+      "turkce_quote": "Ey beyler, içki içmeyin; o bütün bozulmaların başıdır. Bey içkiye dalarsa devlet işi dışarıda sahipsiz kalır.",
+      "context": "Büyük bir zaferin ardından sarayda günlerce süren şölenler düzenlenmektedir. Devlet işleri aksamaya başlamış, bazı üst düzey görevliler gizli müzakerelerde sarhoş hâlde devlet sırlarını ağzından kaçırmıştır.",
+      "choices": [
+        {
+          "id": "sen-11-a",
+          "label": "Devlet görevlilerine görevde içki ve israf yasağı koy; mecliste disiplin ve ketumiyet kuralını uygula",
+          "pillar_alignment": "kun-togdi",
+          "impacts": { "adalet": 12, "kut": 10, "akil": 14, "vicdan": 14 },
+          "outcome": "Sarayda ciddiyet ve uyanıklık geri gelir; devlet sırları korunur ve halk yöneticilerine saygı duyar.",
+          "kutadgu_verdict": "Yusuf Has Hacib beyler için içkiyi (bor/süçig), yalanı, aceleciliği ve cimriliği en tehlikeli kırmızı çizgiler olarak sayar (Bab 28)."
+        },
+        {
+          "id": "sen-11-b",
+          "label": "Zafer sevincini bozmamak için sessiz kal, şölenlerin kendiliğinden bitmesini bekle",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -10, "kut": -12, "akil": -12, "vicdan": -10 },
+          "outcome": "Gaflet alışkanlığa dönüşür; düşman casusları saraydaki gevşeklikten faydalanarak kritik bilgiler sızdırır.",
+          "kutadgu_verdict": "Kut geldiğinde şımarıklık ve gaflete düşmek, dolunayın hızla küçülüp kararmasına yol açar."
+        },
+        {
+          "id": "sen-11-c",
+          "label": "Halka sert yasaklar koy ama saray çevresine ayrıcalık tanı",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -16, "kut": -10, "akil": -10, "vicdan": -16 },
+          "outcome": "Çifte standart halk arasında derin bir öfke ve ahlaki çürüme doğurur.",
+          "kutadgu_verdict": "Bey nasıl yaşarsa halk da ona bakar; kendi uymadığı kuralı halka dayatan yönetici meşruiyetini yitirir."
+        }
+      ]
+    },
+    {
+      "id": "sen-12",
+      "order": 12,
+      "title": "Kumaru (Vasiyet) ve Gelecek Kuşağa Kurumsal Miras",
+      "category": "Akıbet, Kurumsal Hafıza ve Miras",
+      "bab": 21,
+      "beyit_ref": "Bab 21 & Bab 81 (Beyit 1340–1420, 6280–6350)",
+      "karahanlica_quote": "Kişi ölse kalur bu edgü atı / İki ajun içre budur kut katı",
+      "turkce_quote": "İnsan ölünce geriye yalnızca iyi adı kalır; iki dünyada gerçek kut ve servet budur.",
+      "context": "Hükümdarlığın son yıllarına girilmiştir. Kurulan adil düzenin ve kanunların şahıslara bağlı kalmadan sonraki kuşaklara nasıl aktarılacağı büyük bir soru olarak Dîvân'ın önündedir.",
+      "choices": [
+        {
+          "id": "sen-12-a",
+          "label": "Yazılı kanunname, liyakat ölçüleri ve bilgece bir vasiyetname (kumaru) hazırlayıp kurumsal meclise emanet et",
+          "pillar_alignment": "odgurmis",
+          "impacts": { "adalet": 15, "kut": 12, "akil": 15, "vicdan": 16 },
+          "outcome": "Devlet aklı şahısların ömrünü aşar; yeni hükümdar sağlam bir hukuk, kayıt ve istişare mirası devralır.",
+          "kutadgu_verdict": "Ay Toldı'nın yazılı vasiyeti (bitig) ve Odgurmış'ın yadigârı (kumaru) gibi, kalıcı olan fani şahıslar değil yazılı hukuk ve iyi addır."
+        },
+        {
+          "id": "sen-12-b",
+          "label": "Sadece kendi adını yücelten dev anıtlar ve saraylar inşa ettir",
+          "pillar_alignment": "ay-toldi",
+          "impacts": { "adalet": -6, "kut": -8, "akil": -10, "vicdan": -12 },
+          "outcome": "Taşlar yükselir ama kurumsal hafıza boş kalır; taht değişiminde çekişmeler patlak verir.",
+          "kutadgu_verdict": "Yusuf Has Hacib, taştan sarayların yıkılacağını ama adil yasanın ve bilgece sözün yüzyıllarca yaşayacağını hatırlatır."
+        },
+        {
+          "id": "sen-12-c",
+          "label": "Geleceği tamamen kadere bırak, halefin eğitimine ve yazılı kurallara hiç karışma",
+          "pillar_alignment": "odgurmis",
+          "impacts": { "adalet": -12, "kut": -14, "akil": -14, "vicdan": -6 },
+          "outcome": "Hazırlıksız halef ilk krizde tecrübesizliğe yenilir ve yılların emeği kısa sürede dağılır.",
+          "kutadgu_verdict": "Tevekkül tedbirsizlik değildir; Yusuf Has Hacib'in kendisi de bu kitabı geleceğe bir 'kumaru' (bilgelik mirası) bırakmak için kaleme almıştır."
+        }
+      ]
+    }
+  ]
+}

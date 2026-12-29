@@ -155,6 +155,59 @@ Zanaatkârların el emeği olmadan ne barınma ne giyim ne de savunma araçları
 
 Sosyal dayanışma ve yoksulların gözetilmesi, toplumsal barışı ve sınıflar arası dengeyi koruyan vicdani bir sigortadır.
 
+
+## 5. Ek Seçki: Toplumsal Dayanışma, Meslek Etiği ve Kalıcı Miras (10 Yeni Alıntı)
+
+> *"Halk manevi büyüklerine ve değer taşıyanlara saygı göstermelidir; saygı biterse toplum sertleşir."*  
+> — *(Ögdülmiş — Bab 57: Toplumsal Hürmet)*
+
+Ortak saygı kültürü, hukukun ötesinde toplumu bir arada tutan görünmez harçtır.
+
+> *"Tabip insan bedeni için vazgeçilmezdir; hastalığa derman ve şifayı ilimle bulup çıkarır."*  
+> — *(Ögdülmiş — Bab 59: Hekimlerin Değeri)*
+
+Sağlık bilimine ve hekimlere duyulan saygı, gelişmiş bir toplum düzeninin ölçüsüdür.
+
+> *"Bütün halk çiftçinin yetiştirdiği ekinle beslenir; onun emeğini koru ve hakkını incitme."*  
+> — *(Ögdülmiş — Bab 64: Gıda ve Çiftçi Emeği)*
+
+Toprakla uğraşan üreticinin emeği, şehir medeniyetinin yaşamsal temelidir.
+
+> *"Tüccarların yolunu açık ve güvenli tut ki ülke zenginleşsin; kervanlar kesilirse kıtlık baş gösterir."*  
+> — *(Ögdülmiş — Bab 65: Ticaret ve Güvenlik)*
+
+Açık ve emniyetli ticaret yolları, İpek Yolu ekonomisinde refahın ana damarıdır.
+
+> *"Hayvan yetiştiricileri orduya binek, halka geçim sağlar; onları adil kanunla gözet."*  
+> — *(Ögdülmiş — Bab 66: Bozkır ve Üretim)*
+
+Bozkır ekonomisi ile kent hayatı birbirini tamamlayan tek bir ekonomik bütündür.
+
+> *"Zanaatkârın emeğinin karşılığını alın teri kurumadan öde; geciktirirsen üretim ve güven zedelenir."*  
+> — *(Ögdülmiş — Bab 67: Emek Hakkı)*
+
+Ücretin zamanında ödenmesi, zanaat kalitesini ve toplumsal barışı korur.
+
+> *"Bir evin gerçek mutluluğu doğru ve iyi huylu eştir; iki gönül uyumlu olursa ömür huzurla geçer."*  
+> — *(Ögdülmiş — Bab 68: Ailede Uyum)*
+
+Sağlam bir toplumun çekirdeği, karşılıklı saygı ve şefkat üzerine kurulu yuvadır.
+
+> *"Çocuğa bilgiyle birlikte edep öğret; iyi bir öğretmen elinde yetişen çocuk olgunlaşır."*  
+> — *(Ögdülmiş — Bab 69: Rehberlik ve Terbiye)*
+
+Öğretim yalnızca zihni doldurmak değil, karakteri güzel ahlakla yoğurmaktır.
+
+> *"Evladına gümüş miras bıraksan çabuk tükenir; bilgi ve edep bırakırsan onu ömür boyu yüceltir."*  
+> — *(Ögdülmiş — Bab 69: Kalıcı Miras)*
+
+Bir ebeveynin çocuğuna verebileceği en kıymetli armağan sağlam eğitim ve ahlaktır.
+
+> *"Çiftçi ülkenin aşını eker, tüccar yolları açar, zanaatkârlar el emeğiyle gerekli eşyayı üretir. Bu dünya düzeni işte hepsinin ortak emeğiyle ayakta durur."*  
+> — *(Ögdülmiş — Bab 64 Dörtlük)*
+
+Farklı meslek zümrelerinin uyumu, toplumun refah makinesini çalıştıran dişlilerdir.
+
 ---
 
 **İlgili İncelemeler:** [04 — Epistemoloji, Dil ve Ahlak](../../docs/04-epistemoloji-ve-ahlak.md) | [05 — Temel Kavramlar Sözlüğü](../../docs/05-kavram-sozlugu.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  

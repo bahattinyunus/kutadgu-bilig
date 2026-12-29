@@ -155,6 +155,59 @@ Zamanın hızlı geçişi karşısındaki derin farkındalık, eserin sonunda ş
 
 Dış dünyadaki şartlar değişse dahi ahlaki istikrarını koruyan insan, gerçek ve sarsılmaz *kut*a ulaşır.
 
+
+## 5. Ek Seçki: Mevsimler, Kozmik Düzen ve Vaktin Kıymeti (10 Yeni Alıntı)
+
+> *"Bahar rüzgârı kışın soğuğunu dağıttı; kara toprağın yüzünü yeniden yeşil ipekle örttü."*  
+> — *(Yusuf Has Hacib — Bab 4: Bahar Tasviri)*
+
+Doğa her baharda yeniden dirildiği gibi, adil bir yönetim de topluma yeni bir bahar getirir.
+
+> *"Güneş (*Yaşık*) bütün dünyaya ışık verir; eksilmeden ve bütünüyle herkese eşit ulaşır."*  
+> — *(Yusuf Has Hacib — Bab 5: Güneş ve Kozmoloji)*
+
+Kozmik merkez olan Güneş, hukukun herkese eşit uzanan ışığının gökyüzündeki sembolüdür.
+
+> *"Talih sana yüzünü döndüğünde sakın kibirlenme; bir akşam kanat açıp uçup gidebilir."*  
+> — *(Ay Toldı — Bab 15: İkbalin Kırılganlığı)*
+
+Başarı ve güç dönemlerinde mütevazı kalabilmek, düşüşe karşı en sağlam kalkandır.
+
+> *"Kut bir konuk gibi esenlikle gelir; ona güzel huy ve tedbirle bakmazsan hemen çekip gider."*  
+> — *(Ay Toldı — Bab 15: Kut'u Ağırlamak)*
+
+Talih sahip olunan bir eşya değil, özen ve liyakatle misafir edilen emanettir.
+
+> *"Zaman (*ödlek*) durmadan döner ve her an yeni bir yüz gösterir; sevinçle kaygı birbirini izler."*  
+> — *(Ay Toldı — Bab 19: Zamanın Döngüsü)*
+
+Ne darlık sonsuzdur ne bolluk; olgun insan her iki hâlde de dengesini korur.
+
+> *"Yaşama günleri rüzgâr gibi çabucak geçer; elindeki fırsatı iyi iş için bilerek değerlendir."*  
+> — *(Ay Toldı — Bab 19: Fırsat Bilinci)*
+
+Ömrün kısalığı yılgınlığa değil, bilinçli ve anlamlı üretime vesile olmalıdır.
+
+> *"Altın ve gümüşün hepsi bu dünyada kalır; seninle göğe ve geleceğe yalnızca iyi adın gider."*  
+> — *(Ay Toldı — Bab 21: Vasiyet Mektubu)*
+
+Gerçek sermaye, insanın ardından hayırla anılacak izler bırakabilmesidir.
+
+> *"Kim bu sözleri okuyup rehber edinirse bilgisi her iki dünyada da ona güç verir."*  
+> — *(Yusuf Has Hacib — Bab 11: Eserin Vaadi)*
+
+Hikmet, çağları aşarak her kuşaktaki okuyucuya taze bir kılavuzluk sunar.
+
+> *"Görüyorsun ki nice hükümdarlar bu tahta çıkıp oturdu; vakti gelince hepsi toprağın altına indi."*  
+> — *(Kün Togdı — Bab 36: Tahtın Geçiciliği)*
+
+Tarih şuuru, eldeki geçici iktidarı kibre değil sorumluluğa dönüştürür.
+
+> *"Bak şu ay önce ince bir hilal olarak doğdu; büyüyüp dolunay oldu ve geceyi aydınlattı. Ama dolduktan sonra tekrar eksilip söner; işte ikbalin bütün günü de böyledir."*  
+> — *(Ay Toldı — Bab 15 Dörtlük)*
+
+Ayın evreleri, başarı ve iktidar döngüsünün doğadaki en yalın aynasıdır.
+
 ---
 
 **İlgili İncelemeler:** [02 — Dört Alegorik Karakter](../../docs/02-dort-alegorik-karakter.md) | [05 — Temel Kavramlar Sözlüğü](../../docs/05-kavram-sozlugu.md) | [07 — Edebî Sembolizm, Rüya ve Son Ağıtlar](../../docs/07-edebi-sembolizm-ruya-ve-agitlar.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  

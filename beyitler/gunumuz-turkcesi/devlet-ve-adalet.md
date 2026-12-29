@@ -8,6 +8,10 @@ Eserin başkarakteri **Kün Togdı**, doğan güneş gibi hiçbir ayrım gözetm
 
 ## 1. Adalet Dairesi (Daire-i Adliye) ve Devletin Bekası
 
+<p align="center">
+  <img src="../../assets/images/adalet-dairesi-altin-cark.png" alt="Adalet Dairesi (Daire-i Adliye) Altın Çark Alegorisi" width="88%" />
+</p>
+
 > *"Memleket tutmak için çok asker ve ordu lazımdır; bu orduyu beslemek için çok mal gerektir. Bu malı elde etmek için halkın zengin olması şarttır; halkın zengin olması için de doğru kanunlar konulmalıdır."*  
 > — *(Beyit 2057–2058 — Adalet Dairesi)*
 
@@ -46,6 +50,10 @@ Zulüm, yalnızca ahlaki bir kusur değil, devletin vergi tabanını ve savunma 
 ---
 
 ## 2. Kün Togdı'nın Üç Ayaklı Gümüş Tahtı ve Yargı Tarafsızlığı
+
+<p align="center">
+  <img src="../../assets/images/kun-togdi-uc-ayakli-taht.png" alt="Kün Togdı ve Üç Ayaklı Gümüş Adalet Tahtı" width="88%" />
+</p>
 
 > *"Üç ayaklı olan her şey doğru ve düz durur; eğer dört ayak olursa biri eğri olur."*  
 > — *(Kün Togdı — Bab 17: Adaletin Vasfı)*
@@ -159,6 +167,59 @@ Yöneticilik bir rahatlık makamı değil, toplumun huzuru için uykusuz kalmay�
 > — *(Beyit 2425 — Kılıç ve Kalem Dengesi)*
 
 Fetih askeri güçle yapılsa da devleti kalıcı kılan kurumlar yazı, hukuk ve maliye teşkilatıdır.
+
+
+## 5. Ek Seçki: Hukukun Kalıcılığı, Mali Adalet ve Vicdan (10 Yeni Alıntı)
+
+> *"Doğru kanun önünde küçük ile büyük eşittir; bey ile kul arasında hiçbir ayrım yoktur."*  
+> — *(Kün Togdı — Bab 17: Hukuki Eşitlik)*
+
+İmtiyazların reddi, adalet düzeninin şahıslara göre eğilmemesinin güvencesidir.
+
+> *"Doğru kanun yakına da uzağa da aynı uygulanmalıdır; kendi oğlum bile olsa kanundan muaf tutulamaz."*  
+> — *(Kün Togdı — Bab 17: Tarafsızlık Yemini)*
+
+Kayırmacılığın kapısından girdiği bir yargı düzeni, kendi meşruiyetini hızla tüketir.
+
+> *"Beyler devleti zulümle uzun süre elde tutamaz; doğru kanun yürütülürse hükümdarın hükmü uzar."*  
+> — *(Ögdülmiş — Bab 25: Adil Egemenlik)*
+
+Zorbalık korku üretir ama istikrar üretmez; devleti ayakta tutan rıza ve hukuktur.
+
+> *"Mazlumun feryadını adaletle dinle; halkın başvurması için kapını ve yüzünü açık tut."*  
+> — *(Ögdülmiş — Bab 25: Adalete Erişim)*
+
+Kapalı kapılar arkasında adalet yeşermez; şeffaflık ve erişilebilirlik meşruiyetin şartıdır.
+
+> *"Köklü ve doğru kanun memleketin temelidir; kanun bozulursa ülkenin gören gözü kapanır."*  
+> — *(Ögdülmiş — Bab 54: Memleket İdaresi)*
+
+Kurumsal hukuk hafızası, bir devletin doğru yönünü kaybetmesini önleyen gözüdür.
+
+> *"Hükümdar ölse bile kurduğu adil kanun onun adını halk arasında daima diri tutar."*  
+> — *(Ögdülmiş — Bab 55: İyi Ad Bırakma)*
+
+Taş saraylar eskiyip yıkılırken, adaletli kurumlar kuşaklar boyunca yaşar.
+
+> *"Yoksul halkı ağır vergilerle ezme; halk zenginleşirse devletin hazinesi kendiliğinden dolar."*  
+> — *(Ögdülmiş — Bab 56: Vergi Adaleti)*
+
+Üretimi boğan aşırı vergi yerine refahı büyüten adil maliye kalıcı kaynak doğurur.
+
+> *"Adalet öyle yerleşir ki kurt ile kuzu yan yana yürür; güven içindeki memleket işte böyle huzur bulur."*  
+> — *(Kün Togdı — Bab 83: Töre ile Nizam)*
+
+Güçlünün zayıfı yutmadığı bir toplum düzeni, siyasetname idealinin zirvesidir.
+
+> *"Ülkede kime haksızlık ve zulüm dokunursa, yarın onun hesabı doğrudan yöneticiden sorulur."*  
+> — *(Odgurmış — Bab 52: İktidarın Hesabı)*
+
+Yönetme yetkisi, sınırsız ayrıcalık değil en ağır ahlaki ve kamusal sorumluluktur.
+
+> *"Beyler elinde doğru kanun yerleşsin; halk bu yolla huzura erişsin. Bey zulmederse memleket dağılır; adaletli hükümdara ise bütün yurt gönül bağlar."*  
+> — *(Ögdülmiş — Bab 25 Dörtlük)*
+
+Toplumsal birlik, korkudan değil ortak adalet duygusundan beslenir.
 
 ---
 

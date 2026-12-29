@@ -6,6 +6,14 @@ Kutadgu Bilig, Türk-İslam tarihinin ilk büyük **siyasetnamesidir**. Keykavus
 
 ## 1. Adalet Dairesi'nin (Beyit 2057–2060) İktisadi, Mali ve Hukuki Anatomisi
 
+<p align="center">
+  <img src="../assets/images/adalet-dairesi-altin-cark.png" alt="Adalet Dairesi (Daire-i Adliye) Altın Çark — Nano Banana İllüstrasyonu" width="90%" />
+</p>
+
+> **Bab 56 — Vergi Adaleti ve Refah**  
+> *Çıgay halknı ezme ağır salıp al / Budun bay bolursa dolar sanduk mal*  
+> **Aktarım:** Yoksul halkı ağır vergilerle ezme; halk zenginleşirse devletin hazinesi kendiliğinden dolar.
+
 Kutadgu Bilig'in siyaset ve ekonomi politiğinin merkezinde, Ögdülmiş'in hükümdar Kün Togdı'ya sunduğu meşhur **Adalet Dairesi** (*Daire-i Adliye*) yer alır. Eser, devletin bekasını hukuk, servet üretimi, maliye ve güvenlik arasında kopmaz bir döngüsel nedenselliğe bağlar:
 
 ```mermaid

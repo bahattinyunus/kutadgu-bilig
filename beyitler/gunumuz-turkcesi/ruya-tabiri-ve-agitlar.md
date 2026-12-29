@@ -155,6 +155,59 @@ Bütün bu karamsar tabloya rağmen *Kutadgu Bilig*'in yazılmış olması, haki
 
 Son söz, kötülüğe teslim olmak yerine *köni törü* (doğru kanun) ve erdem çizgisinde sebat etmeye çağrıdır.
 
+
+## 5. Ek Seçki: Son Veda, On Sekiz Ayın Meyvesi ve Gençliğe Dörtlük (10 Yeni Alıntı)
+
+> *"Rüya tabir ilmini bilenlere saygı göster; onlar gece görülen sembollerin anlamını bilgiyle çözer."*  
+> — *(Ögdülmiş — Bab 61: Tabir Ehli)*
+
+Rüyaların anlamı rastgele korkuyla değil, bilgi ve incelikle çözülen bir sembol dili sayılır.
+
+> *"Gücüm tükendi ve yatağa düştüm dostum; gelip beni gör ve son sözümü dinle."*  
+> — *(Odgurmış — Bab 75: Son Çağrı)*
+
+Akıl (*Ögdülmiş*) ile vicdan (*Odgurmış*) son kez aynı odada hakikat üzere buluşur.
+
+> *"Göğe yükselen zirvede atlı biriyle karşılaştım; uzattığı kâseden su içtim ve göğe doğru yükseldim."*  
+> — *(Odgurmış — Bab 77: Rüya Simgesi)*
+
+Kâsedeki suyun tükenmesi, dünya rızkının huzurla ve tam bir rızayla tamamlanışını betimler.
+
+> *"Rüyayı hayra ve iyiliğe yor ki gönül ferahlasın; kötümser yorum kalbe korku doldurur."*  
+> — *(Ögdülmiş — Bab 78: Hayra Yormak)*
+
+Söz ve yorum, insan ruhuna güç ve dinginlik vermesi gereken bir sorumluluktur.
+
+> *"Ölüm herkesin içinden geçeceği bir kapıdır; ey hikmet sahibi, ona karşı hiç gafil olma."*  
+> — *(Odgurmış — Bab 79: Ölüm Kapısı)*
+
+Fânilik bilinci insanı karamsarlığa değil, uyanık ve dürüst bir yaşama çağırır.
+
+> *"Bu dünya bir konukluk yolculuğudur; konaklayan yolcu kısa süre kalır ve hemen yola düşer."*  
+> — *(Yusuf Has Hacib — Bab 84: Konukluk)*
+
+Eser boyunca kurulan tüm devlet ve iktidar mimarisi, bu kısa yolculuk bilinciyle dengelenir.
+
+> *"Gençlikte bedenin ve gücün yerindedir; yaşlılık geldiğinde günün de adımların da ağırlaşır."*  
+> — *(Yusuf Has Hacib — Ek I: Gençlik ve İhtiyarlık)*
+
+Gençlik enerjisi geçici bir mevsimdir; değerini kaybetmeden iyiliğe ve ilme harcanmalıdır.
+
+> *"Bugün dünyanın huyu ve düzeni bozuldu; dostun yüzünde bile tam bir güven bulmak zorlaştı."*  
+> — *(Yusuf Has Hacib — Ek II: Zamanın Sitemi)*
+
+Müellif, bireysel yakınmasını aşarak çağındaki toplumsal güven aşınmasını teşhis eder.
+
+> *"Bu kitabı on sekiz ayda tamamladım; Kaşgar'da hikmet elini okuyana uzattım."*  
+> — *(Yusuf Has Hacib — Ek III: Yazılış Kaydı)*
+
+1069–1070 yıllarındaki on sekiz aylık titiz emek, bin yılı aşan bir külliyat doğurmuştur.
+
+> *"Gençlik günleri geçen bir bulut gibidir; ömrünün günü ve gecesi rüzgâr gibi uçar. Saçlar ağardığında eski gücün tükenir; bugün iyilik yap ki ölümsüz adın kalsın."*  
+> — *(Yusuf Has Hacib — Ek I Dörtlük)*
+
+Geçen zamanın hüznü, bugün iyilik yapma ve kalıcı ad bırakma çağrısıyla aydınlanır.
+
 ---
 
 **İlgili İncelemeler:** [07 — Edebî Sembolizm, Rüya ve Son Ağıtlar](../../docs/07-edebi-sembolizm-ruya-ve-agitlar.md) | [01 — Tarihsel Arka Plan](../../docs/01-tarihsel-arka-plan.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  

@@ -8,7 +8,7 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 
 | Dosya | Kayıt / Öğe Sayısı | Kapsam Özeti |
 | :--- | :---: | :--- |
-| `beyitler.json` | **180** | 9 tematik kategoride 20'şer kayıt (162 beyit + 18 dörtlük); 6 farklı konuşmacı sesi. |
+| `beyitler.json` | **270** | 9 tematik kategoride 30'ar kayıt (243 beyit + 27 dörtlük); 6 farklı konuşmacı sesi. |
 | `kavramlar.json` | **125** | 5 ana alanda 25'er Karahanlıca terim, etimoloji, eşlenik/karşıt kavram ve bağlam. |
 | `bablar.json` | **88** | 5 dramatik perde altında 85 babın tamamı + 3 ek manzume (`Ek-1`, `Ek-2`, `Ek-3`). |
 | `karakterler.json` | **4 + 5 + 3** | 4 ana alegorik sütun, 5 halkalı Adalet Dairesi ve 3 ikincil tarihî/edebî figür. |
@@ -17,11 +17,12 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 | `kozmoloji_ve_toplum.json` | **34** | Bab 5'teki 7 gezegen (*Yeti Kök*), 12 burç (*Ükek*), 4 unsur (*Tört Töz*) ve Bab 57–67 arası 11 toplumsal zümre. |
 | `literatur.json` | **200** | Crossref (130), Open Library (55) ve Internet Archive (15) açık API'lerinden tekilleştirilmiş küresel akademik yayın veritabanı (1870–2026). |
 | `dunya_arsivi.json` | **3 + 16 + 22** | 3 ana yazma nüsha, 16 temel neşir/çeviri, 22 maddelik tarihî kronoloji, 21 Wikidata dili (`Q1753178`) ve 8 ansiklopedik TR/EN özet. |
+| `senaryolar.json` | **12 ikilem** | Dîvân Karar Simülatörü: 36 politika seçeneği, 4 sütun etki matrisi (`adalet`, `kut`, `akil`, `vicdan`) ve 4 hükümdar arketipi. |
 
 ### Kategori ve Alan Dağılımları
 
-- **`beyitler.json` Kategorileri (her birinde 20 kayıt):** `akil-ve-bilgi`, `devlet-ve-adalet`, `dil-ve-iletisim`, `erdem-ve-hayat`, `toplum-aile-ve-egitim`, `kut-talih-ve-zaman`, `savas-diplomasi-ve-liyakat`, `dostluk-vefa-ve-insan-iliskileri`, `ruya-tabiri-ve-agitlar`.
-- **`beyitler.json` Konuşmacı Dağılımı:** Ögdülmiş (76), Yusuf Has Hacib (61), Ay Toldı (18), Odgurmış (12), Kün Togdı (11), Küsemiş (2).
+- **`beyitler.json` Kategorileri (her birinde 30 kayıt):** `akil-ve-bilgi`, `devlet-ve-adalet`, `dil-ve-iletisim`, `erdem-ve-hayat`, `toplum-aile-ve-egitim`, `kut-talih-ve-zaman`, `savas-diplomasi-ve-liyakat`, `dostluk-vefa-ve-insan-iliskileri`, `ruya-tabiri-ve-agitlar`.
+- **`beyitler.json` Konuşmacı Dağılımı:** Ögdülmiş (120), Yusuf Has Hacib (81), Ay Toldı (29), Odgurmış (21), Kün Togdı (17), Küsemiş (2).
 - **`kavramlar.json` Alanları (her birinde 25 kayıt):** `devlet-ve-hukuk`, `akil-ve-bilgi`, `ahlak-ve-erdem`, `toplum-ve-meslekler`, `kozmoloji-ve-doga`.
 - **`bablar.json` Perdeleri:** `giris` (11 bab), `kut-donemi` (10 bab), `devlet-teskilati` (17 bab), `uzlet-munazarasi` (29 bab), `akibet-ve-kapanis` (18 bab + 3 ek = 21 kayıt).
 
@@ -36,7 +37,7 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 
 | Alan | Tür | Açıklama |
 | :--- | :--- | :--- |
-| `id` | `string` | Benzersiz kimlik (`"kb-001"` .. `"kb-126"`). |
+| `id` | `string` | Benzersiz kimlik (`"kb-001"` .. `"kb-270"`). |
 | `beyit_no` | `string` | Arat neşrindeki kesin beyit numarası (ör. `"152"`, `"2057"`) veya dürüst bölüm etiketi (ör. `"Bab 25"`, `"Bab 85 (Ek-1)"`). |
 | `bab` | `integer` | İlgili bab numarası (`1`–`85`). |
 | `bab_adi` | `string` | Babın Türkçe başlığı. |
@@ -111,6 +112,11 @@ Bu dizin, **Kutadgu Bilig** külliyatının Reşit Rahmeti Arat neşri esas alı
 Üst yapı: `{ "meta": {...}, "manuscripts": [...], "editions": [...], "timeline": [...], "entities": [...], "multilingual_titles": [...], "authority_ids": {...} }`
 
 - 3 yazma nüsha, 16 tarihî neşir/çeviri, 22 kronoloji maddesi, 8 TR/EN ansiklopedik özet, 21 Wikidata dünya dili ve otorite kimlikleri (`Q1753178`).
+
+### 10. `senaryolar.json`
+Üst yapı: `{ "meta": {...}, "archetypes": [...], "items": [...] }`
+
+- 12 tarihî-alegorik yönetişim ve ahlak ikilemi (`id`, `order`, `title`, `category`, `bab`, `beyit_ref`, `karahanlica_quote`, `turkce_quote`, `context`, `choices[]`) ve 4 final hükümdarlık arketipi.
 
 ---
 

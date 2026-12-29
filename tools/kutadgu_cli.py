@@ -344,6 +344,12 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
             )
             toplum_sinifi_count = len(kozmo_raw.get("social_classes", []) or [])
 
+    senaryo_path = data_dir / "senaryolar.json"
+    senaryo_count = 0
+    if senaryo_path.is_file():
+        senaryo_raw = load_json(senaryo_path)
+        senaryo_count = len(_extract_list(senaryo_raw, ("items", "senaryolar", "scenarios")))
+
     return {
         "total_couplet_entries": len(beyitler_list),
         "beyit_count": beyit_count,
@@ -360,6 +366,7 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
         "dil_count": dil_count,
         "kozmoloji_count": kozmoloji_count,
         "toplum_sinifi_count": toplum_sinifi_count,
+        "senaryo_count": senaryo_count,
     }
 
 
@@ -783,6 +790,22 @@ def export_items(
                         "modern_karsilik": _as_text(item.get("modern_karsilik")),
                     }
                 )
+        elif dataset == "senaryolar":
+            fieldnames = ["id", "order", "title", "category", "bab", "beyit_ref", "context"]
+            writer = csv.DictWriter(buf, fieldnames=fieldnames)
+            writer.writeheader()
+            for item in items:
+                writer.writerow(
+                    {
+                        "id": _as_text(item.get("id")),
+                        "order": _as_text(item.get("order")),
+                        "title": _as_text(item.get("title")),
+                        "category": _as_text(item.get("category")),
+                        "bab": _as_text(item.get("bab")),
+                        "beyit_ref": _as_text(item.get("beyit_ref")),
+                        "context": _as_text(item.get("context")),
+                    }
+                )
         else:
             fieldnames = ["id", "beyit_no", "category", "speaker", "karahanlica", "turkce", "english"]
             writer = csv.DictWriter(buf, fieldnames=fieldnames)
@@ -840,6 +863,19 @@ def export_items(
                 lines.append(f"- **Görev:** {role}")
             if modern:
                 lines.append(f"- **Modern Karşılık:** {modern}")
+            lines.append("")
+    elif dataset == "senaryolar":
+        for item in items:
+            title = _as_text(item.get("title"))
+            cat = _as_text(item.get("category"))
+            ref = _as_text(item.get("beyit_ref"))
+            ctx = _as_text(item.get("context"))
+            kar = _as_text(item.get("karahanlica_quote"))
+            lines.append(f"## {item.get('order', '-')}. {title} ({cat} — {ref})")
+            if kar:
+                lines.append(f"> *{kar}*")
+            if ctx:
+                lines.append(f"- **İkilem:** {ctx}")
             lines.append("")
     else:
         for item in items:
@@ -1083,6 +1119,50 @@ def find_cosmology(
     return out
 
 
+def find_scenarios(
+    data: dict[str, Any] | list[dict[str, Any]],
+    query: str = "",
+) -> list[dict[str, Any]]:
+    """Dîvân karar senaryolarında kimlik, başlık, kategori veya bağlam araması yapar."""
+    items = _extract_list(data, ("items", "senaryolar", "scenarios"))
+    clean_q = query.strip()
+    if not clean_q:
+        return items
+    matches: list[dict[str, Any]] = []
+    for item in items:
+        hay = " ".join(
+            [
+                _as_text(item.get("id")),
+                _as_text(item.get("order")),
+                _as_text(item.get("title")),
+                _as_text(item.get("category")),
+                _as_text(item.get("beyit_ref")),
+                _as_text(item.get("context")),
+                _as_text(item.get("karahanlica_quote")),
+                _as_text(item.get("turkce_quote")),
+            ]
+        )
+        if _contains_ci(hay, clean_q):
+            matches.append(item)
+    return matches
+
+
+def format_scenario(item: dict[str, Any]) -> str:
+    """Bir Dîvân karar senaryosunu okunabilir metin olarak biçimlendirir."""
+    lines = [
+        f"[Senaryo {item.get('order', '-')}] {item.get('title', '')} ({item.get('category', '')} | {item.get('beyit_ref', '')})",
+        f"  Epigraf : {item.get('karahanlica_quote', '')}",
+        f"  Türkçe  : {item.get('turkce_quote', '')}",
+        f"  İkilem  : {item.get('context', '')}",
+        "  Seçenekler:",
+    ]
+    letters = ("A", "B", "C", "D")
+    for idx, ch in enumerate(item.get("choices", []) or []):
+        letter = letters[idx] if idx < len(letters) else str(idx + 1)
+        lines.append(f"    {letter}) {ch.get('label', '')}")
+    return "\n".join(lines)
+
+
 def format_stats(stats: dict[str, Any]) -> str:
     """İstatistik sözlüğünü okunabilir rapor metnine dönüştürür."""
     lines = [
@@ -1098,6 +1178,8 @@ def format_stats(stats: dict[str, Any]) -> str:
         lines.append(f"Münazara Sayısı    : {stats['munazara_count']}")
     if stats.get("makam_count"):
         lines.append(f"Devlet Makamı      : {stats['makam_count']}")
+    if stats.get("senaryo_count"):
+        lines.append(f"Dîvân Senaryosu    : {stats['senaryo_count']}")
     if stats.get("kozmoloji_count"):
         lines.append(f"Kozmoloji Öğesi    : {stats['kozmoloji_count']} (+{stats.get('toplum_sinifi_count', 0)} zümre)")
     if stats.get("literatur_count"):
@@ -1176,10 +1258,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_quiz.add_argument("--seed", type=int, default=None, help="Deterministik rastgelelik tohumu.")
     p_quiz.add_argument("--json", action="store_true", help="Soruları JSON olarak yazdır.")
 
-    p_export = subparsers.add_parser("export", help="Beyit, kavram, bab, makam, literatür veya kozmolojiyi Markdown, CSV veya JSON olarak dışa aktarır.")
+    p_export = subparsers.add_parser("export", help="Beyit, kavram, bab, makam, literatür, kozmoloji veya senaryoları Markdown, CSV veya JSON olarak dışa aktarır.")
     p_export.add_argument(
         "--dataset",
-        choices=("beyitler", "kavramlar", "bablar", "makamlar", "literatur", "kozmoloji"),
+        choices=("beyitler", "kavramlar", "bablar", "makamlar", "literatur", "kozmoloji", "senaryolar"),
         default="beyitler",
         help="Dışa aktarılacak veri seti.",
     )
@@ -1213,6 +1295,11 @@ def build_parser() -> argparse.ArgumentParser:
     p_koz.add_argument("--section", choices=("all", "planets", "zodiac", "elements", "classes"), default="all", help="Alt bölüm.")
     p_koz.add_argument("--query", default="", help="İsteğe bağlı arama kelimesi.")
     p_koz.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
+
+    p_scen = subparsers.add_parser("scenario", help="Dîvân Karar Simülatörü yönetişim senaryolarını listeler, arar veya terminalde oynatır.")
+    p_scen.add_argument("query", nargs="?", default="", help="Senaryo kimliği, numarası, kategori veya anahtar kelime.")
+    p_scen.add_argument("--play", action="store_true", help="Terminalde etkileşimli Dîvân Karar Simülatörünü başlat.")
+    p_scen.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
 
     subparsers.add_parser("list-categories", help="Tüm beyit kategorilerini ve sayılarını listeler.")
 
@@ -1417,6 +1504,9 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
             elif args.dataset == "kozmoloji":
                 raw = load_json(data_dir / "kozmoloji_ve_toplum.json")
                 items = find_cosmology(raw, section="all", query=args.query)
+            elif args.dataset == "senaryolar":
+                raw = load_json(data_dir / "senaryolar.json")
+                items = find_scenarios(raw, query=args.query)
             else:
                 raw = load_json(data_dir / "beyitler.json")
                 items = search_couplets(raw, args.query, limit=args.limit)
@@ -1502,6 +1592,52 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
             for r in rows:
                 extra = r.get("symbolism") or r.get("note") or r.get("social_metaphor") or r.get("role") or ""
                 print(f"  - [{r.get('_section')}] {r.get('name_tr')} ({r.get('karahanlica')}) — {extra}")
+            return 0
+
+        if args.command == "scenario":
+            data = load_json(data_dir / "senaryolar.json")
+            rows = find_scenarios(data, query=args.query)
+            if args.json:
+                print(json.dumps(rows, ensure_ascii=False, indent=2))
+                return 0
+            if not rows:
+                print("Eşleşen Dîvân karar senaryosu bulunamadı.")
+                return 0
+            if args.play:
+                meters = {"adalet": 50, "kut": 50, "akil": 50, "vicdan": 50}
+                letters = ("A", "B", "C", "D")
+                print(f"=== Kutadgu Bilig: Dîvân Karar Simülatörü ({len(rows)} İkilem) ===")
+                for item in rows:
+                    print("\n" + format_scenario(item))
+                    choices = item.get("choices", []) or []
+                    try:
+                        raw_ans = input("Kararınız (A/B/C): ").strip().upper()
+                    except EOFError:
+                        raw_ans = "A"
+                    pick_idx = letters.index(raw_ans) if raw_ans in letters and letters.index(raw_ans) < len(choices) else 0
+                    chosen = choices[pick_idx]
+                    for k, delta in (chosen.get("impacts") or {}).items():
+                        if k in meters:
+                            meters[k] = max(0, min(100, meters[k] + int(delta)))
+                    print(f"  Sonuç  : {chosen.get('outcome', '')}")
+                    print(f"  Hüküm  : {chosen.get('kutadgu_verdict', '')}")
+                    print(
+                        f"  Denge  : Adalet={meters['adalet']} | Kut={meters['kut']} | "
+                        f"Akıl={meters['akil']} | Vicdan={meters['vicdan']}"
+                    )
+                avg = round(sum(meters.values()) / 4)
+                print(f"\n=== Hükümdarlık Karnesi: Ortalama Denge %{avg} ===")
+                for arch in data.get("archetypes", []) or []:
+                    if avg >= int(arch.get("min_score", 0)):
+                        print(f"  Unvan  : {arch.get('title')} — {arch.get('subtitle')}")
+                        print(f"  Özet   : {arch.get('summary')}")
+                        break
+                return 0
+            print(f"=== Kutadgu Bilig Dîvân Karar Senaryoları ({len(rows)} kayıt) ===")
+            for idx, item in enumerate(rows, start=1):
+                if idx > 1:
+                    print()
+                print(format_scenario(item))
             return 0
 
         if args.command == "stats":

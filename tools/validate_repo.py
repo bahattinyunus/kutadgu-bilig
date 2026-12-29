@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 import urllib.parse
@@ -191,6 +192,18 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                 ("alfabe", ("script",)),
             ],
         },
+        {
+            "filename": "senaryolar.json",
+            "optional": True,
+            "array_keys": ("items", "senaryolar", "scenarios"),
+            "id_keys": ("id",),
+            "require_meta_count": True,
+            "item_rules": [
+                ("baslik", ("title", "baslik")),
+                ("baglam", ("context", "baglam")),
+                ("secenekler", ("choices",)),
+            ],
+        },
     ]
 
     for spec in specs:
@@ -290,6 +303,18 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                 if list_key not in payload or not isinstance(payload[list_key], list):
                     errors.append(f"[JSON] dunya_arsivi.json içinde '{list_key}' alanı liste olmalıdır.")
 
+        if filename == "senaryolar.json":
+            if "archetypes" in payload and not isinstance(payload["archetypes"], list):
+                errors.append("[JSON] senaryolar.json içinde 'archetypes' alanı liste olmalıdır.")
+            for idx, item in enumerate(items):
+                if not isinstance(item, dict):
+                    continue
+                choices = item.get("choices")
+                if not isinstance(choices, list) or len(choices) < 2:
+                    errors.append(
+                        f"[JSON] senaryolar.json[{idx}] (id={item.get('id')!r}) en az 2 karar seçeneği (choices) içermelidir."
+                    )
+
     # Opsiyonel bileşik şema: kozmoloji_ve_toplum.json
     kozmo_path = data_dir / "kozmoloji_ve_toplum.json"
     if kozmo_path.is_file():
@@ -329,11 +354,12 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
 
 def _iter_markdown_files(root_dir: Path) -> list[Path]:
     md_files: list[Path] = []
-    for path in sorted(root_dir.rglob("*.md")):
-        if any(part in SKIP_DIRS for part in path.relative_to(root_dir).parts):
-            continue
-        md_files.append(path)
-    return md_files
+    for dirpath, dirnames, filenames in os.walk(root_dir):
+        dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS)
+        for fname in sorted(filenames):
+            if fname.lower().endswith(".md"):
+                md_files.append(Path(dirpath) / fname)
+    return sorted(md_files)
 
 
 def validate_markdown_links(root_dir: Path) -> tuple[list[str], dict[str, int]]:
@@ -469,6 +495,18 @@ def validate_cross_references(root_dir: Path) -> list[str]:
                         f"[REF] kozmoloji_ve_toplum.json {sec_key} ({item.get('id')!r}) geçersiz bab referansı: {bab_val}"
                     )
 
+    senaryo_data = _load("senaryolar.json")
+    if valid_babs and senaryo_data:
+        _, sen_items = _find_items_array(senaryo_data, ("items", "senaryolar", "scenarios"))
+        for item in sen_items or []:
+            if not isinstance(item, dict):
+                continue
+            bab_val = item.get("bab")
+            if isinstance(bab_val, int) and not isinstance(bab_val, bool) and bab_val not in valid_babs:
+                errors.append(
+                    f"[REF] senaryolar.json ({item.get('id')!r}) geçersiz bab referansı: {bab_val}"
+                )
+
     if karakterler_data and munazaralar_data:
         _, pillar_items = _find_items_array(karakterler_data, ("pillars", "karakterler", "items", "characters"))
         valid_pillar_ids = {
@@ -540,6 +578,7 @@ def validate_web_files(root_dir: Path) -> tuple[list[str], int]:
                     ("literatur", "literatur.json", ("items",)),
                     ("dunya_arsivi", "dunya_arsivi.json", ("manuscripts",)),
                     ("kozmoloji_ve_toplum", "kozmoloji_ve_toplum.json", ("social_classes",)),
+                    ("senaryolar", "senaryolar.json", ("items", "senaryolar", "scenarios")),
                 )
                 for key, fname, arr_keys in optional_bundle_specs:
                     if (root_dir / "data" / fname).is_file() and key not in bundle_json:

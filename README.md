@@ -5,13 +5,20 @@
 <p align="center">
   <a href="docs/01-tarihsel-arka-plan.md"><img src="https://img.shields.io/badge/Tarih-1069--1070%20(H.%20462)-d4af37?style=for-the-badge&labelColor=0f172a" alt="1069-1070" /></a>
   <a href="docs/08-seksen-bes-bab-atlasi.md"><img src="https://img.shields.io/badge/Klasik%20Metin-6.645%20Beyit%20%C2%B7%20173%20D%C3%B6rtl%C3%BCk%20%C2%B7%2085%20Bab-1e3a8a?style=for-the-badge&labelColor=0f172a" alt="6645 Beyit" /></a>
-  <a href="docs/01-tarihsel-arka-plan.md"><img src="https://img.shields.io/badge/Akademik%20Monografi-16%20Kapsaml%C4%B1%20B%C3%B6l%C3%BCm-0f766e?style=for-the-badge&labelColor=0f172a" alt="16 Monografi" /></a>
-  <a href="data/README.md"><img src="https://img.shields.io/badge/Veri%20K%C3%BClliyat%C4%B1-180%20Beyit%20%C2%B7%20125%20Kavram%20%C2%B7%20200%20Yay%C4%B1n-7c2d12?style=for-the-badge&labelColor=0f172a" alt="Veri Seti" /></a>
-  <a href="web/README.md"><img src="https://img.shields.io/badge/Portal%20%26%20CLI-10%20Mod%C3%BCl%20Web%20%2B%20Python%203.12-4338ca?style=for-the-badge&labelColor=0f172a" alt="Web ve CLI" /></a>
+  <a href="docs/01-tarihsel-arka-plan.md"><img src="https://img.shields.io/badge/Akademik%20Monografi-17%20Kapsaml%C4%B1%20B%C3%B6l%C3%BCm-0f766e?style=for-the-badge&labelColor=0f172a" alt="17 Monografi" /></a>
+  <a href="data/README.md"><img src="https://img.shields.io/badge/Veri%20K%C3%BClliyat%C4%B1-270%20Beyit%20%C2%B7%20125%20Kavram%20%C2%B7%20200%20Yay%C4%B1n-7c2d12?style=for-the-badge&labelColor=0f172a" alt="Veri Seti" /></a>
+  <a href="web/README.md"><img src="https://img.shields.io/badge/Portal%20%26%20CLI-12%20Mod%C3%BCl%20Web%20%2B%20Python%203.12-4338ca?style=for-the-badge&labelColor=0f172a" alt="Web ve CLI" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Lisans-MIT%20%26%20CC%20BY--SA%204.0-334155?style=for-the-badge&labelColor=0f172a" alt="Lisans" /></a>
 </p>
 
 <h1 align="center">Kutadgu Bilig: Devlet Aklı, Adalet, Hikmet ve Medeniyet Külliyatı</h1>
+
+<p align="center">
+  <img src="assets/images/hero-kulliyat-kapak.png" alt="Yusuf Has Hacib'in Kutadgu Bilig'i Doğu Karahanlı Hükümdarı Tabgaç Buğra Han'a Sunuşu — Nano Banana İllüstrasyonu" width="96%" />
+</p>
+<p align="center">
+  <sub><em>11. yüzyıl Karahanlı saray meclisi: Balasagunlu Yusuf Has Hacib, Kutadgu Bilig yazmasını Tabgaç Buğra Han'a sunarken (Nano Banana illüstrasyonu).</em></sub>
+</p>
 
 > *"Kitâb atı urdum Kutadgu Bilig / Kutadsu okıglıka tutsu elig."*  
 > *(Kitabın adını **Kutadgu Bilig** koydum; okuyana kutlu olsun ve ona el uzatıp yol göstersin.)*  
@@ -37,10 +44,10 @@
 
 Bu depo, eseri yalnızca tarihsel bir edebiyat metni olarak değil; aynı anda **beş birbirini besleyen katman** hâlinde sunar:
 
-1. **16 Derin Akademik Monografi ([`docs/`](docs/01-tarihsel-arka-plan.md)):** Tarihsel bağlam ve nüsha kodikolojisinden 85 bab atlasına, siyaset felsefesinden savaş ve diplomasi doktrinine, dilbilim ve aruz takti laboratuvarından astronomi/tıp kozmolojisine, iç liderlik psikolojisi, eğitim/pedagoji felsefesi, ekonomi/maliye/toplumsal sözleşme ve küresel literatür & dijital beşerî bilimlere uzanan kapsamlı incelemeler.
-2. **Karahanlı Türkçesi & Günümüz Türkçesi Külliyatı ([`beyitler/`](beyitler/karahanli-turkcesi/secme-beyitler.md)):** Ord. Prof. Dr. **Reşit Rahmeti Arat** eleştirel neşri esas alınarak derlenmiş **70 seçme Karahanlıca beyit**, **20 seçkin dörtlük (173 dörtlük geleneği)**, **8 büyük dramatik münazara sahnesi** ve **9 tematik antoloji dosyasında toplam 245 günümüz Türkçesi beyit aktarımı**.
-3. **Yapılandırılmış Dijital Beşerî Bilimler Veri Katmanı ([`data/`](data/README.md)):** Karahanlıca + Türkçe + İngilizce + yorumlu **180 beyit/dörtlük kaydı** (`beyitler.json`), **125 felsefi/idari kavram** (`kavramlar.json`), **5 perde ve 88 bölüm kaydından oluşan tam bab atlası** (`bablar.json`), **4 sütun + 5 halkalı Adalet Dairesi modeli** (`karakterler.json`), **8 dramatik felsefi münazara sahnesi (32 tur)** (`munazaralar.json`), **12 devlet makamı ve 3+3 toplumsal sözleşme** (`makamlar.json`), **7 gezegen + 12 burç + 4 unsur + 11 toplumsal zümre** (`kozmoloji_ve_toplum.json`), **200 tekil akademik yayın** (`literatur.json`) ve **3 nüsha + 16 neşir + 22 kronoloji + 21 Wikidata dili** (`dunya_arsivi.json`).
-4. **Sıfır Bağımlılıklı Etkileşimli Web Portalı ([`web/`](web/README.md)):** Lapis lazuli/altın gece modu ve sıcak parşömen gündüz modu ile çalışan; **Beyit Kütüphanesi, Kavram Sözlüğü, 85 Bab Atlası, Dört Sütun & Adalet Dairesi Simülatörü, Büyük Münazaralar, Külliyat Analitik & Aruz Lab, Bilgelik Sınavı, Devlet Teşkilatı, Kozmoloji & Toplum Atlası, Küresel Literatür & Nüsha Arşivi** ve **`Ctrl+K` Global Komut Paleti** modüllerini içeren **10 modüllü** tek sayfa web uygulaması (`file://` üzerinden sunucusuz çalışır).
+1. **17 Derin Akademik Monografi ([`docs/`](docs/01-tarihsel-arka-plan.md)):** Tarihsel bağlam ve nüsha kodikolojisinden 85 bab atlasına, siyaset felsefesinden savaş ve diplomasi doktrinine, dilbilim ve aruz takti laboratuvarından astronomi/tıp kozmolojisine, iç liderlik psikolojisi, eğitim/pedagoji felsefesi, ekonomi/maliye/toplumsal sözleşme, küresel literatür ve **hukuk felsefesi, yargı etiği ve kurumsal denetime** uzanan kapsamlı incelemeler.
+2. **Karahanlı Türkçesi & Günümüz Türkçesi Külliyatı ([`beyitler/`](beyitler/karahanli-turkcesi/secme-beyitler.md)):** Ord. Prof. Dr. **Reşit Rahmeti Arat** eleştirel neşri esas alınarak derlenmiş **100 seçme Karahanlıca beyit**, **30 seçkin dörtlük (173 dörtlük geleneği)**, **8 büyük dramatik münazara sahnesi** ve **9 tematik antoloji dosyasında toplam 335 günümüz Türkçesi alıntı aktarımı**.
+3. **Yapılandırılmış Dijital Beşerî Bilimler Veri Katmanı ([`data/`](data/README.md)):** Karahanlıca + Türkçe + İngilizce + yorumlu **270 beyit/dörtlük kaydı** (`beyitler.json`), **125 felsefi/idari kavram** (`kavramlar.json`), **5 perde ve 88 bölüm kaydından oluşan tam bab atlası** (`bablar.json`), **4 sütun + 5 halkalı Adalet Dairesi modeli** (`karakterler.json`), **8 dramatik felsefi münazara sahnesi (32 tur)** (`munazaralar.json`), **12 devlet makamı ve 3+3 toplumsal sözleşme** (`makamlar.json`), **7 gezegen + 12 burç + 4 unsur + 11 toplumsal zümre** (`kozmoloji_ve_toplum.json`), **200 tekil akademik yayın** (`literatur.json`), **3 nüsha + 16 neşir + 22 kronoloji + 21 Wikidata dili** (`dunya_arsivi.json`) ve **12 etkileşimli Dîvân yönetişim & ahlak senaryosu** (`senaryolar.json`).
+4. **Sıfır Bağımlılıklı Etkileşimli Web Portalı ([`web/`](web/README.md)):** Lapis lazuli/altın gece modu ve sıcak parşömen gündüz modu ile çalışan; **Beyit Kütüphanesi, Kavram Sözlüğü, 85 Bab Atlası, Dört Sütun & Adalet Dairesi Simülatörü, Büyük Münazaralar, Külliyat Analitik & Aruz Lab, Bilgelik Sınavı, Devlet Teşkilatı, Kozmoloji & Toplum Atlası, Küresel Literatür & Nüsha Arşivi, Görsel Sanat Galerisi (Lightbox), Dîvân Karar Simülatörü** ve **`Ctrl+K` Global Komut Paleti** modüllerini içeren **12 modüllü** tek sayfa web uygulaması (`file://` üzerinden sunucusuz çalışır).
 5. **Python CLI, Açık API Veri Hattı, Doğrulayıcı ve Test Paketi ([`tools/`](tools/kutadgu_cli.py) & [`tests/`](tests/test_kutadgu.py)):** Terminalden beyit/kavram/bab/münazara/makam/kozmoloji/literatür sorgulama, Crossref/OpenLibrary/Archive/Wikidata veri çekme, web paketi derleme ve CI destekli otomatik bütünlük doğrulama.
 
 ---
@@ -52,6 +59,7 @@ Bu depo, eseri yalnızca tarihsel bir edebiyat metni olarak değil; aynı anda *
 - [3. Dört Alegorik Sütun, 6 Diyalektik Eksen ve Sistem Mimarisi](#3-dört-alegorik-sütun-6-diyalektik-eksen-ve-sistem-mimarisi)
 - [4. Adalet Dairesi (Daire-i Adliye), Ekonomi Politik ve Devlet Teşkilatı](#4-adalet-dairesi-daire-i-adliye-ekonomi-politik-ve-devlet-teşkilatı)
 - [5. 85 Babın Büyük Anlatı Mimarisi (5 Perde + 3 Ek)](#5-85-babın-büyük-anlatı-mimarisi-5-perde--3-ek)
+- [Görsel Sanat Galerisi & Seçme Hikmet Tabloları (Nano Banana)](#görsel-sanat-galerisi--seçme-hikmet-tabloları-nano-banana)
 - [6. Büyük Beyitler, Dörtlükler ve Münazaralar Antolojisi (Bol Alıntılı Külliyat)](#6-büyük-beyitler-dörtlükler-ve-münazaralar-antolojisi-bol-alıntılı-külliyat)
   - [6.1 Kitabın Adı, Besmele ve Kurucu Vizyon](#61-kitabın-adı-besmele-ve-kurucu-vizyon)
   - [6.2 Bilgi ve Akıl (*Bilig ve Ukuş*)](#62-bilgi-ve-akıl-bilig-ve-ukuş)
@@ -65,6 +73,7 @@ Bu depo, eseri yalnızca tarihsel bir edebiyat metni olarak değil; aynı anda *
   - [6.10 Büyük Diyalog ve Münazara Sahneleri](#610-büyük-diyalog-ve-münazara-sahneleri)
   - [6.11 Seçme Dörtlükler (173 Dörtlük Geleneğinden)](#611-seçme-dörtlükler-173-dörtlük-geleneğinden)
   - [6.12 İlk Edebî Rüya Tabiri, Gençliğe Ağıt ve Zamanın Bozukluğu](#612-i̇lk-edebî-rüya-tabiri-gençliğe-ağıt-ve-zamanın-bozukluğu)
+  - [6.13 Altın Özdeyişler: Liderlik, Vicdan, Ekonomi ve Hayat Üzerine 25 Kısa Hikmet](#613-altın-özdeyişler-liderlik-vicdan-ekonomi-ve-hayat-üzerine-25-kısa-hikmet)
 - [7. Kozmoloji, Dilbilim, Aruz Vezni ve Karşılaştırmalı Siyaset Felsefesi](#7-kozmoloji-dilbilim-aruz-vezni-ve-karşılaştırmalı-siyaset-felsefesi)
 - [8. 21. Yüzyıl Kurumsal Yönetişim ve İç Liderlik Çerçevesi](#8-21-yüzyıl-kurumsal-yönetişim-ve-i̇ç-liderlik-çerçevesi)
 - [9. Dijital Külliyat: İnteraktif Web Portalı, Python CLI ve Veri Seti](#9-dijital-külliyat-i̇nteraktif-web-portalı-python-cli-ve-veri-seti)
@@ -143,6 +152,10 @@ flowchart LR
   <img src="assets/dort-sutun.svg" alt="Kutadgu Bilig Dört Alegorik Sütun Mimari Diyagramı" width="100%" />
 </p>
 
+<p align="center">
+  <img src="assets/images/dort-alegorik-sutun.png" alt="Dört Alegorik Sütun: Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış — Nano Banana İllüstrasyonu" width="96%" />
+</p>
+
 Yusuf Has Hacib, soyut siyasi ilkeleri kuru bir liste olarak sıralamak yerine, **dört ana alegorik karakter** (ve **Küsemiş**, **Uluğ Hacib** gibi aracı figürler) arasında geçen dramatik bir felsefi diyalektik kurar.
 
 ```mermaid
@@ -183,6 +196,10 @@ flowchart TB
 
 ### Karakterlerin Kendi Ağzından Kurucu Sözleri
 
+<p align="center">
+  <img src="assets/images/kun-togdi-uc-ayakli-taht.png" alt="Kün Togdı ve Üç Ayaklı Gümüş Taht: Şeker, Acı Ot ve Keskin Bıçak — Nano Banana İllüstrasyonu" width="90%" />
+</p>
+
 * **Kün Togdı (Üç Ayaklı Taht ve Eşitlik — Bab 17):**
   > *"Üç adaklıg neng barça tüz turur / Tört adak bolur erse biri egrür... Sagarım şeker ol mazlumka kelip / Solumda uragun zalımka berip / Meninğ katımda oglum yad bir turur / Köni törü üzre ikisi bir bolur."*  
   > *(Üç ayaklı olan her şey doğru ve düz durur; dört ayaklı olursa biri mutlaka eğrilir... Sağ yanımdaki şeker kapıma gelen mazlum içindir; sol yanımdaki acı ot ise zalime verilir. Benim katımda kendi oğlum ile yabancı yolcu birdir; doğru kanun karşısında ikisi de eşittir.)*
@@ -204,6 +221,10 @@ flowchart TB
 
 <p align="center">
   <img src="assets/adalet-dairesi.svg" alt="Adalet Dairesi (Daire-i Adliye) — Beyit 2057-2058" width="88%" />
+</p>
+
+<p align="center">
+  <img src="assets/images/adalet-dairesi-altin-cark.png" alt="Adalet Dairesi (Daire-i Adliye) Altın Çark Alegorisi — Nano Banana İllüstrasyonu" width="92%" />
 </p>
 
 Kutadgu Bilig'in siyaset ve ekonomi politiğinin kalbi **Beyit 2057–2060**'tadır. Yusuf Has Hacib, devletin varlığını dört zincirli bir **sistem döngüsüne** bağlar ve hemen ardından ilk kez bir sistem çöküş yasası koyar:
@@ -296,9 +317,48 @@ flowchart TB
 
 ---
 
+## Görsel Sanat Galerisi & Seçme Hikmet Tabloları (Nano Banana)
+
+11. yüzyıl Karahanlı ve İpek Yolu tezhipli el yazması estetiğiyle **Nano Banana** kullanılarak üretilen dört özgün illüstrasyon, eserin kurucu temalarını imza beyitlerle buluşturur:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/images/hero-kulliyat-kapak.png" alt="Kutadgu Bilig'in Tabgaç Buğra Han'a Sunuşu" width="100%" /><br/>
+      <strong>I. Kitabın Sunuşu — Kaşgar Sarayı (1069–1070)</strong><br/>
+      <em>"Kitâb atı urdum Kutadgu Bilig / Kutadsu okıglıka tutsu elig."</em><br/>
+      <sub>(Kitabın adını Kutadgu Bilig koydum; okuyana kutlu olsun ve el uzatıp yol göstersin. — <strong>Beyit 350</strong>)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/images/dort-alegorik-sutun.png" alt="Dört Alegorik Sütun: Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış" width="100%" /><br/>
+      <strong>II. Dört Alegorik Sütun — Devlet ve Vicdan Mimarisi</strong><br/>
+      <em>"Bu tört neng üze sözledim men sözüg / Okısa açılur yitürgil közüg."</em><br/>
+      <sub>(Ben sözümü bu dört esas üzerine kurdum; okudukça açılır, dikkat et. — <strong>Beyit 358</strong>)</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/images/kun-togdi-uc-ayakli-taht.png" alt="Kün Togdı ve Üç Ayaklı Gümüş Taht" width="100%" /><br/>
+      <strong>III. Kün Togdı ve Üç Ayaklı Gümüş Taht (Bab 17)</strong><br/>
+      <em>"Üç adaklıg neng barça tüz turur / Tört adak bolur erse biri egrür."</em><br/>
+      <sub>(Üç ayaklı olan doğru durur; sağda şeker mazluma, solda acı ot zalime. — <strong>Bab 17</strong>)</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/images/adalet-dairesi-altin-cark.png" alt="Adalet Dairesi (Daire-i Adliye) Altın Çark" width="100%" /><br/>
+      <strong>IV. Adalet Dairesi — Daire-i Adliye (Beyit 2057–2060)</strong><br/>
+      <em>"Budun baylıkınga törü tüz kodun / Bulardan birisi kalı olsa kem..."</em><br/>
+      <sub>(Halkın zenginleşmesi için doğru kanun koy; biri aksarsa dördü birden çöker. — <strong>Beyit 2058–2059</strong>)</sub>
+    </td>
+  </tr>
+</table>
+
+> **İnteraktif Galeri:** Bu dört eseri Gece/Gündüz temalı büyük **Lightbox** görünümünde, İngilizce/Türkçe/Karahanlıca paralel alıntılar ve ilgili beyitlere tek tıkla geçişle incelemek için web portalındaki **XI. Görsel Galeri** modülünü açabilirsiniz ([`web/index.html`](web/index.html)).
+
+---
+
 ## 6. Büyük Beyitler, Dörtlükler ve Münazaralar Antolojisi (Bol Alıntılı Külliyat)
 
-Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi aktarımları, dörtlükleri ve dramatik diyalog pasajlarıyla eserin bütün düşünsel evrenini **80'i aşkın doğrudan alıntıyla** gözler önüne serer.
+Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi aktarımları, dörtlükleri ve dramatik diyalog pasajlarıyla eserin bütün düşünsel evrenini **130'u aşkın doğrudan alıntı, dörtlük, münazara ve özdeyişle** gözler önüne serer.
 
 ---
 
@@ -377,6 +437,19 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 > **15. Aklın Dizgini (Ögdülmiş — Aklın Nefs Üzerindeki Denetimi)**  
 > *"Akıl nefsin dizgini ve bağıdır; dizgini gevşetirsen at seni uçuruma sürükler."*
 
+> **15a. Tükenmez Bilgi Hazinesi (Bab 6 — İnsanoğlunun Değeri)**  
+> *Bilig neng tükenmez hazine bolur / Oğrı tutsa bolmaz neçe eksilür*  
+> *(Bilgi tükenmez bir hazinedir; onu hırsız çalamaz ve paylaştıkça eksilmez.)*
+
+> **15b. Epistemik Tevazu (Bab 10 — Bilgi ve Aklın Fazileti)**  
+> *Biliglig kişi özni bilge temez / Ögrenip yorır ol biligsiz kezmez*  
+> *(Gerçekten bilgili insan kendine 'bilge' deyip övünmez; daima öğrenerek yürür.)*
+
+> **15c. Sonunu Başından Görmek (Bab 24 — Ögdülmiş)**  
+> *Ukuş ol bu işni başından körer / Sonunı düşünüp köni yol yürer*  
+> *(Akıl, bir işin sonunu daha başındayken görür ve sonucu hesaplayarak doğru yoldan yürür.)*
+
+
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/akil-ve-bilgi.md`](beyitler/gunumuz-turkcesi/akil-ve-bilgi.md) · [`docs/04-epistemoloji-ve-ahlak.md`](docs/04-epistemoloji-ve-ahlak.md)
 
 ---
@@ -417,6 +490,19 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 > *Biliglig sözi yerke suv teg turur*  
 > *Suv aksa yerindin ne nimet önür*  
 > *(Bilge kişinin sözü toprak için su gibidir; su akıtılınca topraktan türlü nimetler yeşerir.)*
+
+> **22a. Fitne ve Dedikodu Ateşi (Bab 7 — Dilin Kusurları)**  
+> *Koğucı sözini işitme sakın / Kişiler arası salur ot yakın*  
+> *(Söz taşıyanın lafına sakın kulak verme; o insanlar arasına yakıcı ateş salar.)*
+
+> **22b. Güven Kaybı ve Yalan (Bab 16 — Ay Toldı)**  
+> *Yalgançı kişike inanmaz bu el / Köni sözlese de bulur şüphe yel*  
+> *(Yalancılığı alışkanlık edinene kimse inanmaz; doğru söylese bile sözüne kuşku düşer.)*
+
+> **22c. Söz Uçar, Yazı Kalır (Bab 31 — Bitigçi)**  
+> *Söz uçıp gider kör bitig berk kalur / Kişi ölsa de söz yorıyp alur*  
+> *(Ağızdan çıkan söz uçar gider ama yazı kalıcıdır; insan ölse de yazdığı söz yaşar.)*
+
 
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/dil-ve-iletisim.md`](beyitler/gunumuz-turkcesi/dil-ve-iletisim.md)
 
@@ -460,6 +546,19 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 > *İkinç tüz törü kıl küç etme hîç / Üçünç yolnı emn tut yagı keske geç*  
 > *(Halkın hükümdar üzerinde üç hakkı vardır: Birincisi gümüş paranın ayarını temiz tutmak; ikincisi eşit kanun uygulayıp zulüm etmemek; üçüncüsü yolları eşkıyadan temizleyip güvenli kılmaktır.)*
 
+> **30a. Kanun Önünde Bey ve Kul Eşitliği (Bab 17 — Kün Togdı)**  
+> *Törüde kiçig hem ulug bir bolur / Beg ile kulında farkı yok bolur*  
+> *(Doğru kanun önünde küçük ile büyük eşittir; bey ile kul arasında hiçbir ayrım yoktur.)*
+
+> **30b. Yoksulu Vergiyle Ezmemek (Bab 56 — Ögdülmiş)**  
+> *Çıgay halknı ezme ağır salıp al / Budun bay bolursa dolar sanduk mal*  
+> *(Yoksul halkı ağır vergilerle ezme; halk zenginleşirse devletin hazinesi kendiliğinden dolar.)*
+
+> **30c. Kurt ile Kuzunun Huzuru (Bab 83 — Kün Togdı)**  
+> *Törü birle börü koyı bir yorır / Eminlikte il kör ne edgü bolur*  
+> *(Adalet öyle yerleşir ki kurt ile kuzu yan yana yürür; güven içindeki memleket böyle huzur bulur.)*
+
+
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/devlet-ve-adalet.md`](beyitler/gunumuz-turkcesi/devlet-ve-adalet.md) · [`docs/03-siyasetname-ve-devlet-akli.md`](docs/03-siyasetname-ve-devlet-akli.md)
 
 ---
@@ -500,6 +599,19 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 > *Kamug til bilip söz yörügin bilür / Bitig hem okır söz açıp ol alur*  
 > *(Pek çok devlet işi elçi eliyle görülür; bu yüzden gönderilecek elçi anlayarak konuşan, bilgili ve olgun olmalıdır. Bütün dilleri ve sözün inceliklerini bilmeli, yazı okumalı ve her meseleyi kavrayıp çözmelidir.)*
 
+> **37a. Kayıt ve Mali Şeffaflık (Bab 32 — Agıcı)**  
+> *Agıcı gümüşni birer sanlap al / Bitigsiz mal içre kopar ming zaval*  
+> *(Hazinedar parayı tek tek sayıp kayda geçirmelidir; hesapsız ve kayıtsız hazine yıkım doğurur.)*
+
+> **37b. Uluğ Hacib'in Tarafsızlığı (Bab 28 — Ögdülmiş)**  
+> *Uluğ hacib olsa köngül tüz kerek / Yoksul hem bayı bir körüp yaz gerek*  
+> *(Baş mabeyinci gönlü doğru ve tarafsız olmalıdır; kapıya gelen yoksulu da zengini de eşit karşılamalıdır.)*
+
+> **37c. Barışçıl Strateji (Bab 27 — Sübaşı)**  
+> *Kılıç tartmadın öngçe hile düşün / Kan akmay tüzelgen bu işni başun*  
+> *(Kılıca sarılmadan önce tedbir ve barış yolunu düşün; kan dökmeden çözülen mesele en büyük zaferdir.)*
+
+
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/savas-diplomasi-ve-liyakat.md`](beyitler/gunumuz-turkcesi/savas-diplomasi-ve-liyakat.md) · [`docs/11-savas-sanati-diplomasi-ve-istihbarat.md`](docs/11-savas-sanati-diplomasi-ve-istihbarat.md)
 
 ---
@@ -535,6 +647,15 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 > *İnanma bu dünyaka küç kılma hîç*  
 > *Bu ajun keçer ol kalır edgü iş*  
 > *(Bu dünyaya aldanıp sakın zulüm etme; dünya geçip gider, geriye yalnız yapılan iyi iş kalır.)*
+
+> **44a. İyi Adın Göğe Yükselişi (Bab 21 — İligke Bitig)**  
+> *Bu altun gümüş barça bunda kalır / İyi ad sening birle kökke barır*  
+> *(Altın ve gümüşün hepsi bu dünyada kalır; seninle göğe ve geleceğe yalnızca iyi adın gider.)*
+
+> **44b. Tahtın Geçiciliği (Bab 36 — Kün Togdı)**  
+> *Körür sen neçe beg bu tahtka çıka / Basa kün tüşüp ol bu yerni çaka*  
+> *(Görüyorsun ki nice hükümdarlar bu tahta çıkıp oturdu; vakti gelince hepsi toprağın altına indi.)*
+
 
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/kut-talih-ve-zaman.md`](beyitler/gunumuz-turkcesi/kut-talih-ve-zaman.md)
 
@@ -580,6 +701,19 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 > *Balık bilmese kör bilür ol Huda*  
 > *(Sen iyilik yapıp suya bırak; balık bilmese bile onu yaratan Allah elbette bilir.)*
 
+> **52a. Ataların Adıyla Övünmemek (Bab 9 — Yusuf Has Hacib)**  
+> *Söyünme atangning ulug atınga / Özüng erdem ögren bu öz katınga*  
+> *(Atalarının yüksek şöhretiyle övünüp durma; kendi erdemini bizzat kendin kazan.)*
+
+> **52b. Günlük Öz Muhasebe (Bab 72 — Ögdülmiş)**  
+> *Özüngni teftiş kıl bu kün yatmadın / Yarın kılgu yokdur vakit yetmedin*  
+> *(Geceleri başını yastığa koymadan önce kendini hesaba çek; yarın vakit yetmeyebilir.)*
+
+> **52c. Haset Ateşi (Bab 44 — Odgurmış)**  
+> *Kınıglı hasedçi tınçlık bilmez / Özi yandurur otdı söndürmez*  
+> *(Haset ve kıskançlık içinde olan huzur bulamaz; kendi yaktığı ateş önce kendisini yakar.)*
+
+
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/erdem-ve-hayat.md`](beyitler/gunumuz-turkcesi/erdem-ve-hayat.md) · [`docs/12-psikoloji-nefis-ve-ic-liderlik.md`](docs/12-psikoloji-nefis-ve-ic-liderlik.md)
 
 ---
@@ -603,6 +737,15 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 
 > **58. İnsanı Bağlayan Gerçek Güç (Ögdülmiş)**  
 > *"İnsanı bağlayan şey altın ve gümüşten önce tatlı dil, güler yüz ve güzel muameledir."*
+
+> **58a. Aynı Kapıda Birlik (Bab 38 — Ögdülmiş)**  
+> *Bir kapugda işlep kınıg tutmagıl / Elbirlik bile iş yorır unutmagıl*  
+> *(Aynı kapıda çalıştığın kimselere kin gütme; büyük işlerin ancak birlik ve uyumla yürüdüğünü unutma.)*
+
+> **58b. Ev İçi Adalet ve Merhamet (Bab 70 — Ögdülmiş)**  
+> *Evinğdeki kulka yavuz bolmagıl / Kişi ol anıng hakkını unutmagıl*  
+> *(Evindeki çalışanlara sert davranma; onlar da insandır, haklarını daima gözet.)*
+
 
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/dostluk-vefa-ve-insan-iliskileri.md`](beyitler/gunumuz-turkcesi/dostluk-vefa-ve-insan-iliskileri.md)
 
@@ -629,6 +772,19 @@ Aşağıdaki antoloji; Karahanlıca orijinal metinleri, günümüz Türkçesi ak
 > *"Âlimlere hürmet et ve onlara yakın dur; çünkü onların ilmi halka yol gösteren bir meşaledir."*  
 > *"Tabipler (`otaçılar`) çok gereklidir; insan yaşadığı müddetçe hastalığa tutulur, hekim olmadan çare bulunmaz."*  
 > *"Zanaatkârlar (`uzlar`) el emeğiyle dünya düzeninin zaruri eşyasını üretir; onların emeğini koru ve hakkını zamanında ver."*
+
+> **62a. Tüccar ve Kervan Yolu (Bab 65 — Satıgçılar)**  
+> *Satıgçı yolın aç bu el bay bolur / Kalı kervan kesilse kıtlık tolur*  
+> *(Tüccarların yolunu açık ve güvenli tut ki ülke zenginleşsin; kervanlar kesilirse kıtlık baş gösterir.)*
+
+> **62b. Zanaatkârın Alın Teri (Bab 67 — Uzlar)**  
+> *Uz erning terini kurutmay öde / Eger geç berürse küçer bu köde*  
+> *(Zanaatkârın emeğinin karşılığını alın teri kurumadan öde; geciktirirsen üretim ve güven zedelenir.)*
+
+> **62c. Evlada Kalıcı Miras (Bab 69 — Çocuk Terbiyesi)**  
+> *Oğulka gümüş berse terk tüketür / Bilig berse mengü anı köterür*  
+> *(Evladına gümüş miras bıraksan çabuk tükenir; bilgi ve edep bırakırsan onu ömür boyu yüceltir.)*
+
 
 *Tüm seçki için:* [`beyitler/gunumuz-turkcesi/toplum-aile-ve-egitim.md`](beyitler/gunumuz-turkcesi/toplum-aile-ve-egitim.md)
 
@@ -786,6 +942,37 @@ Mesnevi örgüsünün içine serpiştirilen 173 dörtlük (*a-a-b-a* ve *a-a-a-a
 
 ---
 
+### 6.13 Altın Özdeyişler: Liderlik, Vicdan, Ekonomi ve Hayat Üzerine 25 Kısa Hikmet
+
+1. **Hukuk:** *"Doğru kanun su gibidir, akıtılırsa nimet yetişir; zulüm ise ateş gibidir, değdiği her şeyi yakar."* (Beyit 454)
+2. **Eşitlik:** *"Kendi oğlum ile yabancı bir yolcu, doğru kanun karşısında birdir."* (Kün Togdı — Bab 17)
+3. **Sistem:** *"Adalet Dairesi'nin dört halkasından biri bile aksarsa beylik çözülüp erir."* (Beyit 2059–2060)
+4. **Sağlam Para:** *"Halkın bey üzerindeki ilk hakkı gümüş paranın ayarını temiz tutmaktır."* (Bab 38 / 56)
+5. **Kılıç ve Kalem:** *"Kılıç memleket fetheder; kalem memleketi düzene koyar ve hazine toplar."* (Beyit 2425)
+6. **Liyakat:** *"İşi ehline ver; ehil olmayan kişi işi bozar ve bin türlü zarara yol açar."* (Bab 22 / 25)
+7. **Mali Şeffaflık:** *"Hesapsız ve kayıtsız hazineden bin türlü yıkım doğar."* (Bab 32 — *Agıcı*)
+8. **İstişare:** *"Devlet işinde dalkavuğu değil, doğruyu cesurca söyleyen bilgeyi yanında tut."* (Bab 25)
+9. **Barışçıl Strateji:** *"Kan dökmeden çözülebilen meseleyi kılıca bırakma."* (Bab 27 — *Sübaşı*)
+10. **Risk Bilinci:** *"Düşmanı küçümseme; küçük bir kıvılcım bütün ormanı yakar."* (Bab 27)
+11. **Diplomasi:** *"Elçi çok dil bilmeli; şiirden, hesaptan, tıptan ve satrançtan anlamalıdır."* (Bab 30 / 33)
+12. **Dil Disiplini:** *"Dil eşikte yatan bir aslandır; dikkat et, başını yer."* (Beyit 165)
+13. **Dinleme:** *"Sözü çok dinle, az konuş; sözü akıl ile söyle, bilgi ile iş yap."* (Beyit 182)
+14. **Yazı Hafızası:** *"Ağızdan çıkan söz uçar gider, ama yazı kalır ve çağları aşar."* (Bab 31 — *Bitigçi*)
+15. **Epistemik Tevazu:** *"Gerçekten bilgili insan kendine 'bilge' deyip övünmez; daima öğrenir."* (Bab 10)
+16. **Bilgi ve Eylem:** *"Çıkarılmamış incinin deniz dibinde kalmasının ne faydası vardır?"* (Ögdülmiş — Bab 24)
+17. **İç Liderlik:** *"Akıl nefsin dizginidir; dizgini gevşetirsen at seni uçuruma sürükler."* (Bab 24)
+18. **Öfke Kontrolü:** *"Öfke geldiğinde akıl bütünüyle azalır ve kaybolur."* (Bab 18 / 19)
+19. **Hayâ:** *"İnsanlığın başı hayâ ve doğruluktur; hayâ neredeyse insanlık oradadır."* (Beyit 220)
+20. **Kanaat:** *"Kanaat tükenmez bir hazinedir; açgözlü zengin olsa da fakir gibi yaşar."* (Bab 42)
+21. **Emek Hakkı:** *"Zanaatkârın ücretini alın teri kurumadan öde."* (Bab 67 — *Uzlar*)
+22. **Eşit Eğitim:** *"Oğluna ve kızına edep ile bilgi öğret; her iki dünyada da güç sağlar."* (Beyit 4506)
+23. **Dostluk Aynası:** *"Gerçek dost kusurunu yüzüne karşı gizlice söyler, yabancının yanında seni korur."* (Bab 20)
+24. **Kamu Hizmeti:** *"Halk içinde kalıp adaletle devlet işini yürütmek en büyük ibadettir."* (Odgurmış — Bab 74)
+25. **Fânilik:** *"Bu dünya geçicidir, herkes burada bir misafirdir; yolcu konakta ne kadar kalabilir ki?"* (Beyit 6520)
+
+
+---
+
 ## 7. Kozmoloji, Dilbilim, Aruz Vezni ve Karşılaştırmalı Siyaset Felsefesi
 
 ### A. Karşılaştırmalı Siyaset Düşüncesi (8 Düşünür/Eser Ekseni)
@@ -870,7 +1057,7 @@ Kutadgu Bilig'in devlet aklı, modern organizasyonlar, kamu yönetimi ve teknolo
 
 Sıfır harici bağımlılıklı (saf HTML5, CSS3, ES2022) tek sayfa portalı **iki şekilde** çalıştırabilirsiniz:
 
-1. **Sunucusuz Doğrudan Açılış (`file://`):** [`web/index.html`](web/index.html) dosyasını doğrudan tarayıcınızda açın (`web/data-bundle.js` üzerinden **126 beyit/dörtlük, 90 kavram, 88 bölüm ve Adalet Dairesi** anında yüklenir).
+1. **Sunucusuz Doğrudan Açılış (`file://`):** [`web/index.html`](web/index.html) dosyasını doğrudan tarayıcınızda açın (`web/data-bundle.js` üzerinden **270 beyit/dörtlük, 125 kavram, 88 bölüm, 8 münazara, 12 makam ve Adalet Dairesi** anında yüklenir).
 2. **Yerel HTTP Sunucusu ile Açılış:**
    ```bash
    python -m http.server 8000
@@ -925,9 +1112,13 @@ python tools/kutadgu_cli.py concordance --top 15
 python tools/kutadgu_cli.py quiz --count 5
 python tools/kutadgu_cli.py quiz --count 5 --seed 42 --json
 
-# Filtrelenmiş beyit, kavram, bab veya makamları Markdown / CSV / JSON olarak dışa aktar
+# Terminalde etkileşimli Dîvân Karar Simülatörü (12 yönetişim ikilemi)
+python tools/kutadgu_cli.py scenario --play
+python tools/kutadgu_cli.py scenario sikke --json
+
+# Filtrelenmiş beyit, kavram, bab, makam veya senaryoları Markdown / CSV / JSON olarak dışa aktar
 python tools/kutadgu_cli.py export --dataset beyitler --query adalet --format markdown
-python tools/kutadgu_cli.py export --dataset makamlar --format csv --output makamlar.csv
+python tools/kutadgu_cli.py export --dataset senaryolar --format csv --output senaryolar.csv
 
 # Tüm kategorileri listele
 python tools/kutadgu_cli.py list-categories
@@ -950,7 +1141,7 @@ python -m unittest discover -s tests -v
 
 | Dosya | Kayıt Sayısı | İçerik |
 | :--- | :---: | :--- |
-| [`data/beyitler.json`](data/beyitler.json) | **180** | 9 kategoride 20'şer kayıt (162 beyit + 18 dörtlük); Karahanlıca, Türkçe, İngilizce, yorum, etiketler |
+| [`data/beyitler.json`](data/beyitler.json) | **270** | 9 kategoride 30'ar kayıt (243 beyit + 27 dörtlük); Karahanlıca, Türkçe, İngilizce, yorum, etiketler |
 | [`data/kavramlar.json`](data/kavramlar.json) | **125** | 5 alanda 25'er Karahanlıca kavram; varyantlar, etimoloji, karakter bağı ve kavram çiftleri |
 | [`data/bablar.json`](data/bablar.json) | **88** | 5 anlatı perdesi (`acts`) + 85 babın tamamı + `Ek-1`, `Ek-2`, `Ek-3` |
 | [`data/karakterler.json`](data/karakterler.json) | **4 + 5 + 3** | 4 ana sütun, 5 halkalı Adalet Dairesi (*if_broken* senaryolarıyla) ve 3 ikincil figür |
@@ -959,6 +1150,7 @@ python -m unittest discover -s tests -v
 | [`data/kozmoloji_ve_toplum.json`](data/kozmoloji_ve_toplum.json) | **34** | 7 gezegen (*Yeti Kök*), 12 burç (*Ükek*), 4 unsur (*Tört Töz*) ve Bab 57–67 arası 11 toplumsal zümre |
 | [`data/literatur.json`](data/literatur.json) | **200** | Crossref, Open Library ve Internet Archive API'lerinden tekilleştirilmiş küresel akademik literatür (1870–2026) |
 | [`data/dunya_arsivi.json`](data/dunya_arsivi.json) | **3 + 16 + 22** | 3 nüsha, 16 neşir/çeviri, 22 kronoloji maddesi, 21 Wikidata dili (`Q1753178`) ve 8 ansiklopedik özet |
+| [`data/senaryolar.json`](data/senaryolar.json) | **12 ikilem (36 karar)** | Dîvân Karar Simülatörü: 4 sütun dengesi (`adalet`, `kut`, `akil`, `vicdan`), 4 hükümdar arketipi ve Yusuf'un hükmü |
 
 ![Kutadgu Bilig Nüsha Şeceresi, Küresel Literatür ve Kozmolojik Düzen](assets/nushalar-ve-kozmoloji.svg)
 
@@ -974,7 +1166,7 @@ Farklı hedefler için hazırlanmış **7 Günlük Yönetici Okuma Planı**, **3
   * [`README.md`](README.md) — Külliyatın ana giriş kapısı ve kapsamlı beyit/analiz sentezi
   * [`rehberler/okuma-planlari.md`](rehberler/okuma-planlari.md) — 7 günlük, 30 günlük ve akademik okuma rotaları
   * [`kaynakca/akademik-referanslar.md`](kaynakca/akademik-referanslar.md) — Neşirler, tıpkıbasımlar, uluslararası çeviriler ve makaleler
-* **Akademik Monografiler (`docs/` — 16 Bölüm)**
+* **Akademik Monografiler (`docs/` — 17 Bölüm)**
   * [`docs/01-tarihsel-arka-plan.md`](docs/01-tarihsel-arka-plan.md) — Karahanlı dönemi, Yusuf Has Hacib ve 3 nüsha kodikolojisi
   * [`docs/02-dort-alegorik-karakter.md`](docs/02-dort-alegorik-karakter.md) — 4 sütun, ikincil figürler, 6 diyalektik eksen ve sistem okuması
   * [`docs/03-siyasetname-ve-devlet-akli.md`](docs/03-siyasetname-ve-devlet-akli.md) — Adalet Dairesi, ekonomi politik, toplumsal sözleşme ve 12 devlet makamı
@@ -991,19 +1183,20 @@ Farklı hedefler için hazırlanmış **7 Günlük Yönetici Okuma Planı**, **3
   * [`docs/14-egitim-pedagoji-ve-ogrenme-felsefesi.md`](docs/14-egitim-pedagoji-ve-ogrenme-felsefesi.md) — Çocuk terbiyesi, mentorluk pedagojisi, epistemik tevazu ve hayat boyu öğrenme
   * [`docs/15-ekonomi-maliye-ve-toplumsal-sozlesme.md`](docs/15-ekonomi-maliye-ve-toplumsal-sozlesme.md) — Adalet Dairesi ekonomisi, *arıg gümüş* sağlam para, *agıcı* maliyesi ve 3+3 toplumsal sözleşme
   * [`docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md`](docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md) — 3 yazma nüsha, uluslararası neşir tarihi, 200 yayınlık açık API literatürü ve dijital beşerî bilimler mimarisi
+  * [`docs/17-hukuk-felsefesi-yargi-etigi-ve-kurumsal-denetim.md`](docs/17-hukuk-felsefesi-yargi-etigi-ve-kurumsal-denetim.md) — *Köni Törü*–Şeriat–Örf sentezi, Üç Ayaklı Taht yargı etiği ve 4 katmanlı kurumsal denetim
 * **Karahanlıca Orijinal Metinler (`beyitler/karahanli-turkcesi/`)**
-  * [`beyitler/karahanli-turkcesi/secme-beyitler.md`](beyitler/karahanli-turkcesi/secme-beyitler.md) — 10 temada 70 orijinal Karahanlıca beyit + aktarım + şerh
-  * [`beyitler/karahanli-turkcesi/dortlukler-seckisi.md`](beyitler/karahanli-turkcesi/dortlukler-seckisi.md) — 173 dörtlük geleneği ve 20 seçkin dörtlük
-  * [`beyitler/karahanli-turkcesi/diyaloglar-ve-munazaralar.md`](beyitler/karahanli-turkcesi/diyaloglar-ve-munazaralar.md) — 5 büyük dramatik münazara sahnesi
-* **Günümüz Türkçesi Tematik Antolojileri (`beyitler/gunumuz-turkcesi/` — 9 Seçki, 245 Beyit)**
-  * [`akil-ve-bilgi.md`](beyitler/gunumuz-turkcesi/akil-ve-bilgi.md) (28 beyit) · [`devlet-ve-adalet.md`](beyitler/gunumuz-turkcesi/devlet-ve-adalet.md) (28 beyit) · [`dil-ve-iletisim.md`](beyitler/gunumuz-turkcesi/dil-ve-iletisim.md) (26 beyit)
-  * [`erdem-ve-hayat.md`](beyitler/gunumuz-turkcesi/erdem-ve-hayat.md) (27 beyit) · [`toplum-aile-ve-egitim.md`](beyitler/gunumuz-turkcesi/toplum-aile-ve-egitim.md) (27 beyit) · [`ruya-tabiri-ve-agitlar.md`](beyitler/gunumuz-turkcesi/ruya-tabiri-ve-agitlar.md) (27 beyit)
-  * [`kut-talih-ve-zaman.md`](beyitler/gunumuz-turkcesi/kut-talih-ve-zaman.md) (27 beyit) · [`savas-diplomasi-ve-liyakat.md`](beyitler/gunumuz-turkcesi/savas-diplomasi-ve-liyakat.md) (28 beyit) · [`dostluk-vefa-ve-insan-iliskileri.md`](beyitler/gunumuz-turkcesi/dostluk-vefa-ve-insan-iliskileri.md) (27 beyit)
+  * [`beyitler/karahanli-turkcesi/secme-beyitler.md`](beyitler/karahanli-turkcesi/secme-beyitler.md) — 10 temada 100 orijinal Karahanlıca beyit + aktarım + şerh
+  * [`beyitler/karahanli-turkcesi/dortlukler-seckisi.md`](beyitler/karahanli-turkcesi/dortlukler-seckisi.md) — 173 dörtlük geleneği ve 30 seçkin dörtlük
+  * [`beyitler/karahanli-turkcesi/diyaloglar-ve-munazaralar.md`](beyitler/karahanli-turkcesi/diyaloglar-ve-munazaralar.md) — 8 büyük dramatik münazara sahnesi
+* **Günümüz Türkçesi Tematik Antolojileri (`beyitler/gunumuz-turkcesi/` — 9 Seçki, 335 Alıntı)**
+  * [`akil-ve-bilgi.md`](beyitler/gunumuz-turkcesi/akil-ve-bilgi.md) (38 alıntı) · [`devlet-ve-adalet.md`](beyitler/gunumuz-turkcesi/devlet-ve-adalet.md) (38 alıntı) · [`dil-ve-iletisim.md`](beyitler/gunumuz-turkcesi/dil-ve-iletisim.md) (36 alıntı)
+  * [`erdem-ve-hayat.md`](beyitler/gunumuz-turkcesi/erdem-ve-hayat.md) (37 alıntı) · [`toplum-aile-ve-egitim.md`](beyitler/gunumuz-turkcesi/toplum-aile-ve-egitim.md) (37 alıntı) · [`ruya-tabiri-ve-agitlar.md`](beyitler/gunumuz-turkcesi/ruya-tabiri-ve-agitlar.md) (37 alıntı)
+  * [`kut-talih-ve-zaman.md`](beyitler/gunumuz-turkcesi/kut-talih-ve-zaman.md) (37 alıntı) · [`savas-diplomasi-ve-liyakat.md`](beyitler/gunumuz-turkcesi/savas-diplomasi-ve-liyakat.md) (38 alıntı) · [`dostluk-vefa-ve-insan-iliskileri.md`](beyitler/gunumuz-turkcesi/dostluk-vefa-ve-insan-iliskileri.md) (37 alıntı)
 * **Veri, Web, Araçlar, Testler, Görseller ve Altyapı**
-  * [`data/`](data/README.md) (`beyitler.json`, `kavramlar.json`, `bablar.json`, `karakterler.json`, `munazaralar.json`, `makamlar.json`, `kozmoloji_ve_toplum.json`, `literatur.json`, `dunya_arsivi.json`)
+  * [`data/`](data/README.md) (`beyitler.json`, `kavramlar.json`, `bablar.json`, `karakterler.json`, `munazaralar.json`, `makamlar.json`, `kozmoloji_ve_toplum.json`, `literatur.json`, `dunya_arsivi.json`, `senaryolar.json`)
   * [`web/`](web/README.md) (`index.html`, `styles.css`, `app.js`, `data-bundle.js`)
   * [`tools/`](tools/kutadgu_cli.py) (`fetch_external_data.py`, `kutadgu_cli.py`, `validate_repo.py`, `build_web_bundle.py`) & [`tests/test_kutadgu.py`](tests/test_kutadgu.py) & [`.github/workflows/validate.yml`](.github/workflows/validate.yml)
-  * [`assets/`](assets/banner.svg) (`banner.svg`, `dort-sutun.svg`, `adalet-dairesi.svg`, `bes-perde-haritasi.svg`, `devlet-teskilati.svg`, `nushalar-ve-kozmoloji.svg`)
+  * [`assets/`](assets/banner.svg) (`banner.svg`, `dort-sutun.svg`, `adalet-dairesi.svg`, `bes-perde-haritasi.svg`, `devlet-teskilati.svg`, `nushalar-ve-kozmoloji.svg`, `hukuk-ve-karar-mimarisi.svg`) + `assets/images/` (**4 Nano Banana PNG illüstrasyonu**: `hero-kulliyat-kapak.png`, `dort-alegorik-sutun.png`, `kun-togdi-uc-ayakli-taht.png`, `adalet-dairesi-altin-cark.png`)
   * [`CONTRIBUTING.md`](CONTRIBUTING.md) · [`CITATION.cff`](CITATION.cff) · [`LICENSE`](LICENSE)
 
 ---

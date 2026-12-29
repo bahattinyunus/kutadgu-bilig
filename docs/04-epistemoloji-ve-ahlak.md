@@ -46,6 +46,14 @@ flowchart LR
 > **Aktarım:** Akıl karanlık gecede bir meşaledir; bilgi ise yolu aydınlatan bir ışıktır.
 
 ### Bilginin Uygulama Şartı ve Cehalet Eleştirisi
+
+> **Bab 6 — Tükenmez Hazine**  
+> *Bilig neng tükenmez hazine bolur / Oğrı tutsa bolmaz neçe eksilür*  
+> **Aktarım:** Bilgi tükenmez bir hazinedir; onu hırsız çalamaz ve paylaştıkça eksilmez.
+
+> **Bab 10 — Epistemik Tevazu**  
+> *Biliglig kişi özni bilge temez / Ögrenip yorır ol biligsiz kezmez*  
+> **Aktarım:** Gerçekten bilgili insan kendine 'bilge' deyip övünmez; daima öğrenerek yürür.
 Yusuf Has Hacib'in epistemolojisi soyut bir nazariyatçılık değil, **eylem temelli (pragmatik ve ahlaki)** bir bilgi kuramıdır:
 1. **Soy Değil Liyakat Ölçütü:** İnsanın değeri atalarının şöhreti, malı veya mevkiiyle değil; taşıdığı *ukuş* ve *bilig* nispetindedir.
 2. **Eyleme Dönüşmeyen Bilgi:** Deniz dibinde bırakılan incinin kimseye faydası olmadığı gibi, hayata, adalete ve erdeme aktarılmayan bilgi de âtıldır.

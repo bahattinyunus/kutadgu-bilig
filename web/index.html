@@ -86,6 +86,14 @@
             <span class="tab-num">X</span>
             <span class="tab-title">Literatür &amp; Nüshalar</span>
           </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-galeri" aria-selected="false" aria-controls="panel-galeri" data-tab="galeri">
+            <span class="tab-num">XI</span>
+            <span class="tab-title">Görsel Galeri</span>
+          </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-divan" aria-selected="false" aria-controls="panel-divan" data-tab="divan">
+            <span class="tab-num">XII</span>
+            <span class="tab-title">Dîvân Simülatörü</span>
+          </button>
         </div>
       </div>
     </nav>
@@ -494,6 +502,34 @@
         <button type="button" id="lit-load-more" class="btn btn-outline">Daha Fazla Yayın Göster</button>
       </div>
     </section>
+
+    <!-- MODÜL XI: GÖRSEL GALERİ & HİKMET TABLOLARI -->
+    <section id="panel-galeri" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-galeri" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Görsel Sanat Galerisi &amp; Hikmet Tabloları</h2>
+          <p>11. yüzyıl Karahanlı ve İpek Yolu tezhipli el yazması estetiğiyle <strong>Nano Banana</strong> kullanılarak üretilen 4 özgün illüstrasyon. Büyütmek ve çok dilli imza beyitleriyle incelemek için herhangi bir esere tıklayın.</p>
+        </div>
+      </div>
+
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </section>
+
+    <!-- MODÜL XII: DÎVÂN KARAR SİMÜLATÖRÜ -->
+    <section id="panel-divan" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-divan" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Dîvân Karar Simülatörü</h2>
+          <p>11. yüzyıl Karahanlı saray meclisinde hükümdar ve vezirin önüne gelen 12 tarihî-alegorik yönetişim ikilemini çözün. Her kararınız <strong>Köni Törü (Adalet)</strong>, <strong>Kut (İkbal)</strong>, <strong>Ukuş (Akıl)</strong> ve <strong>Akıbet (Vicdan)</strong> sütunlarını anlık olarak etkiler.</p>
+        </div>
+        <div class="section-actions">
+          <button type="button" id="divan-restart-btn" class="btn btn-outline btn-sm">Yeni Dîvân Oturumu</button>
+        </div>
+      </div>
+
+      <div id="divan-meters" class="divan-meters"></div>
+      <div id="divan-stage" class="divan-stage"></div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -505,7 +541,7 @@
         <em>"Bilgi büyük bir deniz gibidir; içine dalanlar inci ve mercan çıkarır."</em>
       </p>
       <p class="footer-shortcuts">
-        Kısayollar: <kbd>Ctrl+K</kbd> Hızlı Ara • <kbd>/</kbd> Modül Ara • <kbd>1</kbd>–<kbd>9</kbd>/<kbd>0</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Kapat
+        Kısayollar: <kbd>Ctrl+K</kbd> Hızlı Ara • <kbd>/</kbd> Modül Ara • <kbd>1</kbd>–<kbd>9</kbd>/<kbd>0</kbd>/<kbd>-</kbd>/<kbd>=</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Kapat
       </p>
     </div>
   </footer>
@@ -524,6 +560,36 @@
         <span><kbd>↑</kbd> <kbd>↓</kbd> Gezin</span>
         <span><kbd>Enter</kbd> Git</span>
         <span><kbd>Esc</kbd> Kapat</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- GÖRSEL GALERİ LIGHTBOX MODAL -->
+  <div id="gallery-lightbox" class="cmd-overlay gallery-lightbox hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="cmd-backdrop" data-lb-close="1"></div>
+    <div class="lightbox-dialog card-ornate">
+      <div class="lightbox-head">
+        <div>
+          <span class="badge" id="lightbox-ref"></span>
+          <h3 id="lightbox-title"></h3>
+        </div>
+        <button type="button" class="btn btn-ghost btn-sm" id="lightbox-close" aria-label="Kapat">Esc</button>
+      </div>
+      <div class="lightbox-media-wrap">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Önceki eser">‹</button>
+        <img id="lightbox-img" src="" alt="" />
+        <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Sonraki eser">›</button>
+      </div>
+      <div class="lightbox-body">
+        <p class="lightbox-kar" id="lightbox-kar"></p>
+        <p class="lightbox-tr" id="lightbox-tr"></p>
+        <p class="lightbox-en" id="lightbox-en"></p>
+        <p class="lightbox-note muted-small" id="lightbox-note"></p>
+        <div class="lightbox-actions">
+          <button type="button" class="btn btn-gold btn-sm" id="lightbox-search-btn">İlgili Beyitleri Ara</button>
+          <button type="button" class="btn btn-outline btn-sm" id="lightbox-copy-btn">Alıntıyı Kopyala</button>
+          <span class="muted-small" id="lightbox-counter">1 / 4</span>
+        </div>
       </div>
     </div>
   </div>

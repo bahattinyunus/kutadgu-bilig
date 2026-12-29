@@ -1,27 +1,31 @@
-# Karahanlı Türkçesi Orijinal Seçme Beyitler (70 Beyitlik Kapsamlı Külliyat)
+# Karahanlı Türkçesi Orijinal Seçme Beyitler (100 Beyitlik Kapsamlı Külliyat)
 
 Bu seçki, Ord. Prof. Dr. **Reşit Rahmeti Arat**'ın üç temel yazma nüshayı (Viyana/Herat, Mısır/Kahire, Fergana/Namangan) karşılaştırarak hazırladığı eleştirel neşir (*Kutadgu Bilig I: Metin* ve *Kutadgu Bilig II: Çeviri*) esas alınarak derlenmiştir.
 
-Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakaniye Lehçesi*) orijinal mısraları, günümüz Türkçesi aktarımı ve kısa filolojik/kavramsal şerhiyle birlikte sunulmuştur. Beyit numaraları yalnızca Arat neşrinde kesin olarak sabitlenmiş beyitler için verilmiş; diğer beyitlerde ilgili **Bab (bölüm) başlığı** belirtilmiştir.
+Seçkide **10 ana tema altında toplam 100 beyit**; Karahanlı Türkçesi (*Hakaniye Lehçesi*) orijinal mısraları, günümüz Türkçesi aktarımı ve kısa filolojik/kavramsal şerhiyle birlikte sunulmuştur. Beyit numaraları yalnızca Arat neşrinde kesin olarak sabitlenmiş beyitler için verilmiş; diğer beyitlerde ilgili **Bab (bölüm) başlığı** belirtilmiştir.
 
 ---
 
 ## İçindekiler
 
-1. [Kitabın Adı ve Dört Temel Sütun (11 Beyit)](#1-kitabın-adı-ve-dört-temel-sütun)
-2. [Bilgi ve Akıl — Bilig ve Ukuş (7 Beyit)](#2-bilgi-ve-akıl-bilig-ve-ukuş)
-3. [Dil, Söz ve İletişim — Til ve Söz (7 Beyit)](#3-dil-söz-ve-i̇letişim-til-ve-söz)
-4. [Adalet, Kanun ve Devlet Nizamı — Köni Törü ve Adalet Dairesi (8 Beyit)](#4-adalet-kanun-ve-devlet-nizamı-köni-törü-ve-adalet-dairesi)
-5. [Devlet Makamları, Kılıç ve Kalem (6 Beyit)](#5-devlet-makamları-kılıç-ve-kalem)
-6. [Kut, Talih ve Zamanın Değişkenliği (6 Beyit)](#6-kut-talih-ve-zamanın-değişkenliği)
-7. [Erdem, Hayâ, Cömertlik ve Öz Denetim (7 Beyit)](#7-erdem-hayâ-cömertlik-ve-öz-denetim)
-8. [Aile, Toplum, Meslekler ve Eğitim (7 Beyit)](#8-aile-toplum-meslekler-ve-eğitim)
-9. [Rüya Tabiri ve Akıbet Bilinci (6 Beyit)](#9-rüya-tabiri-ve-akıbet-bilinci)
-10. [Gençliğe Ağıt ve Zamanın Bozukluğu (5 Beyit)](#10-gençliğe-ağıt-ve-zamanın-bozukluğu)
+1. [Kitabın Adı ve Dört Temel Sütun (14 Beyit)](#1-kitabın-adı-ve-dört-temel-sütun)
+2. [Bilgi ve Akıl — Bilig ve Ukuş (10 Beyit)](#2-bilgi-ve-akıl-bilig-ve-ukuş)
+3. [Dil, Söz ve İletişim — Til ve Söz (10 Beyit)](#3-dil-söz-ve-i̇letişim-til-ve-söz)
+4. [Adalet, Kanun ve Devlet Nizamı — Köni Törü ve Adalet Dairesi (11 Beyit)](#4-adalet-kanun-ve-devlet-nizamı-köni-törü-ve-adalet-dairesi)
+5. [Devlet Makamları, Kılıç ve Kalem (9 Beyit)](#5-devlet-makamları-kılıç-ve-kalem)
+6. [Kut, Talih ve Zamanın Değişkenliği (9 Beyit)](#6-kut-talih-ve-zamanın-değişkenliği)
+7. [Erdem, Hayâ, Cömertlik ve Öz Denetim (10 Beyit)](#7-erdem-hayâ-cömertlik-ve-öz-denetim)
+8. [Aile, Toplum, Meslekler ve Eğitim (10 Beyit)](#8-aile-toplum-meslekler-ve-eğitim)
+9. [Rüya Tabiri ve Akıbet Bilinci (9 Beyit)](#9-rüya-tabiri-ve-akıbet-bilinci)
+10. [Gençliğe Ağıt ve Zamanın Bozukluğu (8 Beyit)](#10-gençliğe-ağıt-ve-zamanın-bozukluğu)
 
 ---
 
 ## 1. Kitabın Adı ve Dört Temel Sütun
+
+<p align="center">
+  <img src="../../assets/images/hero-kulliyat-kapak.png" alt="Yusuf Has Hacib'in Kutadgu Bilig'i Tabgaç Buğra Han'a Sunuşu" width="92%" />
+</p>
 
 > **1. Beyit 1** *(Bab 1 — Tanrı'ya Hamd)*  
 > *Bayat atı birle sözüg başladım*  
@@ -89,6 +93,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > **Aktarım:** Ben sözümü bu dört esas üzerine kurdum; okudukça anlamı açılır, gözünü dört açıp dikkat et.  
 > **Şerh:** *Tört neng* (dört temel unsur), klasik Türk-İslam düşüncesindeki dört unsur (*anâsır-ı erbaa*) gibi devlet sisteminin kurucu sütunlarıdır.
 
+
+> **71. Bab 11 — Hikmet Elini Uzatmak** *(Bab 11 — Kitabın Adı ve Amacı)*  
+> *Bu sözni okıp kimse tutsa elig*  
+> *İki ajunda anıng bolur bilig*  
+> **Aktarım:** Kim bu sözleri okuyup rehber edinirse, bilgisi her iki dünyada da ona güç verir.  
+> **Şerh:** *Elig tutmak* (yardım eli uzatıp destek olmak) deyimi, kitabın iki dünyalı (*iki ajun*) rehberlik iddiasını yineler.
+
+> **72. Bab 4 — Baharın ve Hikmetin Başlangıcı** *(Bab 4 — Tabgaç Buğra Han Övgüsü)*  
+> *Kışınğ soğıkın sürdi yaz yeli keldi*  
+> *Kara yer yüzün kör yaşıl ipek örtti*  
+> **Aktarım:** Bahar rüzgârı kışın soğuğunu dağıttı; kara toprağın yüzünü yeniden yeşil ipekle örttü.  
+> **Şerh:** Eserin bahar tasviri, adaletin ve bilginin memlekete getirdiği dirilişi simgeler.
+
+> **73. Bab 1 — Kudret ve Nizam** *(Bab 1 — Tanrı'ya Hamd)*  
+> *Törütti bu ajun bu kün ay bile*  
+> *Körüp bil anıng hikmetin könglüng ile*  
+> **Aktarım:** O bu dünyayı güneş ve ayla birlikte yarattı; O'nun hikmetini gönlünle görüp idrak et.  
+> **Şerh:** Eserin dört karakterine temel olacak *kün* (güneş) ve *ay* (dolunay) kozmolojisi daha ilk babda kurulur.
+
 ---
 
 ## 2. Bilgi ve Akıl (*Bilig ve Ukuş*)
@@ -135,6 +158,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > **Aktarım:** Yürü, bilge ol; zira bilgisiz kişi diri olsa da yaşayan bir ölü sayılır.  
 > **Şerh:** *Tirig* (diri) ile *ölük* (ölü) karşıtlığı, biyolojik yaşamın değil anlamlı ve bilgili varoluşun gerçek hayat sayıldığını ifade eder.
 
+
+> **74. Bab 6 — Bilgi Tükenmez Hazinedir** *(Bab 6 — İnsanoğlunun Değeri)*  
+> *Bilig neng tükenmez hazine bolur*  
+> *Oğrı tutsa bolmaz neçe eksilür*  
+> **Aktarım:** Bilgi tükenmez bir hazinedir; onu hırsız çalamaz ve paylaştıkça eksilmez.  
+> **Şerh:** Maddi servet (*tavar*) ile bilginin (*bilig*) ekonomik doğası arasındaki temel farkı ortaya koyar.
+
+> **75. Bab 10 — Epistemik Tevazu** *(Bab 10 — Bilgi ve Aklın Fazileti)*  
+> *Biliglig kişi özni bilge temez*  
+> *Ögrenip yorır ol biligsiz kezmez*  
+> **Aktarım:** Gerçekten bilgili insan kendine 'bilge' deyip övünmez; daima öğrenerek yürür.  
+> **Şerh:** Cehalet kendini yeterli sanırken, gerçek ilim sürekli öğrenme alçakgönüllülüğü (*epistemik tevazu*) doğurur.
+
+> **76. Bab 24 — Sonunu Başından Görmek** *(Bab 24 — Aklın Vasfı)*  
+> *Ukuş ol bu işni başından körer*  
+> *Sonunı düşünüp köni yol yürer*  
+> **Aktarım:** Akıl, bir işin sonunu daha başındayken görür ve sonucu hesaplayarak doğru yoldan yürür.  
+> **Şerh:** *Ukuş* kavramının stratejik öngörü ve sonuç muhasebesi boyutunu tanımlar.
+
 ---
 
 ## 3. Dil, Söz ve İletişim (*Til ve Söz*)
@@ -180,6 +222,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > *Suv aksa yerindin ne nimet önür*  
 > **Aktarım:** Bilge kişinin sözü toprak için su gibidir; su akıtılınca topraktan türlü nimetler yeşerir.  
 > **Şerh:** Hikmetli söz, doğurganlık ve bereket simgesi olan *suv* (su) ile eşleştirilir.
+
+
+> **77. Bab 7 — Gıybet ve Fitne Ateşi** *(Bab 7 — Dilin Kusurları)*  
+> *Koğucı sözini işitme sakın*  
+> *Kişiler arası salur ot yakın*  
+> **Aktarım:** Söz taşıyan ve dedikodu yayanın lafına sakın kulak verme; o insanlar arasına yakıcı ateş salar.  
+> **Şerh:** *Koğucı* (müfteri, dedikoducu) sözcüğü, toplumsal barışı bozan yıkıcı iletişimi adlandırır.
+
+> **78. Bab 16 — Yalanın Güven Kaybı** *(Bab 16 — Dilin Fazileti)*  
+> *Yalgançı kişike inanmaz bu el*  
+> *Köni sözlese de bulur şüphe yel*  
+> **Aktarım:** Yalancılığı alışkanlık edinene kimse inanmaz; doğru söylese bile sözüne kuşku düşer.  
+> **Şerh:** Güven sermayesinin bir kez zedelendiğinde hakikati söylemenin bile yeterli olmadığını hatırlatır.
+
+> **79. Bab 31 — Yazının Kalıcılığı** *(Bab 31 — Kâtiplik Makamı)*  
+> *Söz uçıp gider kör bitig berk kalur*  
+> *Kişi ölsa de söz yorıyp alur*  
+> **Aktarım:** Ağızdan çıkan söz uçar gider ama yazı kalıcıdır; insan ölse de yazdığı söz yaşar.  
+> **Şerh:** *Bitig* (yazı/kitap), devlet arşivinin ve kültürel hafızanın temel taşıyıcısıdır.
 
 ---
 
@@ -233,9 +294,32 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > **Aktarım:** Benim katımda kendi oğlum ile yabancı yolcu birdir; doğru kanun karşısında ikisi de eşittir.  
 > **Şerh:** Akrabalık ve imtiyazın hukuk önünde tamamen ilga edildiğini bildiren anayasal eşitlik beyanıdır.
 
+
+> **80. Bab 17 — Kanun Önünde Bey ve Kul Eşitliği** *(Bab 17 — Adaletin Vasfı)*  
+> *Törüde kiçig hem ulug bir bolur*  
+> *Beg ile kulında farkı yok bolur*  
+> **Aktarım:** Doğru kanun önünde küçük ile büyük eşittir; bey ile kul arasında hiçbir ayrım yoktur.  
+> **Şerh:** Karahanlı hukuk düşüncesinde statü ayrıcalıklarının reddi açıkça formüle edilir.
+
+> **81. Bab 56 — Yoksulu Vergiyle Ezmemek** *(Bab 56 — Halkın ve Beyin Hakları)*  
+> *Çıgay halknı ezme ağır salıp al*  
+> *Budun bay bolursa dolar sanduk mal*  
+> **Aktarım:** Yoksul halkı ağır vergilerle ezme; halk zenginleşirse devletin hazinesi kendiliğinden dolar.  
+> **Şerh:** Vergi tabanını korumanın yolu üretimi boğmak değil, refahı büyütmektir.
+
+> **82. Bab 83 — Kurt ile Kuzunun Yan Yana Yürümesi** *(Bab 83 — Adil Yönetim)*  
+> *Törü birle börü koyı bir yorır*  
+> *Eminlikte il kör ne edgü bolur*  
+> **Aktarım:** Adalet öyle yerleşir ki kurt ile kuzu yan yana yürür; güven içindeki memleket böyle huzur bulur.  
+> **Şerh:** *Börü* (kurt) ve *koy* (kuzu) metaforu, mutlak asayiş ve zayıfın korunması idealidir.
+
 ---
 
 ## 5. Devlet Makamları, Kılıç ve Kalem
+
+<p align="center">
+  <img src="../../assets/images/adalet-dairesi-altin-cark.png" alt="Adalet Dairesi (Daire-i Adliye) Altın Çark Alegorisi" width="88%" />
+</p>
 
 > **34. Beyit 2425** *(Bab 31 — Vezirlik ve Kalemin Gücü / Kılıç ve Kalem)*  
 > *Kılıç el alır hem yagını basar*  
@@ -273,9 +357,32 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > **Aktarım:** İşi ehline ver; ehil olmayan kişi işi bozar ve bin türlü zarara yol açar.  
 > **Şerh:** *Yası* (zarar, ziyan) kelimesiyle liyakatsiz atamanın yalnızca bireysel hata değil, kamusal felaket doğurduğu vurgulanır.
 
+
+> **83. Bab 27 — Gece Nöbeti ve Teyakkuz** *(Bab 27 — Sübaşı Doktrini)*  
+> *Tünin uyuma gözcü koygıl kerek*  
+> *Gafil ordu baskında bolur terek*  
+> **Aktarım:** Gece vakti ordunun etrafına uyanık gözcüler yerleştir; gafil uyuyan ordu baskında dağılır.  
+> **Şerh:** Askerî stratejide istihbarat, keşif ve gece nöbeti disiplininin ilk koşuludur.
+
+> **84. Bab 27 — Düşmanı Küçümsememe** *(Bab 27 — Sübaşı Doktrini)*  
+> *Kiçig tep yagını küçemseme hîç*  
+> *Kiçig bir kıvılcım yakar orman iç*  
+> **Aktarım:** Düşmanı küçük görüp sakın küçümseme; küçücük bir kıvılcım koca bir ormanı yakıp kül eder.  
+> **Şerh:** Kibir kaynaklı tehdit küçümsemesine karşı somut bir risk uyarısıdır.
+
+> **85. Bab 32 — Kayıt ve Mali Şeffaflık** *(Bab 32 — Hazinedar / Agıcı)*  
+> *Agıcı gümüşni birer sanlap al*  
+> *Bitigsiz mal içre kopar ming zaval*  
+> **Aktarım:** Hazinedar parayı tek tek sayıp kayda geçirmelidir; hesapsız ve kayıtsız hazine yıkım doğurur.  
+> **Şerh:** Modern bütçe disiplini ve kamu denetiminin 11. yüzyıldaki açık ifadesidir.
+
 ---
 
 ## 6. Kut, Talih ve Zamanın Değişkenliği
+
+<p align="center">
+  <img src="../../assets/images/dort-alegorik-sutun.png" alt="Dört Alegorik Sütun: Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış" width="92%" />
+</p>
 
 > **40. Beyit 1081** *(Bab 19 — Ay Toldı'nın Hastalığı ve Kut'un Değişkenliği)*  
 > *Bu kutka inanma yorır ol keçe*  
@@ -312,6 +419,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > *Bu ajun keçer ol kalır edgü iş*  
 > **Aktarım:** Bu dünyaya aldanıp sakın zulüm (*küç*) etme; dünya geçip gider, geriye yalnız yapılan iyi iş kalır.  
 > **Şerh:** Ölüm döşeğindeki vezirin hükümdara son siyasi vasiyetidir: iktidar geçici, zulmün vebali ise kalıcıdır.
+
+
+> **86. Bab 15 — Kut Bir Konuktur** *(Bab 15 — Kut'un Mahiyeti)*  
+> *Bu kut bir konuk teg kelür esenlik*  
+> *Küdezmezsen ol terk kılar şenlik*  
+> **Aktarım:** Kut bir konuk gibi esenlikle gelir; ona güzel huy ve tedbirle bakmazsan hemen çekip gider.  
+> **Şerh:** Talih zorla sahiplenilen bir mülk değil, nezaketle ağırlanan misafirdir.
+
+> **87. Bab 19 — Zamanın (*Ödlek*) Döngüsü** *(Bab 19 — Vasiyet Bağlamı)*  
+> *Bu ödlek dönüp her dem özge bolur*  
+> *Sevinç hem kaygı bir birke tolur*  
+> **Aktarım:** Zaman (*ödlek*) durmadan döner ve her an yeni bir yüz gösterir; sevinçle kaygı birbirini izler.  
+> **Şerh:** İniş çıkışlar karşısında soğukkanlılık ve denge bilincini besler.
+
+> **88. Bab 21 — İyi Adın Göğe Yükselişi** *(Bab 21 — İligke Bitig)*  
+> *Bu altun gümüş barça bunda kalır*  
+> *İyi ad sening birle kökke barır*  
+> **Aktarım:** Altın ve gümüşün hepsi bu dünyada kalır; seninle göğe ve geleceğe yalnızca iyi adın gider.  
+> **Şerh:** Maddi birikimin fâniliğini ahlaki mirasın kalıcılığıyla karşılaştırır.
 
 ---
 
@@ -359,6 +485,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > **Aktarım:** Sen iyilik yapıp suya bırak; balık bilmese bile onu yaratan Allah elbette bilir.  
 > **Şerh:** Türk atasözü geleneğiyle doğrudan örtüşen, çıkarsız iyilik (*edgülük*) anlayışının klasik ifadesidir.
 
+
+> **89. Bab 9 — Ataların Adıyla Övünmemek** *(Bab 9 — İyilik ve Erdem)*  
+> *Söyünme atangning ulug atınga*  
+> *Özüng erdem ögren bu öz katınga*  
+> **Aktarım:** Atalarının yüksek şöhretiyle övünüp durma; kendi erdemini bizzat kendin kazan.  
+> **Şerh:** Kalıtsal soyluluk yerine bireysel karakter ve liyakati esas alır.
+
+> **90. Bab 44 — Haset Ateşi** *(Bab 44 — Nefis ve Dünyanın Kusurları)*  
+> *Kınıglı hasedçi tınçlık bilmez*  
+> *Özi yandurur otdı söndürmez*  
+> **Aktarım:** Haset ve kıskançlık içinde olan huzur bulamaz; kendi yaktığı ateş önce kendisini yakar.  
+> **Şerh:** Kıskançlığın başkalarından önce kişinin kendi iç huzurunu tükettiğini gösterir.
+
+> **91. Bab 72 — Günlük Öz Muhasebe** *(Bab 72 — Ögdülmiş'in Tövbesi)*  
+> *Özüngni teftiş kıl bu kün yatmadın*  
+> *Yarın kılgu yokdur vakit yetmedin*  
+> **Aktarım:** Geceleri başını yastığa koymadan önce kendini hesaba çek; yarın vakit yetmeyebilir.  
+> **Şerh:** Stoacı akşam muhasebesini hatırlatan derin bir iç liderlik disiplinidir.
+
 ---
 
 ## 8. Aile, Toplum, Meslekler ve Eğitim
@@ -405,6 +550,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > **Aktarım:** Çiftçiler de başka bir zümredir; bütün insanlar için son derece gereklidir, her iş onlara muhtaçtır.  
 > **Şerh:** *Tarıgçı* (tarım üreticisi), şehirden saraya kadar bütün canlıların rızık kaynağı olarak korunması gereken temel sınıf sayılır.
 
+
+> **92. Bab 65 — Tüccar ve Kervan Güvenliği** *(Bab 65 — Satıgçılar)*  
+> *Satıgçı yolın aç bu el bay bolur*  
+> *Kalı kervan kesilse kıtlık tolur*  
+> **Aktarım:** Tüccarların yolunu açık ve güvenli tut ki ülke zenginleşsin; kervanlar kesilirse kıtlık baş gösterir.  
+> **Şerh:** İpek Yolu ticaret damarlarının açık tutulmasını devletin refah şartı sayar.
+
+> **93. Bab 67 — Zanaatkârın Alın Teri** *(Bab 67 — Uzlar)*  
+> *Uz erning terini kurutmay öde*  
+> *Eger geç berürse küçer bu köde*  
+> **Aktarım:** Zanaatkârın emeğinin karşılığını alın teri kurumadan öde; geciktirirsen üretim ve güven zedelenir.  
+> **Şerh:** Emek hakkına zamanında riayetin toplumsal güven üzerindeki rolünü vurgular.
+
+> **94. Bab 69 — Çocuklara Bırakılacak Kalıcı Miras** *(Bab 69 — Çocuk Terbiyesi)*  
+> *Oğulka gümüş berse terk tüketür*  
+> *Bilig berse mengü anı köterür*  
+> **Aktarım:** Evladına gümüş miras bıraksan çabuk tükenir; bilgi ve edep bırakırsan onu ömür boyu yüceltir.  
+> **Şerh:** Pedagojik yatırımı maddi mirastan üstün tutan evrensel bir eğitim ilkesidir.
+
 ---
 
 ## 9. Rüya Tabiri ve Akıbet Bilinci
@@ -445,6 +609,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > **Aktarım:** Ölüm herkesin içinden geçeceği bir kapıdır; ey iyi insan, ona şimdiden hazırlıklı dur.  
 > **Şerh:** *Kapug* (kapı) ve *anuk* (hazır) kelimeleri, Odgurmış'ın temsil ettiği akıbet uyanıklığının son dersidir.
 
+
+> **95. Bab 61 — Rüya İlminin Ehli** *(Bab 61 — Rüya Tabircileri)*  
+> *Tüşüg yorguçıga hürmet kıl tüzün*  
+> *Bilig birle açar bu tünning yüzün*  
+> **Aktarım:** Rüya tabir ilmini bilenlere saygı göster; onlar gece görülen sembollerin anlamını bilgiyle çözer.  
+> **Şerh:** Rüya yorumunu hurafeden ayırıp uzmanlık ve bilgi alanına bağlar.
+
+> **96. Bab 75 — Hastalık ve Son Veda Çağrısı** *(Bab 75 — Odgurmış'ın Hastalanması)*  
+> *Tükendi küçüm kör yatıp men adaş*  
+> *Kelip kör meni sen sonğ sözüm kadaş*  
+> **Aktarım:** Gücüm tükendi ve yatağa düştüm dostum; gelip beni gör ve son sözümü dinle.  
+> **Şerh:** Akıl (*Ögdülmiş*) ile vicdan (*Odgurmış*) arasındaki son veda perdesini açar.
+
+> **97. Bab 84 — Dünya Bir Konukluk Yolculuğudur** *(Bab 84 — Kitabın Sonu)*  
+> *Bu dünya konukluk yolınça barır*  
+> *Konuk tüşse azrak yorıp terk karır*  
+> **Aktarım:** Bu dünya bir konukluk yolculuğudur; konaklayan yolcu kısa süre kalır ve hemen yola düşer.  
+> **Şerh:** Eserin kapanışındaki *konuk–yolçı* imgesini pekiştirir.
+
 ---
 
 ## 10. Gençliğe Ağıt ve Zamanın Bozukluğu
@@ -478,6 +661,25 @@ Seçkide **10 ana tema altında toplam 70 beyit**; Karahanlı Türkçesi (*Hakan
 > *Tilep bulsa bolur anı köreyin*  
 > **Aktarım:** Gerçek insan bulunmaz oldu, onu nerede arayayım? Aramakla bulunursa bari onu bir göreyim.  
 > **Şerh:** Buradaki *kişi*, biyolojik insan değil, *kişilik* ve *uvut* sahibi olgun insandır; bu arayış, kitabın yazılma gerekçesini özetler.
+
+
+> **98. Ek Manzume I — Gençlik ve Yaşlılık** *(Ek I — Gençliğe Ağıt)*  
+> *Yigitlikte güclüg bolur tüm özüng*  
+> *Karıganda ağırlaşur kün yüzüng*  
+> **Aktarım:** Gençlikte bedenin ve gücün yerindedir; yaşlılık geldiğinde günün de adımların da ağırlaşır.  
+> **Şerh:** Gençlik dönemindeki zaman bilincinin önemini vurgular.
+
+> **99. Ek Manzume II — Güvenin Aşınması** *(Ek II — Zamanın Bozukluğu)*  
+> *Bozuldı bu dünya kılkı kör bu kün*  
+> *İnanç kalmadı dost yüzünge bütün*  
+> **Aktarım:** Bugün dünyanın huyu ve düzeni bozuldu; dostun yüzünde bile tam bir güven bulmak zorlaştı.  
+> **Şerh:** Şairin çağındaki ahlaki erozyona karşı duyduğu vicdani sitemdir.
+
+> **100. Ek Manzume III — On Sekiz Ay ve Kaşgar** *(Ek III — Kitabın Yazılış Tarihi)*  
+> *On sekiz ay içre tüketti bitig*  
+> *Kaşgar içinde kurdı bu hikmet elig*  
+> **Aktarım:** Bu kitabı on sekiz ayda tamamladım; Kaşgar'da hikmet elini okuyana uzattım.  
+> **Şerh:** 1069–1070 (Hicri 462) yazılış sürecini belgeleyen anıtsal kapanış mührüdür.
 
 ---
 

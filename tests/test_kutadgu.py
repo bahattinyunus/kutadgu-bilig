@@ -632,9 +632,12 @@ class TestRealRepositoryIntegration(unittest.TestCase):
             REPO_ROOT / "data" / "literatur.json",
             REPO_ROOT / "data" / "dunya_arsivi.json",
             REPO_ROOT / "data" / "kozmoloji_ve_toplum.json",
+            REPO_ROOT / "data" / "senaryolar.json",
             REPO_ROOT / "docs" / "15-ekonomi-maliye-ve-toplumsal-sozlesme.md",
             REPO_ROOT / "docs" / "16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md",
+            REPO_ROOT / "docs" / "17-hukuk-felsefesi-yargi-etigi-ve-kurumsal-denetim.md",
             REPO_ROOT / "assets" / "nushalar-ve-kozmoloji.svg",
+            REPO_ROOT / "assets" / "hukuk-ve-karar-mimarisi.svg",
             REPO_ROOT / "web" / "index.html",
             REPO_ROOT / "web" / "styles.css",
             REPO_ROOT / "web" / "app.js",
@@ -645,10 +648,10 @@ class TestRealRepositoryIntegration(unittest.TestCase):
 
         report = validate_repo.validate_all(REPO_ROOT)
         self.assertTrue(report["ok"], msg=f"Depo doğrulama hataları: {report['errors']}")
-        self.assertGreaterEqual(report["summary"]["svg_files"], 7)
+        self.assertGreaterEqual(report["summary"]["svg_files"], 8)
 
         stats = kutadgu_cli.get_stats(REPO_ROOT)
-        self.assertGreaterEqual(stats["total_couplet_entries"], 180)
+        self.assertGreaterEqual(stats["total_couplet_entries"], 270)
         self.assertGreaterEqual(stats["kavram_count"], 125)
         self.assertGreater(stats["bab_count"], 0)
         self.assertGreater(stats["karakter_count"], 0)
@@ -657,6 +660,7 @@ class TestRealRepositoryIntegration(unittest.TestCase):
         self.assertGreaterEqual(stats["literatur_count"], 100)
         self.assertEqual(stats["nusha_count"], 3)
         self.assertEqual(stats["toplum_sinifi_count"], 11)
+        self.assertEqual(stats["senaryo_count"], 12)
 
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
@@ -675,6 +679,23 @@ class TestRealRepositoryIntegration(unittest.TestCase):
             rc_koz = kutadgu_cli.main(["cosmology", "--section", "planets"], root_dir=REPO_ROOT)
         self.assertEqual(rc_koz, 0)
         self.assertIn("Sekentir", buf_koz.getvalue())
+
+        buf_sc = io.StringIO()
+        with contextlib.redirect_stdout(buf_sc):
+            rc_sc = kutadgu_cli.main(["scenario", "sikke", "--json"], root_dir=REPO_ROOT)
+        self.assertEqual(rc_sc, 0)
+        sc_rows = json.loads(buf_sc.getvalue())
+        self.assertGreaterEqual(len(sc_rows), 1)
+        self.assertEqual(sc_rows[0]["id"], "sen-02")
+
+        buf_sc_exp = io.StringIO()
+        with contextlib.redirect_stdout(buf_sc_exp):
+            rc_sc_exp = kutadgu_cli.main(
+                ["export", "--dataset", "senaryolar", "--format", "csv", "--limit", "2"],
+                root_dir=REPO_ROOT,
+            )
+        self.assertEqual(rc_sc_exp, 0)
+        self.assertIn("id,order,title,category", buf_sc_exp.getvalue())
 
 
 if __name__ == "__main__":

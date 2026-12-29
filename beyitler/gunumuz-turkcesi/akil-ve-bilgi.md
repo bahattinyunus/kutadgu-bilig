@@ -160,6 +160,59 @@ Maddi servetin aksine bilgi, paylaşıldıkça eksilmeyen ve toplumsal fayda ür
 
 İnsanın fani ömrünü aşmasının yolu, başkalarının yolunu aydınlatacak kalıcı bir hikmet mirası bırakmaktır.
 
+
+## 5. Ek Seçki: Öngörü, Tevazu ve Hayat Boyu Öğrenme (10 Yeni Alıntı)
+
+> *"Akılsız insan gözü olsa da gerçeği göremez; kişi ancak bilgi ile görerek doğru yolu bulur."*  
+> — *(Yusuf Has Hacib — Bab 6: İnsanın Değeri)*
+
+Fiziksel görmeden üstün olan zihinsel kavrayış, bilgiyle açılan basiret gözüne bağlanır.
+
+> *"Bilgi tükenmez bir hazinedir; onu hırsız çalamaz ve paylaştıkça eksilmez."*  
+> — *(Yusuf Has Hacib — Bab 6: Bilginin Bereketi)*
+
+Maddi servetin aksine bilgi, dağıtıldıkça çoğalan en güvenli içsel sermayedir.
+
+> *"Bilgiyle yapılan her iş düzen ve denge kazanır; bilgisiz kişi işe karışırsa düzeni bozar."*  
+> — *(Yusuf Has Hacib — Bab 10: Bilgi ve Nizam)*
+
+Bireysel kararlarda da devlet işlerinde de düzenin ilk şartı bilgi temelli harekettir.
+
+> *"Gerçekten bilgili insan kendine 'bilge' deyip övünmez; daima öğrenmeye devam eder."*  
+> — *(Yusuf Has Hacib — Bab 10: Epistemik Tevazu)*
+
+Bilginin olgunluğu kibir değil, sürekli yeni hakikatlere açık bir öğrenme alçakgönüllülüğüdür.
+
+> *"Akıl, bir işin sonunu daha başındayken görür ve sonucu hesaplayarak doğru yoldan yürür."*  
+> — *(Ögdülmiş — Bab 24: Aklın Öngörüsü)*
+
+Stratejik basiret (*ukuş*), anlık heves yerine uzun vadeli sonucu görebilme yetisidir.
+
+> *"Akıl sınırlıysa onu bilgiyle aydınlat; ikisi birleştiğinde insan kemal ve berraklığa erer."*  
+> — *(Ögdülmiş — Bab 24: Ukuş ve Bilig Birliği)*
+
+Yaratılıştan gelen kavrayış, ancak düzenli öğrenme emeğiyle bütünlenir.
+
+> *"Bir memlekette âlimler olmazsa halk zifiri karanlık bir gecede yolunu şaşırır."*  
+> — *(Ögdülmiş — Bab 58: Âlimlerle Geçinme)*
+
+Bilim ve hikmet sahipleri toplumun yön duygusunu koruyan manevi fenerlerdir.
+
+> *"Bilge kişinin sözünü alıp sıkı tut; ama bildiğini uygulamadıkça bilginin tam faydası olmaz."*  
+> — *(Ögdülmiş — Bab 58: İlim ve Amel)*
+
+Öğrenilen her hakikat, ancak eyleme ve adalete dönüştüğünde gerçek değerini bulur.
+
+> *"Gençliğinde bilgi edin ki olgunlukta işine yarasın; yaşlandığında o bilgi sana en büyük dayanak olur."*  
+> — *(Yusuf Has Hacib — Bab 10: Erken Yaşta İlim)*
+
+Zihin gençken ekilen bilgi tohumu, ömrün bütün mevsimlerinde meyve verir.
+
+> *"Bilgi dibi ve kıyısı olmayan bir denizdir; akıl ise karanlıkta parlayan bir meşaledir. Bilgili kişi her işinde doğru ve kararlıdır; bilgisiz ise yönsüz dolaşır."*  
+> — *(Yusuf Has Hacib — Bab 10 Dörtlük)*
+
+Deniz ve meşale imgeleri, aklın yön verici gücü ile bilginin sonsuz derinliğini aynı potada birleştirir.
+
 ---
 
 **İlgili İncelemeler:** [04 — Epistemoloji, Dil ve Ahlak](../../docs/04-epistemoloji-ve-ahlak.md) | [05 — Temel Kavramlar Sözlüğü](../../docs/05-kavram-sozlugu.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  

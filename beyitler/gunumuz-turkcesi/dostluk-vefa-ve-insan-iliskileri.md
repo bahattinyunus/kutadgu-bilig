@@ -155,6 +155,59 @@ Karşılıklı hediyeleşme ve ikram, toplumda sevgi bağlarını pekiştiren ka
 
 Eserin sonundaki bu yakarış, vefanın yalnızca eski bir gelenek değil, her çağda yeniden inşa edilmesi gereken en nadir insani değer olduğunu gösterir.
 
+
+## 5. Ek Seçki: Hakiki Dostun Aynası, Ekip Uyumu ve Gönül Hassasiyeti (10 Yeni Alıntı)
+
+> *"Gerçek dost senin kusurunu baş başayken yüzüne söyler; başkalarının yanında ise seni korur ve örter."*  
+> — *(Ay Toldı — Bab 20: Dostun Dürüstlüğü)*
+
+Övgü dizen dalkavuk değil, seni koruyarak doğrultan dost gerçek bir nimettir.
+
+> *"İnsan kiminle arkadaşlık ederse onun huyunu ve rengini alır; iyi ile yürüyenin yolu aydınlanır."*  
+> — *(Ay Toldı — Bab 20: Çevre Etkisi)*
+
+Karakter, yalnız okumayla değil seçilen dostların sessiz etkisiyle de şekillenir.
+
+> *"Aynı kapıda çalıştığın kimselere kin gütme; büyük işlerin ancak birlik ve uyumla yürüdüğünü unutma."*  
+> — *(Ögdülmiş — Bab 38: İş Birliği Etiği)*
+
+Kurumsal rekabet kıskançlığa değil ortak hedefe hizmet eden karşılıklı saygıya dayanmalıdır.
+
+> *"Vefalı ve gönülden bağlı bir dost, kötü huylu bin akrabadan daha kıymetlidir."*  
+> — *(Ögdülmiş — Bab 49: Vefa Bağının Değeri)*
+
+Ahlaki uyum ve sadakatle kurulan kardeşlik, kör yakınlık bağlarını aşar.
+
+> *"İnsanı asıl bağlayan altın ve gümüşten önce güler yüz, tatlı dil ve samimi muameledir."*  
+> — *(Ögdülmiş — Bab 55: Gönül Kazanmak)*
+
+Kalıcı bağlılık maddi çıkarla değil insani sıcaklık ve dürüstlükle kurulur.
+
+> *"Evindeki çalışanlara ve hizmetkârlara sert davranma; onlar da insandır, haklarını daima gözet."*  
+> — *(Ögdülmiş — Bab 70: Ev İçi Adalet)*
+
+Gerçek karakter, kişinin kendisinden güçsüz olanlara nasıl davrandığında ortaya çıkar.
+
+> *"Misafir olarak gittiğin yerde ölçülü ve edepli otur; güler yüzlü ol, nezaketi elden bırakma."*  
+> — *(Ögdülmiş — Bab 71: Konukluk Adabı)*
+
+Karşılıklı incelik ve ölçü, misafirlik kültürünün kalıcı güzelliğini yaşatır.
+
+> *"Kırılan bir gönlü onarmak çok zordur; insan kalbini kırmaktan ateşten kaçar gibi kaçın."*  
+> — *(Odgurmış — Bab 45: Gönül Hassasiyeti)*
+
+Devlet ve hayat nizamının nihai amacı, kırılmış değil onarılmış gönüller bırakmaktır.
+
+> *"Vefalı dostum ve yol göstericim göçüp gitti; şimdi aydınlık günüm karanlığa döndü."*  
+> — *(Ögdülmiş — Bab 81: Dostun Ardından)*
+
+Gerçek bir bilgelik dostunun kaybı, insanın dünyasında derin ve sarsıcı bir iz bırakır.
+
+> *"Geniş ve bolluk günde herkes dost görünür; ama darlık günü gelince yabancı olan kaçar gider. Gerçek vefalı kişi sıkıntıda yanında kalandır."*  
+> — *(Ögdülmiş — Bab 49 Dörtlük)*
+
+Sınav günleri, çevredeki kalabalık içinde hakiki dostun saf altını gibi parladığı andır.
+
 ---
 
 **İlgili İncelemeler:** [04 — Epistemoloji, Dil ve Ahlak](../../docs/04-epistemoloji-ve-ahlak.md) | [05 — Temel Kavramlar Sözlüğü](../../docs/05-kavram-sozlugu.md) | [Karahanlıca Orijinal Beyitler](../karahanli-turkcesi/secme-beyitler.md)  

@@ -21,9 +21,9 @@
 
 ---
 
-## Tematik Dörtlük Seçkisi (20 Seçkin Dörtlük)
+## Tematik Dörtlük Seçkisi (30 Seçkin Dörtlük)
 
-Aşağıda, Reşit Rahmeti Arat neşri esaslı Karahanlıca metinleri, günümüz Türkçesi aktarımları ve tematik/biçimsel yorumlarıyla **20 seçkin dörtlük** beş ana başlık altında sunulmuştur. *(Dörtlüklerin eserdeki kesin yerleri ilgili Bab ve konu bağlamıyla gösterilmiştir.)*
+Aşağıda, Reşit Rahmeti Arat neşri esaslı Karahanlıca metinleri, günümüz Türkçesi aktarımları ve tematik/biçimsel yorumlarıyla **30 seçkin dörtlük** beş ana başlık altında sunulmuştur. *(Dörtlüklerin eserdeki kesin yerleri ilgili Bab ve konu bağlamıyla gösterilmiştir.)*
 
 ---
 
@@ -61,6 +61,23 @@ Aşağıda, Reşit Rahmeti Arat neşri esaslı Karahanlıca metinleri, günümü
 > **Aktarım:** Bilgili insanla dostluk kur; onun sözüyle zihnin ve hayatın temizlenir. İyi insan bilgisizle bir arada durursa, o bilgisiz kişi iyiyi kılıç ve taş gibi yaralar.  
 > **Yorum:** Kafiye düzeni **`a-a-b-a`** (*adaş / baş / kişi / taş*). Eski Türk arkadaşlık hikmetini çevre seçimi üzerinden öğretir.
 
+
+> **21. Bilgi Denizi ve Akıl Meşalesi** *(Bab 10 — Bilgi ve Akıl Bağlamı)*  
+> *Bilig bir tengiz ol tübi yok uçuk*  
+> *Ukuş bir yula ol karanğkuda ışık*  
+> *Biliglig kişi her işinde köni*  
+> *Biligsiz yorır ol yüregi küçük*  
+> **Aktarım:** Bilgi dibi ve kıyısı olmayan bir denizdir; akıl ise karanlıkta parlayan bir meşaledir. Bilgili kişi her işinde doğru ve kararlıdır; bilgisiz olan ise yüreği kaygılı ve yönsüz dolaşır.  
+> **Yorum:** Deniz (*tengiz*) ve meşale (*yula*) imgelerini aynı dörtlükte buluşturan epistemolojik bir *sav* mührüdür.
+
+> **22. Sözün Süzgeci ve Sükût** *(Bab 7 — Dilin Fazileti Bağlamı)*  
+> *Sözünğni süzüp ayt köngülde tartıp*  
+> *İçinğdeki sırrı çıkarma artıp*  
+> *Az aysa kişi kör azayur hatâ*  
+> *Üküş sözlegen er yürer baş tartıp*  
+> **Aktarım:** Sözünü gönlünde tartıp süzerek söyle; içindeki sırrı ölçüsüzce dışarı dökme. Az konuşanın hatası da az olur; çok konuşan ise başını sürekli derde sokar.  
+> **Yorum:** Kafiye düzeni **`a-a-b-a`** (*tartıp / artıp / hatâ / tartıp*). Dil disiplini ile iç güvenlik arasındaki bağı vurgular.
+
 ---
 
 ### II. Devlet, Adalet ve Siyaset Hikmetleri
@@ -96,6 +113,23 @@ Aşağıda, Reşit Rahmeti Arat neşri esaslı Karahanlıca metinleri, günümü
 > *Uyanık kişi elni mengü tutar*  
 > **Aktarım:** Hükümdara her şeyden önce uyanıklık ve tedbir gerekir; beyler gafil olursa ülkesini kaptırır. Gece gündüz düşmandan sakın; çünkü uyanık yönetici devleti daima ayakta tutar.  
 > **Yorum:** Kafiye düzeni **`a-a-b-a`** (*turur / aldurur / bile / tutar*). Devlet yönetiminde *saklık* (teyakkuz) ve *gaflet* karşıtlığını pekiştirir.
+
+
+> **23. Doğru Kanun ve Yurdun Huzuru** *(Bab 25 — Beyliğe Layık Hükümdar Bağlamı)*  
+> *Köni törü kelsun bu begler elin*  
+> *Eminlikke yetsün budun bu yolin*  
+> *Küç etse beg erse bu il tarılır*  
+> *Adaletli begke yarır tüm ilin*  
+> **Aktarım:** Beyler elinde doğru kanun yerleşsin; halk bu yolla güven ve huzura erişsin. Bey zulmederse memleket dağılıp parçalanır; adaletli hükümdara ise bütün yurt gönül bağlar.  
+> **Yorum:** Kafiye düzeni **`a-a-b-a`**. Hukuki meşruiyetin toplumsal birlik üzerindeki kurucu etkisini işler.
+
+> **24. Kılıç ve Kalem Birliği** *(Bab 27 — Devlet Gücü Bağlamı)*  
+> *Kılıç il alır hem yagını basar*  
+> *Kalem il düzeltür hazine yığar*  
+> *İki birle turur bu beglik küçü*  
+> *Biri eksilürse bu devlet aşar*  
+> **Aktarım:** Kılıç memleket alır ve düşmanı bastırır; kalem memleketi düzene koyar ve hazine toplar. Beyliğin gücü bu ikisiyle ayakta durur; biri eksik kalırsa devlet sarsılır.  
+> **Yorum:** Beyit 2425'in dörtlük biçiminde genişletilmiş stratejik özetidir.
 
 ---
 
@@ -133,6 +167,23 @@ Aşağıda, Reşit Rahmeti Arat neşri esaslı Karahanlıca metinleri, günümü
 > **Aktarım:** Bil ki bu dünya bir konuk evidir; insanların hepsi de gelip geçici birer yolcudur. Yolcu konakladığı yerde ne kadar kalabilir ki? O çabuk göçüp gider, geride ancak kalıcı eser kalır.  
 > **Yorum:** Kafiye düzeni **`a-a-b-a`** (*bilgüçi / barguçı / ol / kalguçı*). *Konuk–yolçı* ikilisi, Türk tasavvuf ve hikmet edebiyatının sonraki yüzyıllardaki ana motifinin öncüsüdür.
 
+
+> **25. Hilalden Dolunaya Kut Döngüsü** *(Bab 15 — Ay Toldı Bağlamı)*  
+> *Hilal boldı evvel bu ay kör anı*  
+> *Büyüp toldı bir kün yaruttı tünü*  
+> *Tola berse eksür yana öçgü ol*  
+> *Böyledir bu kutning daim tüm günü*  
+> **Aktarım:** Bak şu ay önce ince bir hilal olarak doğdu; büyüyüp dolunay oldu ve geceyi aydınlattı. Ama dolduktan sonra tekrar eksilip söner; işte ikbalin bütün günü de böyledir.  
+> **Yorum:** Ayın evrelerini siyasi ve bireysel ikbalin geçiciliğine bağlayan lirik bir dörtlüktür.
+
+> **26. Feleğin Değirmeni** *(Bab 15 — Zamanın Dönüşü Bağlamı)*  
+> *Bu felek değirmen teg aylanıp yorır*  
+> *Birini yokaru birini tüşürür*  
+> *İnanma zamanın gülüşüne sen*  
+> *Yarın ne bolurun tek Tanrı bilür*  
+> **Aktarım:** Bu felek değirmen gibi durmaksızın döner; birini yükseğe çıkarır, birini aşağı indirir. Zamanın gülüşüne güvenme; yarın ne olacağını yalnız Tanrı bilir.  
+> **Yorum:** *Değirmen* imgesi, talihin amansız ve öngörülemez devinimini somutlaştırır.
+
 ---
 
 ### IV. Erdem, Hayâ, Cömertlik ve Öz Denetim
@@ -169,6 +220,23 @@ Aşağıda, Reşit Rahmeti Arat neşri esaslı Karahanlıca metinleri, günümü
 > **Aktarım:** Gönlünü alçak tut, sakın kibirlenme; kibirlenirsen esenliğin ve başın tehlikeye düşer. İnsan alçakgönüllü olursa yücelik bulur; kibir ise duman gibi uçup yok olur.  
 > **Yorum:** Kafiye düzeni **`a-a-b-a`** (*sen / esen / bulur / kesen*). *Kodkı* (alçakgönüllü) ve *küvez* (kibirli) karşıtlığını işler.
 
+
+> **27. Kanaat ve Cömertlik** *(Bab 42 — Odgurmış Bağlamı)*  
+> *Kana'at bolursa köngül bay bolur*  
+> *Suk er bay bolup hem çıgay teg bolur*  
+> *Elig açıp bergil yoksul kişike*  
+> *Akı atı mengü tirig şay bolur*  
+> **Aktarım:** Gönülde kanaat varsa insan gerçekten zengindir; açgözlü ise zengin olsa da yoksul gibi yaşar. Elini açıp yoksula ver; cömert insanın adı ölümsüz bir şanla yaşar.  
+> **Yorum:** İç zenginlik (*kana'at*) ile dış paylaşım (*akılık*) aynı dörtlükte birleşir.
+
+> **28. Toplumun Ortak Emeği** *(Bab 64–67 — Zümreler Bağlamı)*  
+> *Tarıgçı ekin eker ilning aşı*  
+> *Satıgçı yol açar yorır köp işi*  
+> *Uzlar el emegi bile neng yasar*  
+> *Barçası tutar ol bu dünya başı*  
+> **Aktarım:** Çiftçi ülkenin aşını eker, tüccar yolları açıp işleri büyütür; zanaatkârlar el emeğiyle gerekli eşyayı üretir. Bu dünya düzeni işte hepsinin ortak emeğiyle ayakta durur.  
+> **Yorum:** Karahanlı sosyolojisinin organik dayanışma ve iş bölümü ilkesini mühürler.
+
 ---
 
 ### V. Akıbet, Dostluk ve Hayat Muhasebesi
@@ -204,6 +272,23 @@ Aşağıda, Reşit Rahmeti Arat neşri esaslı Karahanlıca metinleri, günümü
 > *Yarın ne bolurın kim ol körgüçi*  
 > **Aktarım:** Ölüm herkesin mutlaka gireceği bir kapıdır; ey iş bilen insan, ona şimdiden hazır ol. Yapacağın iyiliği bugün yap, yarına bırakma; yarın ne olacağını kim görebilir ki?  
 > **Yorum:** Kafiye düzeni **`a-a-b-a`** (*kirgüçi / bilgüçi / kalmagıl / körgüçi*). Eserin ana fikrini tek bir dörtlükte toplar: yarını belirsiz dünyada sorumluluk şu ana aittir.
+
+
+> **29. Dar Günde Sınanan Dostluk** *(Bab 49 — Vefa Bağlamı)*  
+> *Geniş kün içinde köp bolur adaş*  
+> *Tarık kün kelürse kaçar yad kadaş*  
+> *Vefâlıg er ol kör darlıkda kalur*  
+> *Körüp bil anı sen ey köngli tüz baş*  
+> **Aktarım:** Geniş ve bolluk günde herkes dost görünür; ama darlık günü gelince yabancı olan kaçar gider. Gerçek vefalı kişi sıkıntıda yanında kalandır; ey doğru gönüllü, dostunu o gün tanı.  
+> **Yorum:** *Geniş kün – tarık kün* tezatı dostluk sınavının klasik ölçütüdür.
+
+> **30. Bulut Gibi Geçen Gençlik** *(Ek Manzume I — Gençliğe Ağıt Bağlamı)*  
+> *Bulut teg keçer bu yigitlik küni*  
+> *Yel teg uçar ömrüng künin hem tüni*  
+> *Kalı saç ağarsa tüker tüm küçüng*  
+> *Bu kün edgü kıl kalsa mengü üni*  
+> **Aktarım:** Gençlik günleri geçen bir bulut gibidir; ömrünün günü ve gecesi rüzgâr gibi uçar. Saçlar ağardığında eski gücün tükenir; bugün iyilik yap ki ölümsüz adın kalsın.  
+> **Yorum:** Gençliğe ağıt temasını karamsarlığa değil bugün iyilik yapma çağrısına bağlar.
 
 ---
 

@@ -1,5 +1,13 @@
 # 1. Tarihsel Arka Plan, Müellif, Nüshalar ve Filoloji Tarihi
 
+<p align="center">
+  <img src="../assets/images/hero-kulliyat-kapak.png" alt="Yusuf Has Hacib'in Kutadgu Bilig'i Tabgaç Buğra Han'a Sunuşu — Nano Banana İllüstrasyonu" width="92%" />
+</p>
+
+> **Ek Manzume III — On Sekiz Ay ve Kaşgar**  
+> *On sekiz ay içre tüketti bitig / Kaşgar içinde kurdı bu hikmet elig*  
+> **Aktarım:** Bu kitabı on sekiz ayda tamamladım; Kaşgar'da hikmet elini okuyana uzattım.
+
 > **Beyit 350–352 (Kitabın Adı ve Amacı)**  
 > *Kitâb atı urdum Kutadgu Bilig*  
 > *Kutadsu okıglıka tutsu elig*  

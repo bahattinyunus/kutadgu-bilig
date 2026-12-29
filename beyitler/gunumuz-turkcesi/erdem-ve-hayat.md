@@ -8,6 +8,10 @@ Eserin özellikle **Odgurmış** (*akıbet*) ile **Ögdülmiş** (*akıl ve hizm
 
 ## 1. Haya (Uvut), Doğruluk ve Karakterin Temeli
 
+<p align="center">
+  <img src="../../assets/images/dort-alegorik-sutun.png" alt="Dört Alegorik Sütun: Adalet, Kut, Akıl ve Vicdan" width="92%" />
+</p>
+
 > *"İnsanlığın başı haya (utanma duygusu) ve doğruluktur; haya nerede ise insanlık da oradadır."*  
 > — *(Beyit 220 — İnsanlık ve Haya)*
 
@@ -154,6 +158,59 @@ Her yeni gün insanı sonuna biraz daha yaklaştırdığı için erdemli eylemi 
 > — *(Kün Togdı — İki Dünya Dengesi)*
 
 *Kutadgu Bilig*'de dünya işi ile ahiret hazırlığı birbirine zıt değil, doğruluk ve hakkaniyet zemininde birbirini tamamlayan iki yöndür.
+
+
+## 5. Ek Seçki: Öz Muhasebe, Hasetten Arınma ve Sabır (10 Yeni Alıntı)
+
+> *"İyilik yapan insan alnı açık ve yüzü ak yürür; kötülük yapanın yüzü ise karalığa bürünür."*  
+> — *(Yusuf Has Hacib — Bab 9: İyiliğin Işığı)*
+
+Ahlaki temizlik, insanın iç huzurunu ve dışarıya yansıyan vakarını besler.
+
+> *"Atalarının yüksek şöhretiyle övünüp durma; kendi erdemini ve değerini bizzat kendin kazan."*  
+> — *(Yusuf Has Hacib — Bab 9: Bireysel Erdem)*
+
+Geçmiş kuşakların mirası bir kolaylık değil, kişinin kendi emeğiyle dolduracağı bir sorumluluktur.
+
+> *"Hayâ insanın özünü bütün ve temiz tutar; utanma duygusu olmayan kişi hiçbir kötülükten çekinmez."*  
+> — *(Kün Togdı — Bab 18: Uvutun Koruyuculuğu)*
+
+İçsel haya duygusu, dış kanunların yetişemediği yerde bile insanı koruyan vicdan frenidir.
+
+> *"Öfke kabardığında başını soğukkanlı tut; öfke kontrol edilmezse her şeyi yakan bir ateştir."*  
+> — *(Kün Togdı — Bab 18: Öfke İdaresi)*
+
+Anlık öfkeyi yönetebilmek, güç sahibi insanın kendisine karşı kazandığı en büyük zaferdir.
+
+> *"Ağır ve zor bir işle karşılaştığında sabırla diren; bil ki her karanlık gecenin ardından aydınlık gün doğar."*  
+> — *(Ay Toldı — Bab 20: Sabır ve Umut)*
+
+Zorluklar kalıcı değildir; sabır, gecenin geçmesini beklerken yıkılmama gücüdür.
+
+> *"Nefsin istek ve hırsları hiç tükenmez; insan gerçek huzuru ancak kanaatle bulur."*  
+> — *(Odgurmış — Bab 42: Arzu ve Kanaat)*
+
+İnsanı zengin kılan her istediğini elde etmek değil, gereksiz hırslardan özgürleşmektir.
+
+> *"Haset ve kıskançlık içinde olan huzur bulamaz; kendi yaktığı ateş önce kendisini yakar."*  
+> — *(Odgurmış — Bab 44: Haset Ateşi)*
+
+Başkasının iyiliğini çekememek, en ağır zararı sahibinin kendi gönlüne verir.
+
+> *"Kibirle aşırı yükselen çabuk yere düşer; alçakgönüllü insan ise gerçek yüceliğe erişir."*  
+> — *(Odgurmış — Bab 44: Tevazu Yasası)*
+
+Gerçek büyüklük, kendini diğerlerinden yukarıda görmekten değil yere sağlam basmaktan gelir.
+
+> *"Geceleri başını yastığa koymadan önce kendini hesaba çek; yarın vakit yetmeyebilir."*  
+> — *(Ögdülmiş — Bab 72: Günlük Öz Muhasebe)*
+
+Düzenli iç denetim, hataların kalıcı alışkanlığa dönüşmesini engelleyen bilgelik yöntemidir.
+
+> *"Gönülde kanaat varsa insan gerçekten zengindir; açgözlü ise zengin olsa da yoksul gibi yaşar. Elini açıp yoksula ver; cömert insanın adı ölümsüz bir şanla yaşar."*  
+> — *(Odgurmış — Bab 42 Dörtlük)*
+
+İçsel kanaat ile dışsal cömertlik, insanı malın esaretinden kurtaran iki kanattır.
 
 ---
 

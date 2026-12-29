@@ -1,6 +1,3 @@
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 <p align="center">
   <img src="assets/banner.svg" alt="Kutadgu Bilig — Devlet Aklı, Adalet ve Erdem Külliyatı" width="100%" />
 </p>

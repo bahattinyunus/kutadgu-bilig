@@ -350,6 +350,18 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
         senaryo_raw = load_json(senaryo_path)
         senaryo_count = len(_extract_list(senaryo_raw, ("items", "senaryolar", "scenarios")))
 
+    cmp_path = data_dir / "karsilastirma.json"
+    thinker_count = 0
+    concept_link_count = 0
+    if cmp_path.is_file():
+        cmp_raw = load_json(cmp_path)
+        if isinstance(cmp_raw, dict):
+            thinker_count = len(cmp_raw.get("thinkers", []) or [])
+            concept_link_count = len(cmp_raw.get("concept_links", []) or [])
+
+    images_dir = root / "assets" / "images"
+    png_count = len(list(images_dir.glob("*.png"))) if images_dir.is_dir() else 0
+
     return {
         "total_couplet_entries": len(beyitler_list),
         "beyit_count": beyit_count,
@@ -367,6 +379,9 @@ def get_stats(root_dir: Path | None = None) -> dict[str, Any]:
         "kozmoloji_count": kozmoloji_count,
         "toplum_sinifi_count": toplum_sinifi_count,
         "senaryo_count": senaryo_count,
+        "thinker_count": thinker_count,
+        "concept_link_count": concept_link_count,
+        "png_count": png_count,
     }
 
 
@@ -806,6 +821,43 @@ def export_items(
                         "context": _as_text(item.get("context")),
                     }
                 )
+        elif dataset == "karsilastirma":
+            fieldnames = [
+                "id",
+                "name",
+                "work",
+                "year",
+                "era",
+                "tradition",
+                "region",
+                "hukuk_ustunlugu",
+                "ahlak_merkezlilik",
+                "realpolitik",
+                "ekonomi_politik",
+                "egitim_akil",
+                "vicdan_denetimi",
+            ]
+            writer = csv.DictWriter(buf, fieldnames=fieldnames)
+            writer.writeheader()
+            for item in items:
+                scores = item.get("scores") or {}
+                writer.writerow(
+                    {
+                        "id": _as_text(item.get("id")),
+                        "name": _as_text(item.get("name")),
+                        "work": _as_text(item.get("work")),
+                        "year": _as_text(item.get("year")),
+                        "era": _as_text(item.get("era")),
+                        "tradition": _as_text(item.get("tradition")),
+                        "region": _as_text(item.get("region")),
+                        "hukuk_ustunlugu": scores.get("hukuk_ustunlugu", ""),
+                        "ahlak_merkezlilik": scores.get("ahlak_merkezlilik", ""),
+                        "realpolitik": scores.get("realpolitik", ""),
+                        "ekonomi_politik": scores.get("ekonomi_politik", ""),
+                        "egitim_akil": scores.get("egitim_akil", ""),
+                        "vicdan_denetimi": scores.get("vicdan_denetimi", ""),
+                    }
+                )
         else:
             fieldnames = ["id", "beyit_no", "category", "speaker", "karahanlica", "turkce", "english"]
             writer = csv.DictWriter(buf, fieldnames=fieldnames)
@@ -876,6 +928,16 @@ def export_items(
                 lines.append(f"> *{kar}*")
             if ctx:
                 lines.append(f"- **İkilem:** {ctx}")
+            lines.append("")
+    elif dataset == "karsilastirma":
+        for item in items:
+            lines.append(f"## {item.get('name')} — *{item.get('work')}* ({item.get('year')})")
+            lines.append(f"- **Gelenek:** {item.get('tradition')} | **Bölge:** {item.get('region')}")
+            lines.append(f"- **Temel İdeal:** {item.get('core_ideal')}")
+            scores = item.get("scores") or {}
+            score_txt = ", ".join(f"{k}={v}" for k, v in scores.items())
+            if score_txt:
+                lines.append(f"- **Eksen Skorları:** {score_txt}")
             lines.append("")
     else:
         for item in items:
@@ -1163,6 +1225,84 @@ def format_scenario(item: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
+def find_thinkers(data: dict[str, Any], query: str = "") -> list[dict[str, Any]]:
+    """karsilastirma.json içindeki düşünürleri ad, eser, dönem veya gelenek ile arar."""
+    thinkers = [x for x in (data.get("thinkers") or []) if isinstance(x, dict)]
+    q = (query or "").strip()
+    if not q:
+        return thinkers
+    matches: list[dict[str, Any]] = []
+    for th in thinkers:
+        hay = " ".join(
+            [
+                _as_text(th.get("id")),
+                _as_text(th.get("name")),
+                _as_text(th.get("work")),
+                _as_text(th.get("era")),
+                _as_text(th.get("tradition")),
+                _as_text(th.get("region")),
+                _as_text(th.get("core_ideal")),
+            ]
+        )
+        if _contains_ci(hay, q):
+            matches.append(th)
+    return matches
+
+
+def format_thinker_comparison(
+    ref: dict[str, Any],
+    target: dict[str, Any],
+    axes: list[dict[str, Any]],
+) -> str:
+    """Referans (Yusuf Has Hacib) ile seçilen düşünürün 6 eksenli karşılaştırmasını biçimlendirir."""
+    lines = [
+        f"=== {ref.get('name')} ↔ {target.get('name')} ({target.get('work')}, {target.get('year')}) ===",
+        f"Dönem / Bölge : {target.get('era')} — {target.get('region')}",
+        f"Gelenek       : {target.get('tradition')}",
+        f"Temel İdeal   : {target.get('core_ideal')}",
+        "",
+        "6 Eksen Skor Karşılaştırması:",
+    ]
+    ref_scores = ref.get("scores") or {}
+    tgt_scores = target.get("scores") or {}
+    for ax in axes:
+        aid = str(ax.get("id"))
+        rv = int(ref_scores.get(aid, 0))
+        tv = int(tgt_scores.get(aid, 0))
+        diff = tv - rv
+        sign = "+" if diff > 0 else ""
+        lines.append(f"  - {ax.get('short_label', aid):<8}: Yusuf={rv:3d} | {str(target.get('name')).split()[0]:<12}={tv:3d} (fark {sign}{diff})")
+    parallels = target.get("kutadgu_parallels") or []
+    contrasts = target.get("kutadgu_contrasts") or []
+    if parallels:
+        lines.append("\nParalellikler:")
+        for p in parallels:
+            lines.append(f"  + {p}")
+    if contrasts:
+        lines.append("\nAyrışmalar:")
+        for c in contrasts:
+            lines.append(f"  - {c}")
+    return "\n".join(lines)
+
+
+def format_concept_graph(data: dict[str, Any]) -> str:
+    """16 kavram düğümü ve 24 ilişki bağlantısını terminalde özetler."""
+    nodes = data.get("concept_nodes") or []
+    links = data.get("concept_links") or []
+    node_map = {str(n.get("id")): str(n.get("label")) for n in nodes if isinstance(n, dict)}
+    lines = [
+        f"=== Kutadgu Bilig Kavram Takımyıldızı ({len(nodes)} Düğüm, {len(links)} Bağlantı) ===",
+        "Düğümler: " + ", ".join(str(n.get("label")) for n in nodes),
+        "",
+        "İlişkiler:",
+    ]
+    for ln in links:
+        src = node_map.get(str(ln.get("source")), str(ln.get("source")))
+        tgt = node_map.get(str(ln.get("target")), str(ln.get("target")))
+        lines.append(f"  - {src} --[{ln.get('relation')}: {ln.get('label')}]--> {tgt}")
+    return "\n".join(lines)
+
+
 def format_stats(stats: dict[str, Any]) -> str:
     """İstatistik sözlüğünü okunabilir rapor metnine dönüştürür."""
     lines = [
@@ -1180,12 +1320,16 @@ def format_stats(stats: dict[str, Any]) -> str:
         lines.append(f"Devlet Makamı      : {stats['makam_count']}")
     if stats.get("senaryo_count"):
         lines.append(f"Dîvân Senaryosu    : {stats['senaryo_count']}")
+    if stats.get("thinker_count"):
+        lines.append(f"Medeniyet Düşünürü : {stats['thinker_count']} ({stats.get('concept_link_count', 0)} kavram bağı)")
     if stats.get("kozmoloji_count"):
         lines.append(f"Kozmoloji Öğesi    : {stats['kozmoloji_count']} (+{stats.get('toplum_sinifi_count', 0)} zümre)")
     if stats.get("literatur_count"):
         lines.append(f"Akademik Yayın     : {stats['literatur_count']}")
     if stats.get("nusha_count"):
         lines.append(f"Nüsha / Kronoloji  : {stats['nusha_count']} nüsha / {stats.get('kronoloji_count', 0)} tarih / {stats.get('dil_count', 0)} dil")
+    if stats.get("png_count"):
+        lines.append(f"Galeri Tablosu     : {stats['png_count']} PNG illüstrasyon")
     lines.append("Kategori Dağılımı  :")
     for slug, count in stats["categories"].items():
         lines.append(f"  - {slug}: {count}")
@@ -1258,10 +1402,10 @@ def build_parser() -> argparse.ArgumentParser:
     p_quiz.add_argument("--seed", type=int, default=None, help="Deterministik rastgelelik tohumu.")
     p_quiz.add_argument("--json", action="store_true", help="Soruları JSON olarak yazdır.")
 
-    p_export = subparsers.add_parser("export", help="Beyit, kavram, bab, makam, literatür, kozmoloji veya senaryoları Markdown, CSV veya JSON olarak dışa aktarır.")
+    p_export = subparsers.add_parser("export", help="Beyit, kavram, bab, makam, literatür, kozmoloji, senaryo veya karşılaştırmaları Markdown, CSV veya JSON olarak dışa aktarır.")
     p_export.add_argument(
         "--dataset",
-        choices=("beyitler", "kavramlar", "bablar", "makamlar", "literatur", "kozmoloji", "senaryolar"),
+        choices=("beyitler", "kavramlar", "bablar", "makamlar", "literatur", "kozmoloji", "senaryolar", "karsilastirma"),
         default="beyitler",
         help="Dışa aktarılacak veri seti.",
     )
@@ -1300,6 +1444,12 @@ def build_parser() -> argparse.ArgumentParser:
     p_scen.add_argument("query", nargs="?", default="", help="Senaryo kimliği, numarası, kategori veya anahtar kelime.")
     p_scen.add_argument("--play", action="store_true", help="Terminalde etkileşimli Dîvân Karar Simülatörünü başlat.")
     p_scen.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
+
+    p_cmp = subparsers.add_parser("compare", help="Kutadgu Bilig'i dünya siyaset düşünürleriyle karşılaştırır veya kavram ağını listeler.")
+    p_cmp.add_argument("query", nargs="?", default="", help="Düşünür adı, eser veya gelenek (ör. machiavelli, farabi).")
+    p_cmp.add_argument("--list", action="store_true", help="Tüm düşünürleri listele.")
+    p_cmp.add_argument("--graph", action="store_true", help="16 düğüm ve 24 bağlantılı kavram ağını göster.")
+    p_cmp.add_argument("--json", action="store_true", help="Çıktıyı JSON biçiminde ver.")
 
     subparsers.add_parser("list-categories", help="Tüm beyit kategorilerini ve sayılarını listeler.")
 
@@ -1507,6 +1657,9 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
             elif args.dataset == "senaryolar":
                 raw = load_json(data_dir / "senaryolar.json")
                 items = find_scenarios(raw, query=args.query)
+            elif args.dataset == "karsilastirma":
+                raw = load_json(data_dir / "karsilastirma.json")
+                items = find_thinkers(raw, query=args.query)
             else:
                 raw = load_json(data_dir / "beyitler.json")
                 items = search_couplets(raw, args.query, limit=args.limit)
@@ -1638,6 +1791,48 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
                 if idx > 1:
                     print()
                 print(format_scenario(item))
+            return 0
+
+        if args.command == "compare":
+            data = load_json(data_dir / "karsilastirma.json")
+            if args.graph:
+                if args.json:
+                    print(
+                        json.dumps(
+                            {
+                                "concept_nodes": data.get("concept_nodes", []),
+                                "concept_links": data.get("concept_links", []),
+                            },
+                            ensure_ascii=False,
+                            indent=2,
+                        )
+                    )
+                else:
+                    print(format_concept_graph(data))
+                return 0
+            thinkers = data.get("thinkers", []) or []
+            ref = next((t for t in thinkers if t.get("is_reference")), thinkers[0] if thinkers else None)
+            axes = data.get("axes", []) or []
+            if args.list or not args.query.strip():
+                if args.json:
+                    print(json.dumps(thinkers, ensure_ascii=False, indent=2))
+                    return 0
+                print(f"=== Karşılaştırmalı Medeniyet Felsefesi ({len(thinkers)} Düşünür) ===")
+                for th in thinkers:
+                    marker = " [REFERANS]" if th.get("is_reference") else ""
+                    print(f"  - {th.get('name')} — {th.get('work')} ({th.get('year')}){marker}")
+                return 0
+            matches = find_thinkers(data, query=args.query)
+            if args.json:
+                print(json.dumps(matches, ensure_ascii=False, indent=2))
+                return 0
+            if not matches or not ref:
+                print("Eşleşen düşünür bulunamadı.")
+                return 0
+            for idx, tgt in enumerate(matches):
+                if idx > 0:
+                    print()
+                print(format_thinker_comparison(ref, tgt, axes))
             return 0
 
         if args.command == "stats":

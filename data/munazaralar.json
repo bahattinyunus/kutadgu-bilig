@@ -2,8 +2,8 @@
   "meta": {
     "title": "Kutadgu Bilig Büyük Diyalog ve Münazara Sahneleri",
     "edition_basis": "Reşit Rahmeti Arat",
-    "count": 8,
-    "version": "2.0"
+    "count": 10,
+    "version": "2.1"
   },
   "items": [
     {
@@ -543,6 +543,140 @@
         }
       ],
       "synthesis": "Siyaset aklı (Ögdülmiş), hukuk (Kün Togdı) ve vicdan (Odgurmış) tarihte ilk kez aynı mecliste buluşur. Gerçek meşruiyet, hükümdarın kendisini eleştirebilen bağımsız bir vicdanı bizzat saraya davet edecek cesareti gösterebilmesidir."
+    },
+    {
+      "id": "mun-09",
+      "scene_no": 9,
+      "title": "Kılıç, Kalem ve Hazine: Devletin Üç Sütunu",
+      "subtitle": "Ordu Gücü, Mali Disiplin ve Diplomasi Arasındaki Hassas Denge",
+      "bab_range": "Bab 31–37",
+      "act_id": "devlet-teskilati",
+      "participants": [
+        "Kün Togdı",
+        "Ögdülmiş"
+      ],
+      "participant_ids": [
+        "kun-togdi",
+        "ogdulmis"
+      ],
+      "concepts": [
+        "Kılıç",
+        "Kalem",
+        "Agıcı",
+        "Yalavaç",
+        "Liyakat"
+      ],
+      "setting": "Hükümdar Kün Togdı, saray teşkilatını kurarken Ögdülmiş'e ordunun, hazinenin ve diplomasinin nasıl birlikte dengeleneceğini sorar. Ögdülmiş her bir makamın ahlaki ve teknik sınırlarını çizer.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (Adalet ve Törü)",
+          "ref": "Bab 31 — Teşkilatın Arayışı",
+          "karahanlica": "Bu elni tutarda kılıç mı yiter\nAzı kalem birle mi beg iş iter",
+          "turkce": "Bu memleketi ayakta tutmada yalnız kılıç yeter mi, yoksa bey işini kalemle mi düzenler?",
+          "english": "Does the sword alone suffice to hold this realm, or must a ruler order affairs through the pen?"
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl ve İcra)",
+          "ref": "Bab 31–32 — Kılıç ve Kalem Dengesi",
+          "karahanlica": "Kılıç birle elke salınsa nizam\nKalem birle saklanur devlet tamam",
+          "turkce": "Kılıç sınırları ve düzeni korur; fakat devleti bütünüyle ayakta tutan ve kayıt altına alan kalemdir.",
+          "english": "The sword guards borders and order, yet the pen sustains and records the entire architecture of state."
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Kün Togdı",
+          "speaker_id": "kun-togdi",
+          "role": "Hükümdar (Adalet ve Törü)",
+          "ref": "Bab 32–33 — Hazine ve Elçi",
+          "karahanlica": "Tavar tutgu agıcı kayteg bolur\nYalavaç ne işler ile kut tolur",
+          "turkce": "Hazineyi koruyan agıcı nasıl olmalı, elçilik hangi vasıflarla ülkeye huzur getirir?",
+          "english": "What character must the treasurer hold, and through which qualities does an envoy bring peace to the land?"
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl ve İcra)",
+          "ref": "Bab 35 — Üçlü Güç Sentezi",
+          "karahanlica": "Agıcı köni bolsa devlet bayır\nYalavaç bilig birle düşman kayır",
+          "turkce": "Hazinedar dürüst olursa devlet zenginleşir; bilgili elçi ise savaş çıkmadan düşmanı barışa döndürür.",
+          "english": "When the treasurer is upright the realm grows rich; a wise envoy turns a foe to peace before war erupts."
+        }
+      ],
+      "synthesis": "Devlet teşkilatı tek bir gücün egemenliğine bırakılamaz. Sübaşı güvenliği, Bitigçi ve Agıcı kurumsal hafıza ile mali dürüstlüğü, Yalavaç ise barışçıl diplomasiyi taşır; dört kanat liyakatle birleştiğinde adalet dairesi kesintisiz döner."
+    },
+    {
+      "id": "mun-10",
+      "scene_no": 10,
+      "title": "Son Veda ve İki Dünyanın Sentezi",
+      "subtitle": "Elli Basamaklı Rüya, Ölüm Bilinci ve Aktif Vicdanın Mirası",
+      "bab_range": "Bab 79–84",
+      "act_id": "akibet-ve-kapanis",
+      "participants": [
+        "Odgurmış",
+        "Ögdülmiş"
+      ],
+      "participant_ids": [
+        "odgurmis",
+        "ogdulmis"
+      ],
+      "concepts": [
+        "Akıbet",
+        "Şatu",
+        "Hizmet",
+        "Veda",
+        "Dua"
+      ],
+      "setting": "Odgurmış'ın hastalığı ağırlaşır; rüyasını gerçek anlamıyla yorumladıktan sonra dostu Ögdülmiş'le son kez konuşur. İki büyük felsefi yol bu vedada birbirini dışlamak yerine tamamlar.",
+      "turns": [
+        {
+          "turn_no": 1,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Vicdan ve Akıbet)",
+          "ref": "Bab 79 — Yolculuğun Anlamı",
+          "karahanlica": "Bu ellik basamak menim ömrüm ol\nSuv içtim yarıdı bu son menzil yol",
+          "turkce": "Rüyamdaki elli basamak benim ömrümdür; zirvede içtiğim berrak su, huzurlu bir son menzilin müjdesidir.",
+          "english": "Those fifty steps are the span of my life; the clear water at the summit heralds a serene final shore."
+        },
+        {
+          "turn_no": 2,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl ve Hizmet)",
+          "ref": "Bab 79 — Dostun Hüznü",
+          "karahanlica": "Barırseng kalın kaldım özüm tenim\nKimi sorayın men kılursa künim",
+          "turkce": "Sen gidiyorsun, ben bu dünyada yalnız kalıyorum; günlerim daraldığında hakikati artık kime danışacağım?",
+          "english": "You depart and leave me alone here; when my days grow heavy, whom shall I ask for plain truth?"
+        },
+        {
+          "turn_no": 3,
+          "speaker": "Odgurmış",
+          "speaker_id": "odgurmis",
+          "role": "Zahit (Vicdan ve Akıbet)",
+          "ref": "Bab 79 — Halkın Yanında Kal",
+          "karahanlica": "Sening yering ol kör budun ortası\nTörü tüz yürütgil gitsin kartası",
+          "turkce": "Senin gerçek yerin halkın ortasıdır; adaletle yürü ki memleketin yaraları iyileşsin.",
+          "english": "Your true station lies among the people; walk in straight law so the wounds of the realm may heal."
+        },
+        {
+          "turn_no": 4,
+          "speaker": "Ögdülmiş",
+          "speaker_id": "ogdulmis",
+          "role": "Vezir (Akıl ve Hizmet)",
+          "ref": "Bab 83–84 — İki Dünyanın Birliği",
+          "karahanlica": "Ügütüng köngülde yula bolguçı\nKöni törü birle elin tutguçı",
+          "turkce": "Öğüdün gönlümde sönmeyen bir meşale olacak; halkı adalet ve vicdanla birlikte koruyacağım.",
+          "english": "Your counsel shall remain an unquenchable torch in my heart; I shall guard the realm with justice and conscience together."
+        }
+      ],
+      "synthesis": "Kutadgu Bilig'in final tezi uzlete kaçış değil, 'bilgece ve vicdanlı kamu hizmeti'dir. Odgurmış'ın sükûnetli vedası, Ögdülmiş'in siyaset aklını ebedi bir etik sorumlulukla taçlandırır."
     }
   ]
 }

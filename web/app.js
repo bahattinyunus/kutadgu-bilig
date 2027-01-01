@@ -9,11 +9,13 @@
   const THEME_STORAGE_KEY = 'kutadgu-bilig-theme';
   const FAV_STORAGE_KEY = 'kutadgu-bilig-favorites-v1';
   const QUIZ_STATS_STORAGE_KEY = 'kutadgu-bilig-quiz-stats-v1';
-  const VALID_TABS = ['beyitler', 'kavramlar', 'bablar', 'simulasyon', 'munazaralar', 'analitik', 'quiz', 'teskilat', 'kozmoloji', 'literatur', 'galeri', 'divan'];
+  const DIVAN_BEST_STORAGE_KEY = 'kutadgu-bilig-divan-best-v1';
+  const VALID_TABS = ['beyitler', 'kavramlar', 'bablar', 'simulasyon', 'munazaralar', 'analitik', 'quiz', 'teskilat', 'kozmoloji', 'literatur', 'galeri', 'divan', 'karsilastirma'];
 
   const GALLERY_ARTWORKS = [
     {
       id: 'gal-01',
+      themeGroup: 'siyaset',
       src: '../assets/images/hero-kulliyat-kapak.png',
       title: 'Kitabın Sunuşu — Kaşgar Saray Meclisi',
       theme: 'Kurucu Vizyon · 1069–1070',
@@ -26,6 +28,7 @@
     },
     {
       id: 'gal-02',
+      themeGroup: 'felsefe',
       src: '../assets/images/dort-alegorik-sutun.png',
       title: 'Dört Alegorik Sütun — Devlet ve Vicdan Mimarisi',
       theme: 'Törü · Kut · Ukuş · Akıbet',
@@ -38,6 +41,7 @@
     },
     {
       id: 'gal-03',
+      themeGroup: 'siyaset',
       src: '../assets/images/kun-togdi-uc-ayakli-taht.png',
       title: 'Kün Togdı ve Üç Ayaklı Gümüş Taht',
       theme: 'Hukuki Tarafsızlık & Eşitlik',
@@ -50,6 +54,7 @@
     },
     {
       id: 'gal-04',
+      themeGroup: 'siyaset',
       src: '../assets/images/adalet-dairesi-altin-cark.png',
       title: 'Adalet Dairesi — Daire-i Adliye',
       theme: 'Siyasetname & Ekonomi Politik',
@@ -59,6 +64,58 @@
       turkce: 'Memleket tutmak için ordu, ordu için mal, mal için zengin halk, halkın zenginliği için de doğru kanun lazımdır. Biri aksarsa dördü birden çöker.',
       english: 'To hold a realm requires an army; an army requires wealth; wealth requires prosperous people; prosperity requires just law. Neglect one and all four collapse.',
       note: 'Altın usturlap çarkı etrafında saat yönünde akan beş halka: adil yasa ve terazi, bereketli İpek Yolu pazarı, dolu hazine, disiplinli süvari ordusu ve müreffeh devlet kalesi.'
+    },
+    {
+      id: 'gal-05',
+      themeGroup: 'sembolizm',
+      src: '../assets/images/ay-toldi-dolunay-kure.png',
+      title: 'Ay Toldı: Top Üzerindeki Dolunay ve Kut',
+      theme: 'Talih · Döngü · Değişim',
+      ref: 'Bab 15–16 · Kut\'un Mahiyeti',
+      searchQuery: 'dolunay',
+      karahanlica: 'Tolun ayım teg kör bu kutum mening\nTolup eksilür ol işlerim sening',
+      turkce: 'Talih (kut) gökteki dolunay gibidir; önce yavaşça dolar, tamlığa ulaşınca yeniden eksilmeye başlar.',
+      english: 'Fortune is like the full moon in the sky; it waxes to fullness and then inevitably begins to wane.',
+      note: 'Ay Toldı\'nın altın küre üzerindeki dengeli duruşu ve gökteki ay evreleri, siyasi ikbalin değişken doğasını ve ancak akıl ile kanunla tutulabileceğini simgeler.'
+    },
+    {
+      id: 'gal-06',
+      themeGroup: 'felsefe',
+      src: '../assets/images/ogdulmis-odgurmis-munazara.png',
+      title: 'Ögdülmiş ile Odgurmış: Büyük Münazara',
+      theme: 'Akıl ile Vicdanın Diyalektiği',
+      ref: 'Bab 45–66 · Tanrı Dağları',
+      searchQuery: 'Odgurmış',
+      karahanlica: 'Sening yering ol kör budun ortası\nTörü tüz yürütgil gitsin kartası',
+      turkce: 'Senin gerçek yerin halkın ortasıdır; adaletle yürü ki memleketin yaraları iyileşsin.',
+      english: 'Your true station lies among the people; walk in straight law so the wounds of the realm may heal.',
+      note: 'Karlı Tanrı Dağları eteğinde saray kaftanlı vezir ile sade hırkalı zahidin gün batımındaki sohbeti, aktif kamu hizmeti ile bağımsız vicdanın tarihî sentezini anlatır.'
+    },
+    {
+      id: 'gal-07',
+      themeGroup: 'felsefe',
+      src: '../assets/images/odgurmis-elli-basamakli-ruya.png',
+      title: 'Odgurmış\'ın 50 Basamaklı Merdiven Rüyası',
+      theme: 'İlk Edebî Rüya Tabiri',
+      ref: 'Bab 75–79 · Şatu & Arıg Suv',
+      searchQuery: 'merdiven',
+      karahanlica: 'Tüşümde körür men uzun bir şatu\nEllig basamaklıg yaruk yol tutu',
+      turkce: 'Rüyamda göğe doğru uzanan elli basamaklı aydınlık bir merdiven gördüm; zirvede berrak su içip gönlümü aydınlattım.',
+      english: 'In my dream I beheld a radiant ladder of fifty steps rising skyward; at its summit I drank clear water and found peace.',
+      note: 'Türk edebiyatının ilk edebî rüya anlatısı olan 50 basamaklı merdiven, Odgurmış\'ın elli yıllık ömrünü ve sükûnetli âkıbete yükselişini simgeler.'
+    },
+    {
+      id: 'gal-08',
+      themeGroup: 'sembolizm',
+      src: '../assets/images/yeti-kok-kozmoloji-usturlab.png',
+      title: 'Yeti Kök ve On İki Ükek: Kozmoloji Usturlabı',
+      theme: 'Kozmik Düzen & Dört Unsur',
+      ref: 'Bab 5 · Yedi Gezegen ve On İki Burç',
+      searchQuery: 'Yedi Gezegen',
+      karahanlica: 'Yeti kök yorır kör bu çark içinde\nKün ay öçmesin hiç yıl akımda',
+      turkce: 'Yedi gezegen bu gök çarkında durmadan döner; güneş ve ay yılların akışı içinde şaşmadan yol alır.',
+      english: 'Seven planets turn ceaselessly in the celestial wheel; sun and moon keep their unerring course through the years.',
+      note: 'Merkezde dört unsur (Tört Töz), iç halkada yedi gezegen ve dış halkada on iki burç madalyonuyla 11. yüzyıl Karahanlı kozmoloji anlayışının tezhipli tasviridir.'
     }
   ];
 
@@ -105,7 +162,8 @@
       kozmoloji: { planets: [], zodiac: [], elements: [], social_classes: [] },
       literatur: { meta: {}, items: [] },
       dunya_arsivi: { meta: {}, manuscripts: [], editions: [], timeline: [], entities: [], multilingual_titles: [], authority_ids: {} },
-      senaryolar: { meta: {}, archetypes: [], items: [] }
+      senaryolar: { meta: {}, archetypes: [], items: [] },
+      karsilastirma: { meta: {}, axes: [], thinkers: [], concept_nodes: [], concept_links: [] }
     },
     activeTab: 'beyitler',
     favorites: {
@@ -194,16 +252,26 @@
     // Modül 11: Görsel Galeri
     gallery: {
       activeIndex: 0,
-      isOpen: false
+      isOpen: false,
+      themeGroup: 'all'
     },
 
     // Modül 12: Dîvân Karar Simülatörü
     divan: {
       currentIndex: 0,
       meters: { adalet: 50, kut: 50, akil: 50, vicdan: 50 },
+      answers: {},
       selectedChoiceId: null,
       history: [],
-      finished: false
+      finished: false,
+      best: null
+    },
+
+    // Modül 13: Medeniyetler & Kavram Ağı
+    karsilastirma: {
+      activeThinkerId: 'machiavelli',
+      graphRelFilter: 'all',
+      selectedNodeId: 'toru'
     },
 
     // Global Komut Paleti
@@ -441,6 +509,15 @@
       items: Array.isArray(senRaw?.items) ? senRaw.items : (Array.isArray(senRaw) ? senRaw : [])
     };
 
+    const cmpRaw = raw?.karsilastirma || {};
+    const karsilastirma = {
+      meta: cmpRaw?.meta && typeof cmpRaw.meta === 'object' ? cmpRaw.meta : {},
+      axes: Array.isArray(cmpRaw?.axes) ? cmpRaw.axes : [],
+      thinkers: Array.isArray(cmpRaw?.thinkers) ? cmpRaw.thinkers : [],
+      concept_nodes: Array.isArray(cmpRaw?.concept_nodes) ? cmpRaw.concept_nodes : [],
+      concept_links: Array.isArray(cmpRaw?.concept_links) ? cmpRaw.concept_links : []
+    };
+
     return {
       beyitler: beyitItems,
       kavramlar: kavramItems,
@@ -460,7 +537,8 @@
       kozmoloji,
       literatur,
       dunya_arsivi,
-      senaryolar
+      senaryolar,
+      karsilastirma
     };
   }
 
@@ -572,7 +650,7 @@
     }
 
     try {
-      const [beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar, kozmoloji_ve_toplum, literatur, dunya_arsivi, senaryolar] = await Promise.all([
+      const [beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar, kozmoloji_ve_toplum, literatur, dunya_arsivi, senaryolar, karsilastirma] = await Promise.all([
         fetchJsonStrict('../data/beyitler.json'),
         fetchJsonStrict('../data/kavramlar.json'),
         fetchJsonStrict('../data/bablar.json'),
@@ -582,9 +660,10 @@
         fetchJsonStrict('../data/kozmoloji_ve_toplum.json').catch(() => ({ planets: [], zodiac: [], elements: [], social_classes: [] })),
         fetchJsonStrict('../data/literatur.json').catch(() => ({ meta: {}, items: [] })),
         fetchJsonStrict('../data/dunya_arsivi.json').catch(() => ({ meta: {}, manuscripts: [], editions: [], timeline: [], entities: [], multilingual_titles: [], authority_ids: {} })),
-        fetchJsonStrict('../data/senaryolar.json').catch(() => ({ meta: {}, archetypes: [], items: [] }))
+        fetchJsonStrict('../data/senaryolar.json').catch(() => ({ meta: {}, archetypes: [], items: [] })),
+        fetchJsonStrict('../data/karsilastirma.json').catch(() => ({ meta: {}, axes: [], thinkers: [], concept_nodes: [], concept_links: [] }))
       ]);
-      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar, kozmoloji_ve_toplum, literatur, dunya_arsivi, senaryolar });
+      state.data = normalizeDataset({ beyitler, kavramlar, bablar, karakterler, munazaralar, makamlar, kozmoloji_ve_toplum, literatur, dunya_arsivi, senaryolar, karsilastirma });
       onDataReady();
     } catch (err) {
       console.error('Veri yükleme hatası:', err);
@@ -614,13 +693,14 @@
     initLiteraturModule();
     initGalleryModule();
     initDivanModule();
+    initKarsilastirmaModule();
     buildQuiz();
   }
 
   function renderHeaderStats() {
     const statsEl = document.getElementById('corpus-stats');
     if (!statsEl) return;
-    const { beyitler, kavramlar, bablar, munazaralar, makamlar, literatur, senaryolar } = state.data;
+    const { beyitler, kavramlar, bablar, munazaralar, makamlar, literatur, senaryolar, karsilastirma } = state.data;
     statsEl.innerHTML = `
       <span class="stat-pill">${beyitler.length} Beyit</span>
       <span class="stat-pill">${kavramlar.length} Kavram</span>
@@ -629,6 +709,7 @@
       ${makamlar.items.length ? `<span class="stat-pill">${makamlar.items.length} Makam</span>` : ''}
       ${literatur.items.length ? `<span class="stat-pill">${literatur.items.length} Yayın</span>` : ''}
       ${senaryolar.items.length ? `<span class="stat-pill">${senaryolar.items.length} Senaryo</span>` : ''}
+      ${karsilastirma.thinkers.length ? `<span class="stat-pill">${karsilastirma.thinkers.length} Düşünür</span>` : ''}
       <span class="stat-pill">${GALLERY_ARTWORKS.length} Tablo</span>
     `;
   }
@@ -3544,9 +3625,26 @@
           action: () => {
             state.divan.finished = false;
             state.divan.currentIndex = idx;
-            state.divan.selectedChoiceId = null;
+            const picked = state.divan.answers[sc.id] || null;
+            state.divan.selectedChoiceId = picked;
             renderDivanModule();
             switchTab('divan');
+          }
+        });
+      }
+    });
+
+    (state.data.karsilastirma.thinkers || []).forEach((th) => {
+      if (results.length >= 24) return;
+      if (norm(`${th.name} ${th.work} ${th.tradition} ${th.region} ${th.core_ideal}`).includes(q)) {
+        results.push({
+          type: 'Medeniyet',
+          title: `${th.name} — ${th.work}`,
+          sub: `${th.era} · ${th.tradition}`,
+          action: () => {
+            if (!th.is_reference) state.karsilastirma.activeThinkerId = th.id;
+            renderKarsilastirmaModule();
+            switchTab('karsilastirma');
           }
         });
       }
@@ -3682,10 +3780,23 @@
   // =========================================================================
   // MODÜL XI: GÖRSEL GALERİ & HİKMET TABLOLARI (LIGHTBOX)
   // =========================================================================
+  function getFilteredGalleryArtworks() {
+    const grp = state.gallery.themeGroup || 'all';
+    if (grp === 'all') return GALLERY_ARTWORKS.map((art, idx) => ({ art, idx }));
+    return GALLERY_ARTWORKS
+      .map((art, idx) => ({ art, idx }))
+      .filter(({ art }) => art.themeGroup === grp);
+  }
+
   function renderGallery() {
     const grid = document.getElementById('gallery-grid');
     if (!grid) return;
-    grid.innerHTML = GALLERY_ARTWORKS.map((art, idx) => `
+    const rows = getFilteredGalleryArtworks();
+    if (!rows.length) {
+      grid.innerHTML = '<div class="empty-state">Bu temada eser bulunamadı.</div>';
+      return;
+    }
+    grid.innerHTML = rows.map(({ art, idx }) => `
       <article class="gallery-card card-ornate" tabindex="0" role="button" data-gallery-idx="${idx}" aria-label="${escapeHtml(art.title)} tablosunu büyüt">
         <div class="gallery-media">
           <img src="${escapeHtml(art.src)}" alt="${escapeHtml(art.title)}" loading="lazy" />
@@ -3747,6 +3858,19 @@
 
   function initGalleryModule() {
     renderGallery();
+    const filterBar = document.getElementById('gallery-filter-bar');
+    if (filterBar && !filterBar.dataset.bound) {
+      filterBar.dataset.bound = '1';
+      filterBar.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-gal-group]');
+        if (!btn) return;
+        state.gallery.themeGroup = btn.dataset.galGroup || 'all';
+        filterBar.querySelectorAll('[data-gal-group]').forEach((b) => {
+          b.classList.toggle('is-active', b === btn);
+        });
+        renderGallery();
+      });
+    }
     const grid = document.getElementById('gallery-grid');
     if (grid && !grid.dataset.bound) {
       grid.dataset.bound = '1';
@@ -3828,15 +3952,102 @@
     { key: 'vicdan', label: 'Akıbet (Vicdan)', symbol: '⚖', color: '#34d399' }
   ];
 
+  function loadDivanBest() {
+    try {
+      const raw = localStorage.getItem(DIVAN_BEST_STORAGE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed.score === 'number') return parsed;
+    } catch (_) {
+      // ignore storage errors
+    }
+    return null;
+  }
+
+  function saveDivanBest(score, title) {
+    const prev = state.divan.best;
+    if (!prev || score > prev.score) {
+      state.divan.best = { score, title };
+      try {
+        localStorage.setItem(DIVAN_BEST_STORAGE_KEY, JSON.stringify(state.divan.best));
+      } catch (_) {
+        // ignore storage errors
+      }
+    }
+    renderDivanBestBadge();
+  }
+
+  function renderDivanBestBadge() {
+    const pill = document.getElementById('divan-best-pill');
+    if (!pill) return;
+    if (state.divan.best) {
+      pill.textContent = `En İyi: %${state.divan.best.score} · ${state.divan.best.title}`;
+      pill.classList.remove('hidden');
+    } else {
+      pill.classList.add('hidden');
+    }
+  }
+
+  function recomputeDivanMeters() {
+    const scenarios = state.data.senaryolar.items || [];
+    const meters = { adalet: 50, kut: 50, akil: 50, vicdan: 50 };
+    const history = [];
+    scenarios.forEach((sc) => {
+      const pickedId = state.divan.answers[sc.id];
+      if (!pickedId) return;
+      const chosen = (sc.choices || []).find((c) => c.id === pickedId);
+      if (!chosen) return;
+      Object.entries(chosen.impacts || {}).forEach(([k, delta]) => {
+        if (k in meters) {
+          meters[k] = Math.max(0, Math.min(100, meters[k] + Number(delta || 0)));
+        }
+      });
+      history.push({ id: sc.id, order: sc.order, title: sc.title, choiceLabel: chosen.label, beyit_ref: sc.beyit_ref });
+    });
+    state.divan.meters = meters;
+    state.divan.history = history;
+  }
+
   function resetDivanSession() {
-    state.divan = {
-      currentIndex: 0,
-      meters: { adalet: 50, kut: 50, akil: 50, vicdan: 50 },
-      selectedChoiceId: null,
-      history: [],
-      finished: false
-    };
+    state.divan.currentIndex = 0;
+    state.divan.answers = {};
+    state.divan.selectedChoiceId = null;
+    state.divan.finished = false;
+    recomputeDivanMeters();
     renderDivanModule();
+  }
+
+  function exportDivanReportMarkdown() {
+    const m = state.divan.meters;
+    const avg = Math.round((m.adalet + m.kut + m.akil + m.vicdan) / 4);
+    const archetypes = state.data.senaryolar.archetypes || [];
+    const arch = archetypes.find((a) => avg >= Number(a.min_score || 0)) || { title: 'Bilge Hükümdar', subtitle: '' };
+    const lines = [
+      '# Kutadgu Bilig — Dîvân Karar Simülatörü Karnesi',
+      '',
+      `- **Arketip:** ${arch.title} (${arch.subtitle || ''})`,
+      `- **Genel Denge Skoru:** %${avg}`,
+      `- **Köni Törü (Adalet):** %${m.adalet}`,
+      `- **Kut (İkbal):** %${m.kut}`,
+      `- **Ukuş (Akıl):** %${m.akil}`,
+      `- **Akıbet (Vicdan):** %${m.vicdan}`,
+      '',
+      `## Karar Geçmişi (${state.divan.history.length} İkilem)`,
+      ''
+    ];
+    state.divan.history.forEach((h, idx) => {
+      lines.push(`${idx + 1}. **${h.title}** (${h.beyit_ref || ''}) — ${h.choiceLabel}`);
+    });
+    const blob = new Blob([lines.join('\n') + '\n'], { type: 'text/markdown;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'kutadgu-bilig-divan-karnesi.md';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+    showToast('Dîvân karnesi Markdown olarak indirildi ✓');
   }
 
   function renderDivanMeters() {
@@ -3917,6 +4128,7 @@
             </ul>
           </div>
           <div class="divan-actions">
+            <button type="button" class="btn btn-outline" id="divan-export-md">Karneni İndir (.md)</button>
             <button type="button" class="btn btn-gold" id="divan-play-again">Yeniden Oturum Aç</button>
           </div>
         </article>
@@ -3927,8 +4139,9 @@
     const idx = Math.max(0, Math.min(scenarios.length - 1, state.divan.currentIndex));
     const sc = scenarios[idx];
     const choices = sc.choices || [];
-    const chosen = state.divan.selectedChoiceId
-      ? choices.find((c) => c.id === state.divan.selectedChoiceId)
+    const activeChoiceId = state.divan.answers[sc.id] || state.divan.selectedChoiceId || null;
+    const chosen = activeChoiceId
+      ? choices.find((c) => c.id === activeChoiceId)
       : null;
 
     stage.innerHTML = `
@@ -3941,7 +4154,7 @@
           </div>
           <div class="divan-step-nav">
             ${scenarios.map((s, sIdx) => `
-              <button type="button" class="divan-dot ${sIdx === idx ? 'is-active' : ''} ${sIdx < state.divan.history.length ? 'is-done' : ''}" data-divan-jump="${sIdx}" title="İkilem ${s.order}: ${escapeHtml(s.title)}" aria-label="İkilem ${s.order}">${s.order}</button>
+              <button type="button" class="divan-dot ${sIdx === idx ? 'is-active' : ''} ${state.divan.answers[s.id] ? 'is-done' : ''}" data-divan-jump="${sIdx}" title="İkilem ${s.order}: ${escapeHtml(s.title)}" aria-label="İkilem ${s.order}">${s.order}</button>
             `).join('')}
           </div>
         </div>
@@ -3993,6 +4206,9 @@
   }
 
   function initDivanModule() {
+    state.divan.best = loadDivanBest();
+    renderDivanBestBadge();
+    recomputeDivanMeters();
     renderDivanModule();
     const restartBtn = document.getElementById('divan-restart-btn');
     if (restartBtn && !restartBtn.dataset.bound) {
@@ -4008,25 +4224,24 @@
       stage.addEventListener('click', (e) => {
         const jumpBtn = e.target.closest('[data-divan-jump]');
         if (jumpBtn) {
+          const scenarios = state.data.senaryolar.items || [];
           state.divan.finished = false;
           state.divan.currentIndex = Number(jumpBtn.dataset.divanJump);
-          state.divan.selectedChoiceId = null;
+          const sc = scenarios[state.divan.currentIndex];
+          state.divan.selectedChoiceId = sc ? (state.divan.answers[sc.id] || null) : null;
           renderDivanModule();
           return;
         }
         const choiceBtn = e.target.closest('[data-divan-choice]');
-        if (choiceBtn && !state.divan.selectedChoiceId) {
+        if (choiceBtn) {
           const scenarios = state.data.senaryolar.items || [];
           const sc = scenarios[state.divan.currentIndex];
-          const chosen = (sc?.choices || []).find((c) => c.id === choiceBtn.dataset.divanChoice);
+          if (!sc || state.divan.answers[sc.id]) return;
+          const chosen = (sc.choices || []).find((c) => c.id === choiceBtn.dataset.divanChoice);
           if (!chosen) return;
+          state.divan.answers[sc.id] = chosen.id;
           state.divan.selectedChoiceId = chosen.id;
-          Object.entries(chosen.impacts || {}).forEach(([k, delta]) => {
-            if (k in state.divan.meters) {
-              state.divan.meters[k] = Math.max(0, Math.min(100, state.divan.meters[k] + Number(delta || 0)));
-            }
-          });
-          state.divan.history.push({ id: sc.id, title: sc.title, choiceLabel: chosen.label });
+          recomputeDivanMeters();
           renderDivanModule();
           return;
         }
@@ -4034,15 +4249,402 @@
           const scenarios = state.data.senaryolar.items || [];
           if (state.divan.currentIndex + 1 < scenarios.length) {
             state.divan.currentIndex += 1;
-            state.divan.selectedChoiceId = null;
+            const nextSc = scenarios[state.divan.currentIndex];
+            state.divan.selectedChoiceId = nextSc ? (state.divan.answers[nextSc.id] || null) : null;
           } else {
             state.divan.finished = true;
+            const m = state.divan.meters;
+            const avg = Math.round((m.adalet + m.kut + m.akil + m.vicdan) / 4);
+            const archetypes = state.data.senaryolar.archetypes || [];
+            const arch = archetypes.find((a) => avg >= Number(a.min_score || 0)) || { title: 'Bilge Hükümdar' };
+            saveDivanBest(avg, arch.title);
           }
           renderDivanModule();
           return;
         }
+        if (e.target.id === 'divan-export-md') {
+          exportDivanReportMarkdown();
+          return;
+        }
         if (e.target.id === 'divan-play-again') {
           resetDivanSession();
+        }
+      });
+    }
+  }
+
+  // =========================================================================
+  // MODÜL XIII: MEDENİYETLER & KAVRAM TAKIMYILDIZI
+  // =========================================================================
+  const GRAPH_GROUP_COLORS = {
+    hukuk: '#f59e0b',
+    devlet: '#38bdf8',
+    akil: '#60a5fa',
+    ahlak: '#34d399'
+  };
+  const GRAPH_REL_META = {
+    destekler: { label: 'Destekler', color: '#34d399', dash: '' },
+    kosuludur: { label: 'Koşuludur', color: '#f59e0b', dash: '' },
+    karsitidir: { label: 'Karşıtıdır', color: '#ef4444', dash: '6,4' },
+    temsil_eder: { label: 'Temsil Eder', color: '#c084fc', dash: '3,3' }
+  };
+
+  function getCmpThinkers() {
+    const thinkers = state.data.karsilastirma.thinkers || [];
+    const ref = thinkers.find((t) => t.is_reference) || thinkers[0] || null;
+    const others = thinkers.filter((t) => !ref || t.id !== ref.id);
+    const active = others.find((t) => t.id === state.karsilastirma.activeThinkerId) || others[0] || ref;
+    return { ref, others, active };
+  }
+
+  function renderComparePills() {
+    const el = document.getElementById('cmp-thinker-pills');
+    if (!el) return;
+    const { others, active } = getCmpThinkers();
+    el.innerHTML = others.map((th) => `
+      <button type="button" class="pill-btn ${active && active.id === th.id ? 'is-active' : ''}" data-cmp-thinker="${escapeHtml(th.id)}">
+        ${escapeHtml(th.name)} <span class="muted-small">(${escapeHtml(th.year)})</span>
+      </button>
+    `).join('');
+  }
+
+  function buildRadarPolygon(axes, scores, cx, cy, radius) {
+    return axes.map((ax, i) => {
+      const angle = (Math.PI * 2 * i) / axes.length - Math.PI / 2;
+      const v = Math.max(0, Math.min(100, Number(scores?.[ax.id] ?? 0))) / 100;
+      const x = cx + Math.cos(angle) * radius * v;
+      const y = cy + Math.sin(angle) * radius * v;
+      return { x, y, v, val: Number(scores?.[ax.id] ?? 0) };
+    });
+  }
+
+  function renderCompareRadar(ref, active) {
+    const wrap = document.getElementById('cmp-radar-wrap');
+    if (!wrap) return;
+    const axes = state.data.karsilastirma.axes || [];
+    if (!ref || !active || !axes.length) {
+      wrap.innerHTML = '<div class="empty-state">Karşılaştırma verisi yüklenemedi.</div>';
+      return;
+    }
+
+    const size = 380;
+    const cx = size / 2;
+    const cy = size / 2;
+    const r = 122;
+
+    const rings = [0.25, 0.5, 0.75, 1].map((frac) => {
+      const pts = axes.map((_, i) => {
+        const angle = (Math.PI * 2 * i) / axes.length - Math.PI / 2;
+        return `${(cx + Math.cos(angle) * r * frac).toFixed(1)},${(cy + Math.sin(angle) * r * frac).toFixed(1)}`;
+      }).join(' ');
+      return `<polygon points="${pts}" class="radar-ring" />`;
+    }).join('');
+
+    const spokes = axes.map((ax, i) => {
+      const angle = (Math.PI * 2 * i) / axes.length - Math.PI / 2;
+      const x2 = cx + Math.cos(angle) * r;
+      const y2 = cy + Math.sin(angle) * r;
+      const lx = cx + Math.cos(angle) * (r + 32);
+      const ly = cy + Math.sin(angle) * (r + 28);
+      return `
+        <line x1="${cx}" y1="${cy}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}" class="radar-spoke" />
+        <text x="${lx.toFixed(1)}" y="${(ly + 4).toFixed(1)}" text-anchor="middle" class="radar-label">${escapeHtml(ax.short_label || ax.label)}</text>
+      `;
+    }).join('');
+
+    const refPts = buildRadarPolygon(axes, ref.scores, cx, cy, r);
+    const actPts = buildRadarPolygon(axes, active.scores, cx, cy, r);
+    const toStr = (arr) => arr.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(' ');
+
+    wrap.innerHTML = `
+      <svg viewBox="0 0 ${size} ${size}" class="cmp-radar-svg" role="img" aria-label="${escapeHtml(ref.name)} ve ${escapeHtml(active.name)} karşılaştırmalı radar grafiği">
+        ${rings}
+        ${spokes}
+        <polygon points="${toStr(refPts)}" class="radar-poly-ref" />
+        <polygon points="${toStr(actPts)}" class="radar-poly-act" />
+        ${refPts.map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" class="radar-dot-ref" />`).join('')}
+        ${actPts.map((p) => `<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="4" class="radar-dot-act" />`).join('')}
+      </svg>
+      <div class="cmp-radar-legend">
+        <span><i class="legend-swatch swatch-ref"></i> ${escapeHtml(ref.name)} (${escapeHtml(ref.year)})</span>
+        <span><i class="legend-swatch swatch-act"></i> ${escapeHtml(active.name)} (${escapeHtml(active.year)})</span>
+      </div>
+      <table class="cmp-axis-table">
+        <thead>
+          <tr><th>Eksen</th><th>${escapeHtml(ref.name.split(' ')[0])}</th><th>${escapeHtml(active.name.split(' ')[0])}</th><th>Fark</th></tr>
+        </thead>
+        <tbody>
+          ${axes.map((ax) => {
+            const rv = Number(ref.scores?.[ax.id] ?? 0);
+            const av = Number(active.scores?.[ax.id] ?? 0);
+            const diff = av - rv;
+            const cls = diff > 0 ? 'diff-pos' : diff < 0 ? 'diff-neg' : '';
+            return `<tr>
+              <td title="${escapeHtml(ax.description || '')}">${escapeHtml(ax.short_label || ax.label)}</td>
+              <td><strong>${rv}</strong></td>
+              <td><strong>${av}</strong></td>
+              <td class="${cls}">${diff > 0 ? '+' : ''}${diff}</td>
+            </tr>`;
+          }).join('')}
+        </tbody>
+      </table>
+    `;
+  }
+
+  function renderCompareDetail(ref, active) {
+    const stage = document.getElementById('cmp-detail-stage');
+    if (!stage) return;
+    if (!active) {
+      stage.innerHTML = '';
+      return;
+    }
+    stage.innerHTML = `
+      <article class="card-ornate cmp-detail-card">
+        <div class="cmp-card-head">
+          <div>
+            <span class="badge">${escapeHtml(active.era)} • ${escapeHtml(active.region)}</span>
+            <h3>${escapeHtml(active.name)} — <em>${escapeHtml(active.work)}</em></h3>
+            <p class="muted-small">${escapeHtml(active.tradition)}</p>
+          </div>
+          <span class="badge badge-gold">${escapeHtml(active.year)}</span>
+        </div>
+
+        <blockquote class="cmp-quote">“${escapeHtml(active.signature_quote || '')}”</blockquote>
+
+        <div class="cmp-meta-grid">
+          <div class="cmp-meta-box">
+            <h4>Temel İdeal</h4>
+            <p>${escapeHtml(active.core_ideal || '')}</p>
+          </div>
+          <div class="cmp-meta-box">
+            <h4>Meşruiyet Kaynağı</h4>
+            <p>${escapeHtml(active.legitimacy_source || '')}</p>
+          </div>
+          <div class="cmp-meta-box">
+            <h4>Yönetici Modeli</h4>
+            <p>${escapeHtml(active.ruler_model || '')}</p>
+          </div>
+          <div class="cmp-meta-box">
+            <h4>Hukuk &amp; Adalet Dairesi</h4>
+            <p>${escapeHtml(active.justice_circle_relation || '')}</p>
+          </div>
+        </div>
+
+        <div class="cmp-split-grid">
+          <div class="cmp-box cmp-box-parallel">
+            <h4>Kutadgu Bilig ile Paralellikler</h4>
+            <ul>${(active.kutadgu_parallels || []).map((p) => `<li>${escapeHtml(p)}</li>`).join('')}</ul>
+          </div>
+          <div class="cmp-box cmp-box-contrast">
+            <h4>Temel Ayrışmalar</h4>
+            <ul>${(active.kutadgu_contrasts || []).map((p) => `<li>${escapeHtml(p)}</li>`).join('')}</ul>
+          </div>
+        </div>
+
+        <div class="cmp-chip-row">
+          <span class="muted-small">İlgili Bablar:</span>
+          ${(active.related_babs || []).map((bNo) => `<button type="button" class="chip-btn" data-cmp-bab="${bNo}">Bab ${bNo}</button>`).join('')}
+          <span class="muted-small" style="margin-left: 0.4rem;">Kavramlar:</span>
+          ${(active.related_concepts || []).map((c) => `<button type="button" class="chip-btn" data-cmp-concept="${escapeHtml(c)}">${escapeHtml(c)}</button>`).join('')}
+        </div>
+      </article>
+    `;
+  }
+
+  function renderConceptGraph() {
+    const wrap = document.getElementById('concept-graph-svg-wrap');
+    if (!wrap) return;
+    const nodes = state.data.karsilastirma.concept_nodes || [];
+    const allLinks = state.data.karsilastirma.concept_links || [];
+    if (!nodes.length) {
+      wrap.innerHTML = '<div class="empty-state">Kavram ağı verisi yüklenemedi.</div>';
+      return;
+    }
+
+    const relFilter = state.karsilastirma.graphRelFilter || 'all';
+    const links = relFilter === 'all' ? allLinks : allLinks.filter((l) => l.relation === relFilter);
+    const selectedId = state.karsilastirma.selectedNodeId || nodes[0].id;
+    const nodeMap = Object.fromEntries(nodes.map((n) => [n.id, n]));
+
+    const neighborIds = new Set([selectedId]);
+    links.forEach((l) => {
+      if (l.source === selectedId) neighborIds.add(l.target);
+      if (l.target === selectedId) neighborIds.add(l.source);
+    });
+
+    const edgesSvg = links.map((l) => {
+      const a = nodeMap[l.source];
+      const b = nodeMap[l.target];
+      if (!a || !b) return '';
+      const meta = GRAPH_REL_META[l.relation] || { color: '#94a3b8', dash: '' };
+      const isHot = l.source === selectedId || l.target === selectedId;
+      return `<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${meta.color}" stroke-dasharray="${meta.dash}" class="graph-edge ${isHot ? 'is-hot' : 'is-dimmed'}" />`;
+    }).join('');
+
+    const nodesSvg = nodes.map((n) => {
+      const fill = GRAPH_GROUP_COLORS[n.group] || '#d4af37';
+      const isSel = n.id === selectedId;
+      const isNeighbor = neighborIds.has(n.id);
+      const r = isSel ? 26 : 20;
+      return `
+        <g class="graph-node ${isSel ? 'is-selected' : isNeighbor ? 'is-neighbor' : 'is-dimmed'}" data-graph-node="${escapeHtml(n.id)}" tabindex="0" role="button" aria-label="${escapeHtml(n.label)} kavramı">
+          <circle cx="${n.x}" cy="${n.y}" r="${r}" fill="${fill}" fill-opacity="${isSel ? '0.32' : '0.18'}" stroke="${fill}" stroke-width="${isSel ? 3 : 1.8}" />
+          <text x="${n.x}" y="${n.y + 4}" text-anchor="middle" class="graph-node-label">${escapeHtml(n.label)}</text>
+        </g>
+      `;
+    }).join('');
+
+    wrap.innerHTML = `
+      <svg viewBox="0 0 760 448" class="concept-graph-svg" role="img" aria-label="Kutadgu Bilig etkileşimli kavram ağı">
+        ${edgesSvg}
+        ${nodesSvg}
+      </svg>
+    `;
+  }
+
+  function renderConceptInspector() {
+    const el = document.getElementById('concept-graph-inspector');
+    if (!el) return;
+    const nodes = state.data.karsilastirma.concept_nodes || [];
+    const allLinks = state.data.karsilastirma.concept_links || [];
+    if (!nodes.length) {
+      el.innerHTML = '<div class="empty-state">Veri yok.</div>';
+      return;
+    }
+    const node = nodes.find((n) => n.id === state.karsilastirma.selectedNodeId) || nodes[0];
+    const nodeMap = Object.fromEntries(nodes.map((n) => [n.id, n]));
+    const connected = allLinks.filter((l) => l.source === node.id || l.target === node.id);
+
+    el.innerHTML = `
+      <span class="badge">${escapeHtml(node.group.toUpperCase())}</span>
+      <h3 class="graph-ins-title">${escapeHtml(node.label)}</h3>
+      <p class="graph-ins-sub">${escapeHtml(node.turkce)}</p>
+      <div class="graph-ins-actions">
+        <button type="button" class="btn btn-gold btn-sm" id="graph-open-kavram" data-term="${escapeHtml(node.term_ref || node.label)}">Sözlükte Aç</button>
+        <button type="button" class="btn btn-outline btn-sm" id="graph-search-beyit" data-term="${escapeHtml(node.term_ref || node.label)}">Beyitlerde Ara</button>
+      </div>
+      <div class="graph-conn-list">
+        <h4>Doğrudan Bağlantılar (${connected.length})</h4>
+        ${connected.map((l) => {
+          const otherId = l.source === node.id ? l.target : l.source;
+          const other = nodeMap[otherId];
+          const rel = GRAPH_REL_META[l.relation] || { label: l.relation, color: '#94a3b8' };
+          const dir = l.source === node.id ? '→' : '←';
+          return `
+            <button type="button" class="graph-conn-item" data-graph-jump="${escapeHtml(otherId)}">
+              <div class="graph-conn-head">
+                <strong>${dir} ${escapeHtml(other ? other.label : otherId)}</strong>
+                <span class="badge" style="border-color: ${rel.color}; color: ${rel.color};">${escapeHtml(rel.label)}: ${escapeHtml(l.label)}</span>
+              </div>
+              <p class="muted-small">${escapeHtml(l.note || '')}</p>
+            </button>
+          `;
+        }).join('')}
+      </div>
+    `;
+  }
+
+  function renderKarsilastirmaModule() {
+    const { ref, active } = getCmpThinkers();
+    renderComparePills();
+    renderCompareRadar(ref, active);
+    renderCompareDetail(ref, active);
+    renderConceptGraph();
+    renderConceptInspector();
+  }
+
+  function initKarsilastirmaModule() {
+    renderKarsilastirmaModule();
+
+    const pills = document.getElementById('cmp-thinker-pills');
+    if (pills && !pills.dataset.bound) {
+      pills.dataset.bound = '1';
+      pills.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-cmp-thinker]');
+        if (!btn) return;
+        state.karsilastirma.activeThinkerId = btn.dataset.cmpThinker;
+        const { ref, active } = getCmpThinkers();
+        renderComparePills();
+        renderCompareRadar(ref, active);
+        renderCompareDetail(ref, active);
+      });
+    }
+
+    const detail = document.getElementById('cmp-detail-stage');
+    if (detail && !detail.dataset.bound) {
+      detail.dataset.bound = '1';
+      detail.addEventListener('click', (e) => {
+        const babBtn = e.target.closest('[data-cmp-bab]');
+        if (babBtn) {
+          state.babFilters = { query: babBtn.dataset.cmpBab, actId: 'all' };
+          const bs = document.getElementById('bab-search');
+          if (bs) bs.value = babBtn.dataset.cmpBab;
+          renderBabActs();
+          renderBabGrid();
+          switchTab('bablar');
+          return;
+        }
+        const conBtn = e.target.closest('[data-cmp-concept]');
+        if (conBtn) jumpToKavram(conBtn.dataset.cmpConcept);
+      });
+    }
+
+    const relBar = document.getElementById('graph-rel-filters');
+    if (relBar && !relBar.dataset.bound) {
+      relBar.dataset.bound = '1';
+      relBar.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-graph-rel]');
+        if (!btn) return;
+        state.karsilastirma.graphRelFilter = btn.dataset.graphRel || 'all';
+        relBar.querySelectorAll('[data-graph-rel]').forEach((b) => {
+          b.classList.toggle('is-active', b === btn);
+        });
+        renderConceptGraph();
+      });
+    }
+
+    const graphWrap = document.getElementById('concept-graph-svg-wrap');
+    if (graphWrap && !graphWrap.dataset.bound) {
+      graphWrap.dataset.bound = '1';
+      graphWrap.addEventListener('click', (e) => {
+        const g = e.target.closest('[data-graph-node]');
+        if (!g) return;
+        state.karsilastirma.selectedNodeId = g.dataset.graphNode;
+        renderConceptGraph();
+        renderConceptInspector();
+      });
+      graphWrap.addEventListener('keydown', (e) => {
+        if (e.key !== 'Enter' && e.key !== ' ') return;
+        const g = e.target.closest('[data-graph-node]');
+        if (!g) return;
+        e.preventDefault();
+        state.karsilastirma.selectedNodeId = g.dataset.graphNode;
+        renderConceptGraph();
+        renderConceptInspector();
+      });
+    }
+
+    const ins = document.getElementById('concept-graph-inspector');
+    if (ins && !ins.dataset.bound) {
+      ins.dataset.bound = '1';
+      ins.addEventListener('click', (e) => {
+        const jump = e.target.closest('[data-graph-jump]');
+        if (jump) {
+          state.karsilastirma.selectedNodeId = jump.dataset.graphJump;
+          renderConceptGraph();
+          renderConceptInspector();
+          return;
+        }
+        if (e.target.id === 'graph-open-kavram') {
+          jumpToKavram(e.target.dataset.term || '');
+          return;
+        }
+        if (e.target.id === 'graph-search-beyit') {
+          state.beyitFilters = { query: e.target.dataset.term || '', category: 'all', speaker: 'all', viewMode: state.beyitFilters.viewMode, babFilter: null, onlyFavs: false };
+          state.beyitVisibleCount = PAGE_SIZE;
+          syncBeyitFilterControls();
+          renderBeyitGrid();
+          switchTab('beyitler');
         }
       });
     }
@@ -4126,6 +4728,10 @@
       }
       if (e.key === '=' && VALID_TABS.length >= 12) {
         switchTab(VALID_TABS[11]);
+        return;
+      }
+      if (e.key === '[' && VALID_TABS.length >= 13) {
+        switchTab(VALID_TABS[12]);
         return;
       }
 

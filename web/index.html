@@ -94,6 +94,10 @@
             <span class="tab-num">XII</span>
             <span class="tab-title">Dîvân Simülatörü</span>
           </button>
+          <button type="button" class="tab-btn" role="tab" id="tab-btn-karsilastirma" aria-selected="false" aria-controls="panel-karsilastirma" data-tab="karsilastirma">
+            <span class="tab-num">XIII</span>
+            <span class="tab-title">Medeniyetler &amp; Kavram Ağı</span>
+          </button>
         </div>
       </div>
     </nav>
@@ -300,7 +304,7 @@
       <div class="section-intro">
         <div>
           <h2>Büyük Münazaralar &amp; Diyalog Tiyatrosu</h2>
-          <p>Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış arasındaki 5 kurucu felsefi tartışmayı Karahanlıca, Türkçe ve İngilizce paralel metinle inceleyin.</p>
+          <p>Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış arasındaki 10 kurucu felsefi tartışmayı Karahanlıca, Türkçe ve İngilizce paralel metinle inceleyin.</p>
         </div>
         <div class="view-switcher" role="group" aria-label="Münazara dil görünümü" id="munazara-lang-switch">
           <button type="button" class="pill-btn is-active" data-mun-lang="all">Hepsi</button>
@@ -508,7 +512,16 @@
       <div class="section-intro">
         <div>
           <h2>Görsel Sanat Galerisi &amp; Hikmet Tabloları</h2>
-          <p>11. yüzyıl Karahanlı ve İpek Yolu tezhipli el yazması estetiğiyle <strong>Nano Banana</strong> kullanılarak üretilen 4 özgün illüstrasyon. Büyütmek ve çok dilli imza beyitleriyle incelemek için herhangi bir esere tıklayın.</p>
+          <p>11. yüzyıl Karahanlı ve İpek Yolu tezhipli el yazması estetiğiyle <strong>Nano Banana</strong> kullanılarak üretilen 8 özgün illüstrasyon. Büyütmek ve çok dilli imza beyitleriyle incelemek için herhangi bir esere tıklayın.</p>
+        </div>
+      </div>
+
+      <div class="toolbar card">
+        <div class="act-pills gallery-filter-bar" id="gallery-filter-bar" role="group" aria-label="Galeri tema filtreleri">
+          <button type="button" class="pill-btn is-active" data-gal-group="all">Tümü (8)</button>
+          <button type="button" class="pill-btn" data-gal-group="siyaset">Siyaset &amp; Hukuk</button>
+          <button type="button" class="pill-btn" data-gal-group="felsefe">Felsefe &amp; Diyalog</button>
+          <button type="button" class="pill-btn" data-gal-group="sembolizm">Sembolizm &amp; Kozmoloji</button>
         </div>
       </div>
 
@@ -523,12 +536,73 @@
           <p>11. yüzyıl Karahanlı saray meclisinde hükümdar ve vezirin önüne gelen 12 tarihî-alegorik yönetişim ikilemini çözün. Her kararınız <strong>Köni Törü (Adalet)</strong>, <strong>Kut (İkbal)</strong>, <strong>Ukuş (Akıl)</strong> ve <strong>Akıbet (Vicdan)</strong> sütunlarını anlık olarak etkiler.</p>
         </div>
         <div class="section-actions">
+          <span id="divan-best-pill" class="badge divan-best-pill hidden">En İyi: —</span>
           <button type="button" id="divan-restart-btn" class="btn btn-outline btn-sm">Yeni Dîvân Oturumu</button>
         </div>
       </div>
 
       <div id="divan-meters" class="divan-meters"></div>
       <div id="divan-stage" class="divan-stage"></div>
+    </section>
+
+    <!-- MODÜL XIII: MEDENİYETLER & KAVRAM TAKIMYILDIZI -->
+    <section id="panel-karsilastirma" class="tab-panel" role="tabpanel" aria-labelledby="tab-btn-karsilastirma" hidden>
+      <div class="section-intro">
+        <div>
+          <h2>Karşılaştırmalı Medeniyet Felsefesi &amp; Kavram Ağı</h2>
+          <p>Yusuf Has Hacib'in 1069 sentezini Platon, Aristoteles, Konfüçyüs, Fârâbî, Kaşgarlı Mahmud, Nizamülmülk, İbn Haldun, Machiavelli ve Kınalızâde ile <strong>6 eksenli radar grafiğinde</strong> karşılaştırın; ardından 16 çekirdek kavram arasındaki 24 ilişkiyi etkileşimli takımyıldızda keşfedin.</p>
+        </div>
+      </div>
+
+      <div class="toolbar card">
+        <div class="card-head-inline" style="margin-bottom: 0.65rem;">
+          <h3>1. Karşılaştırmalı Siyaset Felsefesi (6 Eksenli Radar)</h3>
+          <span class="muted-small">Referans: Yusuf Has Hacib (Kutadgu Bilig, 1069)</span>
+        </div>
+        <div class="act-pills" id="cmp-thinker-pills" role="group" aria-label="Karşılaştırılacak düşünürler"></div>
+      </div>
+
+      <div class="cmp-layout">
+        <article class="card-ornate cmp-radar-card">
+          <div id="cmp-radar-wrap" class="cmp-radar-wrap" aria-live="polite">
+            <p class="muted">Radar grafiği yükleniyor…</p>
+          </div>
+        </article>
+        <div id="cmp-detail-stage" class="cmp-detail-stage">
+          <p class="muted">Karşılaştırma ayrıntıları yükleniyor…</p>
+        </div>
+      </div>
+
+      <div class="toolbar card" style="margin-top: 1.5rem;">
+        <div class="card-head-inline" style="margin-bottom: 0.65rem;">
+          <h3>2. Etkileşimli Kavram Takımyıldızı (Knowledge Graph)</h3>
+          <span class="muted-small">Bağlantıları vurgulamak için herhangi bir kavrama tıklayın</span>
+        </div>
+        <div class="act-pills" id="graph-rel-filters" role="group" aria-label="İlişki tipi filtreleri">
+          <button type="button" class="pill-btn is-active" data-graph-rel="all">Tümü (24)</button>
+          <button type="button" class="pill-btn" data-graph-rel="destekler">Destekler</button>
+          <button type="button" class="pill-btn" data-graph-rel="kosuludur">Koşuludur</button>
+          <button type="button" class="pill-btn" data-graph-rel="karsitidir">Karşıtıdır</button>
+          <button type="button" class="pill-btn" data-graph-rel="temsil_eder">Temsil Eder</button>
+        </div>
+      </div>
+
+      <div class="graph-layout">
+        <div class="card-ornate graph-canvas-card">
+          <div id="concept-graph-svg-wrap" class="graph-canvas-wrap">
+            <p class="muted">Kavram ağı yükleniyor…</p>
+          </div>
+          <div class="graph-legend">
+            <span><i class="graph-dot graph-dot-hukuk"></i> Hukuk &amp; Kut</span>
+            <span><i class="graph-dot graph-dot-devlet"></i> Devlet &amp; Ekonomi</span>
+            <span><i class="graph-dot graph-dot-akil"></i> Akıl &amp; Dil</span>
+            <span><i class="graph-dot graph-dot-ahlak"></i> Ahlak &amp; Vicdan</span>
+          </div>
+        </div>
+        <aside id="concept-graph-inspector" class="card-ornate graph-inspector" aria-live="polite">
+          <p class="muted">Bir kavram düğümü seçerek bağlantıları inceleyin.</p>
+        </aside>
+      </div>
     </section>
   </main>
 
@@ -541,7 +615,7 @@
         <em>"Bilgi büyük bir deniz gibidir; içine dalanlar inci ve mercan çıkarır."</em>
       </p>
       <p class="footer-shortcuts">
-        Kısayollar: <kbd>Ctrl+K</kbd> Hızlı Ara • <kbd>/</kbd> Modül Ara • <kbd>1</kbd>–<kbd>9</kbd>/<kbd>0</kbd>/<kbd>-</kbd>/<kbd>=</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Kapat
+        Kısayollar: <kbd>Ctrl+K</kbd> Hızlı Ara • <kbd>/</kbd> Modül Ara • <kbd>1</kbd>–<kbd>9</kbd>/<kbd>0</kbd>/<kbd>-</kbd>/<kbd>=</kbd>/<kbd>[</kbd> Modüller • <kbd>T</kbd> Tema • <kbd>Esc</kbd> Kapat
       </p>
     </div>
   </footer>
@@ -588,7 +662,7 @@
         <div class="lightbox-actions">
           <button type="button" class="btn btn-gold btn-sm" id="lightbox-search-btn">İlgili Beyitleri Ara</button>
           <button type="button" class="btn btn-outline btn-sm" id="lightbox-copy-btn">Alıntıyı Kopyala</button>
-          <span class="muted-small" id="lightbox-counter">1 / 4</span>
+          <span class="muted-small" id="lightbox-counter">1 / 8</span>
         </div>
       </div>
     </div>

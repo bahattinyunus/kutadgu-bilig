@@ -85,6 +85,7 @@ Lisansüstü araştırmacılar, filologlar, tarihçiler ve siyaset bilimciler i�
 
 ---
 
-* **16. Monografi (Yeni):** Nüsha şeceresi, uluslararası çeviri tarihi ve 200 yayınlık küresel literatür analizi için [16 — Yazma Nüshalar, Küresel Literatür ve Dijital Beşerî Bilimler](../docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md) bölümünü okuyun ve etkileşimli portalda **IX. Kozmoloji & Toplum** ile **X. Literatür & Nüshalar** sekmelerini inceleyin.
+* **16. Monografi:** Nüsha şeceresi, uluslararası çeviri tarihi ve 200 yayınlık küresel literatür analizi için [16 — Yazma Nüshalar, Küresel Literatür ve Dijital Beşerî Bilimler](../docs/16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md) bölümünü okuyun ve etkileşimli portalda **IX. Kozmoloji & Toplum** ile **X. Literatür & Nüshalar** sekmelerini inceleyin.
+* **17. & 18. Monografiler (Yeni):** *Köni Törü* yargı etiği ve kurumsal denetim için [17 — Hukuk Felsefesi, Yargı Etiği ve Kurumsal Denetim](../docs/17-hukuk-felsefesi-yargi-etigi-ve-kurumsal-denetim.md), 12 metafor kümesi ve 10 düşünürlü karşılaştırmalı analiz için [18 — Estetik, Metafor Evreni ve Medeniyet Sentezi](../docs/18-estetik-metafor-evreni-ve-medeniyet-sentezi.md) bölümlerini inceleyip portalda **XI. Görsel Galeri**, **XII. Dîvân Simülatörü** ve **XIII. Medeniyetler & Kavram Ağı** sekmelerini deneyimleyin.
 
 **Ana Sayfa:** [README.md](../README.md) | **Kaynakça:** [Akademik Referanslar](../kaynakca/akademik-referanslar.md)

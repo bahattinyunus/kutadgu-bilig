@@ -633,11 +633,18 @@ class TestRealRepositoryIntegration(unittest.TestCase):
             REPO_ROOT / "data" / "dunya_arsivi.json",
             REPO_ROOT / "data" / "kozmoloji_ve_toplum.json",
             REPO_ROOT / "data" / "senaryolar.json",
+            REPO_ROOT / "data" / "karsilastirma.json",
             REPO_ROOT / "docs" / "15-ekonomi-maliye-ve-toplumsal-sozlesme.md",
             REPO_ROOT / "docs" / "16-nushalar-kuresel-literatur-ve-dijital-beseri-bilimler.md",
             REPO_ROOT / "docs" / "17-hukuk-felsefesi-yargi-etigi-ve-kurumsal-denetim.md",
+            REPO_ROOT / "docs" / "18-estetik-metafor-evreni-ve-medeniyet-sentezi.md",
             REPO_ROOT / "assets" / "nushalar-ve-kozmoloji.svg",
             REPO_ROOT / "assets" / "hukuk-ve-karar-mimarisi.svg",
+            REPO_ROOT / "assets" / "medeniyetler-ve-metafor-evreni.svg",
+            REPO_ROOT / "assets" / "images" / "ay-toldi-dolunay-kure.png",
+            REPO_ROOT / "assets" / "images" / "ogdulmis-odgurmis-munazara.png",
+            REPO_ROOT / "assets" / "images" / "odgurmis-elli-basamakli-ruya.png",
+            REPO_ROOT / "assets" / "images" / "yeti-kok-kozmoloji-usturlab.png",
             REPO_ROOT / "web" / "index.html",
             REPO_ROOT / "web" / "styles.css",
             REPO_ROOT / "web" / "app.js",
@@ -648,19 +655,23 @@ class TestRealRepositoryIntegration(unittest.TestCase):
 
         report = validate_repo.validate_all(REPO_ROOT)
         self.assertTrue(report["ok"], msg=f"Depo doğrulama hataları: {report['errors']}")
-        self.assertGreaterEqual(report["summary"]["svg_files"], 8)
+        self.assertGreaterEqual(report["summary"]["svg_files"], 9)
+        self.assertGreaterEqual(report["summary"]["png_files"], 8)
 
         stats = kutadgu_cli.get_stats(REPO_ROOT)
-        self.assertGreaterEqual(stats["total_couplet_entries"], 270)
-        self.assertGreaterEqual(stats["kavram_count"], 125)
+        self.assertGreaterEqual(stats["total_couplet_entries"], 315)
+        self.assertGreaterEqual(stats["kavram_count"], 140)
         self.assertGreater(stats["bab_count"], 0)
         self.assertGreater(stats["karakter_count"], 0)
-        self.assertGreaterEqual(stats["munazara_count"], 8)
+        self.assertGreaterEqual(stats["munazara_count"], 10)
         self.assertEqual(stats["makam_count"], 12)
         self.assertGreaterEqual(stats["literatur_count"], 100)
         self.assertEqual(stats["nusha_count"], 3)
         self.assertEqual(stats["toplum_sinifi_count"], 11)
         self.assertEqual(stats["senaryo_count"], 12)
+        self.assertEqual(stats["thinker_count"], 10)
+        self.assertGreaterEqual(stats["concept_link_count"], 24)
+        self.assertGreaterEqual(stats["png_count"], 8)
 
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):
@@ -696,6 +707,120 @@ class TestRealRepositoryIntegration(unittest.TestCase):
             )
         self.assertEqual(rc_sc_exp, 0)
         self.assertIn("id,order,title,category", buf_sc_exp.getvalue())
+
+        buf_cmp = io.StringIO()
+        with contextlib.redirect_stdout(buf_cmp):
+            rc_cmp = kutadgu_cli.main(["compare", "machiavelli"], root_dir=REPO_ROOT)
+        self.assertEqual(rc_cmp, 0)
+        self.assertIn("Machiavelli", buf_cmp.getvalue())
+
+        buf_graph = io.StringIO()
+        with contextlib.redirect_stdout(buf_graph):
+            rc_graph = kutadgu_cli.main(["compare", "--graph", "--json"], root_dir=REPO_ROOT)
+        self.assertEqual(rc_graph, 0)
+        g_payload = json.loads(buf_graph.getvalue())
+        self.assertEqual(len(g_payload["concept_nodes"]), 16)
+        self.assertEqual(len(g_payload["concept_links"]), 24)
+
+
+class TestKarsilastirmaAndPngValidation(unittest.TestCase):
+    def setUp(self) -> None:
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        _create_synthetic_repo(self.root)
+        cmp_payload = {
+            "meta": {"count": 2, "version": "1.0.0"},
+            "axes": [
+                {"id": "hukuk", "label": "Hukuk", "short_label": "Hukuk"},
+                {"id": "ahlak", "label": "Ahlak", "short_label": "Ahlak"},
+                {"id": "realizm", "label": "Realizm", "short_label": "Realizm"},
+            ],
+            "thinkers": [
+                {
+                    "id": "yusuf",
+                    "name": "Yusuf Has Hacib",
+                    "work": "Kutadgu Bilig",
+                    "year": "1069",
+                    "era": "11. yy",
+                    "tradition": "Türk-İslam",
+                    "region": "Balasagun",
+                    "is_reference": True,
+                    "core_ideal": "Adalet",
+                    "kutadgu_parallels": ["Ortak"],
+                    "kutadgu_contrasts": ["Yok"],
+                    "related_babs": [1],
+                    "scores": {"hukuk": 96, "ahlak": 94, "realizm": 88},
+                },
+                {
+                    "id": "mach",
+                    "name": "Machiavelli",
+                    "work": "Prens",
+                    "year": "1513",
+                    "era": "Rönesans",
+                    "tradition": "Realpolitik",
+                    "region": "Floransa",
+                    "is_reference": False,
+                    "core_ideal": "İktidar",
+                    "kutadgu_parallels": ["Talih yönetimi"],
+                    "kutadgu_contrasts": ["Ahlak ayrılığı"],
+                    "related_babs": [1],
+                    "scores": {"hukuk": 50, "ahlak": 34, "realizm": 99},
+                },
+            ],
+            "concept_nodes": [
+                {"id": "toru", "label": "Törü", "turkce": "Kanun", "group": "hukuk", "x": 100, "y": 100},
+                {"id": "kut", "label": "Kut", "turkce": "Talih", "group": "hukuk", "x": 200, "y": 100},
+            ],
+            "concept_links": [
+                {"id": "l1", "source": "toru", "target": "kut", "relation": "kosuludur", "label": "korur", "note": "test"}
+            ],
+        }
+        (self.root / "data" / "karsilastirma.json").write_text(
+            json.dumps(cmp_payload, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        (self.root / "assets" / "images").mkdir(parents=True, exist_ok=True)
+        (self.root / "assets" / "images" / "valid.png").write_bytes(b"\x89PNG\r\n\x1a\n" + b"\x00" * 16)
+        build_web_bundle.build_bundle(root_dir=self.root)
+
+    def tearDown(self) -> None:
+        self.tmp.cleanup()
+
+    def test_valid_karsilastirma_and_cli_compare(self) -> None:
+        rep = validate_repo.validate_all(self.root)
+        self.assertTrue(rep["ok"], msg=f"Hatalar: {rep['errors']}")
+        self.assertEqual(rep["summary"]["png_files"], 1)
+
+        buf_list = io.StringIO()
+        with contextlib.redirect_stdout(buf_list):
+            rc = kutadgu_cli.main(["compare", "--list"], root_dir=self.root)
+        self.assertEqual(rc, 0)
+        self.assertIn("Machiavelli", buf_list.getvalue())
+
+        buf_exp = io.StringIO()
+        with contextlib.redirect_stdout(buf_exp):
+            rc_exp = kutadgu_cli.main(
+                ["export", "--dataset", "karsilastirma", "--format", "csv"],
+                root_dir=self.root,
+            )
+        self.assertEqual(rc_exp, 0)
+        self.assertIn("id,name,work,year", buf_exp.getvalue())
+
+    def test_detects_bad_score_broken_link_bad_bab_and_bad_png(self) -> None:
+        path = self.root / "data" / "karsilastirma.json"
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        payload["thinkers"][1]["scores"]["hukuk"] = 150
+        payload["thinkers"][1]["related_babs"] = [999]
+        payload["concept_links"][0]["target"] = "olmayan-dugum"
+        path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+        (self.root / "assets" / "images" / "corrupt.png").write_bytes(b"NOTAPNG!")
+
+        rep = validate_repo.validate_all(self.root)
+        self.assertFalse(rep["ok"])
+        joined = "\n".join(rep["errors"])
+        self.assertIn("150", joined)
+        self.assertIn("999", joined)
+        self.assertIn("olmayan-dugum", joined)
+        self.assertIn("corrupt.png", joined)
 
 
 if __name__ == "__main__":

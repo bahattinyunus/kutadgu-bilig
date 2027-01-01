@@ -1,0 +1,850 @@
+{
+  "meta": {
+    "title": "Kutadgu Bilig Karşılaştırmalı Medeniyet Felsefesi ve Kavram Ağı",
+    "edition_basis": "Reşit Rahmeti Arat (TDK/TTK)",
+    "count": 10,
+    "axis_count": 6,
+    "concept_node_count": 16,
+    "concept_link_count": 24,
+    "version": "1.0.0"
+  },
+  "axes": [
+    {
+      "id": "hukuk_ustunlugu",
+      "label": "Hukukun Üstünlüğü",
+      "short_label": "Hukuk",
+      "description": "Yöneticinin şahsi iradesinin üstünde değişmez, öngörülebilir ve eşit yasal normların bağlayıcılığı."
+    },
+    {
+      "id": "ahlak_merkezlilik",
+      "label": "Ahlak Merkezlilik",
+      "short_label": "Ahlak",
+      "description": "Siyasi başarının ve devlet meşruiyetinin erdem, dürüstlük, hayâ ve adalet değerlerine dayandırılması."
+    },
+    {
+      "id": "realpolitik",
+      "label": "Devlet Realizmi & İcra",
+      "short_label": "Realizm",
+      "description": "Ordu, diplomasi, istihbarat, mali disiplin ve bürokratik liyakat gibi somut devlet aygıtlarına verilen önem."
+    },
+    {
+      "id": "ekonomi_politik",
+      "label": "Ekonomi Politik & Refah",
+      "short_label": "Ekonomi",
+      "description": "Halkın refahı, adil vergi, sağlam para, üretim ve ticaret güvenliğinin devlet bekasına etkisi."
+    },
+    {
+      "id": "egitim_akil",
+      "label": "Akıl, Bilim & Eğitim",
+      "short_label": "Akıl",
+      "description": "Doğuştan kavrayış (ukuş), öğrenilmiş bilgi (bilig), istişare ve pedagojinin yönetimdeki ağırlığı."
+    },
+    {
+      "id": "vicdan_denetimi",
+      "label": "Vicdan & İktidar Sınırı",
+      "short_label": "Vicdan",
+      "description": "İktidarı sınırlandıran içsel sorumluluk, ahiret/âkıbet bilinci ve bağımsız ahlaki denetim."
+    }
+  ],
+  "thinkers": [
+    {
+      "id": "yusuf-has-hacib",
+      "name": "Yusuf Has Hacib",
+      "work": "Kutadgu Bilig",
+      "year": "1069–1070",
+      "era": "11. Yüzyıl (Karahanlı)",
+      "tradition": "Türk-İslam Siyasetname & Felsefi Mesnevi",
+      "region": "Balasagun / Kaşgar",
+      "is_reference": true,
+      "core_ideal": "Adalet (Törü), Kut, Akıl (Ukuş) ve Vicdan (Akıbet) dengesiyle iki dünyalı mutluluk",
+      "legitimacy_source": "Köni Törü'ye sadakat, halkın refahı ve ahlaki sorumluluk",
+      "ruler_model": "Kanunun hizmetkârı, üç ayaklı tahtta tarafsız Kün Togdı",
+      "law_view": "Oğul ile yabancı yolcuyu eşit tutan değişmez üst norm (Köni Törü)",
+      "ethics_vs_power": "Ahlak ve güç ayrılmaz; adaletten kopan iktidar Adalet Dairesi gereği çöker",
+      "justice_circle_relation": "Beyit 2057–2058'in kurucu merkezi (Törü → Refah → Hazine → Ordu → Beka)",
+      "kutadgu_parallels": [
+        "Platon ve Fârâbî gibi bilgi ve erdemi devletin temeline koyar.",
+        "Nizamülmülk gibi ordu, hazine ve elçilik teşkilatını pratik ilkelerle tanzim eder.",
+        "İbn Haldun ve Kınalızâde'nin sistemleştirdiği Adalet Dairesi'ni 11. yüzyılda formüle eder."
+      ],
+      "kutadgu_contrasts": [
+        "Machiavelli'den farklı olarak ahlakı siyasi başarı için araçsallaştırmaz.",
+        "Katı inziva yerine Odgurmış'ın vicdanını Ögdülmiş'in kamu hizmetiyle dengeler."
+      ],
+      "signature_quote": "İlig tutguka köp er at sü kerek / Budun baylıkınga törü tüz kodun.",
+      "related_babs": [
+        11,
+        17,
+        25,
+        38,
+        52
+      ],
+      "related_concepts": [
+        "Törü",
+        "Kut",
+        "Ukuş",
+        "Bilig",
+        "Akıbet"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 96,
+        "ahlak_merkezlilik": 94,
+        "realpolitik": 88,
+        "ekonomi_politik": 92,
+        "egitim_akil": 95,
+        "vicdan_denetimi": 95
+      }
+    },
+    {
+      "id": "platon",
+      "name": "Platon",
+      "work": "Devlet (Politeia)",
+      "year": "MÖ ~375",
+      "era": "Antik Yunan",
+      "tradition": "İdealist Siyaset Felsefesi",
+      "region": "Atina",
+      "is_reference": false,
+      "core_ideal": "Filozof-kralın yönetiminde ruhun ve sitenin uyumuna dayalı ideal adalet devleti",
+      "legitimacy_source": "İyi ideasına dair felsefi bilgi (episteme)",
+      "ruler_model": "Filozof-Kral (akıl yürütme sınıfının en bilgesi)",
+      "law_view": "İdeal bilgelik yasanın önündedir; adalet her sınıfın kendi işlevini yapmasıdır",
+      "ethics_vs_power": "Ahlak mutlak üstündür; gerçek iktidar nefsine hâkim olan bilgenindir",
+      "justice_circle_relation": "Adalet uyumu üretir; ancak ekonomik refah ve ticaret geri planda tutulur",
+      "kutadgu_parallels": [
+        "Devleti yönetenlerin bilgi (bilig/episteme) ve öz denetim sahibi olmasını şart koşar.",
+        "Toplumu işlevsel sınıflara ayırarak her grubun ortak iyiye katkısını vurgular."
+      ],
+      "kutadgu_contrasts": [
+        "Platon tüccar ve mülkiyet alanını sınırlandırırken Kutadgu Bilig üretici sınıfı ve ticareti zenginlik kaynağı olarak över.",
+        "Platon ideal tasarıma odaklanırken Yusuf Has Hacib somut saray makamlarını (Agıcı, Bitigçi, Yalavaç) tek tek düzenler."
+      ],
+      "signature_quote": "Filozoflar kral olmadıkça ya da krallar felsefe yapmadıkça kentler dertten kurtulamaz.",
+      "related_babs": [
+        6,
+        17,
+        23,
+        58
+      ],
+      "related_concepts": [
+        "Bilig",
+        "Ukuş",
+        "Törü",
+        "Erdem"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 74,
+        "ahlak_merkezlilik": 96,
+        "realpolitik": 52,
+        "ekonomi_politik": 48,
+        "egitim_akil": 98,
+        "vicdan_denetimi": 84
+      }
+    },
+    {
+      "id": "aristoteles",
+      "name": "Aristoteles",
+      "work": "Politika & Nikomakhos'a Etik",
+      "year": "MÖ ~340",
+      "era": "Antik Yunan",
+      "tradition": "Erdem Etiği & Anayasal Siyaset",
+      "region": "Atina / Stagira",
+      "is_reference": false,
+      "core_ideal": "Orta yol (mesotes) ve yasanın egemenliğinde ortak iyilik (eudaimonia)",
+      "legitimacy_source": "Kamu yararını gözeten anayasal düzen ve pratik bilgelik (phronesis)",
+      "ruler_model": "Anayasal kanunlara bağlı ve erdemli yurttaş topluluğu",
+      "law_view": "Tutkudan arınmış akıl olarak yasanın egemenliği (nomos)",
+      "ethics_vs_power": "Siyaset, etiğin toplumsal ölçekte tamamlanışıdır",
+      "justice_circle_relation": "Orta sınıfın güçlenmesiyle istikrarın korunması Adalet Dairesi ile örtüşür",
+      "kutadgu_parallels": [
+        "Phronesis (pratik bilgelik) ile Ögdülmiş'in ukuş/tedbir anlayışı güçlü paralellik taşır.",
+        "Aşırılıklardan kaçınan altın orta ilkesi Kutadgu Bilig'in ölçülülük ahlakına çok yakındır."
+      ],
+      "kutadgu_contrasts": [
+        "Aristoteles şehir devleti (polis) ve yurttaş katılımına odaklanırken Yusuf Has Hacib imparatorluk ölçekli hanlık bürokrasisini işler.",
+        "Kutadgu Bilig'deki ahiret ve âkıbet bilinci Aristoteles'in dünyevi eudaimonia idealinden ayrılır."
+      ],
+      "signature_quote": "Yasanın egemen olması, herhangi bir insanın egemen olmasından daha doğrudur.",
+      "related_babs": [
+        17,
+        25,
+        28,
+        38
+      ],
+      "related_concepts": [
+        "Köni",
+        "Tüz",
+        "Ukuş",
+        "Erdem"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 92,
+        "ahlak_merkezlilik": 91,
+        "realpolitik": 72,
+        "ekonomi_politik": 74,
+        "egitim_akil": 94,
+        "vicdan_denetimi": 78
+      }
+    },
+    {
+      "id": "konfucyus",
+      "name": "Konfüçyüs",
+      "work": "Konuşmalar (Lunyu)",
+      "year": "MÖ ~479",
+      "era": "Antik Çin",
+      "tradition": "Ahlaki Bürokrasi & Liyakat Geleneği",
+      "region": "Lu / Çin",
+      "is_reference": false,
+      "core_ideal": "Üstün insan (Junzi), insaniyet (Ren) ve töre/nezaket (Li) ile ahenkli yönetim",
+      "legitimacy_source": "Gök'ün Emri (Tianming) ve yöneticinin ahlaki örneklik gücü",
+      "ruler_model": "Erkini ceza korkusundan değil ahlaki saygınlıktan alan bilge yönetici",
+      "law_view": "Yazılı cezadan önce içselleştirilmiş töre, edep ve utanma duygusu",
+      "ethics_vs_power": "Yönetici doğru olursa kimse emretmeden de halk doğru yürür",
+      "justice_circle_relation": "Halkın geçimi, güveni ve dürüst vergi düzeni siyasi istikrarın şartıdır",
+      "kutadgu_parallels": [
+        "Hayâ/uvut kavramı ile Konfüçyüs'ün utanma duygusu odaklı iç denetimi dikkate değer ölçüde benzer.",
+        "Aile terbiyesi, liyakatli memuriyet ve dil disiplini her iki geleneğin omurgasıdır."
+      ],
+      "kutadgu_contrasts": [
+        "Kutadgu Bilig, sert ve gecikmeyen yargısal yaptırımı (keskin bıçak ve uragun) da eşit ağırlıkla vurgular.",
+        "Yusuf Has Hacib'in askerî doktrin ve istihbarat analizleri Konfüçyüs'te çok sınırlıdır."
+      ],
+      "signature_quote": "Halkı cezayla yönlendirirseniz utanma duygusunu yitirir; erdem ve töreyle yönetirseniz kendi kendini düzeltir.",
+      "related_babs": [
+        7,
+        12,
+        20,
+        34,
+        44
+      ],
+      "related_concepts": [
+        "Uvut",
+        "Edep",
+        "Törü",
+        "Tapug"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 76,
+        "ahlak_merkezlilik": 98,
+        "realpolitik": 64,
+        "ekonomi_politik": 70,
+        "egitim_akil": 95,
+        "vicdan_denetimi": 92
+      }
+    },
+    {
+      "id": "farabi",
+      "name": "Fârâbî",
+      "work": "el-Medînetü'l-Fâzıla",
+      "year": "~945",
+      "era": "10. Yüzyıl (İslam Altın Çağı)",
+      "tradition": "İslam Siyaset Felsefesi (Meşşâî)",
+      "region": "Otrar / Bağdat / Halep",
+      "is_reference": false,
+      "core_ideal": "Akıl, erdem ve dayanışma üzerine kurulu Erdemli Şehir ve nihai saadet",
+      "legitimacy_source": "Faal Akıl'dan beslenen hikmet ve toplumsal mutluluk gayesi",
+      "ruler_model": "Filozof-peygamber çizgisinde on iki hasletli erdemli başkan (Reisü'l-Evvel)",
+      "law_view": "Gerçek yasa, toplumu gerçek saadete (saâdet-i kusvâ) ulaştıran akli-ilahi düzendir",
+      "ethics_vs_power": "Ahlak ve metafizik amaç, siyasetin üst ölçütüdür",
+      "justice_circle_relation": "Organizma benzetmesiyle her organın uyumu Adalet Dairesi'nin dengesine denk düşer",
+      "kutadgu_parallels": [
+        "Her iki düşünür de Orta Asya Türk kültür havzasından çıkarak saadeti siyasetin merkezine koyar.",
+        "Devleti canlı bir organizma gibi görüp akıl ile erdemi liderlik şartı sayarlar."
+      ],
+      "kutadgu_contrasts": [
+        "Fârâbî soyut felsefi sistem kurarken Yusuf Has Hacib alegorik diyalog, şiir ve somut bürokrasi kılavuzu yazar.",
+        "Kutadgu Bilig'de Türk devlet töresi ve vergi-ordu ekonomisi daha belirgin yer tutar."
+      ],
+      "signature_quote": "Erdemli şehir, sakinlerinin gerçek mutluluğa ulaşmak için yardımlaştığı şehirdir.",
+      "related_babs": [
+        6,
+        22,
+        23,
+        25,
+        58
+      ],
+      "related_concepts": [
+        "Kut",
+        "Bilig",
+        "Ukuş",
+        "Erdem"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 84,
+        "ahlak_merkezlilik": 96,
+        "realpolitik": 62,
+        "ekonomi_politik": 66,
+        "egitim_akil": 99,
+        "vicdan_denetimi": 90
+      }
+    },
+    {
+      "id": "kasgarli-mahmud",
+      "name": "Kaşgarlı Mahmud",
+      "work": "Dîvânu Lugâti't-Türk",
+      "year": "1072–1074",
+      "era": "11. Yüzyıl (Karahanlı)",
+      "tradition": "Karahanlı Filoloji, Kültür ve Devlet Bilinci",
+      "region": "Kaşgar / Bağdat",
+      "is_reference": false,
+      "core_ideal": "Türk dilinin, atasözlerinin, coğrafyasının ve medeniyet birikiminin evrensel tescili",
+      "legitimacy_source": "Tarihsel süreklilik, ortak dil ve halk bilgeliği (savlar)",
+      "ruler_model": "Diline, töresine ve geniş yurt coğrafyasına sahip çıkan bilge önder",
+      "law_view": "Atasözleri ve örfî gelenekte yaşayan toplumsal töre bilinci",
+      "ethics_vs_power": "Kültürel özgüven ve dil birliği siyasi gücün kalıcı temelidir",
+      "justice_circle_relation": "Üretim, konukseverlik ve emeğe saygıyı halk kültürü üzerinden belgeler",
+      "kutadgu_parallels": [
+        "Yusuf Has Hacib ile aynı çağda ve aynı Karahanlı kültür evreninde eser vermiştir.",
+        "Türkçe kavram dünyasını (kut, törü, bilig, erdem) yüksek medeniyet dili olarak inşa eder."
+      ],
+      "kutadgu_contrasts": [
+        "Kaşgarlı ansiklopedik sözlük-harita yazarken Yusuf Has Hacib kurgusal bir siyasetname mesnevisi kaleme alır.",
+        "Devlet hukuku ve iktidar psikolojisi Kutadgu Bilig'de çok daha sistematik incelenir."
+      ],
+      "signature_quote": "Türk dilini öğreniniz; çünkü onların uzun sürecek egemenliği vardır.",
+      "related_babs": [
+        7,
+        11,
+        64,
+        65
+      ],
+      "related_concepts": [
+        "Til",
+        "Söz",
+        "Törü",
+        "Budun"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 72,
+        "ahlak_merkezlilik": 82,
+        "realpolitik": 78,
+        "ekonomi_politik": 76,
+        "egitim_akil": 94,
+        "vicdan_denetimi": 70
+      }
+    },
+    {
+      "id": "nizamulmulk",
+      "name": "Nizamülmülk",
+      "work": "Siyasetname (Siyerü'l-Mülûk)",
+      "year": "~1091",
+      "era": "11. Yüzyıl (Büyük Selçuklu)",
+      "tradition": "İran-İslam Bürokrasi & Devlet Pratiği",
+      "region": "İsfahan / Bağdat",
+      "is_reference": false,
+      "core_ideal": "Güçlü devlet düzeni, düzenli istihbarat (berid), mezalim divanı ve mali disiplin",
+      "legitimacy_source": "İlahi düzenin yeryüzünde adalet ve asayişle korunması",
+      "ruler_model": "Halkı dinleyen, casusluk ağıyla denetleyen, âlimlere danışan tecrübeli sultan",
+      "law_view": "Hükümdarın haftada iki gün mezalim divanı kurarak mazluma bizzat adalet dağıtması",
+      "ethics_vs_power": "Adalet ve devlet bekası el ele yürür; ancak iç düzen için sıkı otorite şarttır",
+      "justice_circle_relation": "Adalet → güven → vergi → ordu zincirini uygulamalı idareye dönüştürür",
+      "kutadgu_parallels": [
+        "Her iki eser de 11. yüzyılda Türk hanedanlarına (Karahanlı ve Selçuklu) sunulmuştur.",
+        "Elçi, vezir, ordu, istihbarat ve maliye disiplininde çarpıcı uygulama benzerlikleri taşır."
+      ],
+      "kutadgu_contrasts": [
+        "Nizamülmülk daha tarihsel-anekdotçu ve bürokratik devlet realizmine yaslanır.",
+        "Kutadgu Bilig'de Odgurmış üzerinden yürütülen derin içsel vicdan ve fânilik eleştirisi çok daha güçlüdür."
+      ],
+      "signature_quote": "Krallık küfürle belki ayakta kalır ama zulümle asla ayakta kalamaz.",
+      "related_babs": [
+        25,
+        29,
+        30,
+        32,
+        34
+      ],
+      "related_concepts": [
+        "Buyruk",
+        "Sübaşı",
+        "Agıcı",
+        "Teyakkuz"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 86,
+        "ahlak_merkezlilik": 80,
+        "realpolitik": 96,
+        "ekonomi_politik": 88,
+        "egitim_akil": 84,
+        "vicdan_denetimi": 72
+      }
+    },
+    {
+      "id": "ibn-haldun",
+      "name": "İbn Haldun",
+      "work": "Mukaddime",
+      "year": "1377",
+      "era": "14. Yüzyıl (Mağrib / Mısır)",
+      "tradition": "Tarih Sosyolojisi & İktisat Felsefesi",
+      "region": "Tunus / Kahire",
+      "is_reference": false,
+      "core_ideal": "Asabiyet, umran ve devletlerin yükseliş-çöküş yasalarını kavrayan tarih bilimi",
+      "legitimacy_source": "Toplumsal dayanışma (asabiyet) ve üretimi koruyan hukuki düzen",
+      "ruler_model": "Aşırı vergiden ve lüksten kaçınan, mülkiyeti koruyan gerçekçi yönetici",
+      "law_view": "Zulüm medeniyetin (umran) yıkımıdır; mülkiyet güvenliği ekonomik hayatın temelidir",
+      "ethics_vs_power": "Tarihin nedensel yasaları iyi niyetten bağımsız biçimde işler",
+      "justice_circle_relation": "Adalet Dairesi'ni sosyolojik ve vergi-ekonomisi yasasına (Laffer benzeri eğri) bağlar",
+      "kutadgu_parallels": [
+        "Düşük/adil verginin refahı artırdığı, zulmün hazineyi kuruttuğu tezini birebir paylaşırlar.",
+        "Devletlerin ve talihin (kut/tavır) döngüsel yükseliş ve düşüşünü analiz ederler."
+      ],
+      "kutadgu_contrasts": [
+        "İbn Haldun betimleyici sosyolojik kanunlar ararken Yusuf Has Hacib normatif bir ahlak-siyaset rehberi yazar.",
+        "Bireysel iç terbiye ve alegorik diyalog Kutadgu Bilig'e özgüdür."
+      ],
+      "signature_quote": "Zulüm, umranın (uygarlığın) yıkılışının habercisidir.",
+      "related_babs": [
+        15,
+        25,
+        38,
+        64,
+        65
+      ],
+      "related_concepts": [
+        "Törü",
+        "Budun",
+        "Tavar",
+        "Kut"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 86,
+        "ahlak_merkezlilik": 78,
+        "realpolitik": 94,
+        "ekonomi_politik": 98,
+        "egitim_akil": 95,
+        "vicdan_denetimi": 72
+      }
+    },
+    {
+      "id": "machiavelli",
+      "name": "Niccolò Machiavelli",
+      "work": "Prens (Il Principe)",
+      "year": "1513",
+      "era": "16. Yüzyıl (Rönesans)",
+      "tradition": "Seküler Realpolitik",
+      "region": "Floransa",
+      "is_reference": false,
+      "core_ideal": "Prens'in virtù (kudret ve esneklik) ile fortuna'yı (talih) yönetip devleti koruması",
+      "legitimacy_source": "Fiili iktidar başarısı ve siyasi düzenin tesisi",
+      "ruler_model": "Gerektiğinde aslan kadar güçlü, tilki kadar kurnaz realist prens",
+      "law_view": "İyi yasalar ancak iyi ordularla birlikte anlam taşır",
+      "ethics_vs_power": "Geleneksel ahlak ile siyasi zorunluluk çatışırsa devletin bekası öncelenir",
+      "justice_circle_relation": "Ordu ve maliye gücü ortaktır; ancak zulmü yalnız verimsiz olduğu ölçüde sınırlar",
+      "kutadgu_parallels": [
+        "Her ikisi de değişen talihi (Kut / Fortuna) yönetme becerisini merkezi liderlik sorunu sayar.",
+        "Sübaşı (ordu), istihbarat ve diplomatik gerçekçilik konularında pragmatik gözlemler sunarlar."
+      ],
+      "kutadgu_contrasts": [
+        "En keskin ayrışma ahlak ve hukuk alanındadır: Machiavelli'de sözden dönmek caiz olabilirken Kutadgu Bilig'de yalan ve zulüm devleti kökten yıkar.",
+        "Kutadgu Bilig'de vicdan (Odgurmış) iktidarı frenleyen bağımsız güçtür; Machiavelli'de böylesi bir sınır yoktur."
+      ],
+      "signature_quote": "Bir prensin sevilmesi mi korkulması mı iyidir diye sorulursa; ikisi birden olmuyorsa korkulmak daha güvenlidir.",
+      "related_babs": [
+        15,
+        17,
+        30,
+        34,
+        52
+      ],
+      "related_concepts": [
+        "Kut",
+        "Küç",
+        "Yalgan",
+        "Sübaşı"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 50,
+        "ahlak_merkezlilik": 34,
+        "realpolitik": 99,
+        "ekonomi_politik": 72,
+        "egitim_akil": 86,
+        "vicdan_denetimi": 28
+      }
+    },
+    {
+      "id": "kinalizade",
+      "name": "Kınalızâde Ali Efendi",
+      "work": "Ahlâk-ı Alâî",
+      "year": "1565",
+      "era": "16. Yüzyıl (Osmanlı)",
+      "tradition": "Osmanlı Ahlak ve Siyaset Sentezi",
+      "region": "Şam / İstanbul",
+      "is_reference": false,
+      "core_ideal": "Nefis terbiyesi, aile düzeni ve Daire-i Adliye'nin sekiz halkalı kemali",
+      "legitimacy_source": "Şeriat, adalet dairesi ve itidal (ölçülülük) ahlakı",
+      "ruler_model": "Dört temel erdemi (hikmet, şecaat, iffet, adalet) şahsında birleştiren sultan",
+      "law_view": "Dünya bir bahçedir, duvarı devlettir; devletin nizamı şeriat ve kanundur",
+      "ethics_vs_power": "Kişisel ahlak, ev yönetimi ve devlet idaresi tek bir bütünün üç halkasıdır",
+      "justice_circle_relation": "Kutadgu Bilig'deki 5 halkalı zinciri 8 halkalı klasik Osmanlı Daire-i Adliye'sine taşır",
+      "kutadgu_parallels": [
+        "Adalet Dairesi'ni devletin ve medeniyetin matematiksel denge yasası olarak sunar.",
+        "Bireysel nefis terbiyesi ile kamu yönetimini ayrılmaz bir bütün olarak kurgular."
+      ],
+      "kutadgu_contrasts": [
+        "Kınalızâde Nasîrüddîn-i Tûsî ve İslam felsefesi terminolojisiyle sistematik ders kitabı dili kullanır.",
+        "Kutadgu Bilig doğrudan Karahanlı Türkçesi şiiri ve dört canlı alegorik karakter üzerinden konuşur."
+      ],
+      "signature_quote": "Adl'dir mûcib-i salâh-ı cihân / Cihân bir bâğdır dîvârı devlet.",
+      "related_babs": [
+        17,
+        20,
+        25,
+        38,
+        55
+      ],
+      "related_concepts": [
+        "Törü",
+        "Adl",
+        "Erdem",
+        "Kanaat"
+      ],
+      "scores": {
+        "hukuk_ustunlugu": 92,
+        "ahlak_merkezlilik": 96,
+        "realpolitik": 80,
+        "ekonomi_politik": 86,
+        "egitim_akil": 92,
+        "vicdan_denetimi": 94
+      }
+    }
+  ],
+  "concept_nodes": [
+    {
+      "id": "toru",
+      "label": "Törü",
+      "turkce": "Doğru Kanun / Adalet",
+      "group": "hukuk",
+      "term_ref": "Törü",
+      "x": 380,
+      "y": 145
+    },
+    {
+      "id": "koni",
+      "label": "Köni",
+      "turkce": "Doğruluk / Tarafsızlık",
+      "group": "hukuk",
+      "term_ref": "Köni",
+      "x": 240,
+      "y": 78
+    },
+    {
+      "id": "kuc",
+      "label": "Küç",
+      "turkce": "Zulüm / Zorbalık",
+      "group": "hukuk",
+      "term_ref": "Küç",
+      "x": 525,
+      "y": 72
+    },
+    {
+      "id": "ilig",
+      "label": "İlig",
+      "turkce": "Hükümdar",
+      "group": "devlet",
+      "term_ref": "İlig",
+      "x": 118,
+      "y": 168
+    },
+    {
+      "id": "buyruk",
+      "label": "Buyruk",
+      "turkce": "Vezir / İcra",
+      "group": "devlet",
+      "term_ref": "Buyruk",
+      "x": 195,
+      "y": 285
+    },
+    {
+      "id": "budun",
+      "label": "Budun",
+      "turkce": "Halk / Toplum",
+      "group": "devlet",
+      "term_ref": "Budun",
+      "x": 420,
+      "y": 270
+    },
+    {
+      "id": "tavar",
+      "label": "Tavar",
+      "turkce": "Hazine / Refah",
+      "group": "devlet",
+      "term_ref": "Tavar",
+      "x": 620,
+      "y": 255
+    },
+    {
+      "id": "su",
+      "label": "Sü",
+      "turkce": "Ordu / Güvenlik",
+      "group": "devlet",
+      "term_ref": "Sü",
+      "x": 645,
+      "y": 140
+    },
+    {
+      "id": "kut",
+      "label": "Kut",
+      "turkce": "Talih / Devlet İkbali",
+      "group": "hukuk",
+      "term_ref": "Kut",
+      "x": 380,
+      "y": 36
+    },
+    {
+      "id": "ukus",
+      "label": "Ukuş",
+      "turkce": "Kavrayış / Akıl",
+      "group": "akil",
+      "term_ref": "Ukuş",
+      "x": 135,
+      "y": 365
+    },
+    {
+      "id": "bilig",
+      "label": "Bilig",
+      "turkce": "Öğrenilmiş Bilgi",
+      "group": "akil",
+      "term_ref": "Bilig",
+      "x": 295,
+      "y": 378
+    },
+    {
+      "id": "til",
+      "label": "Til",
+      "turkce": "Dil / Söz Disiplini",
+      "group": "akil",
+      "term_ref": "Til",
+      "x": 70,
+      "y": 265
+    },
+    {
+      "id": "akibet",
+      "label": "Akıbet",
+      "turkce": "Vicdan / Son Hesap",
+      "group": "ahlak",
+      "term_ref": "Akıbet",
+      "x": 510,
+      "y": 365
+    },
+    {
+      "id": "uvut",
+      "label": "Uvut",
+      "turkce": "Hayâ / Öz Denetim",
+      "group": "ahlak",
+      "term_ref": "Uvut",
+      "x": 660,
+      "y": 368
+    },
+    {
+      "id": "akilik",
+      "label": "Akı",
+      "turkce": "Cömertlik",
+      "group": "ahlak",
+      "term_ref": "Akı",
+      "x": 375,
+      "y": 412
+    },
+    {
+      "id": "kanaat",
+      "label": "Kanaat",
+      "turkce": "Yetinme / Huzur",
+      "group": "ahlak",
+      "term_ref": "Kanaat",
+      "x": 685,
+      "y": 298
+    }
+  ],
+  "concept_links": [
+    {
+      "id": "ln-01",
+      "source": "toru",
+      "target": "budun",
+      "relation": "kosuludur",
+      "label": "zenginleştirir",
+      "note": "Adil kanun (törü) halkın güvenle üretip zenginleşmesinin ön koşuludur."
+    },
+    {
+      "id": "ln-02",
+      "source": "budun",
+      "target": "tavar",
+      "relation": "kosuludur",
+      "label": "besler",
+      "note": "Müreffeh halk düzenli vergi tabanıyla hazineyi doldurur."
+    },
+    {
+      "id": "ln-03",
+      "source": "tavar",
+      "target": "su",
+      "relation": "kosuludur",
+      "label": "yaşatır",
+      "note": "Dolu hazine orduyu ve sınır güvenliğini ayakta tutar."
+    },
+    {
+      "id": "ln-04",
+      "source": "su",
+      "target": "toru",
+      "relation": "destekler",
+      "label": "korur",
+      "note": "Güçlü ve disiplinli ordu yeniden kanun düzeninin ve ülkenin bekasını korur."
+    },
+    {
+      "id": "ln-05",
+      "source": "toru",
+      "target": "kuc",
+      "relation": "karsitidir",
+      "label": "zıt kutup",
+      "note": "Doğru kanun (törü) ile zulüm (küç) birbirini dışlar; biri gelirse diğeri çöker."
+    },
+    {
+      "id": "ln-06",
+      "source": "koni",
+      "target": "toru",
+      "relation": "destekler",
+      "label": "temellendirir",
+      "note": "Tarafsızlık ve doğruluk (köni) kanunun üç ayaklı taht gibi düz durmasını sağlar."
+    },
+    {
+      "id": "ln-07",
+      "source": "koni",
+      "target": "kuc",
+      "relation": "karsitidir",
+      "label": "yok eder",
+      "note": "Doğruluk eğriliği ve zorbalığı ortadan kaldırır."
+    },
+    {
+      "id": "ln-08",
+      "source": "toru",
+      "target": "kut",
+      "relation": "kosuludur",
+      "label": "kalıcı kılar",
+      "note": "Kut ancak doğru kanunla birlikte tutulduğunda uçmadan kalır."
+    },
+    {
+      "id": "ln-09",
+      "source": "kuc",
+      "target": "kut",
+      "relation": "karsitidir",
+      "label": "kaçırtır",
+      "note": "Zulüm başladığı anda siyasi meşruiyet ve talih (kut) elden gider."
+    },
+    {
+      "id": "ln-10",
+      "source": "ilig",
+      "target": "toru",
+      "relation": "temsil_eder",
+      "label": "temsil eder",
+      "note": "Hükümdar Kün Togdı şahsı değil bizzat Köni Törü'yü temsil eder."
+    },
+    {
+      "id": "ln-11",
+      "source": "ilig",
+      "target": "buyruk",
+      "relation": "destekler",
+      "label": "yetkilendirir",
+      "note": "Hükümdar yürütme ve istişare görevini liyakatli vezirle paylaşır."
+    },
+    {
+      "id": "ln-12",
+      "source": "buyruk",
+      "target": "toru",
+      "relation": "destekler",
+      "label": "icra eder",
+      "note": "Vezir, kanunun halk içinde adil biçimde uygulanmasını sağlar."
+    },
+    {
+      "id": "ln-13",
+      "source": "ukus",
+      "target": "buyruk",
+      "relation": "temsil_eder",
+      "label": "rehber olur",
+      "note": "Vezir Ögdülmiş'in temel gücü doğuştan gelen akıl ve muhakemedir (ukuş)."
+    },
+    {
+      "id": "ln-14",
+      "source": "ukus",
+      "target": "bilig",
+      "relation": "destekler",
+      "label": "derinleştirir",
+      "note": "Akıl, öğrenilen bilgiyi doğru kararlara dönüştürür."
+    },
+    {
+      "id": "ln-15",
+      "source": "bilig",
+      "target": "toru",
+      "relation": "destekler",
+      "label": "aydınlatır",
+      "note": "Bilgi olmadan adaletli ve öngörülü yasa konulamaz."
+    },
+    {
+      "id": "ln-16",
+      "source": "bilig",
+      "target": "til",
+      "relation": "destekler",
+      "label": "ölçü verir",
+      "note": "Bilgi, sözü ve dili diplomasi ile edep içinde disipline eder."
+    },
+    {
+      "id": "ln-17",
+      "source": "til",
+      "target": "ilig",
+      "relation": "destekler",
+      "label": "yüceltir",
+      "note": "Tatlı ve tartılı söz hükümdarın itibarını ve barışı korur."
+    },
+    {
+      "id": "ln-18",
+      "source": "akibet",
+      "target": "ilig",
+      "relation": "kosuludur",
+      "label": "denetler",
+      "note": "Odgurmış'ın temsil ettiği âkıbet bilinci iktidarı ahlaken sınırlar."
+    },
+    {
+      "id": "ln-19",
+      "source": "akibet",
+      "target": "buyruk",
+      "relation": "destekler",
+      "label": "dengeler",
+      "note": "Vicdan, pratik siyaset aklının tiranlığa kaymasını önler."
+    },
+    {
+      "id": "ln-20",
+      "source": "uvut",
+      "target": "akibet",
+      "relation": "destekler",
+      "label": "pekiştirir",
+      "note": "Hayâ duygusu içsel fren mekanizması olarak hesap bilincini diri tutar."
+    },
+    {
+      "id": "ln-21",
+      "source": "akibet",
+      "target": "kanaat",
+      "relation": "temsil_eder",
+      "label": "doğurur",
+      "note": "Dünyanın geçiciliğini bilen insan kanaat ve iç huzura erer."
+    },
+    {
+      "id": "ln-22",
+      "source": "kanaat",
+      "target": "kuc",
+      "relation": "karsitidir",
+      "label": "hırsı frenler",
+      "note": "Kanaat açgözlülüğü ve başkalarının hakkına yönelen zorbalığı engeller."
+    },
+    {
+      "id": "ln-23",
+      "source": "akilik",
+      "target": "budun",
+      "relation": "destekler",
+      "label": "dayanışma",
+      "note": "Cömertlik (akı) toplumsal dayanışmayı ve yoksulun korunmasını sağlar."
+    },
+    {
+      "id": "ln-24",
+      "source": "bilig",
+      "target": "akilik",
+      "relation": "destekler",
+      "label": "anlam katar",
+      "note": "Bilge kişi malını biriktirerek değil hayır ve iyilikle paylaşarak kalıcı ad bırakır."
+    }
+  ]
+}

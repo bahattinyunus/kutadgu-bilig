@@ -1,8 +1,8 @@
 {
   "meta": {
     "title": "Kutadgu Bilig Kavram Sözlüğü",
-    "count": 125,
-    "version": "2.0"
+    "count": 140,
+    "version": "2.1"
   },
   "items": [
     {
@@ -2004,6 +2004,246 @@
       "pair": "Yeti Kök (Yedi Gezegen)",
       "etymology": "Eski Türkçe ükek 'kale kulesi, burç'",
       "context": "Bab 5'teki on iki burcun (Kozı'dan Balık'a) gökyüzündeki konak yerlerini ifade eder."
+    },
+    {
+      "id": "kav-126",
+      "term": "Körgül",
+      "variants": [
+        "İtaat",
+        "Boyun Eğme"
+      ],
+      "turkce": "Düzenli itaat, yasal bağlılık",
+      "english": "Lawful obedience, civic compliance",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "Yagı (İsyan / Düşman)",
+      "etymology": "Eski Türkçe kör- 'görmek, gözetmek' kökünden",
+      "context": "Halkın adil kanuna (törü) duyduğu gönüllü saygı ve kamu düzenine bağlılığını ifade eder."
+    },
+    {
+      "id": "kav-127",
+      "term": "Eşiklik",
+      "variants": [
+        "Tüzlük",
+        "Birlik"
+      ],
+      "turkce": "Kanun önünde eşitlik, tarafsızlık",
+      "english": "Equality before the law, impartiality",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Kün Togdı",
+      "pair": "Kıngır (Kayırmacılık / Eğrilik)",
+      "etymology": "Eski Türkçe eş/teng 'denk, eşit' anlam alanından",
+      "context": "Üç ayaklı tahtta oğul ile yabancı yolcunun aynı ölçüyle yargılanmasını anlatır."
+    },
+    {
+      "id": "kav-128",
+      "term": "Kapugdaşı",
+      "variants": [
+        "Saray Ehli",
+        "Devlet Mensubu"
+      ],
+      "turkce": "Saray kapısında görevli devlet adamı",
+      "english": "Court official, public servant",
+      "domain": "devlet-ve-hukuk",
+      "domain_label": "Devlet ve Hukuk",
+      "related_character": "Ögdülmiş",
+      "pair": "Budun (Halk)",
+      "etymology": "Eski Türkçe kapug 'kapı, saray' + -daş eki",
+      "context": "Bab 38'de devlet görevlileriyle geçinme adabının ve kamusal etik sorumluluğun öznesidir."
+    },
+    {
+      "id": "kav-129",
+      "term": "Süzük",
+      "variants": [
+        "Arıg",
+        "Berrak"
+      ],
+      "turkce": "Duru, berrak, arınmış kavrayış",
+      "english": "Clear, pure, refined understanding",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Ögdülmiş",
+      "pair": "Bulanık (Karışık Zihin)",
+      "etymology": "Eski Türkçe süz- 'süzmek, arıtmak' fiilinden",
+      "context": "Bilgiyle arınmış ve öfkeden sıyrılmış berrak karar alma zihnini niteler."
+    },
+    {
+      "id": "kav-130",
+      "term": "Körümçi",
+      "variants": [
+        "Gözlemci",
+        "Uzağı Gören"
+      ],
+      "turkce": "Öngörülü, ileriyi okuyan bilge",
+      "english": "Foresighted observer, strategic thinker",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Ögdülmiş",
+      "pair": "Gafil (Dikkatsiz)",
+      "etymology": "Eski Türkçe kör- 'görmek' fiilinden türeyen isim",
+      "context": "Kriz gelmeden önce işaretleri okuyup tedbir alan stratejik aklı temsil eder."
+    },
+    {
+      "id": "kav-131",
+      "term": "Yörük",
+      "variants": [
+        "Yörig",
+        "Tabir"
+      ],
+      "turkce": "İşlek anlam, yorumlayıcı akıl yürütme",
+      "english": "Fluent interpretation, reasoned commentary",
+      "domain": "akil-ve-bilgi",
+      "domain_label": "Akıl ve Bilgi",
+      "related_character": "Odgurmış",
+      "pair": "Tutuk (Kapalı İfade)",
+      "etymology": "Eski Türkçe yorı- 'yürümek, yorumlamak' kökünden",
+      "context": "Özellikle rüya tabiri ve alegorik sembollerin çok katmanlı çözümlemesinde kullanılır."
+    },
+    {
+      "id": "kav-132",
+      "term": "Tüzünlük",
+      "variants": [
+        "Hilm",
+        "Yumuşak Huyluluk"
+      ],
+      "turkce": "Nezaket, ölçülü yumuşaklık, asalet",
+      "english": "Gentleness, measured poise, nobility",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Ay Toldı",
+      "pair": "Katıglık (Sertlik / Kabalık)",
+      "etymology": "Eski Türkçe tüzün 'yumuşak huylu, asil' sıfatından",
+      "context": "İktidar ve güç sahibinin öfkeye kapılmadan zarafetle hükmetmesini ifade eder."
+    },
+    {
+      "id": "kav-133",
+      "term": "Özüglük",
+      "variants": [
+        "İhlas",
+        "İçtenlik"
+      ],
+      "turkce": "Samimiyet, riyasızlık, iç dürüstlük",
+      "english": "Sincerity, purity of intention",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Odgurmış",
+      "pair": "Közsüzlük (İkiyüzlülük)",
+      "etymology": "Eski Türkçe öz 'kendi, iç hakikat' kökünden",
+      "context": "Söz ile gönül arasındaki tam uyumu ve çıkar gözetmeyen ahlaki bütünlüğü anlatır."
+    },
+    {
+      "id": "kav-134",
+      "term": "Tapug",
+      "variants": [
+        "Hizmet",
+        "Kulluk"
+      ],
+      "turkce": "Adanmış kamu hizmeti, görev ahlakı",
+      "english": "Devoted service, public duty",
+      "domain": "ahlak-ve-erdem",
+      "domain_label": "Ahlak ve Erdem",
+      "related_character": "Ögdülmiş",
+      "pair": "Bozgunluk (İhmal)",
+      "etymology": "Eski Türkçe tap- 'hizmet etmek, hürmet göstermek' kökünden",
+      "context": "Halka ve devlete hizmet etmenin hem dünyevi hem manevi sorumluluk boyutunu taşır."
+    },
+    {
+      "id": "kav-135",
+      "term": "Törüçi",
+      "variants": [
+        "Yargıç",
+        "Adalet Görevlisi"
+      ],
+      "turkce": "Kanun uygulayıcısı, yargı görevlisi",
+      "english": "Law enforcer, magistrate",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Kün Togdı",
+      "pair": "Küççi (Zorba)",
+      "etymology": "Eski Türkçe törü 'yasa' + -çi meslek eki",
+      "context": "Saray ve vilayetlerde kanunu tarafsızca uygulayan adalet memurlarını niteler."
+    },
+    {
+      "id": "kav-136",
+      "term": "Yolçı",
+      "variants": [
+        "Kılavuz",
+        "Yoldaş"
+      ],
+      "turkce": "Yol gösteren rehber, kılavuz",
+      "english": "Guide, pathfinder, fellow traveler",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Yusuf Has Hacib",
+      "pair": "Azgan (Yolunu Şaşıran)",
+      "etymology": "Eski Türkçe yol + -çı yapım eki",
+      "context": "Hem kervan güvenliğini sağlayan rehberi hem de bilgelik kitabının manevi işlevini çağrıştırır."
+    },
+    {
+      "id": "kav-137",
+      "term": "Oğul-Kız",
+      "variants": [
+        "Urug",
+        "Evlat"
+      ],
+      "turkce": "Aile nesli, yetiştirilen genç kuşak",
+      "english": "Offspring, rising generation",
+      "domain": "toplum-ve-meslekler",
+      "domain_label": "Toplum ve Meslekler",
+      "related_character": "Ay Toldı",
+      "pair": "Karılık (İhtiyarlık)",
+      "etymology": "Eski Türkçe oğul 'evlat' ve kız ikilemesi",
+      "context": "Ailenin en temel kamusal ödevi olarak erkek ve kız çocuklara birlikte bilgi ve edep kazandırılmasını simgeler."
+    },
+    {
+      "id": "kav-138",
+      "term": "Arzu",
+      "variants": [
+        "Utarit",
+        "Merkür"
+      ],
+      "turkce": "Merkür gezegeni (Yeti Kök'ten)",
+      "english": "Mercury (one of the Seven Planets)",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Ögdülmiş",
+      "pair": "Sekentir (Satürn)",
+      "etymology": "Karahanlı astronomi geleneğinde altıncı gezegen adı",
+      "context": "Bab 5'teki yedi gezegen diziliminde zekâ, yazı, ticaret ve iletişimle ilişkilendirilen gökcismidir."
+    },
+    {
+      "id": "kav-139",
+      "term": "Tört Töz",
+      "variants": [
+        "Dört Unsur",
+        "Çâr-Unsur"
+      ],
+      "turkce": "Toprak, su, ateş ve hava dörtlüsü",
+      "english": "The Four Classical Elements",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Yusuf Has Hacib",
+      "pair": "Bozuluş (Dengesizlik)",
+      "etymology": "Eski Türkçe tört 'dört' + töz 'kök, temel unsur'",
+      "context": "Kozmik bedenin, insan mizacının ve dört alegorik sütun dengesinin tabii karşılığıdır."
+    },
+    {
+      "id": "kav-140",
+      "term": "Kervansaray",
+      "variants": [
+        "Konak",
+        "Rıbat"
+      ],
+      "turkce": "Dünya hayatının geçici konaklama yeri",
+      "english": "Caravanserai, temporary waystation of life",
+      "domain": "kozmoloji-ve-doga",
+      "domain_label": "Kozmoloji ve Doğa",
+      "related_character": "Odgurmış",
+      "pair": "Mengü Ajun (Ebedi Âlem)",
+      "etymology": "İpek Yolu konaklama mimarisinden edebî metafor",
+      "context": "Eserin özellikle kapanış bölümlerinde fani dünyanın geçiciliğini anlatan kurucu zaman metaforudur."
     }
   ]
 }

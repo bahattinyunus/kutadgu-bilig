@@ -204,6 +204,17 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                 ("secenekler", ("choices",)),
             ],
         },
+        {
+            "filename": "karsilastirma.json",
+            "optional": True,
+            "array_keys": ("thinkers",),
+            "id_keys": ("id",),
+            "require_meta_count": True,
+            "item_rules": [
+                ("ad", ("name",)),
+                ("eser", ("work",)),
+            ],
+        },
     ]
 
     for spec in specs:
@@ -314,6 +325,58 @@ def validate_json_data(root_dir: Path) -> tuple[list[str], dict[str, int]]:
                     errors.append(
                         f"[JSON] senaryolar.json[{idx}] (id={item.get('id')!r}) en az 2 karar seçeneği (choices) içermelidir."
                     )
+
+        if filename == "karsilastirma.json":
+            axes = payload.get("axes")
+            axis_ids: list[str] = []
+            if not isinstance(axes, list) or len(axes) < 3:
+                errors.append("[JSON] karsilastirma.json içinde 'axes' en az 3 öğeli liste olmalıdır.")
+            else:
+                for idx, ax in enumerate(axes):
+                    if not isinstance(ax, dict) or not ax.get("id") or not ax.get("label"):
+                        errors.append(f"[JSON] karsilastirma.json axes[{idx}] için 'id' ve 'label' zorunludur.")
+                    else:
+                        axis_ids.append(str(ax["id"]))
+            for idx, th in enumerate(items):
+                if not isinstance(th, dict):
+                    continue
+                scores = th.get("scores")
+                if not isinstance(scores, dict):
+                    errors.append(f"[JSON] karsilastirma.json thinkers[{idx}] 'scores' sözlük olmalıdır.")
+                    continue
+                for aid in axis_ids:
+                    val = scores.get(aid)
+                    if not isinstance(val, (int, float)) or isinstance(val, bool) or not (0 <= val <= 100):
+                        errors.append(
+                            f"[JSON] karsilastirma.json ({th.get('id')!r}) geçersiz '{aid}' skoru: {val!r} (0–100 olmalı)."
+                        )
+            nodes = payload.get("concept_nodes")
+            links = payload.get("concept_links")
+            node_ids: set[str] = set()
+            if not isinstance(nodes, list) or not nodes:
+                errors.append("[JSON] karsilastirma.json içinde 'concept_nodes' boş olmayan liste olmalıdır.")
+            else:
+                for idx, nd in enumerate(nodes):
+                    if not isinstance(nd, dict) or not nd.get("id") or not nd.get("label"):
+                        errors.append(f"[JSON] karsilastirma.json concept_nodes[{idx}] için 'id' ve 'label' zorunludur.")
+                    else:
+                        nid = str(nd["id"]).strip()
+                        if nid in node_ids:
+                            errors.append(f"[JSON] karsilastirma.json concept_nodes tekrarlanan id: '{nid}'.")
+                        node_ids.add(nid)
+            if not isinstance(links, list) or not links:
+                errors.append("[JSON] karsilastirma.json içinde 'concept_links' boş olmayan liste olmalıdır.")
+            elif node_ids:
+                for idx, ln in enumerate(links):
+                    if not isinstance(ln, dict):
+                        errors.append(f"[JSON] karsilastirma.json concept_links[{idx}] sözlük olmalıdır.")
+                        continue
+                    src = str(ln.get("source", "")).strip()
+                    tgt = str(ln.get("target", "")).strip()
+                    if src not in node_ids or tgt not in node_ids:
+                        errors.append(
+                            f"[JSON] karsilastirma.json concept_links[{idx}] ({ln.get('id')!r}) geçersiz düğüm referansı: {src!r} -> {tgt!r}"
+                        )
 
     # Opsiyonel bileşik şema: kozmoloji_ve_toplum.json
     kozmo_path = data_dir / "kozmoloji_ve_toplum.json"
@@ -428,6 +491,25 @@ def validate_svg_assets(root_dir: Path) -> tuple[list[str], int]:
     return errors, len(svg_files)
 
 
+def validate_png_assets(root_dir: Path) -> tuple[list[str], int]:
+    """assets/images/*.png dosyalarının geçerli PNG başlığına sahip olduğunu doğrular."""
+    errors: list[str] = []
+    images_dir = root_dir / "assets" / "images"
+    if not images_dir.is_dir():
+        return errors, 0
+
+    png_sig = b"\x89PNG\r\n\x1a\n"
+    png_files = sorted(images_dir.glob("*.png"))
+    for png_file in png_files:
+        try:
+            header = png_file.read_bytes()[:8]
+            if len(header) < 8 or header != png_sig:
+                errors.append(f"[PNG] {png_file.relative_to(root_dir)} geçerli PNG imzası taşımıyor.")
+        except OSError as exc:
+            errors.append(f"[PNG] {png_file.relative_to(root_dir)} okunamadı: {exc}")
+    return errors, len(png_files)
+
+
 def validate_cross_references(root_dir: Path) -> list[str]:
     """Veri dosyaları arasındaki bab ve karakter kimliği çapraz referanslarını doğrular."""
     errors: list[str] = []
@@ -507,6 +589,17 @@ def validate_cross_references(root_dir: Path) -> list[str]:
                     f"[REF] senaryolar.json ({item.get('id')!r}) geçersiz bab referansı: {bab_val}"
                 )
 
+    cmp_data = _load("karsilastirma.json")
+    if valid_babs and cmp_data:
+        for th in cmp_data.get("thinkers", []) or []:
+            if not isinstance(th, dict):
+                continue
+            for bab_val in th.get("related_babs", []) or []:
+                if isinstance(bab_val, int) and not isinstance(bab_val, bool) and bab_val not in valid_babs:
+                    errors.append(
+                        f"[REF] karsilastirma.json ({th.get('id')!r}) geçersiz related_babs referansı: {bab_val}"
+                    )
+
     if karakterler_data and munazaralar_data:
         _, pillar_items = _find_items_array(karakterler_data, ("pillars", "karakterler", "items", "characters"))
         valid_pillar_ids = {
@@ -579,6 +672,7 @@ def validate_web_files(root_dir: Path) -> tuple[list[str], int]:
                     ("dunya_arsivi", "dunya_arsivi.json", ("manuscripts",)),
                     ("kozmoloji_ve_toplum", "kozmoloji_ve_toplum.json", ("social_classes",)),
                     ("senaryolar", "senaryolar.json", ("items", "senaryolar", "scenarios")),
+                    ("karsilastirma", "karsilastirma.json", ("thinkers",)),
                 )
                 for key, fname, arr_keys in optional_bundle_specs:
                     if (root_dir / "data" / fname).is_file() and key not in bundle_json:
@@ -630,9 +724,10 @@ def validate_all(root_dir: Path | None = None) -> dict[str, Any]:
     ref_errors = validate_cross_references(root)
     md_errors, md_stats = validate_markdown_links(root)
     svg_errors, svg_count = validate_svg_assets(root)
+    png_errors, png_count = validate_png_assets(root)
     web_errors, web_count = validate_web_files(root)
 
-    all_errors = json_errors + ref_errors + md_errors + svg_errors + web_errors
+    all_errors = json_errors + ref_errors + md_errors + svg_errors + png_errors + web_errors
     return {
         "ok": len(all_errors) == 0,
         "errors": all_errors,
@@ -642,6 +737,7 @@ def validate_all(root_dir: Path | None = None) -> dict[str, Any]:
             "markdown_files": md_stats["files"],
             "markdown_links_checked": md_stats["links"],
             "svg_files": svg_count,
+            "png_files": png_count,
             "web_files_valid": web_count,
         },
     }
@@ -662,6 +758,7 @@ def main(argv: Sequence[str] | None = None, root_dir: Path | None = None) -> int
         f"{summary['markdown_links_checked']} göreli link kontrol edildi"
     )
     print(f"SVG varlıkları        : {summary['svg_files']} dosya kontrol edildi")
+    print(f"PNG görselleri        : {summary.get('png_files', 0)} dosya kontrol edildi")
     print(f"Web dosyaları         : {summary['web_files_valid']}/4 geçerli")
 
     errors: list[str] = report["errors"]

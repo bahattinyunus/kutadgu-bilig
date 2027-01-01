@@ -16,7 +16,7 @@ Yusuf Has Hacib'in 1069 tarihli eseri **Kutadgu Bilig** için hazırlanmış, s�
 - **IV. Dört Sütun & Adalet Dairesi Simülatörü:**
   - Kün Togdı, Ay Toldı, Ögdülmiş ve Odgurmış sütunları üzerinde **çoklu sütun stres testi** ve **canlı Devlet Sağlığı Göstergesi (`%0–%100`)** ile 5 halkalı Adalet Dairesi (Beyit 2057–2058) zincirleme çöküş ve onarım simülasyonu.
 - **V. Büyük Münazaralar (Diyalog Tiyatrosu):**
-  - 8 büyük felsefi münazara sahnesini (32 tur) karakter renk kodlu karşılıklı diyalog görünümünde, paralel dil geçişleriyle, tıklanabilir kavram etiketleriyle ve felsefi sentez kutusuyla inceleme.
+  - 10 büyük felsefi münazara sahnesini (40 tur) karakter renk kodlu karşılıklı diyalog görünümünde, paralel dil geçişleriyle, tıklanabilir kavram etiketleriyle ve felsefi sentez kutusuyla inceleme.
 - **VI. Külliyat Analitik, Mütekarib Aruz Laboratuvarı & Konkordans:**
   - İki dizelik (çok satırlı) Karahanlıca heceleyici, *fe'ûlün fe'ûlün fe'ûlün fe'ûl* (`• – – | • – – | • – – | • –`) uyum ölçeri, **imale/zihaf tanısı**, **Karahanlıca Konkordans (en sık geçen 16 tıklanabilir sözcük)** ve tıklanabilir çubuk grafikler.
 - **VII. Bilgelik Sınavı (Quiz):**
@@ -28,9 +28,11 @@ Yusuf Has Hacib'in 1069 tarihli eseri **Kutadgu Bilig** için hazırlanmış, s�
 - **X. Küresel Literatür, Nüshalar & Çok Dilli Arşiv:**
   - Crossref, Open Library ve Internet Archive'dan çekilen **200 tekil akademik yayın**, **3 ana yazma nüsha**, **16 tarihî neşir**, **22 maddelik tarihî kronoloji**, **21 Wikidata dünya dili (`Q1753178`)**, TR/EN ansiklopedik özetler ve filtrelenmiş kaynakça **Markdown (`.md`) dışa aktarımı**.
 - **XI. Görsel Galeri & Hikmet Tabloları:**
-  - 11. yüzyıl Karahanlı el yazması estetiğiyle **Nano Banana** kullanılarak üretilen **4 özgün illüstrasyon**, altın çerçeveli 2×2 galeri, tam ekran **Lightbox** modal (`ArrowLeft`/`ArrowRight`/`Esc`), çok dilli imza beyitleri, panoya kopyalama ve ilgili beyitlere tek tıkla geçiş.
+  - 11. yüzyıl Karahanlı el yazması estetiğiyle **Nano Banana** kullanılarak üretilen **8 özgün illüstrasyon**, tema filtreli galeri (`Tümü`, `Siyaset & Hukuk`, `Felsefe & Diyalog`, `Sembolizm & Kozmoloji`), tam ekran **Lightbox** modal (`ArrowLeft`/`ArrowRight`/`Esc`), çok dilli imza beyitleri, panoya kopyalama ve ilgili beyitlere tek tıkla geçiş.
 - **XII. Dîvân Karar Simülatörü:**
-  - 12 tarihî-alegorik Karahanlı yönetişim ve ahlak ikilemi; 4 canlı sütun göstergesi (**Köni Törü**, **Kut**, **Ukuş**, **Akıbet**), anlık etki rozetleri, Yusuf Has Hacib hükmü ve final **Hükümdarlık Karnesi** arketip değerlendirmesi.
+  - 12 tarihî-alegorik Karahanlı yönetişim ve ahlak ikilemi; 4 canlı sütun göstergesi (**Köni Törü**, **Kut**, **Ukuş**, **Akıbet**), deterministik skorlama, en iyi skor kaydı (`localStorage`), Yusuf Has Hacib hükmü ve **Markdown (`.md`) Hükümdarlık Karnesi dışa aktarımı**.
+- **XIII. Medeniyetler & Kavram Ağı:**
+  - Yusuf Has Hacib'in 10 dünya düşünürüyle **6 eksenli canlı SVG radar grafiğinde** karşılaştırılması, tıklanabilir Bab/Kavram bağlantıları ve 16 düğüm / 24 ilişkiden oluşan etkileşimli **Kavram Takımyıldızı (Knowledge Graph)**.
 
 ## Çalıştırma Yöntemleri
 
@@ -57,7 +59,7 @@ http://localhost:8000/web/
 
 ## Dosya Yapısı
 
-- `web/index.html` — Tek sayfa uygulama iskeleti, 12 modül ve global komut paleti yapısı
+- `web/index.html` — Tek sayfa uygulama iskeleti, 13 modül ve global komut paleti yapısı
 - `web/styles.css` — Lapis/altın ve parşömen/mürekkep temalı duyarlı ve baskıya hazır (`@media print`) tasarım
-- `web/app.js` — Veri yükleme sözleşmesi (`window.KUTADGU_DATA` + paralel `fetch` yedeği) ve 12 etkileşimli modül mantığı
+- `web/app.js` — Veri yükleme sözleşmesi (`window.KUTADGU_DATA` + paralel `fetch` yedeği) ve 13 etkileşimli modül mantığı
 - `web/data-bundle.js` — `tools/build_web_bundle.py` tarafından üretilen birleşik veri paketi

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 580" role="img" aria-labelledby="title desc">
+  <title id="title">Kutadgu Bilig — Medeniyetler Sentezi, Kavram Takımyıldızı ve Metafor Evreni</title>
+  <desc id="desc">10 düşünürlü 6 eksenli karşılaştırmalı siyaset felsefesi matrisi, Törü-Kut-Ukuş-Akıbet kavram ağı ve 12 kurucu metafor kümesi.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="52%" stop-color="#132244"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c69738"/>
+      <stop offset="50%" stop-color="#f3d47c"/>
+      <stop offset="100%" stop-color="#c69738"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1b2d52" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#101c36" stop-opacity="0.96"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#020617" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1120" height="580" rx="18" fill="url(#bgGrad)"/>
+  <rect x="14" y="14" width="1092" height="552" rx="14" fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-opacity="0.65"/>
+  <rect x="22" y="22" width="1076" height="536" rx="10" fill="none" stroke="#d4af37" stroke-width="0.6" stroke-opacity="0.35"/>
+
+  <!-- Header -->
+  <text x="560" y="60" text-anchor="middle" fill="#f3d47c" font-family="Georgia, 'Times New Roman', serif" font-size="24.5" font-weight="700" letter-spacing="0.8">
+    KUTADGU BİLİG · MEDENİYET SENTEZİ VE METAFOR EVRENİ
+  </text>
+  <text x="560" y="86" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">
+    6 Eksenli Karşılaştırmalı Siyaset Felsefesi • Çekirdek Kavram Takımyıldızı • 12 Kurucu Edebî Metafor Kümesi
+  </text>
+  <line x1="200" y1="102" x2="920" y2="102" stroke="url(#goldGrad)" stroke-width="1.2" stroke-opacity="0.6"/>
+
+  <!-- Left Panel: 6-Axis Civilization Synthesis -->
+  <g filter="url(#shadow)">
+    <rect x="44" y="128" width="330" height="360" rx="14" fill="url(#cardGrad)" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.7"/>
+    <text x="209" y="160" text-anchor="middle" fill="#f3d47c" font-family="Georgia, serif" font-size="16.5" font-weight="700">6 EKSENLİ MEDENİYET SENTEZİ</text>
+    <text x="209" y="179" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">10 Düşünür • Yusuf Has Hacib Referans</text>
+
+    <!-- Stylized Hexagon Radar -->
+    <g transform="translate(209, 286)">
+      <polygon points="0,-78 67.5,-39 67.5,39 0,78 -67.5,39 -67.5,-39" fill="#0b132b" fill-opacity="0.6" stroke="#334155" stroke-width="1"/>
+      <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="none" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <polygon points="0,-26 22.5,-13 22.5,13 0,26 -22.5,13 -22.5,-13" fill="none" stroke="#334155" stroke-width="0.8" stroke-dasharray="3,3"/>
+      <line x1="0" y1="-78" x2="0" y2="78" stroke="#334155" stroke-width="0.8"/>
+      <line x1="-67.5" y1="-39" x2="67.5" y2="39" stroke="#334155" stroke-width="0.8"/>
+      <line x1="-67.5" y1="39" x2="67.5" y2="-39" stroke="#334155" stroke-width="0.8"/>
+
+      <!-- Yusuf Has Hacib Polygon -->
+      <polygon points="0,-75 63.5,-36.6 59.4,34.3 0,71.7 -64.1,37 -64.1,-37" fill="#d4af37" fill-opacity="0.22" stroke="#f3d47c" stroke-width="2.1"/>
+      <!-- Machiavelli Comparison Polygon -->
+      <polygon points="0,-39 23,-13.3 66.8,38.6 0,56.2 -58,33.5 -18.9,-10.9" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="4,2"/>
+
+      <text x="0" y="-86" text-anchor="middle" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Hukuk</text>
+      <text x="84" y="-36" text-anchor="middle" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Ahlak</text>
+      <text x="88" y="42" text-anchor="middle" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Realizm</text>
+      <text x="0" y="94" text-anchor="middle" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Ekonomi</text>
+      <text x="-84" y="42" text-anchor="middle" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Akıl</text>
+      <text x="-86" y="-36" text-anchor="middle" fill="#fef3c7" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5" font-weight="700">Vicdan</text>
+    </g>
+
+    <!-- Legend -->
+    <rect x="64" y="396" width="290" height="74" rx="9" fill="#0b132b" stroke="#334155" stroke-width="1"/>
+    <line x1="78" y1="418" x2="104" y2="418" stroke="#f3d47c" stroke-width="2.4"/>
+    <text x="112" y="422" fill="#f8fafc" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Yusuf Has Hacib (1069) — Dengeli Altıgen</text>
+    <line x1="78" y1="438" x2="104" y2="438" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="112" y="442" fill="#bae6fd" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Machiavelli (1513) — Realpolitik Asimetrisi</text>
+    <text x="209" y="460" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', Arial, sans-serif" font-size="10">Platon • Aristoteles • Konfüçyüs • Fârâbî • Kaşgarlı • Nizamülmülk • İbn Haldun • Kınalızâde</text>
+  </g>
+
+  <!-- Center Panel: Concept Constellation -->
+  <g filter="url(#shadow)">
+    <rect x="395" y="128" width="330" height="360" rx="14" fill="url(#cardGrad)" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.7"/>
+    <text x="560" y="160" text-anchor="middle" fill="#f3d47c" font-family="Georgia, serif" font-size="16.5" font-weight="700">KAVRAM TAKIMYILDIZI</text>
+    <text x="560" y="179" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">16 Çekirdek Terim • 24 İlişki Bağlantısı</text>
+
+    <!-- Edges -->
+    <g stroke-width="1.6" stroke-opacity="0.8">
+      <line x1="560" y1="262" x2="560" y2="210" stroke="#f59e0b"/>
+      <line x1="560" y1="262" x2="462" y2="294" stroke="#34d399"/>
+      <line x1="560" y1="262" x2="658" y2="294" stroke="#ef4444" stroke-dasharray="4,3"/>
+      <line x1="560" y1="262" x2="480" y2="372" stroke="#38bdf8"/>
+      <line x1="560" y1="262" x2="638" y2="372" stroke="#c084fc"/>
+      <line x1="480" y1="372" x2="638" y2="372" stroke="#34d399"/>
+      <line x1="462" y1="294" x2="480" y2="372" stroke="#38bdf8"/>
+      <line x1="658" y1="294" x2="560" y2="210" stroke="#ef4444" stroke-dasharray="4,3"/>
+    </g>
+
+    <!-- Nodes -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-weight="700" text-anchor="middle">
+      <circle cx="560" cy="262" r="24" fill="#d4af37" fill-opacity="0.25" stroke="#f3d47c" stroke-width="2"/>
+      <text x="560" y="266" fill="#fef3c7" font-size="12">TÖRÜ</text>
+
+      <circle cx="560" cy="210" r="18" fill="#1e3a5f" stroke="#38bdf8" stroke-width="1.6"/>
+      <text x="560" y="214" fill="#e0f2fe" font-size="10.5">KUT</text>
+
+      <circle cx="462" cy="294" r="19" fill="#163b38" stroke="#34d399" stroke-width="1.6"/>
+      <text x="462" y="298" fill="#d1fae5" font-size="10.5">KÖNİ</text>
+
+      <circle cx="658" cy="294" r="19" fill="#451a24" stroke="#ef4444" stroke-width="1.6"/>
+      <text x="658" y="298" fill="#fecaca" font-size="10.5">KÜÇ</text>
+
+      <circle cx="480" cy="372" r="20" fill="#1e2f5c" stroke="#60a5fa" stroke-width="1.6"/>
+      <text x="480" y="376" fill="#dbeafe" font-size="10.5">UKUŞ</text>
+
+      <circle cx="638" cy="372" r="22" fill="#2e1f4d" stroke="#c084fc" stroke-width="1.6"/>
+      <text x="638" y="376" fill="#f3e8ff" font-size="10">AKIBET</text>
+    </g>
+
+    <rect x="419" y="410" width="282" height="60" rx="9" fill="#0b132b" stroke="#334155" stroke-width="1"/>
+    <text x="560" y="432" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Arial, sans-serif" font-size="11">
+      <tspan fill="#34d399">●</tspan> Destekler   <tspan fill="#f59e0b">●</tspan> Koşuludur   <tspan fill="#ef4444">●</tspan> Karşıtıdır   <tspan fill="#c084fc">●</tspan> Temsil Eder
+    </text>
+    <text x="560" y="454" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5">
+      Web Portalı Modül XIII'te tüm düğümler etkileşimlidir.
+    </text>
+  </g>
+
+  <!-- Right Panel: Metaphor Universe -->
+  <g filter="url(#shadow)">
+    <rect x="746" y="128" width="330" height="360" rx="14" fill="url(#cardGrad)" stroke="#d4af37" stroke-width="1.3" stroke-opacity="0.7"/>
+    <text x="911" y="160" text-anchor="middle" fill="#f3d47c" font-family="Georgia, serif" font-size="16.5" font-weight="700">12 METAFOR KÜMESİ</text>
+    <text x="911" y="179" text-anchor="middle" fill="#94a3b8" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5">Karahanlı Şiir Dili ve Sembol Sistemi</text>
+
+    <g font-family="'Segoe UI', Arial, sans-serif">
+      <rect x="770" y="198" width="282" height="46" rx="9" fill="#1e3a5f" stroke="#f59e0b" stroke-width="1.1"/>
+      <text x="786" y="218" fill="#fde68a" font-size="12" font-weight="700">1. Güneş &amp; Dolunay (Kün / Ay)</text>
+      <text x="786" y="235" fill="#e2e8f0" font-size="10.8">Eşit doğan adalet · Dolan ve eksilen talih</text>
+
+      <rect x="770" y="254" width="282" height="46" rx="9" fill="#163b4b" stroke="#38bdf8" stroke-width="1.1"/>
+      <text x="786" y="274" fill="#bae6fd" font-size="12" font-weight="700">2. Deniz &amp; İnci / Su &amp; Ateş</text>
+      <text x="786" y="291" fill="#e2e8f0" font-size="10.8">Bilgi denizi · Dirilten kanun · Yakan zulüm</text>
+
+      <rect x="770" y="310" width="282" height="46" rx="9" fill="#163b38" stroke="#34d399" stroke-width="1.1"/>
+      <text x="786" y="330" fill="#a7f3d0" font-size="12" font-weight="700">3. Kılıç, Kalem &amp; Üç Ayaklı Taht</text>
+      <text x="786" y="347" fill="#e2e8f0" font-size="10.8">Koruyan güç · Düzenleyen yazı · Mutlak denge</text>
+
+      <rect x="770" y="366" width="282" height="46" rx="9" fill="#3b2640" stroke="#c084fc" stroke-width="1.1"/>
+      <text x="786" y="386" fill="#e9d5ff" font-size="12" font-weight="700">4. Top, Merdiven &amp; Kervansaray</text>
+      <text x="786" y="403" fill="#e2e8f0" font-size="10.8">Dönen şans · 50 basamaklı ömür · Fâni konak</text>
+
+      <rect x="770" y="422" width="282" height="48" rx="9" fill="#0b132b" stroke="#d4af37" stroke-opacity="0.5"/>
+      <text x="911" y="443" text-anchor="middle" fill="#f3d47c" font-family="Georgia, serif" font-size="11.8" font-style="italic">"Bu dünya konak yeri kelgen keçer"</text>
+      <text x="911" y="460" text-anchor="middle" fill="#94a3b8" font-size="10.2">6.645 Beyit + 173 Dörtlük + 3 Lirik Ek</text>
+    </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="560" y="528" text-anchor="middle" fill="#cbd5e1" font-family="'Segoe UI', Arial, sans-serif" font-size="12">
+    Yusuf Has Hacib (1069–1070) · Kutadgu Bilig Külliyatı · Monografi 18: Estetik, Metafor Evreni ve Medeniyet Sentezi
+  </text>
+  <text x="560" y="546" text-anchor="middle" fill="#64748b" font-family="'Segoe UI', Arial, sans-serif" font-size="10.5">
+    Kaynak Veri: data/karsilastirma.json • data/kavramlar.json • data/beyitler.json (Reşit Rahmeti Arat Eleştirel Neşri)
+  </text>
+</svg>

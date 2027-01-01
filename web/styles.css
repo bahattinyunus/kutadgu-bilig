@@ -2953,3 +2953,421 @@ html[data-theme="day"] .aruz-line-block {
   gap: 0.4rem;
   color: var(--text-secondary);
 }
+
+/* ==========================================================================
+   Modül XI Filtre, Modül XII En İyi Skor ve Modül XIII (Medeniyetler & Ağ)
+   ========================================================================== */
+.gallery-filter-bar {
+  margin-bottom: 0;
+}
+
+.divan-best-pill {
+  background: var(--gold-faint);
+  border-color: var(--border-strong);
+  color: var(--text-accent);
+  font-weight: 700;
+}
+
+.cmp-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 420px) 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.cmp-radar-card {
+  padding: 1.25rem;
+}
+
+.cmp-radar-svg {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.radar-ring {
+  fill: none;
+  stroke: var(--border-subtle);
+  stroke-width: 1;
+}
+
+.radar-spoke {
+  stroke: var(--border-subtle);
+  stroke-width: 1;
+  stroke-dasharray: 3 3;
+}
+
+.radar-label {
+  fill: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.radar-poly-ref {
+  fill: rgba(212, 175, 55, 0.22);
+  stroke: var(--gold);
+  stroke-width: 2.2;
+}
+
+.radar-poly-act {
+  fill: rgba(56, 189, 248, 0.18);
+  stroke: #38bdf8;
+  stroke-width: 2;
+  stroke-dasharray: 5 3;
+}
+
+.radar-dot-ref {
+  fill: var(--gold-bright);
+}
+
+.radar-dot-act {
+  fill: #38bdf8;
+}
+
+.cmp-radar-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
+  margin: 0.85rem 0 0.7rem;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.legend-swatch {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  vertical-align: -2px;
+  margin-right: 0.35rem;
+}
+
+.swatch-ref {
+  background: var(--gold);
+}
+
+.swatch-act {
+  background: #38bdf8;
+}
+
+.cmp-axis-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+}
+
+.cmp-axis-table th,
+.cmp-axis-table td {
+  padding: 0.42rem 0.45rem;
+  border-bottom: 1px solid var(--border-subtle);
+  text-align: center;
+}
+
+.cmp-axis-table th:first-child,
+.cmp-axis-table td:first-child {
+  text-align: left;
+  color: var(--text-secondary);
+}
+
+.diff-pos {
+  color: var(--success);
+  font-weight: 700;
+}
+
+.diff-neg {
+  color: var(--danger);
+  font-weight: 700;
+}
+
+.cmp-detail-card {
+  padding: 1.4rem;
+}
+
+.cmp-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.cmp-card-head h3 {
+  margin: 0.45rem 0 0.2rem;
+  font-family: var(--font-serif);
+  font-size: 1.38rem;
+  color: var(--text-accent);
+}
+
+.badge-gold {
+  background: var(--gold-faint);
+  border-color: var(--border-strong);
+  color: var(--text-accent);
+}
+
+.cmp-quote {
+  margin: 0.95rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid var(--gold);
+  background: var(--bg-elevated);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--text-primary);
+}
+
+.cmp-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.cmp-meta-box {
+  padding: 0.75rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.cmp-meta-box h4 {
+  margin: 0 0 0.3rem;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-accent);
+}
+
+.cmp-meta-box p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.cmp-split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.cmp-box {
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card-alt);
+}
+
+.cmp-box h4 {
+  margin: 0 0 0.45rem;
+  font-size: 0.92rem;
+}
+
+.cmp-box-parallel {
+  border-color: var(--success-border);
+}
+
+.cmp-box-contrast {
+  border-color: var(--danger-border);
+}
+
+.cmp-box ul {
+  margin: 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.cmp-chip-row {
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.chip-btn {
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  border-radius: var(--radius-pill);
+  padding: 0.25rem 0.65rem;
+  font-size: 0.78rem;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.chip-btn:hover {
+  border-color: var(--gold);
+  background: var(--gold-faint);
+}
+
+/* Knowledge Graph */
+.graph-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(280px, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.graph-canvas-card {
+  padding: 1rem;
+}
+
+.graph-canvas-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.concept-graph-svg {
+  width: 100%;
+  height: auto;
+  min-width: 560px;
+  display: block;
+}
+
+.graph-edge {
+  stroke-width: 1.6;
+  transition: opacity var(--transition-fast), stroke-width var(--transition-fast);
+}
+
+.graph-edge.is-hot {
+  stroke-width: 2.8;
+  opacity: 0.95;
+}
+
+.graph-edge.is-dimmed {
+  opacity: 0.16;
+}
+
+.graph-node {
+  cursor: pointer;
+  outline: none;
+  transition: opacity var(--transition-fast);
+}
+
+.graph-node.is-dimmed {
+  opacity: 0.34;
+}
+
+.graph-node-label {
+  fill: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.graph-legend {
+  margin-top: 0.75rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.graph-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-right: 0.35rem;
+}
+
+.graph-dot-hukuk { background: #f59e0b; }
+.graph-dot-devlet { background: #38bdf8; }
+.graph-dot-akil { background: #60a5fa; }
+.graph-dot-ahlak { background: #34d399; }
+
+.graph-inspector {
+  padding: 1.25rem;
+}
+
+.graph-ins-title {
+  margin: 0.45rem 0 0.15rem;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--text-accent);
+}
+
+.graph-ins-sub {
+  margin: 0 0 0.85rem;
+  color: var(--text-secondary);
+}
+
+.graph-ins-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.graph-conn-list {
+  display: grid;
+  gap: 0.55rem;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 0.85rem;
+}
+
+.graph-conn-list h4 {
+  margin: 0 0 0.2rem;
+  font-size: 0.88rem;
+  color: var(--text-accent);
+}
+
+.graph-conn-item {
+  width: 100%;
+  text-align: left;
+  padding: 0.6rem 0.75rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: border-color var(--transition-fast);
+}
+
+.graph-conn-item:hover {
+  border-color: var(--gold);
+}
+
+.graph-conn-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.25rem;
+}
+
+.graph-conn-item p {
+  margin: 0;
+  line-height: 1.45;
+}
+
+@media (max-width: 960px) {
+  .cmp-layout,
+  .graph-layout,
+  .cmp-meta-grid,
+  .cmp-split-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media print {
+  .gallery-filter-bar,
+  .cmp-chip-row,
+  .graph-ins-actions {
+    display: none !important;
+  }
+}
